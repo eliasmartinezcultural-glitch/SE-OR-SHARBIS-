@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "purpose": "Evaluar oportunidades de software y servicios con evidencia verificable, sin inventar puntajes cuando faltan datos.",
+  "dimensions": [
+    {
+      "id": "evidencia",
+      "name": "Calidad de evidencia",
+      "variables": [
+        "fuentes_independientes",
+        "fuente_primaria_disponible",
+        "fecha_de_publicacion",
+        "fecha_del_hecho",
+        "vigencia",
+        "ambito_geografico",
+        "contradicciones",
+        "verificacion_en_terreno"
+      ]
+    },
+    {
+      "id": "problema",
+      "name": "Problema operativo",
+      "variables": [
+        "tarea_concreta",
+        "frecuencia",
+        "tiempo_consumido",
+        "errores_o_perdidas",
+        "impacto",
+        "actores_afectados",
+        "estacionalidad",
+        "urgencia"
+      ]
+    },
+    {
+      "id": "alternativas",
+      "name": "Soluciones existentes",
+      "variables": [
+        "proceso_actual",
+        "herramientas_actuales",
+        "proveedores_existentes",
+        "alternativas_gratuitas",
+        "integraciones",
+        "brecha_no_cubierta",
+        "riesgo_de_duplicacion"
+      ]
+    },
+    {
+      "id": "usuarios",
+      "name": "Usuarios y compradores",
+      "variables": [
+        "usuario_operativo",
+        "responsable_del_proceso",
+        "decisor",
+        "comprador",
+        "presupuesto_identificado",
+        "ruta_de_contratacion",
+        "disposicion_a_pagar"
+      ]
+    },
+    {
+      "id": "economia",
+      "name": "Viabilidad económica",
+      "variables": [
+        "costo_de_desarrollo",
+        "costo_de_implementacion",
+        "hosting",
+        "soporte_mensual",
+        "capacidad_de_pago",
+        "ingreso_recurrente",
+        "margen_estimado",
+        "costo_de_adquisicion",
+        "tiempo_de_recuperacion"
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "name": "Viabilidad técnica",
+      "variables": [
+        "complejidad",
+        "dependencias_externas",
+        "conectividad_baja",
+        "uso_offline",
+        "accesibilidad",
+        "seguridad",
+        "privacidad",
+        "copias_de_seguridad",
+        "mantenimiento"
+      ]
+    },
+    {
+      "id": "impacto",
+      "name": "Impacto territorial",
+      "variables": [
+        "acceso_rural",
+        "inclusion",
+        "accesibilidad_universal",
+        "equidad_de_acceso",
+        "beneficio_comunitario",
+        "impacto_ambiental"
+      ]
+    }
+  ],
+  "allowed_values": [
+    "sin_dato",
+    "pendiente_de_validacion",
+    "evidencia_inicial",
+    "verificado",
+    "no_aplica",
+    "contradictorio"
+  ],
+  "gates": [
+    {
+      "id": "senal",
+      "requirements": [
+        "publicacion_o_documento_identificado"
+      ]
+    },
+    {
+      "id": "hipotesis",
+      "requirements": [
+        "problema_operativo_descrito",
+        "ambito_geografico_delimitado",
+        "fuente_y_fecha_registradas"
+      ]
+    },
+    {
+      "id": "validacion",
+      "requirements": [
+        "entrevistas_o_observacion",
+        "frecuencia_e_impacto_documentados",
+        "soluciones_existentes_auditadas",
+        "usuario_identificado"
+      ]
+    },
+    {
+      "id": "piloto",
+      "requirements": [
+        "comprador_o_responsable_identificado",
+        "presupuesto_o_disposicion_a_pagar_verificada",
+        "alcance_minimo",
+        "soporte_y_privacidad_definidos"
+      ]
+    },
+    {
+      "id": "desarrollo",
+      "requirements": [
+        "piloto_aceptado",
+        "mantenimiento_financiado",
+        "criterios_de_exito_medibles",
+        "plan_de_continuidad"
+      ]
+    }
+  ],
+  "scoring_policy": {
+    "numeric_scores_enabled": false,
+    "rule": "No asignar puntuaciones, porcentajes de demanda ni estimaciones de población afectada sin datos observables. Publicar cada dimensión, fuente, fecha, método e incertidumbre por separado.",
+    "prohibited_inferences": [
+      "cantidad_de_noticias_equivale_a_gravedad",
+      "interes_en_redes_equivale_a_demanda",
+      "anuncio_de_obra_equivale_a_obra_terminada",
+      "ausencia_en_google_equivale_a_inexistencia_de_solucion",
+      "proyecto_anunciado_equivale_a_empleos_creados"
+    ]
+  }
+}
