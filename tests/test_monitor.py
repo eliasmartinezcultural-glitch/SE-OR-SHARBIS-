@@ -39,6 +39,11 @@ class MonitorTests(unittest.TestCase):
         for feed in feeds:
             feed["url"].encode("ascii")
 
+    def test_old_pubdate_is_filtered(self):
+        reference = MONITOR.datetime(2026, 12, 11, tzinfo=MONITOR.timezone.utc)
+        self.assertFalse(MONITOR.is_recent_pubdate("Tue, 10 Nov 2020 08:00:00 GMT", reference))
+        self.assertTrue(MONITOR.is_recent_pubdate("Tue, 10 Nov 2026 08:00:00 GMT", reference))
+
     def test_report_does_not_call_no_news_when_all_sources_fail(self):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
