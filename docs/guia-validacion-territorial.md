@@ -57,3 +57,17 @@ Cada investigación termina en una decisión:
 - hacer una prueba manual sin software;
 - prototipar;
 - descartar.
+
+## Entrevista B2B a microempresas y proveedores
+1. ¿Qué productos o servicios entregás y a qué tipo de cliente?
+2. ¿Cómo llega un pedido y quién lo registra?
+3. ¿Cómo cotizás, confirmás, programás y entregás un trabajo?
+4. ¿Cómo controlás stock, materiales, prendas, lotes o capacidad?
+5. ¿Qué pasa si entra un pedido urgente o cambia una fecha?
+6. ¿Cómo avisás al cliente del estado del trabajo?
+7. ¿Qué herramientas usás hoy y qué parte no te resuelven?
+8. ¿Cuántas veces al mes ocurre el problema y qué costo tiene?
+9. ¿Quién decide incorporar una herramienta y quién puede pagarla?
+10. ¿Qué soporte esperarías y qué costo mensual sería sostenible?
+
+No pedir listado de clientes, precios confidenciales, datos bancarios ni información comercial sensible. Registrar procesos agregados y ejemplos anonimizados.
