@@ -80,7 +80,7 @@ def locality_match(text: str) -> str:
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
     if "san patricio del chanar" in normalized:
         return "confirmada_en_texto"
-    if re.search(r"\\bchanar\\b", normalized):
+    if re.search(r"\bchanar\b", normalized):
         return "posible_referencia"
     return "sin_mencion_local_clara"
 
@@ -258,10 +258,12 @@ def main() -> None:
     archive = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"items": []}
     review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {"items": []}
     archived_by_id = {}
-    for item in archive.get("items", []):
+    archive_items = archive.get("items", [])
+    for item in archive_items:
         item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
         if item["locality_match"] == "confirmada_en_texto" and item.get("id"):
             archived_by_id[item["id"]] = item
+    archive_cleaned = len(archived_by_id) != len(archive_items)
     active_old = []
     review_by_id = {}
     moved_to_archive = []
@@ -316,7 +318,7 @@ def main() -> None:
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Keep active signals recent; move older records to a separate historical archive.
-    if new_items or new_review_items or moved_to_archive or moved_to_review:
+    if new_items or new_review_items or moved_to_archive or moved_to_review or archive_cleaned:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
             "schema_version": 2,
@@ -324,7 +326,7 @@ def main() -> None:
             "count": len(combined),
             "items": combined
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        if moved_to_archive:
+        if moved_to_archive or archive_cleaned:
             archived = sorted(archived_by_id.values(), key=lambda x: parse_pubdate(x.get("published", "")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)[:MAX_ARCHIVE]
             ARCHIVE.write_text(json.dumps({
                 "schema_version": 1,
