@@ -12,7 +12,14 @@
     "inaugurada",
     "operativa_verificada",
     "finalizada_verificada",
-    "listed_in_COPADE_instrument"
+    "listed_in_COPADE_instrument",
+    "convenio_firmado_aprobacion_pendiente_de_confirmar",
+    "uso_de_suelo_modificado_por_ordenanza_1369_23",
+    "aporte_reintegrable_otorgado",
+    "operating_reported_may_2026",
+    "red_productiva_reportada",
+    "operating_reported_april_2025",
+    "reported_december_2026"
   ],
   "projects": [
     {
@@ -23,7 +30,7 @@
       "latest_reported_progress_percent": 42.5,
       "progress_date": "2026-10-02",
       "source_id": "noticia_alimentos_avance",
-      "next_check": "Verificar avance y fecha estimada de habilitación a diciembre de 2026; identificar administración, reglas de acceso, cupos y proceso de turnos.",
+      "next_check": "Verificar avance y habilitación; identificar administración, turnos, cupos, certificaciones, trazabilidad y sistema operativo.",
       "note": "No inferir disponibilidad operativa."
     },
     {
@@ -44,7 +51,7 @@
       "progress_date": "2026-11-14",
       "source_id": "noticia_cloacas_347",
       "next_check": "Verificar apertura de ofertas prevista para 2026-12-16 y posteriores actos de adjudicación e inicio.",
-      "note": "No presentar como obra adjudicada o iniciada."
+      "note": "La nota provincial informa 347 lotes; la entrevista del intendente del 1/12/2026 menciona 340. Reconciliar con el pliego y expediente."
     },
     {
       "id": "PROJ-004",
@@ -55,7 +62,7 @@
       "progress_date": "2026-09-26",
       "source_id": "noticia_epet26",
       "next_check": "Buscar actualización posterior, recepción de obra y fecha de traslado de la comunidad educativa.",
-      "note": "El 70% es aproximado y corresponde a septiembre de 2026."
+      "note": "La matrícula reportada fue 262 en junio de 2026. La capacidad proyectada aparece como 800 en la comunicación provincial de junio y 700 en la entrevista de diciembre; verificar proyecto ejecutivo."
     },
     {
       "id": "PROJ-005",
@@ -106,6 +113,76 @@
       "source_id": "copade_vaca_muerta_2025",
       "next_check": "Identificar organismo responsable, institución sede, si se ejecutó, equipamiento, continuidad y actividades actuales.",
       "note": "El registro de COPADE es antecedente de planificación/proyecto especial; no prueba que el aula esté instalada u operativa."
+    },
+    {
+      "id": "PROJ-010",
+      "name": "Parque Industrial Verde — convenio urbanístico privado",
+      "domain": "parque_industrial",
+      "stage": "convenio_firmado_aprobacion_pendiente_de_confirmar",
+      "progress_date": "2026-12-01",
+      "source_id": "rionegro_parque_verde_2026",
+      "next_check": "Obtener convenio completo, expediente, aprobación del Concejo Deliberante, mensura, fideicomiso, infraestructura y etapas de ejecución.",
+      "note": "Proyecto estimado en 400 hectáreas; se informó inversión privada y participación municipal en un fideicomiso. No está confirmado aquí como aprobado ni construido."
+    },
+    {
+      "id": "PROJ-011",
+      "name": "ZEIS 2 — antecedente del Parque Industrial Municipal",
+      "domain": "parque_industrial",
+      "stage": "uso_de_suelo_modificado_por_ordenanza_1369_23",
+      "progress_date": "2023-11-22",
+      "source_id": "boletin_zeis_2023",
+      "next_check": "Leer texto completo de Ordenanza 1293/22 y 1369/23, identificar el lote y distinguirlo de ZEIS 1 y del Parque Industrial Verde de 2026.",
+      "note": "La Ordenanza 1369/23 modificó a residencial un lote que había sido destinado a ZEIS 2, tras más de diez licitaciones desiertas. No confundir con otros sectores industriales."
+    },
+    {
+      "id": "PROJ-012",
+      "name": "Asfalto Sector Parque Industrial",
+      "domain": "infraestructura_industrial",
+      "stage": "aporte_reintegrable_otorgado",
+      "progress_date": "2025-04-01",
+      "source_id": "decreto_asfalto_2025",
+      "next_check": "Revisar anexos, monto, tramo, licitación, avance físico y recepción de obra.",
+      "note": "El Decreto provincial 347/2025 otorgó un aporte reintegrable municipal para esta obra. No confirma finalización."
+    },
+    {
+      "id": "PROJ-013",
+      "name": "Textil Nguilleu",
+      "domain": "industria_textil",
+      "stage": "operating_reported_may_2026",
+      "progress_date": "2026-05-21",
+      "source_id": "rionegro_textil_2026",
+      "next_check": "Verificar actividad y plantilla actual; auditar catálogo, canal de pedidos y procesos internos sin asumir brechas.",
+      "note": "Abrió en septiembre de 2025; Río Negro reportó ocho trabajadoras en mayo de 2026. El sitio oficial ya publica catálogo de productos."
+    },
+    {
+      "id": "PROJ-014",
+      "name": "Red Neuquina de Mujeres Costureras",
+      "domain": "economia_social_textil",
+      "stage": "red_productiva_reportada",
+      "progress_date": "2025-01-22",
+      "source_id": "neuquen_red_costureras_2025",
+      "next_check": "Confirmar integrantes, continuidad, encargos, canales de coordinación y necesidades compartidas.",
+      "note": "La fuente informó participación de mujeres de Chañar, Pilo Lil y Villa Traful."
+    },
+    {
+      "id": "PROJ-015",
+      "name": "Fungus Fresh — cultivo de gírgolas",
+      "domain": "produccion_alimentos",
+      "stage": "operating_reported_april_2025",
+      "progress_date": "2025-04-07",
+      "source_id": "neuquen_fungus_fresh_2025",
+      "next_check": "Verificar operación, canales de venta, clientes y logística actual.",
+      "note": "Emprendimiento local visitado por Turismo provincial en abril de 2025."
+    },
+    {
+      "id": "PROJ-016",
+      "name": "Campo Educativo Municipal",
+      "domain": "educacion_formacion",
+      "stage": "reported_december_2026",
+      "progress_date": "2026-12-01",
+      "source_id": "rionegro_parque_verde_2026",
+      "next_check": "Relevar carreras y cursos vigentes, calendario, cupos, inscripciones, instituciones asociadas y sistemas existentes.",
+      "note": "La entrevista del intendente refiere oferta universitaria, de oficios y terciaria; no incluye listado detallado."
     }
   ]
 }
