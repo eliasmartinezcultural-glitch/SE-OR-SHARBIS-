@@ -1,12 +1,13 @@
 # SEÑOR SHARBIS — Parte de vigilancia
 
-- Ejecución UTC: 2026-12-11T22:10:27+00:00
+- Ejecución UTC: 2026-12-11T22:12:10+00:00
 - Territorio prioritario: San Patricio del Chañar
 - Fuentes RSS consultadas: 11
 - Fuentes que respondieron: 11
 - Fuentes con errores: 0
 - Publicaciones recibidas: 0
-- Novedades nuevas: 0
+- Señales locales confirmadas en texto: 0
+- Resultados con localidad pendiente de confirmar: 0
 - Ventana de actualidad: últimos 180 días
 - Publicaciones antiguas omitidas: 0
 
@@ -16,25 +17,25 @@
 
 | Fuente | Estado | Elementos | Antiguos omitidos | Segundos |
 |---|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0.25 |
-| Producción y productores locales | ok | 0 | 0 | 0.26 |
-| Servicios, transporte y conectividad | ok | 0 | 0 | 0.22 |
-| Turismo y cultura local | ok | 0 | 0 | 0.23 |
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0.31 |
+| Producción y productores locales | ok | 0 | 0 | 0.28 |
+| Servicios, transporte y conectividad | ok | 0 | 0 | 0.28 |
+| Turismo y cultura local | ok | 0 | 0 | 0.33 |
 | Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0.19 |
-| Obras e infraestructura local | ok | 0 | 0 | 0.29 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0.25 |
-| Producción, riego y alimentos | ok | 0 | 0 | 0.27 |
+| Obras e infraestructura local | ok | 0 | 0 | 0.28 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0.34 |
+| Producción, riego y alimentos | ok | 0 | 0 | 0.29 |
 | Movilidad y conectividad | ok | 0 | 0 | 0.3 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0.25 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0.26 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0.3 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0.31 |
 
-## Sin novedades nuevas en las fuentes disponibles
+## Sin nuevas señales locales confirmadas
 
-Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar fuentes fallidas y consultar fuentes primarias.
+Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar resultados pendientes y fuentes primarias.
 
 ## Evaluación automática preliminar de oportunidades
 
-> Esta lectura aplica coincidencias temáticas a las novedades. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.
+> Esta lectura aplica coincidencias temáticas a las señales locales confirmadas. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.
 
 ### OP-001 — Coordinación productiva y comercial para pequeños productores
 - Estado de investigación: validacion_pendiente

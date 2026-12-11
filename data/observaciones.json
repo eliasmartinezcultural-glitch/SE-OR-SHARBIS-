@@ -1,77 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T22:10:27+00:00",
-  "count": 184,
+  "updated_at": "2026-12-11T22:12:10+00:00",
+  "count": 96,
   "items": [
-    {
-      "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Día internacional del Pinot Noir: cuatro etiquetas argentinas entre Patagonia y Valle de Uco - mercado.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFo1MEd2UkZaLVRSbzgxUFNTZzR4SFpFWUhwWkNVMkk0ei1fSktXQkZ5X2Fqa3R3bVNYeFJZYW44akVRaW4xZmRGeHRDd19MVE9qSkR5RDNUcDRTN3gyTlFNSTNvNEhObXVFcEFLdGN0U2Q2bldUcEJQTGk0cmthTXFFbFpYWlhSVFkyLUJHU0V2Yk43SDlleFdJLXlRSFdLcGFCQXBoNVlsZmV4WDBOcXBiOFlOSElkLW9oSEpCQXVCWklERzRB?oc=5",
-      "publisher": "mercado.com.ar",
-      "publisher_home": "https://mercado.com.ar",
-      "summary": "Día internacional del Pinot Noir: cuatro etiquetas argentinas entre Patagonia y Valle de Uco mercado.com.ar",
-      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:25+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "c11109175f699bf36478736d5b0bdab23d5f33b3338896a39736eec7e20981f3",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Cayó una banda narco que vendía droga por delivery entre Neuquén y Río Negro: seis detenidos y cocaína valuada en millones - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORE5kd29PaGQ1eGI2WWtPNmpTM1Jkd04xZ2JVS3BKa0xZQkVoNDc5VW5hTFV3ZjNGbGtIeHBsSDl2VWdFMUNfcVFrbzlpNExUMVBzTEhUaXY4LW9GZWV0clJPd0dBZkVxSGc1R2owYzc1OEVxX0N0WUpaYS1QMjB5X1owLUo4RGM4ZWdCWGFlQTNxSE5WWDZCLW1YWWVIX1JQWmVuUFNwcHI3RGk2eXowRkh5VXU3YW9FX2w3cDN5bXR4ZVU0LVJPUEYtVTF5SEZ3NE9oTUlLd1Q1MElnOS1oS0lyS21MR19kNHNYZzBlU2pBT1pvUHlaTzQ3N1E4OWU1bFpYQklLSlDSAaMCQVVfeXFMUGpBUzZrN0dMUkwxRHl1LWtHZ2ZwRFQwNnBFU1VGNnEtdTg5SnZiRUJST2lmZW5rYjR2djVjMm5FOFJRMm1UTzMxT1VFWDU1RkpDMEdLOU1fcVh4V2ZoSGlQTkpEa21ZQnlxZVZWU1JldzBDVWZJUUV4R0FxUUhoSWw3cnNuU29nM1ZrTVZJT0xqeGVxSE55SGtFNl9hWnZhY0dkRDBhbGRoNDdyVllDX0R5Mml2X2dsMkJwQlkwZnFpaVRGNUd1RWhacGJ1a0lNWVdXby1zdzZBblh0LTZtUFZ3Skt6d21VYTUwX25zSTdSa3VYWjdRWllOeExzWG1Wd0FaQXZPMHNGLXZ2NVFmWXFJSm5PVkJqc041OE1iVFRDT2JN?oc=5",
-      "publisher": "Infobae",
-      "publisher_home": "https://www.infobae.com",
-      "summary": "Cayó una banda narco que vendía droga por delivery entre Neuquén y Río Negro: seis detenidos y cocaína valuada en millones Infobae",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:25+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "468ff1133a19bd854b1f5bdcf0a88e37f8cde1e7a14c02363f6ab81e64998a69",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Conmemoran el Día Nacional de la Juventud con actividades en toda la provincia - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd3ZkYnhKa3dENkVwaEhSd3lhQmF6bEJpelZNQVFwMzRKWnZJTUM1Y0hWYmVfVnNBNmxkWDhrRW5fLXloZkpGOUxscTNCSE1BS0h3TVJlVXNuOV9aWVJ6WlYzR0N5c3JDdC0ySHVNYkpjc0JFbC1qbUExYjI0RGVvVVViYUpSRFRnbzdBNVRXTFV0SjlhY1RzeDdvSktBMjBxM0tMaFJFcEplRTIwV09Dd0szVUJIVzJlczZtc3dwMzI2VFpUdC1ud3N2LTBkakpIVWVoM3d30gHbAUFVX3lxTE96V0Z0eWVRQVlOTU1UZmZTV2NXZlNFSm1HU2dVeGJURzl5dmZmZE5xS3dVa3RTSXJjN2dROFRzM3V2SE1jMVFmTmN5bGZtWGR3cG4yMzF2RllvcVJLM1JlY2I5NExZMS14dVZoU3JFYjVCeGhJLUduU3c3b0ZyalFJM2NlY3FSWThybk84V2p0aXlZVW1haTgyNllja2VwSFZfcVptRlZMajV5S1pGR25IYkVkMnBSeUtBYS1sdXJIaGM5ZTBXSWhGMnVoLThPUWpHYzVCM181eW4waw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Conmemoran el Día Nacional de la Juventud con actividades en toda la provincia Neuquen Informa",
-      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:23+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "2a3717fdad75a097006bd41179e2320f8f62bf3c5cbe354c8f499b28d848a63c",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 - Diario San Rafael",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnV0VmpkOFFHWFpqRllQY3J2WWdNQnVlbGtKS05COW5VTWxaMWtWMmk2cGZZaVZ4aWN0dFVXeHlFVjlXVnZ3dXdZQkdHSG9mM3RwMDFtbWRBTzRMcjlxN21BMGNNNlcyazlLNjlpVE02dko3QUJDaFdQR3N2clBEZG5UYkJWVEx6c1RTd09XZERXMUtINm94OXVTNV9LSFdRTEJlOHVqVW5KSGxKeDBkcUFTdDhYdDNzX2tqbw?oc=5",
-      "publisher": "Diario San Rafael",
-      "publisher_home": "https://diariosanrafael.com.ar",
-      "summary": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 Diario San Rafael",
-      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
-    },
     {
       "id": "9db311a323a4ddccfab25707276c37a7c40eddb638a4d8992f5d8060d88446bd",
       "feed_id": "news_local",
@@ -86,7 +17,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "fc0f23b36e12e70f4ebc55cbb37cc7c1251fa44593a36569cb8478b765223eef",
@@ -99,12 +31,11 @@
       "summary": "Después de las banderas en contra, San Patricio del Chañar le pidió disculpas al Consejo Federal Diario Río Negro",
       "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "4d88b8438cd61c9e5c51bb876635da0b03d76f167ea886519c72966ddb80da75",
@@ -120,7 +51,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "9b477cc9ffd512a8007635cd35500d93bb7cef625774f5dbe5a96f29abd0953a",
@@ -136,7 +68,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "eaa6e8417641d80cc0862f9dab31f9e4997cc729a0e38b3f4cc909c8c2405c84",
@@ -149,12 +82,11 @@
       "summary": "Revisan seis tumbas NN en el cementerio de San Patricio del Chañar por orden judicial Lmneuquen.com",
       "published": "Thu, 08 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "0313b67e3c2e580b32921b147c7ad5a7e309e9c5809ecbefe819bc9aec1d1c44",
@@ -167,12 +99,11 @@
       "summary": "El intendente de San Patricio del Chañar habló del aporte del municipio a la investigación que realiza el EAAF en el cementerio Radio UNCo CALF",
       "published": "Thu, 08 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "09ffdf0bc000ff98e9d162847d0c238d14aae0edb1123268b13bb540344c24c7",
@@ -185,12 +116,11 @@
       "summary": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales NoticiasNQN",
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "cafc8c21b5afb5ec404f0bd9ed31074237fa78c40978cc3ed5fc2757ffd688c8",
@@ -203,30 +133,11 @@
       "summary": "Carlos Méndez será candidato a intendente de San Patricio del Chañar por Más por Neuquén Diario Neuquino",
       "published": "Fri, 04 Dec 2026 20:27:36 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
-    },
-    {
-      "id": "18edbeeba9b17fc79304fd63e05b942a895e447b1c62f7fe7a57d55918752c20",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "San Patricio le ganó a Alianza por penales y es el primer semifinalista de la Copa Neuquén - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZUdaTlBZLVJIejc3OU5QU2xNT2tfaS1CVE5hQUFuaDkxRDZyYkFqQjFZNElhbkV0VzFTR0s2N1dMRjJ5ZUdkRUZEc1NpYThlWE9DbUF6NUdIczJ5VW5HYUNlMTJzS1BHLS1Bb2pvbFFENDRJc0NQNjBJTDdsRHVUd3lBVzhSWmpQRmx4MzlVRDRDZFBBSUphbWt3SHYtQk1zSkxIOWpCSlg2NTh5T2w4QTFEdXJsalRYaWk0ZnNWLVJ3TDc1NTBIZmxRSVRFc0c3Rlg4VU9CWDdBdFnSAeMBQVVfeXFMUDJYVWFURFVEdkxSTHZQYzhVbGs0OUluaXN2VmdUZjJQYi01NkRrTURrWjI2cFBQaUI4YndXcEJiUGNWNEhIUWN5TUNINElyM21qOVJUZmpSeHFtQkEtODZmVGpKTmRXdElGVXVVcGd3dmhzRF96VldlMkY1M1NaeVFqREFkc0tuSU94cmtmZ3pLNnYwWHlPWXhYdUNfaFV1dnlDSUlWci04SXJaYW8xY0lSbC1ySVpBd0k4TVhucDhLSVB4bkh5dWRVakY2QWtSdFFBWDFBbmFkT3FIVVRFWjR3Tnc?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio le ganó a Alianza por penales y es el primer semifinalista de la Copa Neuquén Diario Río Negro",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f009c4823b5898265cc8ee426e54c63e3d9a9275ecefee13665bf1c0cfc8c394",
@@ -242,23 +153,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
-    },
-    {
-      "id": "344294e657771af3385e210179cf2f9b8591e86d3fe70a7881ac1c8183569610",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales - Mejor Informado",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-      "publisher": "Mejor Informado",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales Mejor Informado",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f46a1fe0bc3095aba206928e92d4a2e58302a0682e0dd641b45576471f008a69",
@@ -276,7 +172,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "937cf8f9e4634edd9949b63f288cca55ce99d0a2a86b4cf91c4831be87a1eded",
@@ -292,7 +189,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "82b367e15954dac72638a6ff0e782f196393f2b6553fd91743ecb3ccebe81084",
@@ -308,7 +206,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ff75149a52d5fee6fdfae48b9f26076936a3963473b80d7240786325e13d06b5",
@@ -322,12 +221,12 @@
       "published": "Wed, 29 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
       "tags": [
-        "turismo_cultura",
         "gestion_digital"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "eb4351016887db03fa7f596a5659247ead130560b06993307204d845b17cadfd",
@@ -340,12 +239,11 @@
       "summary": "Realizan excavaciones en el cementerio de San Patricio del Chañar por orden de la Justicia Federal NoticiasNQN",
       "published": "Wed, 07 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "de4e9d7a367e0d19d1e5bbe74a0a73ee9e72b50799e5956d3852209d61ebb851",
@@ -361,7 +259,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "c5a48dcf50a3f6e9c9ccfd7c3fe247e38aaba608be5b98e8bb0d8909a2b3acac",
@@ -374,12 +273,11 @@
       "summary": "Imputaron a una concejal de San Patricio del Chañar por votar la adjudicación de un terreno fiscal a su nombre Diario Neuquino",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "859f5727cbdcfc6bad6f522447c95bab122d223213e5bbdb514a519e9762ad66",
@@ -392,12 +290,11 @@
       "summary": "\"Nuestro objetivo es revisar cada una de las tumbas y después elaborar un informe\": El EAAF trabaja en el cementerio de San Patricio del Chañar Radio UNCo CALF",
       "published": "Thu, 08 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "3a44a804b891e51f8808aa20bed7e9322f9fd79eb39af8623728db15e8b5c796",
@@ -413,7 +310,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "541551e671279ac4b5c6551d706794d48ab58e18f4a4764b1f5f711a08fb04ba",
@@ -432,7 +330,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "0efb02b7e1daa034377fb906aa556fa4bc17c44a4feae2bd5fd3156de21245ce",
@@ -448,7 +347,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "cf595077a09f45cf6fe44252c74e2cf80d7831999d54a1da5ff2265d5231bcc2",
@@ -464,25 +364,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
-    },
-    {
-      "id": "bbb77cfc6163de74b26e83978b4c4c4f21807c672375a9cbfd9ae946b17a4a46",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Elecciones 2027: Fuerza Neuquina y Federal disputará dos intendencias con sello propio y amplía su armado territorial - Diario Neuquino",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObGJtSDhVMnZmRlAtMzlpcWMxdUY1dEowQ0pSLVBFcUJRYUxkNGk3aEJMYVM0REVvUl9ZX04tQms4ZnpPakQ3RTgxMnVETnpvdS1aVXRXOXVFSEtJNHVfZ1VOMm9Da1BEN0kyclJSajlrNTVUTWRQSEhBRDJPT1lqUUI0dUY3S1d5MVdrZGJNaF9VelZSYkVJN3JaRzE0bzAtMnVaUXFyWVVLX3pmZWh3U3ZuTTdLLV9SYWJORTRVVmtPTDk1LURVbVIySE5KSXlsRTZSYjNWQUdlNXZWYUtEbA?oc=5",
-      "publisher": "Diario Neuquino",
-      "publisher_home": "https://diarioneuquino.com.ar",
-      "summary": "Elecciones 2027: Fuerza Neuquina y Federal disputará dos intendencias con sello propio y amplía su armado territorial Diario Neuquino",
-      "published": "Tue, 08 Dec 2026 23:44:04 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1b2839bc34ea6a284018fe248999c1f2cd6041f908fdd8da4b06464ab2f866f4",
@@ -496,12 +379,12 @@
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:09:21+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "media"
+      "source_reliability_initial": "media",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "44b38c96b86b4b907d468ba65fb3a240a66aa14094da5176c80a3440aac44714",
@@ -517,26 +400,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "f1dcdbff5cc4f911df652ae2edc5614dfb76117ebe92bb55547e1a47e2eab78b",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Nació en Río Negro, estudió en Mendoza, cosechó en Europa y hoy es enólogo de Bodega Schroeder - enolife.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGdZaV9YWkVWN3NoNmdhN0pYNkptTlJXTWhydzhaT1FuWGxBY0RmcVJQREFkY1BrOEpsSEUwdFpkaGI1bFBMYmYzVUFlUkw4WGRiQjBWb1VhbER3YkhZOFFVSzlJSWlJUElrRHlWWWtLdVpyYk9RU0hKUWcybXVCRGUydWhDTTJUX1lWNWxpdVVKclNnSVNlbHB3NG9HSUFDSElmR0x0Y0Vhb2xsaWhZU2RhOGVUQXpQWDRR?oc=5",
-      "publisher": "enolife.com.ar",
-      "publisher_home": "https://enolife.com.ar",
-      "summary": "Nació en Río Negro, estudió en Mendoza, cosechó en Europa y hoy es enólogo de Bodega Schroeder enolife.com.ar",
-      "published": "Wed, 25 Nov 2026 11:26:28 GMT",
-      "detected_at": "2026-12-11T22:08:44+00:00",
-      "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "bdd62c5f2ac65c4edb9ae4f946fa06cd5a7f78516ae25945aa4df00204cf5058",
@@ -552,7 +417,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "64a9e114f138738d3aad0a9135f09052c147226ef47bccdcedf2a7c329ec31b6",
@@ -570,73 +436,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4df6bbe50e0eafec877e510ca0d5234e9226021de52dc3b1fc8fd0f046eadeae",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Elecciones 2027: Ramón Soto va por la intendencia de El Chañar, alineado con el plan de Gaido y Figueroa - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSmd1QWh0TU5oRnNuNF9qLTB4dkdGTDNUa2hfeWc5RnREZmxCSXo0UGhXaFZQdDhEOU5EZ1pWZXhfZm1UNmV2d0kwTk0xTVVZd3NIc0lfUGd4TUZNSWNZWERpVXZrRWdqUGdaeTVwTTloMXBmYldhWjBrbFhZN09NUUktMEo3cmszdzQ4c3lSUXBrcExGU2NSZVE2eGtsR0VOcTZuYUJuZ3dDcl9oaWIySVpRVnQtbFVUaExxQjhaSGFwUkptUTd4MVNId9IB0AFBVV95cUxOM1BvenpwSWhOaGZoU0tvRGpHakFuNW5OdHVjVlNtZnlyOHBHVmROS1FSaUxTLUNueDUzd01OZGl6cjQ3Z0dpY3MzUWVjeW5OTkNodkhqUWdnMDQ3Q2YtTFZkVlEwRGpNRDUtdFVCTjNneDh0S3AtYUprZWJhQTh0ZnlIZVVfRFVlRUoyQlgtU3V3MVZyQU03QTVsNzFpbmhaWERLZWYzQi11a1ludlk1OG5VMjNqS1B6UHhDYlRxRE14Smx2VUVuX3J5bnlubnY0?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Elecciones 2027: Ramón Soto va por la intendencia de El Chañar, alineado con el plan de Gaido y Figueroa Lmneuquen.com",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "91b2274c7ffb1a9cbf27fe827280aebba6ed31fc53beb6e74a5a250cd93ff940",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "HAW: una cerveza artesanal neuquina que creció desde un proyecto familiar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHNWc0hhNDdoWUpZNGtZMC1melVDRkFxYmlrZlFvVnhoVmlrV3d0Z2FDOWFBNFlnbXNQWHd4VmMzSGpmSDlSWm5BMnlaLXBOX3ZldnVKd3hHVWs5NHRUalRqdnpmcmhsUnpwc3pjVHdSVGRTRVVTWVhlWWFIbHo1QTVGUzNLYlFoRDZpTmEyejFwRUFyTV9LbVB1d1dXU1dKWnM0R1lyS2tpS01tSHRlNDJTZms2N1pManlZdEJhMlBzQWJjdzBkQ2NQQUszUdIB0wFBVV95cUxOU1MzMzZCcHlXeUZrOEsyUGxpa1FZcFppdE80QXY4S3dMTWVTZVUzTGF3S2Z0eWZlelVDRmR1MklHWVJ5cXMtd25pLTlpM0ZrYXJYOTBaV0F6NjUwZU1idkVoNWFoNWFVdGhfYTVDb0ZHNVZJc1REQWxjM2tzSTlnZjZQdDViZEFsQjdkTXFEMmJZTGxzRUJ6RjFWWU9feWxiWXN1TzJkQjFDT19aY24wcjFNaHRkZzRsM0ItMGQtTEI2c2NnTVRtb0d0dXlDYVBhbFlV?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "HAW: una cerveza artesanal neuquina que creció desde un proyecto familiar Neuquen Informa",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8143e35861e10495fe3600e86e3826271b7491fa12e3886aa62084261b2dfc1a",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Desbaratan una banda narco en El Chañar: seis imputados, cuatro detenidos y más de un kilo de droga secuestrad - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUZDb0dRUl9pVzlrNFA2OEFUVUJnR1hpektEVlljekNVc1U0SGluelU2M3k1aDZkQnV5TWU0M0hPUy1SNXBmVEQtb3hrdHNPbmFMWFpTQ05jMFB3U2stSFJ1QjhEQVU0engzUlZfZ1E3UE1JRXVsUmRrT2dENWxhTl9xd1F1R1FEdkdYX2FJTlFzRE9rVTc4VVVnemp0aWh2MDVSdjNrMW9xendjb3ZVTEhaRHBDTm5mTlZNc0NNTHFCb2hScmlnaGxKaVIwRVdLbmlV0gHTAUFVX3lxTE9NRkNvR1FSX2lXOWs0UDY4QVRVQmdHWGl6S0RWWWN6Q1VzVTRIaW56VTYzeTVoNmRCdXlNZTQzSE9TLVI1cGZURC1veGt0c09uYUxYWlNDTmMwUHdTay1IUnVCOERBVTR6eDNSVl9nUTdQTUlFdWxSZGtPZ0Q1bGFOX3F3UXVHUUR2R1hfYUlOUXNET2tVNzhVVWd6anRpaHYwNVJ2M2sxb3F6d2NvdlVMSFpEcENObmZOVk1zQ01McUJvaFJyaWdobEppUjBFV0tuaVU?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Desbaratan una banda narco en El Chañar: seis imputados, cuatro detenidos y más de un kilo de droga secuestrad MejorInformado.com",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "336786d6c99c989bea3bfc0cfd772bfe926eb40fe732a0d2ed96643b2fa30386",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Dictan prisiones preventivas para una banda acusada de vender drogas en Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRGtSV2ljNXBrOHpiZzNHLVFnV3FVaHVWSDF5SHBSYnJUZ05Zb25BU0JJQ3Bzb3ZDQnloNFV1NVBQNENRLS1EekFKdUdxSUo0ZXhaaXJFOHdlTmdXM0xSOFVYVFVNY1pLQjFtbXZpdFEzOXRMX2Z1UWdOeG9zX0JBb0JLQXJubTl4RmtIVm40T3ktX00zd095aWhPLXpLd3NHRHllcm1VclNvNFZGVk1hdlJ0WXpLTmN1a1NfMlktbXNMS2ZZQWFENkk0NmI4Y19teGfSAdcBQVVfeXFMUDNFSHQ3cWVqUkJUWG1qUjExclV5Si1GTFpYMWVMa0cwSm95YlpfcVk1V3gwWmt3anc1X2FWYXE5ZTNrYUc5amV3Y3I5S2dJSzVoeW5mRnNSeDNNS1hyeWNLUjY5UDcwQ1NiT3Mtb0pSajhCcEFtdFQ4TjZLSExnSVJyUEJjckFCN0hKREg2bkJoVmg3MVV0aFdRbEJwbl9aMlhTdHNOOVVpa3dZcGNHMGU0a2ZKcVFqamx0Q0VSWEdHWnpVQUZyaXcxZVY1SDFFQlpKTTVlZ0U?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Dictan prisiones preventivas para una banda acusada de vender drogas en Chañar NoticiasNQN",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "4be45b15cee1392f5f709a1287ce3f7c7bff2dd34176a4b41d960333ad433024",
@@ -652,7 +453,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "39918add6c354fb2d9e71b6454fa959f9112add6aab21f920a6fdfece6faab67",
@@ -670,41 +472,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "72669bacc2aab3060d57ddc1adba399eab092331741a601933400c5b5a603aaf",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "A todo o nada en el Regional Amateur: Alianza, San Patricio y Maronese tienen rivales para octavos - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNmItX1N3NHBJejZMbEFXQVlaeTR6VDFtQUxLTmgzUTl1dGhTck80NWlmR29tTjJUY0FFYVJHckgxbnJtLV80cHVSaThicFpRZEFnVkRsblRfd3d3aUxEZFAwZzA1emxkSGdmaWwyRjZZd0YtcGF0RTJkQ0xDU1V3Q1lDQTVodzdmaS1iZTlGaHNqLUJhRWM1MTk2WG45UG5uMDZsUmd5Nlg4YUk3LU1wLVdnV243elRIaE53Zm9aUDEtT1NkSDlmamtTZWpBQmk4SGRtV2FMdVY1bnZpTks3bVhxZW50S2PSAewBQVVfeXFMTUMxWkdUSkJoTFhMZEhVUzZ0VXlVbW80eEpsXzVyZDV5VWw4V1FpOTZJN01MTU5aMlNMelpuTEpJckZpY2xMVUV4OHFmenpwSmMyWTJqSVRFMUp0T191bWhIc2x6Q3RsSi1zME8wYlgxQ1dGcUszNFJqNDRlU0c2VmtjUXl3ekI3WWtkOF9pMkNhMmlXUlV4ODZMZURoM2RiQ0c4bWhRREVWVkw2Nnk4ZTJodzF1QldvOFZjNTY4TUpsUTRTOEpRekVtZ3N1dC1TUU0zZUtpRjBYMExiQ3Q0MGtwTzJJWkxubnhIRmw?oc=5",
-      "publisher": "Alerta Digital",
-      "publisher_home": "https://www.alertadigital.ar",
-      "summary": "A todo o nada en el Regional Amateur: Alianza, San Patricio y Maronese tienen rivales para octavos Alerta Digital",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "gestion_digital"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "cd465235f1fd5e01369dd458479613929be86ddd5bd52438d7ecbcbe0674ba90",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Daniel Llanos tricampeón en el rally neuquino - Bariloche2000",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGR5cWVTaWZCZUJyX1pQanJ3aWpRR29OLVlIUHN5dm9IS1hkaTVCVTNoRUdiMjR0bnpJdTRRdGM2c0ZYRlRQS0FaV0NBdXMtcjdSTFhRNWJkVVBGTG9MWUFLbnhfUjFXQWkwaUU3UnVfNWNNX0Mwblkta19XV2RDVVBDUGJsQXVMVG1ELUhndzVMZXpUNkY0c29QQlM2aHJJcUI3MWVR0gGrAUFVX3lxTE9BUXhEQVBZUVRiR2RuS01qYWVuUFYtS3FZUUF2bmxqYnhTRFh0N3dmZFExTGRHYkJGSWxJU196cVhnR2ZoSU9WTzRyaUNWY3N2dUtVdlJFWkwyeVRzd2FIQjhYdHhaeTlqdGFsNmxDYzJMSUFZUUlMbk1YWkNLU2xrRkVpdXJsWWd4eklDMC1kNVJFY1IwR2x4d0tMU0FBeXZlLVZoRWUwRTBtUQ?oc=5",
-      "publisher": "Bariloche2000",
-      "publisher_home": "https://www.bariloche2000.com",
-      "summary": "Daniel Llanos tricampeón en el rally neuquino Bariloche2000",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "8a10b8b93d38f94ad824b89ccbe281990f5db923cf7a55b67dd7d6d750a8aeeb",
@@ -720,25 +489,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "a79faf6c4fc6edf79367e3ced973417ee575d69926e96a123223142a6306c4d4",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTlYTFZ6d0tyRm9YZVNIU191REJUZEJQSXBkRkh3NkZUbEM0WHYwbFVKMEl5NzdUM1ZjZFNZeXBKTDNTSUVoRHV2RW5nZWM2TDAwUFVjaGRic2twM3ZkN3FiQkJXektTNmFrMmZPQUJQb1dXOVQtMFFXZ2hPUFdvMmRFaC02ZHVLZVdnVDRjR2MwRWNJaHBUXzJEMUgwN2VYMnYzUG5aOGlxT0R5ZUk2LW5sa2JNVGJDdTZV0gHAAUFVX3lxTE9xMnRaV0R4OUg3eU01dXkzMndCdFU1NzNIaGdKeU4wWjJpb2NXa2hhSW5xMW9HRmIyV0xDRlE3YnN5TFVHTVlVQnV3ZGpQam9FSGtQRG9lMDRHbk85aks4ZEYwazR1a0hhaUhkMTFZY3Z1bnMzR0Y3OVRuZkhzUVA0c25sWHRYUFBYbVQtN1JZeVRRdmFBMFViZFI2YzJmcEZ1ODhXUk9zVm1iUXE1WFJncm91UDM4bmRoNFZYZ1VnNg?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 Lmneuquen.com",
-      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f8a5521fad0b7530f7245327ee45e12d229073b4cdf6f54dfcc71b379466fb42",
@@ -756,25 +508,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "27a6efba7142ea42433f68188a35a19b0ac3a2d3d15e4223225b3c01dc9dad9e",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "La bodega más grande de la Patagonia lanza un Malbec a solo $20.000 - iProfesional",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHdFY2NEWnR5MS1yblU1OXJ0OFVKVmhjajBwQlJoVklZRzRLbEdqZ3Q1YmZSNHZpQUg5bXI4aGUyM2NjU3pXZkFlTkExNVZzSFdtNUp0anRSRG0wN3E0TmtTN2JlNGxGbmZWRzR1VHo4cWxVYjFtazl6QWt4ZVJ5d2xHbVhVd1NXdDZ5RmlKQ2ZGNjg0WnItX3RnWndKSkVHWWZpdUZkRkNVWDlmQUlaWW0zY1FtOWhFUFp4UWdqQlRFa1BFQTJCTdIBzgFBVV95cUxPaGFBZXpkRkdaSUc4ZkpyWFllajhLTDBEQ0VhelNOOE1kVVZLbG1ZRGh3ZHZNS3lhR0ZvOVpUYTFXb0huTlJ5QUhsdGEzTFdhb3MyNVlvMElBek9LVk9keXI3UmJfUWFTQlhCWGFQbXg1M01aZmN1bWx1a2s2emVSNmh6c2dXSXNZOUVkNG9wQ0g3d085a0xkWEFTVG03TUJydnhHS1RXR0hNVXdJY1diVWRvd29fOTZhQlVpeWE4Y3h2NVcxYUY4NWppUzItUQ?oc=5",
-      "publisher": "iProfesional",
-      "publisher_home": "https://www.iprofesional.com",
-      "summary": "La bodega más grande de la Patagonia lanza un Malbec a solo $20.000 iProfesional",
-      "published": "Thu, 10 Dec 2026 18:06:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "bff6ded574c8efa4370c673194eb6f4d3521b828654e5eb3bcb795ca83627beb",
@@ -793,23 +528,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "5f24364312863852ca42fafc851e63b511b40e12c9097fcff936cc1e9b4b5b7c",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Un pinot noir de la Patagonia argentina gana el oro en el International Wine Challenge - Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0tWNFNLZW5UQ09MNy16a0h1NXRNcWw3ZTBiX3htOUpmQndiQUdvU1lZOXgxMlFJUjNPZ2J1bjdQa3J0aDlyTHRXRTJxZ2dlWTB1NjgxdlZMMGxnNnFrT2lFS1RLcXdKcFFhT1hoLVU1MkhDaHJSLWZBLW1ucnZDTjIwQmdjREZhcnVDOW5DblQwcWZDSXFvUWRwZ1ctZFdRdDJaNW1SSF9MSTRxTkJOTDNYbFVOS3lEZ2ZTOFpyWmRvZFFXMnh0WjFaN0Zhd9IB0wFBVV95cUxOZkc4R0FfSEtEVlk4eTFGSzlRQ0FtZ2lGalVDdElXS01zQWZXMXNDUUZGazRMM2IwU1hjYjJjYnJrZWRsQ3M3ZWlSVDA0OV93cFpsYS1BM2R1RnhVQXJDTi13a0daMjhHY01OZzBTM0ZQaW9LZ0RoV1RXek52N2FUY2JJV0xBYVI1dEl3dkI2Wkp2Sll3WjZDNXk5WHdIb2NLS2VIMld3OFZpVy1helVvMmdqVW9najRUZnpBV2EyWFFNdFI1eFUzU3FYNXVCMGY5V2tv?oc=5",
-      "publisher": "Vinetur",
-      "publisher_home": "https://www.vinetur.com",
-      "summary": "Un pinot noir de la Patagonia argentina gana el oro en el International Wine Challenge Vinetur",
-      "published": "Fri, 11 Dec 2026 13:05:58 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "96cc8ef0a2c35f3b4067d24b94b42ad71de60df8d210b5c35806087fd809cedb",
@@ -825,7 +545,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "cd9930e5fd65ac34978559587516902b49c5be0b4ba9ddf7b78674d4a655964b",
@@ -843,7 +564,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2489d6191b5af85cbe224cd863b783207d56ad4d0fc6e39ab12c1dc8877a96c9",
@@ -856,12 +578,11 @@
       "summary": "El intendente de San Patricio del Chañar se descompensó y está internado: qué se sabe Diario Río Negro",
       "published": "Mon, 31 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ec4981a916a172127a0e589cabfbdc00a3ce6d54f46e91581b6eeca75b303b52",
@@ -874,12 +595,11 @@
       "summary": "Patagonia Wine Fest 2026: Los Pericos y Los Tipitos llegan a San Patricio del Chañar Diario Río Negro",
       "published": "Wed, 09 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "361f61ea06d971e566b893b5a2298f1d3a685e1cfd2c7dc7456cd43cb85f8a6d",
@@ -893,30 +613,12 @@
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1f2703d91392f5686b3d45c1f32f25285a938d2a59fe7c5e52e38acc74ee670d",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Finaliza la tarea en el cementerio de El Chañar, donde buscaban desaparecidos de Neuquén - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWphQWZKSkw5c1BQYlllb0xPT2NNSXAtd2Y4QWlPalk1VDc1ZE1JVG1QNHhKNEtiNmtISUlUcTYwV3A1TVRfbFVTeF83OGN4a1dEWXZzTEZCa2ZrajJLY2tvX01mVmlYeGhZdldsVlhCTEdndnVBZm8yLWJwbFBUUzVjY3g2b1ZzNDFDQkMycm80NG1NdGRGdlRVWlNqejBkUzFuNGx0OWR4bm01UHYtNGRWSUlnVFFNcXdkWTdiTnpoRC1udS1kVHY1SU1TNV9TbEHSAdoBQVVfeXFMTnNMTWNITGQ1RVJISXh1NkNDWTNMYVFETkRPSEdsVHRMVVp4UHI0MDdxM1p4bmhKZVRSQm1YUzhta3EzUFNJZlVXXzFhUWlnWXpCT09QZHlYN0pmbFJ1MnBudGNNaklhbHptOWliQTlFeWVzX2h1TE1SVFZLSHdIWkRQa1Fua0ZEMjV5QzFMTE9HUHdqdkN0X0xhQXFTVVdNT2Z3b1U5TnppektLSWI1TUs4bi1YRDVhSVVnZ0xNZDBDZVNfdklhbk5yLUF5c0ttQVZ3VGxTenplNXc?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Finaliza la tarea en el cementerio de El Chañar, donde buscaban desaparecidos de Neuquén Diario Río Negro",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "579aa578652af70affbd95ae2190832908d4c147068831247efba4acc6ac577d",
@@ -934,41 +636,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "5652b54e7433a24bb3ad879514c121f5db51e16d2b0282d8c4e7a02c23b9b210",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad Diario Río Negro",
-      "published": "Thu, 26 Nov 2026 20:31:04 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "2538201ca965bb0536f8cb973b49498f3c1169d567ccb5c2e6f52d5fd0e7a894",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Día del Vino Argentino: Neuquén brinda con un Pinot Noir de Familia Schroeder premiado con 95 puntos - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemFHejc2c2txWUZtQUhjLXRoMWl2eVFNaTVBc1NONTBnSHRGUDdKNzc2UEZlalREaDIySzNCa2FhcHZuTnBzQU9PRGFxN1hlSVE4M3M5TUQ3YmxzdmJPaWp5UW9FbDBPamNlOVVuS1dubEhtNTVTeHhnU3pIVWpmQVpIeWgwYVJvYkJqdDlCWmFjN0lsYm1vdlNrTVpLcEpBc0xPOW9xVlJFMFNqUEgzU1JRZUhrQk4zSXNsYjhzY3JvQzEtaGhWSXUzWdIB0AFBVV95cUxORUFxQXpwbUVndm16ZHFvcngtN21jYnFxTmZmMUdNaU44SWhnVm1CUU9NZWFjRTgwZHpBYTFPa0pmSHQxZEEycTNxRExnMUhyVjBJWUV5dFVrZGpWRkg1czBPTTd2YzdPZFpJa29JR0d5T0dRT21QRjFqeXRHVmVoTjFvUkdGanJZMEtTd3ZjdE1xa2xlR081cUJxWjl1R2RnbGJmQlY2VF9MVHMxM3NrbE5NeWw2alJTNTRzN0g0SnZWVmFSOGlYUlQzc19FT3dX?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Día del Vino Argentino: Neuquén brinda con un Pinot Noir de Familia Schroeder premiado con 95 puntos Lmneuquen.com",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ea1f76174ad9a86024860b12c6b9ca9baf8322782c8c2d46487053abec218915",
@@ -981,12 +650,11 @@
       "summary": "Le robaron el auto a punta de amenazas en San Patricio del Chañar y lo encontraron en Río Negro ANBariloche",
       "published": "Thu, 29 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "e7eb75cf809a26c8c2cb1913d34c43e5887f34dad18ce11f69d4115af869ee2e",
@@ -999,183 +667,11 @@
       "summary": "Investigaban un robo en San Patricio del Chañar, rastrearon un celular y aprehendieron a cinco hombres Diario Río Negro",
       "published": "Thu, 20 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "d8a8733c84c386e2235ecf62c161e9bbd94ac3adec65dd8d74883d87ff601c67",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "En Neuquén sigue la investigación en El Chañar tras la denuncia de enterramientos clandestinos - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSUZNMmxKVHZmc3V1ZDBVVFpNaWUyVllpbXBmaklzZVNRTVRkREVJcEpLVXFpVnVQT0VSQlFNQXNzWloxcy1PUXdsdFpyc2w2aDRxdURXTm5WM3V3OVJ0MWs0ejU5cXktLXRMT2NtcHJBQUZVYU1xbkwwMkxMMDZFNUdFR3JBTTNfMktOa3Nxa2NZZ3hNaGpTSEhfRHl1NVhFLVdDM2hMdWVKRnJLUTcxbFRsUHhUMmZJQnF1T3RldVdIYmRrYlFjWTNkYXHSAdQBQVVfeXFMT3NtNzlHYTd0MWZQdFFQUU1qZmhiUGhSVDhyTTdvLWZSSHhaYnNseF9nMXcyTkxSaURNNjRzZTZpMGRnRGl6QUJpRWNBSXVrVThaMDA4NGdKMnJaUEZ1TDhEUDNBUEhPT09JWERGRi1tWE9tM2NhVVhtYk1NUmU0N0pfY2NhYmtuT2dNMmpWMkhlc2lldjJ0ejFlaWRzeUFPcEtjWUhibjN4T0U1em1VTDRHUFU0MFhjZk1xaG9lMXFrWkZmTnk0WjJ2TlFXaTZXbTVmQjE?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "En Neuquén sigue la investigación en El Chañar tras la denuncia de enterramientos clandestinos Diario Río Negro",
-      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "3afacdc133968e1069d48dbf368f1c07265921522043b61a01cd2274b47125d7",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "La bodega Patritti fue distinguida con el premio al Mejor Vino de la Patagonia - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNENYenN1SDdHc0VHaFlJdjNrX1FvUkRDRlJxdTZUSmJDU1JRY1N1NFlyQlRoZ0xXUHcweGVPM3N1SW5qTnctX3dPX19HTE96YThPN2lHTmpKcXN4Z0lzWElLU25qcTVTSk5wNzJ5X2l0Mm82SjFLLVV6cnpDS1JmVGF6NjBSTTIzQmhxd2Y5WDhCNEh6WmVrSHh1S3ZBMEl5cllUMzY3TENZSDA0Q1JDVXVoUnBGcFg4SXgyd05zdVdKV010eXZNY09LbnZPLXZtY2VoV1pn0gHbAUFVX3lxTE5ORTY5ZHRrZWhUWVQ2RFNsbmpGYThkbmFtT3NpSkdVNk1wY3lVOEpaYnU4RDFRV2RHRWs5QUJ4eFcwWUt5WXgyTTc3YTRYcHVFYmI5Y3FHN204Y3FQTTh3MjBnQnRHZGxhcDV0cTZrRlNVNGE1VWdtQWxuTmVZVUpEcXJtU0xSZDdwTDFmdWFfVXlLRXp6WV9hMTFub2xmQ2Nkd1M4QkNLRC1JUW9BVUU5RjUwWkEtRXpFSkZDNm1lZERLVjJIRUxEclRWQmpOMngyeGlrc0xzVGtsTQ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "La bodega Patritti fue distinguida con el premio al Mejor Vino de la Patagonia Neuquen Informa",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4c7402ad806a4a0844157757f3b56f2527328de2a26bd7a0616e586fcecd2ff9",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Silvana Cerda busca convertirse en la primera mujer en conducir la Municipalidad de El Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFVRQlJwZWs1TjlCYnVlS1Jobk5obkt3a3U0THpsZ2Z5dkd6VEZEWVRiUjVaRGdhUzRpNlJIM0hwUGZHMWVYUjI3YUJvbURRc3FKMVRnNlpfekRobjg1OE5oRHpTVVdEVmJlSk44SnpUaWpZNmRyNUZwQVhkOU1aSEx2Zi1qQURUMFRodVktdkhkVzVfLXdDM0ZEU0Y1UDhTV1MxVThMa2NxOV9ILUd2UEVRUFhHQTlZUC12bmxNTDQ2ZXYxRXJXbnI4ekhYRjVJWkhiQ0RwYkU1RWZxaW9pblgzbEpRQdIB6wFBVV95cUxONGlkbjNPVUlzUWw3MWJaa1RnS0Qxd0w5OU1SQ085TFlTTXRmLThmbk8xVkhWOTNPdXhIYjJSd2pKcnRGcUJlZHNMT0lxd3FqU1JkOEVpNHoyVk1kcmoyRnVOY0hQNU1FTUVuN0tWRzdONms1c2YxdUJTRVJaTy1najM4a1JpbEhjN2ZmWjdVVHNneW9ZOFl2MHNXazMyemRWNVItYzhhS3ZFbnpYNG9uNXAyaEg1aTdXLWl5RU9uYXJnRXN2Y0p5Vmczc0s5d3Q0Um9wVEVQbjltajBpLW9aWldGd0g5QWdMRXVv?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Silvana Cerda busca convertirse en la primera mujer en conducir la Municipalidad de El Chañar NoticiasNQN",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "e7ec172a2704accc62b8f67661db977a31effea9e4fda109f2c7ec52fcd5e883",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Bodega Malma apuesta a la sustentabilidad para llevar la identidad de la Patagonia al mundo - Neuquén Al Instante",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQnVBTGRkX2F2Y3o0aUducVJvWkp6eldGcnJrcjVoMEZvMVIwR3pqT1JjVUNKd3dGYWJQSkhLY2cyRWtrMzdRZUNtYldteWNuQlJ3T09mNFV6STA4UzhVWU5Cc2wteGJLbXpsQ0NGSnQ2TGdIQUJqMVhTZk50Rk9vRnFzZ2kzQm1rVUtKazVEeU1rUWNvWTVMRGdERm9uUnFoV2drdWh5RUxKVFVPaUJtdnJqcVBjb3FDRmFHUzNPc3ZVc2NWTGFRWXJaOXk4M3FRVGxRTWwzRTFkbEZMRkwwVFpmM1dQTnZwdVhz0gHwAUFVX3lxTE9oeWZLX29oNHRTRVZmbGVwWmJDVTJsMHBqLWJjVmVnTFJVSzVLYUtxd1dQUGYtZWxxOGxJX2hfYURNWnN2Y014WjNwQl92TlU1QkhNcUV2NndrZ3JHeGlnTktUM01maUx2X1dERHRCbl95dUVfbXNyUVFObTl0ZGdSMDd2N0llVmliWl9vVmQweDZDX3FGWDZNcW9PcVJKMENPU3RqNE45dFpzWDlxWmRwdVg3QzVjZnBsWjkweHhmelNwMGhRT1dKS0xFMXJCWlc3Mmp0NHZyUm4zZ3IzclRoWmpGQW5tN3JIVzRkUGtFSg?oc=5",
-      "publisher": "Neuquén Al Instante",
-      "publisher_home": "https://www.neuquenalinstante.com.ar",
-      "summary": "Bodega Malma apuesta a la sustentabilidad para llevar la identidad de la Patagonia al mundo Neuquén Al Instante",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8ffe431923952de4040869c7177ce951dc295c767b41d9d9e2c6085f3b447606",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Una experiencia para convertirse en enólogo por un día en Bodega Malma - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3NTNFBnSlcxaXhEcVlSYWVqdVZCcVpMU2hFQktXSWExaVVKUWZTVkpSTzhadmFSczVlc1IySm8taHZ1UTdwaFgwM2I5WWZnbWt3a3o2U1ZoYmMzdDlreExwcGhqN3A2d2xQLXVMTFhSOUFEaExCVlNSeGQyTUhUTjl5VTZWRFFuUlo4Nm5yS2VqcGNxdjRJMHNJOGpod0J4dUhfSDlQS2tyc1hSeEpzU015T2ZhQkFZRmZZYzliMy03SW85LVJfd2N5c9IB0AFBVV95cUxNN3p2Xy1VQjVlTmpYNmRSdmgxcGVleWJBd0lEczhQTDVVdDl5YUZnVHVHLU1rWkc5RkJOUkJIVGU0cjk5LWM5eGVfd1pCUVg5eGNrSTJNT3RpVWU5QUhFd2dpMWtTaDZMTjlPbkpzYy1xT1V6c0x2R191cEZMSC1UU09tcVRQN0V6RnJrMmNGcnZBNGhUSzE0UlNRcHRsWV9fbXRwdmhxRkJ0bWNLNUFvNVN3Rms5MzJQNjZpTlpzbm1ibXN2bnY0QXNyMy1temRE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Una experiencia para convertirse en enólogo por un día en Bodega Malma Neuquen Informa",
-      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "a1d6e28c20799368b178d0f6e4f83836a949e284dbec33823db755fdf26fc816",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Investigan a la viceintendenta y una concejal de El Chañar por presuntas maniobras con tierras - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1lHSko5QUJWUi1rbWJQTEZuS0NGVXU5ZkRBTWZVcDVzT2Z6QnVLQjQzLXhlNUxoUVp2MFpUcm9fZkNzcmh3bXVuTS16S1FoUWJTQWpQR3BCR1I1YUwtQjJTdElMX1pLSHhUQWc5T1FGLUgwQTYzMm53N0pqTzR2bFZvdURBRTF6WGdoZ0twUVZmRjhhaDRiaGEwa0JabHF2TlJLVS1zeWhfUVV3MHowb0xEbGFUdEVmdVZEbExkdWgxSEdDTVZqek9JVk4wR3p2RE16VXNnWdIB3wFBVV95cUxQVWFabVdUR0NNRUtyRnZSYkRlcFVDV25NT1dMRU1tZHNlaDhNSUVOM2l4c013bFlkNjk3UlQ0RU1jY05fTXZCS2ZNWmNRamhybENkSk1wdmVrMUFpc3BCTU9ibEV2TUhRODh3b0ZWTDhzWkExMEZ0UTdMSHg1Q0F2TER5ZHFzQ2o0NmUwMGQtNm80NGNpTGFjTG9aMWMwZXNLSHdDd0xuWkpsb09KQVF5UmRBeC1QeVNDNFc5dWYyUE5kZmtJbUYyV1VDZ3RpQmgtTDZ6anF5RF9Kako2SVJF?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Investigan a la viceintendenta y una concejal de El Chañar por presuntas maniobras con tierras Diario Río Negro",
-      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "91fba075e00d66a8f7fb00e924784b487985d670293715e38b4e40ec4797d904",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Vinos de la Patagonia extrema: las condiciones de Sarmiento que marcan su identidad - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3pNZllwRzNBX05uaGt0aV83ejFHV2NKcUhZM2RkMnl3RTB4NUQ3WjlfMTR0cnJLaWRleVR6NTRwNkdoYTlhVWZuV2lLQjkyRTctMXhCRDNSWjdKNnhTRUlrUTV3U1VudURnU1ZiVkJVeGdqVEQwNXFmbm9qcmhONlRmRDVNb2pCMU5aY3N5NHJ1ZWdweU5ySklSZnZjSU9VcDk3X0E3a1dUZzNKa21kMGRUWVgwVmZvd3FUSmhn0gHDAUFVX3lxTFBMQmxqVjJZM2hSbGlPVFpNV2ZOTHFJQktpV3pmVU9BeTdqM1E3MU5ySnBXS29SYVBfVWFMMTZUazFiS3hNZUUzWDZoUUVKWUZ4OFN5UE03QzRFWVRXeVdIQUxiWGIxY3JRcW1yQnBjUUFoTldZc3lvcDg0UURlVlJibVVCQ1g0aXBOVEJLUkZSQUl6Mk94Zm4zTHhhLUMyRDVZend1TUJLVkdNWWtQVGtRY2tqRW9QdmdIS2IzamYzR00zcw?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://masp.lmneuquen.com",
-      "summary": "Vinos de la Patagonia extrema: las condiciones de Sarmiento que marcan su identidad Lmneuquen.com",
-      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4d08b4917ea13f0414c91f046e54a04719a0dc17ebba5af2d7c99651815d318a",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "El Malbec patagónico muestra otra faceta con un nuevo rosado - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNml4RWlYd0N1UGlZZUoycWFzUHB6UzhKbXM3dFJiX2hXSXhrLUpQVEhBZzYwZWN3QjBrWVIyRlU5RWpwenJ3Q21oTU9BTllQSWt6VFBGaW52V0RlT3UyQnNYWDVrVWlXSW5kYnVobXJWQ0lqSEFsUGlOQjRuaERoX1hKcGNTeHQtSTZPanVQRXlhY1pCRWxOWk1SM3VHZmJ2N3dXTlhKVdIBwgFBVV95cUxOZFFINWFnOEYyU253RF81Vzc4ZElFUzd0dGh6QVh3SlUyUkJSSW1rd29vMHB6OHBuN1VVWjlYVkt1VmpmNjZXck84Y3poV0RKN0JjLTlWaEdoeGZSaEl5c2JwMGQwZjF1d21zaTRBOUtPaTJzVTN1N01TME1IOG1JSXVEaHVPU1dDT2xUa2V0aWdnXzd6OEJCSlR5UWN0MWpFMS1ZcnJoSWlXVlZYeDJwS0Nhb3RRNGZSNWU5emp1NkNxdw?oc=5",
-      "publisher": "Infobae",
-      "publisher_home": "https://www.infobae.com",
-      "summary": "El Malbec patagónico muestra otra faceta con un nuevo rosado Infobae",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "86a1c37f60b3864faa0f46e50e13c4e057465f7803a86f3a2568e746e316e579",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Gewürztraminer patagónico: un blanco de alta gama en apenas 1.200 botellas - El Planeta Urbano",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2F0VHQ4Z1QzbTZ2SXNHLUtYcGxCckZ1YUNxYXM2SElBd1U4U1lkUVJrcEtad3Rkc1BBMHVDOVZlYUhRa0pyamlUZGttaWtNRXVIOUhhX3FUbmk2OXNJNERWNW1Ta2g3LVVheGh5MW1Vdm9YYldCUUdaZHNqbnJuZ3dCQ3dCc3kzWFJ4WjR0alI1MmZmRS1ibzlRQVlMS25Hdl9KdUxlVkVxSzdRM0Ew?oc=5",
-      "publisher": "El Planeta Urbano",
-      "publisher_home": "https://elplanetaurbano.com",
-      "summary": "Gewürztraminer patagónico: un blanco de alta gama en apenas 1.200 botellas El Planeta Urbano",
-      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "e0496677f20b5a230c0488e4643b9151ca3348a1b40afa59a0d8632c624d0928",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Ideal para cerrar el fin de semana largo: se viene la primera edición de Sabores y Amigos en San Patricio del - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEIwdUZ3eEpLdXJrbHU1akFTRkhvWGZ6MWltWjJIS0xDSnJvZGtTZnpSTlBlNFRpUnI3alpBdnQ4b2ZMMWg2VDhuUW1KOE1Od0R1Vm9QU1lZTG5TY0YzN1RfSmxTdjJXR1lYbm5wMm9PdHV3Z1dYRF8yQzRBamhnZDdiN29qY0VEb082OU1fWVdhSS1lQjF4MWxtUnE1VGxJREU2Q1dMUUtNVzNZY210ZzBINy03UVgwSUUxQjZKalpNNmE2UjMxeUJNcklSdTFyajhseDJ30gHWAUFVX3lxTFB4QjB1Rnd4Skt1cmtsdTVqQVNGSG9YZnoxaW1aMkhLTENKcm9ka1NmelJOUGU0VGlScjdqWkF2dDhvZkwxaDZUOG5RbUo4TU53RHVWb1BTWVlMblNjRjM3VF9KbFN2MldHWVhubnAyb090dXdnV1hEXzJDNEFqaGdkN2I3b2pjRURvTzY5TV9ZV2FJLWVCMXgxbG1ScTVUbElERTZDV0xRS01XM1ljbXRnMEg3LTdRWDBJRTFCNkpqWk02YTZSMzF5Qk1ySVJ1MXJqOGx4Mnc?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Ideal para cerrar el fin de semana largo: se viene la primera edición de Sabores y Amigos en San Patricio del MejorInformado.com",
-      "published": "Sun, 12 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f11f96c2b67398b7f0303f703773a57c3ece41105a35bc976dccbc61743cda88",
@@ -1191,95 +687,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "36ec197d3f9e6295fdb8c3ea8fa1df768ed17a6e99e01d965b8067999546b5cc",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Duro golpe al microtráfico de droga en El Chañar: hay 6 detenidos en 10 allanamientos - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUpMam9QX1JzeWk0ZjhEU1o0VU9KdVNoWXY0NzM2UGNxSUJ1MXMxLWUtcGdYajgxMHY4QlVSV0pxQk45eHhzdm1FUzFtVTlDcEhhTm5NblJ5eVJuRC1YdHJmbjN3UXFUV0lsVzJyZXRMX2Z4c0dWbHQ2aTNTTVBwUHJhYmUxdTJ2RF92dklqZHEzTXNrMTFoQ0NnWk80a1UwUzE5TnB0U2hLajl5MGVabTdIQy14WU1qYXVQamFmMnk5RF80QWFnNHBjU0XSAdQBQVVfeXFMTlBUN1VidlNkbmJxVVYtZXNKc0VheTItX3FsMVVWeEVmd214ZWM0MlZPN3YwbzhES1J1VThTR0xEVjVkbTZJVTRyZjJpWGM2WDU0dDVzQkR6cU0yblJNU2VCNmxwbHZQUWUxNGEyRHpmSW1vdXVzTEE4R3NoNEdYUXN3WDNueWY0MDZOUGo0ODdMcjFCT05jcnptcU5sc0JHWUhzVzJ3Z09OZ2hVTGgwV04tTThlUzhnUjUwbjVKMllhMVljcXZSMllZNHNmMGFkZmNuLVQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Duro golpe al microtráfico de droga en El Chañar: hay 6 detenidos en 10 allanamientos Diario Río Negro",
-      "published": "Sun, 26 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "21b8302c4c9e414406dd2afd6e077b1a6ed0181a4eebcd26ac51a48a8a083645",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Día Internacional del Pinot Noir: nueve expresiones de una cepa que define a la Patagonia - CUISINE & VINS",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUh4OXhTdlFSYmhFVWZJMUswZHphU1pVREtYMVY4LXhab2JGajltVmFUOExnTWxCaTJ0MzNZckxCT25vMXlBZWhiTlVqcUg1UWxhMEg1clY0bGlvWURiMWw3VmFnTGNVUWJOOEJyLWdvUkxNdVgtREEyek9vY3psZzl3eHB4aWRZRDRDUTlxd19Fc1kyUlgtZ0RRMDZPNW42ODBweVRkVE1DMGZsemMzSmlB?oc=5",
-      "publisher": "CUISINE & VINS",
-      "publisher_home": "https://cuisine.com.ar",
-      "summary": "Día Internacional del Pinot Noir: nueve expresiones de una cepa que define a la Patagonia CUISINE & VINS",
-      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4b327154c4ff8338a3a8bef142ea6589b3da8a3950ad8b8f7c0a716b4419fcba",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Vacaciones de invierno II: experiencias de enoturismo en la Patagonia - El Planeta Urbano",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1FXZmRMSWVMY18wOE5zVjlsR1N1Xy1lcjZSeHhWVE0xZHc4VmlHU0hCbmNXVzZaM0EzM0MyVF9KcWRxQ3NHWXNJRVJJd0k2QjVBMGJpbTRtSDdSVUJGSHVxTDhrd05lcVJMVE5DXzB1eVNkZkVrWDJ3b3dWNTU4SE42SkEtWjJna0dWSnNUR2dCQW9uRFlkNzdmekhKd0xxVUZVZXRpNVg?oc=5",
-      "publisher": "El Planeta Urbano",
-      "publisher_home": "https://elplanetaurbano.com",
-      "summary": "Vacaciones de invierno II: experiencias de enoturismo en la Patagonia El Planeta Urbano",
-      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "314099f2fa4c3333049b78bf190ae2d1dcfa0d0975f4196e19b9667afb119975",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Gran operativo con seis detenidos en El Chañar: secuestraron un kilo de droga valuada en 38 millones y autos de alta gama - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNGFENHRIX3UtcDhuZ2hRaDNwbWdZNjNOQ0JlNHZ4Y29qdUpmM29zb1AwUnU4ZHAydzNPNF9mV3RiQkU3QkczaTRTdXhMc2o5MGNGVS1RS0ZXdUdTa21JSUFPX2VYMDAxcUoyRWtuX3lHVUFMempFeU1LbW9mMmU0b0lnRmhHS0VLcGZJMUdCTmlTV08waEc3VHJhV3MwdHZhQTBqRlFVRnJsREc1ekNUbGJZUWtlM09QeVZZN1NlTjZWdXpRUHNpMFNmUHdSOURTcG96N0FCZkdaM0c3TTIwWnJ1a3PSAeoBQVVfeXFMT1BGbk45T1EyTUVQeTk0NlhqSTlBOHkySnBXVE14Z2YzRm5NcUlKNnJ1cVhQZHJLODd6LXNXRFlweFl1R1NxYzVUSTBucEZFVzhYcENSMHhqZ05QenBKcUU5ZU4yNk1BNjQwM1BpcmJWTXJhejh4Qy1zeHN0MEFwTXFJVXdCNFBmOVZZR2t2NHc1MmtYa3dMOThPdGJZWkxkUV9meHFBUF9oX0lDZEE4Ylg4eXhtNHhfNUFEVVU0R1dseWxvdm5NellPUjZtX3YxcFFxNHFRNEliSjdhY01IcEo4WGFYZmoxZE13?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Gran operativo con seis detenidos en El Chañar: secuestraron un kilo de droga valuada en 38 millones y autos de alta gama Lmneuquen.com",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "bd4b519cee0142e59e21c39ef0c02b915945b1396711bbd5a2f36e53fdbbe5aa",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Bodega Familia Schroeder llevó una selección de sus vinos a la AOG Patagonia 2026 - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDRGdHZNMDljbG5wbF9nY2hVZlA3VEZ4aVpYX04tTmxXWk5LTVNYZWhESWRBOVZmZENIVEM5S1ZqaHhxZFhvcmVGSW5JblBudUNkSkZZZXVpd0ZrTDFxbUNmaUNGbTQ3MnJhNW8tZWZXUGxvOG5yVVlsRkpEaEo2dzQ1RWFUN0pnOGs2N1MwNGNMSVFEXzdvOXd0Y25OT2lvWHRrY2xYaVNiWXRfbzVxSktQcmFrME9PdXlkcndpQnVzd9IBxwFBVV95cUxPRy1nRGVNbUZ2cl9Sd1hzNDEyeENiMi1xdkJaNF9TaWU5UFBzaEFBUTV6RGVNQ09kaVBhWXpCSlR4YTFXMzVqQUtZRGg1REJMWFhscmRVMGNWNmFXbGFLR00xMWZBbGl6Yk1KbncwemJvN1dLdUFMX0Eyb0lqS2lmaWJnZ21NWDcxeHBWN0dWaXZzX2JYbjE2NGR3b09UUU9JZXdVOXpJNERxanhRekE2NkVlRjh6U0NYVGc2NmNUTlVzRkpkdHpV?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "Bodega Familia Schroeder llevó una selección de sus vinos a la AOG Patagonia 2026 Lmneuquen.com",
-      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "60edee665a1a1c2468f988a552179bc8dcae6fb78d087936c3683f2c42a3d854",
@@ -1297,25 +706,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "229ff698c21e98ef667098a07e8995326a7fe4bbb54247238b939afd3e8d7157",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Un solo neuquino invicto, un recuperado y definición abierta en los grupos del Regional Amateur - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMC1KbldnQ01vYkNSVUZxWU5tZ3NZc19KZ2E1N1J0clRNVExLR1JPMFN4Y01lVGYxU09NbE84Qjc3dWlBYW94Y29yZnZOemhHNlphUjFXSTJOQTRwRm5jZmk1VXQ0d1Via2M3dm0xZUFtMlJyQXFEbGJBV2NzalV1Y3VibVJNVmxPaWJDVGVqQXFrLWhTTEMzOVdSeXlCZ3dLVXZ3T2ppUnFrSkQwRHNKUXE2WWM1ZmlpUGtsUDZrY2Z0d3VyUl9Qc2ZpTGwtWE9p0gHWAUFVX3lxTE5fdkZBb1Z3QmRiMDkzWHVHN0dBdy1QNjdUTlI1bWdGMmdKRHVHZWJpSTdTc2tOS0VfUEZxVWdwcVd0Tl9sSnFoZ1ZKZGdHbW5fdFpoRWhtQlNXRDBUUlpYVFVzUEJWcVZ2aF94VmRVUHZNbUpZWkdzTG1zWkhmZVNISzU0WFJuaGF4VXMxbUtzTktScGRMUUI1bldNT2FGdDRJZDJOYjhCenVlSzZ3eU05YXpIRHNpQkVVU1pWVGttaU11MEROSTVCQ3Y5OXJLMkU3U2xMR0E?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Un solo neuquino invicto, un recuperado y definición abierta en los grupos del Regional Amateur Lmneuquen.com",
-      "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1b0603c2774af52c188a9910aa989704f6b26b74b635f57377e36367e1d6b0de",
@@ -1333,7 +725,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "5fcd5f6b34aee7587a7c9a10363318ca36dd021ed8302ed96f92064aa7f28685",
@@ -1351,145 +744,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8020aaa76ca89748e615b0eec866b56cf4da86563a65275cd493bd499d743716",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Exporta a EE.UU. y Europa: trabajó con algoritmos y en multinacionales, se retiró y ahora es creador de vinos top en la Patagonia - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOEw1ZzBWR3VnNWJHSjh4N2dBa0RhWFYtZXgzb1JITVMwd2FsWUY5U1hmakZIZUZNOXJrbkE2VGxZUlI3dVRCeEhZMDUyTHNZdXBuR3FyVzRLY3JNVVVPMDRuM0V2cEh6UEVqcmRtbXVyd081LVZXalk3cHlRd0xIY2VYMVZxMk1WdDlwVW5hZW1Sa21INFRGYkMzZUpTdTgxY3hPdzhtc3RENFZTb21ibzZheUtESjlnRkg3ejFXNW9TLU95NHJBcDUwRHo1SVF2RWFzem1TbVJLY3dVUnEtYW13VWoxR1BQQ21R?oc=5",
-      "publisher": "La Nación",
-      "publisher_home": "https://www.lanacion.com.ar",
-      "summary": "Exporta a EE.UU. y Europa: trabajó con algoritmos y en multinacionales, se retiró y ahora es creador de vinos top en la Patagonia La Nación",
-      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "cebc8977afa9c14d76436802d9cd8c6758c4910ea45a8c422d99b320f6045dbd",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "El hotel del ISSN en Caviahue volvió a funcionar con un contingente de Huella Mayor - Diario 7 lagos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb2VHZVpYX2NOSzBsNEpOMVQycllndUx2WlR4Y1B1SGlIdDgxQTNDUVEzZGNKSE1kY2s2d2VWS1l1UUd1Q3I3dDB2UVdYbF9MYUUtWXRwVEZEMjJGcGthR3NqYUJoZDZ6TGdFaFNYS2xqSGhiSEVrbjBWVlhGQlZncW11OV92eFhwRS1sSERFUmxsOGhGQkFLM1BsNklaMno5VGRoTGFHcURYbEZiSzdaRUNwNlViY3FGZnV2dHBmN0JYeDhPYURlQmx4TGppc1ZrSjFoQ0VnV2HSAd4BQVVfeXFMT1ZHRVVtdDNtVXVuMWZsYU85S21XcW5sWkJISGRBOUs2M1UxSl9UMkpjNEJ6TzF4cHBhVW9MTjN5QWdMR2NrSlRCZ1pEUm93T29kMnNSY1JNWWxtdDVHSHJkZ3V0ak1TM3dQY0xVb09TY2dvWHhybllxRWVNZTU0Rjc0NjlBOS11YUFudzlDYlJZOVRCYTE0MmRIVjQ3d1o1WFAyRW1JNm1GU2k3SU9vUUFqNU41WFliSHVfX1MtbTNEWW5hd2pIY0g2TmpMSEU5LXh5RlFhdC0yaHJBQ0t3?oc=5",
-      "publisher": "Diario 7 lagos",
-      "publisher_home": "https://www.diario7lagos.com.ar",
-      "summary": "El hotel del ISSN en Caviahue volvió a funcionar con un contingente de Huella Mayor Diario 7 lagos",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "fab9b36281f1a7e5e1744038571a95a75b3fe44cfb013cd597d1edeecfde2127",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Megaoperativo en El Chañar: cuáles eran los roles de los seis detenidos por vender droga - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV9UWHhQN1pjMWtSc0k2VHhIa01ZTmdMZnFER1VicUVkd2NsS2hPdmxMQnhnZDZqSzRWVkFCa3J6YmViTF9JNGM5Z2JFSjE0ckJjcFY2UjhVOVhsMzVVS21GdUJCYUFULXR5MGVMZE04ZVBxYl81dkFuTUx0S2s4SkMyX0JYanVuM0xzVXJaUFdRRWJnRkppQ0pyTzk1T1VqazRTVzNRLXVBRFN6T2dfc2xuNC1lWWRPaDNVZEhwSmTSAcYBQVVfeXFMUFdVRUI5UHZSTnlySWdJYkJGQ3dYbTJyYUVsZTBfTkF1enoyWDROdmkyZzNRVjdsX2MyMHlILURTdkpibzdJUkh4MFk2U3JwT0RHR0NXX19HTm80WVdTNmZGRzA3SDZPN255U09Oa21Ka3dnX0w4Z1lIR2NDeG9UdkxWV0lBXzExU09SN25KcHdGczZwOWtyb0FpOWIzaU14ZFFpM2hiamdhdXVZZGU3VjFJLU8xaEhsakx5aHl4WGN3dE0zdWFn?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Megaoperativo en El Chañar: cuáles eran los roles de los seis detenidos por vender droga Lmneuquen.com",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "b96052d5427e3602a0ec546f1c3d64194f9a9eee30475f9bd12e7674fbb6491f",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Bajará el caudal del río Neuquén: cuánto erogará el dique El Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnZuNlMyZ1hXQmRIWl9WYzVLbURDUTZIMmNXNDBPSEtZZjhUTTQ0LWRPV1dLQ3NlOXpVXy0tT1VHNEpseWgzenF3cDBNVEpncGpyWEkzT18zby1SQjUyenk3ZmZlbzdkMnZjQlVfWUJBclE0X2FYY1JYUmpmSVVnV19OSTVhMjZDNXJtUG1GYkFVeGtobTM2SkxwZy1pS2V6c2ZubjBMYVJjRUJSekNsRWZtaUE0SWkwY0hQeEdwLWRKUdIBxwFBVV95cUxNRzRyLUw0LVZVWExjZjY0RXV3dWc4S0xJMHJYVl9FQnBQOWhTZ1J1cnZod09zbDUzUnVHdURyeHZiWmJlMldMVWp1Z3kxUlBzOFpSbmt1SGdiNUF3eFozUEU5Ym5qaXhhWldhZ0VHWTNRNU5DYjZiMGw2TTEycGFhRS1MQW02amxoT2t6SXhtblFVUXZ0QWxUVDA4WVBRb29wVlRzZ0R1RXFlQ0FqZUlpTlgtT3NXY2VTTVY5WDZKTnV1N3BHYXRr?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Bajará el caudal del río Neuquén: cuánto erogará el dique El Chañar NoticiasNQN",
-      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "c35c4e26d94369ce4945d0955774ab20a0025906ab978a536ea311f1ca10c16e",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "A los 58 años decidió empezar de cero: creó un viñedo en la Patagonia y exporta sus vinos al mundo - Cadena 3 Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT0kzZHFFeXNiNFNKYmk0b2wtWDhaNkd5aU4zRzUyZTg0ZWJiMm5VYW93OHp5czN3dDRwRkY0UEViNWZfRHNKWGdtSjl4UGQ5ZlZVTG83SldWcGx1WXkxRTZTaFBwWklEYnpvcUVmUDE2blFIUDVRVEJSdm9LOWRFMXRGQXp5dDFjNDRTUjZxNjY0MDU2VzVVVEtsRHlCN0dPWlE2NFNaWFR6S3NldmctemZxTV9VM3RITXJpY1FNOWJUZ19aamx5b1l5cURZc3RPNDBtTzNuWHdWQjR0YVJIVm12S255WDlNd1NXMlpn0gHzAUFVX3lxTFBCdzNyLWFVb29HaTRSUUNRZ01keHV3dHNhMXhRX2Zkb3JFbHNMNVBucHZjQUdKMWpBZGtzSEQ5QmZldXJfTlplZ1cwRWtHVmFlbjIwQ2V6QmdHUUlfUkZQcFoxVmlWbEF0YzBmWkNDb1FzbFhVR2FQbzhKS0ZwWXUzNGotQThzQmRJdVNFUUxOSF9SZk1QMTktVjBzcHlobEtuVm1TN01QVG5wMjZwVHRyNW9PSUtWLUpIcWNzczBxRHkwb0FpR0QwcVM4Y2VNaUJQdFhnVTEtRHh2WDJBejRHS0R6YTJhalNSdjF0UkFTTFNVYw?oc=5",
-      "publisher": "Cadena 3 Argentina",
-      "publisher_home": "https://www.cadena3.com",
-      "summary": "A los 58 años decidió empezar de cero: creó un viñedo en la Patagonia y exporta sus vinos al mundo Cadena 3 Argentina",
-      "published": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "387d112fe78518b27eb3078a9dddba3de829453a90593ca08347fe04ec8e6f52",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Alumnos del nivel inicial renovaron su compromiso con el cuidado del ambiente - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHoyNGpfcHFDQnBRaXJ0ZUFjZkRTSUZ5VXFqbnk1NGh1d3UwejZMM1luZGJfejNUNS15dE5DLVBCRFZlemR4MXRFajVMU2RqWTdwVVZrblZRc3hqVDJjekxjcjRYN2Y3R243TlZKdTZHSDlFVHFrdklydzA5X0RQcmU0OG1BNnZRcXZjbF9FYTF4dW0yazZrMmlWaHpYZ3VNNVZoNHd0OUcwV0kzdm9TSXBPdUxOUGtGNGVudVVSbVpiTVBlY2JkUElFdnRwU2tHdVBQU9IB2gFBVV95cUxOQ09ORVlWajdJcmoyR05sLUZMdDl3TFdVaVpWeGljX3R3WlEyNFV4bEtSY0Z3MHNoSDIzSmoydHFBbDlQbERGVXA5bnR0SHluaS0xVi1VZXBlMkNKRjhYcDhlVzBOa28xeDg5cVFTOWlkbUNEVFlhcV8yZ1ZDQXU4M1duQUROYVR0dHZxUko4bFV5Y1VrSGZmNHN1VDlBNGlSRzRkcXNMZHYtemoxdDlVc0NGaWcwSE82bThJcnc2SDdTdTQ2REcwQXNHMzdHS21qWmc3Zlpkb2JPZw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Alumnos del nivel inicial renovaron su compromiso con el cuidado del ambiente Neuquen Informa",
-      "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "544502a5377ae929f6086d217882cbbf6d836e04af7343cf8bf6409ed8283ab3",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "El Merlot de Neuquén que conquistó a los mejores enólogos del país - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVYyN3d6UlktQy1Nc2draXltQ1hJVUE3UXgxeVl3bGp5WnplRk9UZzZSSVlscDJCNVhvQlF5ejN6TFBGeGJDZkc0MEFkSTZaWnI1cUFLVXBsNFZDRVpvZHN4NEhmZF9Ya3BzeVRlR3BJVEtYcUI1bFlwM1N6LWl5NkI1TzdZXzdoZnBXeGszWnJ4ckJFcVpyOXJoSk9Yd2R0U2wxc0htdFJJX0tJNVE5aWlsTdIBuAFBVV95cUxPWWZOLTAwcXlJMXg3VzRLRHhETEo4eF9qNkFhZU5TNjhzSDZxWXpucXM4QTMxd0dqMTFSME5GRXZPU2RsZnhUZloteS1VSHl4X3ltd09MZ0szVlpkeFZ0TTlmUVVHZzhOc0twOVFQWHEtY1VKbWwtMzd3b2h5UEdMamt6bGN0TjJ4RGxMUEFqaWlRVGxxUm5FVUY5YW4wR2hKWkdTN0NyNjc0Q1U4QVVmTUlralp4R2xD?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://masp.lmneuquen.com",
-      "summary": "El Merlot de Neuquén que conquistó a los mejores enólogos del país Lmneuquen.com",
-      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "f9646e6fca427bdf00697df420711cb332c0969fd23495cd7090d8a7bb75b132",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Semana del Pinot Noir: Bodega Del Fin Del Mundo y Bravado celebran la cepa patagónica - Caras",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWx5bEdjSDlLc3ppWFVBODVWZjY0QTVUY21XeXozQS04d0hZYTdnc2tmcDNXeVVkZDZYV2xsUzRSa25DS2cybTctY2puNGltdk1zeVRWcjJCNUpMY2NqcVNzOEVDVmdQVUpTSmFlbWNLOWwxeXlCTWVfa3N4b2p3aGhxZVF4czRMUHQtQThfVkQwbW5wdHdWcktMenpieU5Qcmp2amdNREFKWGVQc3c2SVEtSXFuOG02Z3ZiWWFKZV80dzRHOFl1OEpJU29oTGE2SDFnUFN4cXFmSnczR1hWM19KVdIB6AFBVV95cUxPQXRXbFdtRUhGcHVnMm8wMk91VTdnMXBQRUNUR3ZrS0hnZFl1WDdCZHVCbndhVkExZW1KbzNXeUE2ZEUtQnpXZUpEUnhvSzNQUW1HVS1BV3V3SENWbF9fbTl1UXQ0VXhsRTdRaVNVNFA1YUJxeDV6SzFubVpYN1M0eEhFMF9kalRvRU1vMDFuVTdha0NVS0poUk4xT0NCRU50R1c2Um50eDF1eFFqQWw4YmZHMTNVVmhxaUdPM2xuLVN4eDFMUXE3SFRGUXNWS3cza3pDX1E2LTl1Ml9MTDdhZUdGYkZYRXd0?oc=5",
-      "publisher": "Caras",
-      "publisher_home": "https://caras.perfil.com",
-      "summary": "Semana del Pinot Noir: Bodega Del Fin Del Mundo y Bravado celebran la cepa patagónica Caras",
-      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "4f578921175e973ecb7675b6cd8838f9689e8fd6f9a3948747a1b085d4884790",
@@ -1505,63 +761,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "d6d44d78b2bdc51d307a44a6816095434595b6190f0bc0cc6b443233c434671d",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Advierten por la crecida este sábado del río Neuquén y piden extremar las precauciones - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVDZXVnAyN1pLYnk1YmMzU2RQWmlwV0QzdkxPN1RvWGt6bnFqS3BzNlVMTE81dHZ5dmpmdXJKVkJoUkxFM1lTdGxWdTdjZTlKNzFjU2pMNHpoTkNkdk5US1FnSVdLZ2g3dWN1a0lvbUhrTzdKbFNpc2daaktKcWd2Ymp6THk3cWZpWVljRmFiQVdKYkh3cHYyY0F4QkkzaUhkbkhlbXBucFczd1M1RkR6Y3dHVEkxSTRJQU5GOW1SLVY5WFBnZXdCZGw1THBiXzFUcnhFVGtCaFJLVTRU0gHiAUFVX3lxTE1ybDNjdUh4V0ZQdXhKc2lFTWJ6bXRDZnk5ejJVZnZfZlYtNGxsOWhXdEFRMXpvRU02YmktbXhIN24yWWlBSk1aRjlSZDVua1doMThieFh6U3RNZlZUOTl3RnZxVnZsTWRnVFlQUnpPUXBLRUZfSWFEbVBrb3p5dWFtU1ByNlYzb1FiVmtYdXBBbm9yMWdHVFJodTJtUDdRYUZ6SjFtWjFNS3ctNi0xZjVSZ0dRWS0zMGdNTmEwTXp5QnMtLTFFVXQxV09UcF9GbTVNdVpWRW1oX2NLbUFEVFdrbFE?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Advierten por la crecida este sábado del río Neuquén y piden extremar las precauciones NoticiasNQN",
-      "published": "Sat, 19 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "ca5a942465025375f56b99315b20200778073a938d7840f3ed56ed9b7f9135fe",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Dejó su trabajó, comenzó un emprendimiento a los 58 años y ahora exporta vinos a todo el mundo: la historia de un hombre que tiene un viñedo de 17 hectáreas en la Patagonia - Radio Mitre",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQUWo3SWxPNGI2dEJNZU5HQzVIU19IYmdFQ2VmWGtUbkdWWXNZOEoxZDY0aG9ma3dCdHFZQWJ1MGxkSE5BQ3o0TUczVGhzc2d0SUpLX1RJVVcxOVktVmpLREhMdEVCV3RsdldMLWdiS25ISWNuTExrTFFFaXFEcUFMTHN2TFhtNjNUbXZxYjNGa0dGdkZPSDlYZUx1VFdSR185UXJ1WHljMF94WHVacF9UaWMzUU44ak1VVnRrSjJJTmVNRGpiUDVuc1A1V3dFa1pqRE02bG1OajBiS0w3c0hxeWpiOVFHbkZmSWZXZklCWEZKVTBzaHVDZjY2b0dubWw3Nk1UZFFyRk1hMmZFdk9NRGllM2s0X2VXcjNBY0I4ZWlUZ1FBemZKY1NGVW5zWjJ5dm5kWGZTaG5UZw?oc=5",
-      "publisher": "Radio Mitre",
-      "publisher_home": "https://radiomitre.cienradios.com",
-      "summary": "Dejó su trabajó, comenzó un emprendimiento a los 58 años y ahora exporta vinos a todo el mundo: la historia de un hombre que tiene un viñedo de 17 hectáreas en la Patagonia Radio Mitre",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "782053723b94b238644edbc363be3c3027892a8c4e46703f62ae3c6e2b93d71d",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Neuquén avanza en la eliminación de aulas tráiler con nuevas obras educativas en El Chañar - Diario Neuquino",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa210MzlVVUh5SWVIQk5SX3hKRDB2cEVUalZKd0JnZXJ6dzJPdHh5TFpzWGJ1Q3pIWUd4dlYyYVJmNkxPVUJFckpEb2R6RHRicUtwMmU3VzBMX3p6TEc1d2VUWHVtVk1IcFY1UGxlb242ZUtkcDlYLXFMUEo5dS1hTEstQ3pYVXpyQWFyRjYyTHhwWENTd3o3NlVsMTJxVEdzS2J3bk5iOE5oVmVhTl9KVDk0U1ZybWs4eEdPLWNR?oc=5",
-      "publisher": "Diario Neuquino",
-      "publisher_home": "https://diarioneuquino.com.ar",
-      "summary": "Neuquén avanza en la eliminación de aulas tráiler con nuevas obras educativas en El Chañar Diario Neuquino",
-      "published": "Tue, 24 Nov 2026 13:00:46 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2c6a7ee7df0b7c76af9d9138b3a21465b508276acff185bb28daf8260fafef20",
@@ -1579,7 +780,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f8fad3eb917a53337bb2fdbfd7efb48b40b409f16f6009bde48cd1616ace7ecd",
@@ -1597,23 +799,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8b540a97730c43ae67cc9d2c2e954d0199d03b247ce3ab8fc8a78807bc886c97",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Le dieron el alta al intendente de El Chañar: cuál fue su preocupante diagnóstico - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNck5KVlZmRHUyZ2ZfNlVJZ2ROZElvQWxUQi1sNTBRYnBET3J4TDlIYzZEaFg0Ull2VFhCb2hDY3IwRHI1ZVFkc29OVmR3cTc2UW96LVJVZFpWbUZ3SFg3dk8xa3locVQydVFXNlpOdUw2Qjk3b3YyRHZyOUV2QkJEN1dma0xTSEgyTjN2b2Y5cm14eVB0Y1o0b29lZzlEU2J0eTJIdUV0SWVfS0VrQ0tsdUhmVjg2ck9uWDN0edIBwgFBVV95cUxNMFRsZlh1Tl9za0Utd3dGRzFGV1I1eHZKU1B6aHFMWkU1OEhsSkxpNW5xcnI0dW1MbTJOS1hnZGd5UzZqTFFPY0ZaS2lwV1BXXzJaemozNjl3bmdLR2pfOE5ISThXcVNDeWJpdUxVNTVtRTFqSnhZMjd3LTZ4bXN1TnNjLVl3VjdUX1RGMlBrTEFaMmxYcDE5UVNOaDFRcll1bE92ZG10S2ZUZ045LWoxeno1Y0xOaGlwaXlRV19zcDVsQQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Le dieron el alta al intendente de El Chañar: cuál fue su preocupante diagnóstico Lmneuquen.com",
-      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "78d6ca8170a43774ca5e702a20a093cd591daec94be9f193e6ac28df1d437b84",
@@ -1626,12 +813,11 @@
       "summary": "Internaron de urgencia al intendente de San Patricio del Chañar: sufrió una descompensación Lmneuquen.com",
       "published": "Mon, 31 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "9cebe9c7eb6e5889745539c7423928e936ca134b7983bd67911d4a75f53aa89e",
@@ -1647,7 +833,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "45b038d3ec380f468d6e78229743fb548ba9dbbe26a6de319883aad25b057b11",
@@ -1663,23 +850,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "377e87ae40c63bb98c8c5dc69d6addf550d8b9d8e2ca59e25e26d9bb8039ec76",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Manuel Navarro, el primer auxiliar de servicio de talla baja en Neuquén: \"Hay que animarse siempre a salir adelante\" - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNak9aS0Fya2JoTjE4amEtY0RPYWNkcnNmV2h0dEpnWk1PRkJ6NDBiZUZvU2hQaDh4RE5JcloxZWdKcDJyY2pENG1rb3NQZmdUWlZQSzl5TzdDSTVCWnlJZEJGRTR5azlQWkQtbkt4S2ZnNGFLYUphb2tQN25NOXQ1ZFRhS29zeTRaWndpeEJKb3N6dVh3c2ZwYUNVaGNLSnRVWjNySmVCSWxzbjl0b0tNakFrZVNKMlhYWlRUc3VsVVdnQWNSME9BMGNTSzZLSXZxam94Vlp6eFhCTWVl0gHiAUFVX3lxTFBZcDlDZE1VQ0F1TFBzVm9mYkt6dmxLclZKd3RUdDNNc0ZRcG1tclNGLVZlT191aHdydnFCRzNfRGZSQVUtSWR3TWNTVk1nOFJ6a0dsdUpwTmNWcmI5WVJNdTNFWFFxdUFneWo0N2I3dGN3WWVFVGJOZWJvY0I1Rm1Id0E4MDhNNTI1N2M1YWpwTC10RURZcmRpVTdnR2Y3REhVX094OUc5ZXl5b3lDU1ZVZFhmZTlwTnAzQk9sZE1HREx6LXZtUHR5d3FsVVBuWjZ1ZHVfNlVlM2U2aXpqYWhXWUE?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Manuel Navarro, el primer auxiliar de servicio de talla baja en Neuquén: \"Hay que animarse siempre a salir adelante\" Lmneuquen.com",
-      "published": "Sun, 23 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "a4f349b4e63b7c5d6655d9071bade593f273aa52fa2ed055971b53214a56e52a",
@@ -1695,23 +867,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4e80139ff35ae6d26ddf1fffbd69d2a41d36e6528e3ecb7a7cf18c460a74575d",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Un intendente internado y una concejal sucesora con una causa penal: qué pasa en un municipio neuquino - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTBhaEhPNURfUU5Sb3RKbmZuemRwZnhuWVBZZ0l2aTEya2xBdUlGNkNKRk03eVJURWhDTV9vbEhDN2FCYzVJQ3FUSFlyZDEzZWVHaG1JNUZPdER6ZTExb1RnYmpfOS1DM2RwczlzWVhoQVowRnlwQkxWNDNUblZfVUZsbk9SRzFnWWp3LTg0cnh0cWctNTZPeHFacktHUjlOQlhYSzdWZUdDX2tsMWMxN3JNWFowbGdZR1hHdE1vWDZoYWFJcEtvN0dIcWwwcmpPcUk00gHYAUFVX3lxTE8yRVZZdjJrcUFfZjlFRG5tZkx2RnZJeUpfSndXVWR6X0loLW8xajhLbVRLMUxxaGNRVDlEM21LNzBvT0lLUVNQVVRNdHYtcl93c1pCaW1pcFhFX0NESkhSajlpallVQzUzUy1CVHJIOGJmX3hiTTZiWWhGbmxQRG9qZnpDMjBaOE5CTldNR2FtNk5LcERoYWZQcHItM0xRbDlGeG10SGZGM2twdmUyRTE0RjNMdmhZLVNlc09SZjV0T2tHWlNtUlF1SHllUzlTd0txY3RpRDlkTw?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Un intendente internado y una concejal sucesora con una causa penal: qué pasa en un municipio neuquino Lmneuquen.com",
-      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1b3a810b50cfaa2dca19837af54e5e321ce957b01c6ed0aec020615372249590",
@@ -1727,27 +884,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "9acb12cd4f84c350558d28abf401a0d72c5e5406192a8173a36a7755afb9baa0",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Grave accidente en Ruta 7, cerca de El Chañar: un auto cayó al canal de riego, cómo están los heridos - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVndmT2E2bXdCQVFRLVlwT3NyZnVJZFhtY3puQ2xReXdSak1tNW5tYkM4akNiZno4NFd2Y0ZyRDQyQWNFRVpySWdxYXdNcVFJS0tDdlB2ZjdiRW1fc3pUc0lsZ0ZUcGpaUWgyS09ub2YwaEhQVXFROE9URVJwVUtaUU14ZmxQNEdkQ2VxY21UdlByZ2w4SElkSFh4WlFhd0R2RFppTTd5a2ZNSWtjRDI2OXdmQXFOMlpyTzRXTXZJZ0s1cEVnTDdJT2RlMWdXRmE5YjBFWjFxYnM5T1FVd09R0gHnAUFVX3lxTE1lLUVrSU1SSUpmelVuRTVjRnNpbVpkRUU0WTVlVTAzNE1ZQVpaNU04Z2pmQk4wS3dVajhHWjZUTW5Da050VFNWRDBtTmk4OGVMR1hpdVFBMmxKN00xdzJQVk9qQ21uZ1V4N3ZjUEtXVjBaMnlZOFR0eTVLSThrX0xFc09Bb1UwRWJVckxSU09yaHp0bnQ4UTRjWFNqNGRIRUR2RHcwMVNrSVJZcmVVVHZ6TTlVRE9RZi1ITlFRci1kM2VySm9UUVpwX3kxbWc5bURQclRtcGl5dHFMRkkxemFmOUVpaGNKUQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Grave accidente en Ruta 7, cerca de El Chañar: un auto cayó al canal de riego, cómo están los heridos Diario Río Negro",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "9308f8c685fba06896f0756d6e2a224ab042e78604f21622578a5d08b7c415d6",
@@ -1763,26 +901,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "d8e74209a5d23299ab4d8db3cfe1f56fa620b50d2c88ca232db85d84b3a76196",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Organizan la llegada de trabajadores temporarios para la temporada de cosecha en El Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzVKSFVVMlFGOTE2RE5TNmZTdFV4WlkyOXlIa20wQ3doRjZZNE9EZm02cGQ0X2hFNGZVWGxmTEh4VUROSjdGYnBOdVozX3JSQTdXWnVWdGNrVFNobjdaZE9mNHVieEFwSmR2VGl2ZFZ6UGVLYjVVcVcyTzVyZ1BpRG5VNjdNMzF2TkhxXzVNOXpOdEIxUjkzZ3JoZUNhbndMcFE4Y0RhSmhBLXV4Mnplak5LQWcwRWtMdnF4NEktQVVMNl9JMk5BYUVaV2lpRE4wMVJDWkF6ZkpndVNOMTdkcG5R0gHnAUFVX3lxTE0xdURvYTJ4Zm4wTWwzU2c0b0FnOHF0NEs3bENsZC1xdUpLbFc5Qmh1dm92MkJnZzFHUGQ2TEJJTFlUVVdzMi1lMzAxT2JrRTNJcjR2cEZkVUpMVEQ1N1hQYnBoY1JVWnI1bXd5R0phWGc3QmZuZ0p5UmJySGY1OGdjNXltNm45NjMxMHBITkN1MmhYRms5TXNFS25TcFVjSEcxZUkwOTJrWnJ1OXhFRjIzb3ZzZjRUT3RiU2JLWHNucWE2ZzA1UmY4X1BfcURfcHJoU0Rmbnp2TUdGZ0hJSWo1MDhaWDhkQQ?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Organizan la llegada de trabajadores temporarios para la temporada de cosecha en El Chañar NoticiasNQN",
-      "published": "Fri, 27 Nov 2026 10:28:38 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "064272134d633a36cefddaed8c3f25030d0b63cda590521db380e88f4ac681ee",
@@ -1800,7 +920,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "3a11fffcced9af659769c6a43932ffd5def7fa869dd49a4ec6abbd21f41ca1c0",
@@ -1818,100 +939,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8da785ac2ebfb5ac9b6439a94d92e1486fa333790567c1352438e71a1ab7756e",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Entraron a una chacra y robaron una heladera, una cocina y un colchón: hay cuatro detenidos - Cipo360",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcFRMMmN4WlRpWDMyWmhqSGNndGRkbVE4Z1dMZ3lzc3g2Vld1dXh4OWZPQ3poMWJacEFTR2ZNVGw1WHllTWR3aXBuZWNqMUNrWTRxRVRPMFhmaGNNS1g4Ym50WHJBN2IyaEtSTnlaRGw5QXZ0U29DV2NJMS01UnVaMXUzVWtnVjNvVzY5OFk2ejI5Sm80NFRQbDBZTGZ0d0xVX3pONG8zVE0tN0d3ZFNKa18tcUNmNmhRNlpFRDZhNjU0Y2lUZFRtQ1ZxeHFkSllqM3A2SmhJLU5OZ9IB3wFBVV95cUxQcDFiaUhuMFBDX0RvbVZZaDk1WlR1WmM2QWVLQWZjSWh1RHhXMGNZd0J0TXJZMTZ5ekNla3FwYkYwOVRuWkRKZkxyZU5GZkF1aUtFWWJaZEtsaDUyMlVQaUZMTzE0QmRGNUhWRUpiWFE5OEQ1NnVfMlByZEdUdXg5NUJsbl9XVUdXUlB5bTBmbTdGMDRuRlEzX1N6Ung3cDY2OUdVak5qNHQ3aEFOVFRfMkVkQ01rVkIxZUNiMklESUc0UHlfV2Z1aEcxVXEzR1ZEMmRETTYyT2xCRnBocU1n?oc=5",
-      "publisher": "Cipo360",
-      "publisher_home": "https://www.cipo360.com.ar",
-      "summary": "Entraron a una chacra y robaron una heladera, una cocina y un colchón: hay cuatro detenidos Cipo360",
-      "published": "Tue, 08 Dec 2026 12:39:15 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "963cb952bea9fbd04382129ea98f78df656d49f158c096e84cc30983decd1c27",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Traición familiar y fuga por la Ruta 7: cayeron cuatro hombres por robar una chacra en Añelo - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRW1pc0Y5elNzZS1JTDV3bmJIZXR5elNvUXJ4YmxXV2FpVk5GVENPMkMzMWNWLUktRlk1WUFkeGtOSEdjcV9sS2NVX1Z5RnFGTFBqbmJ6V1d5b20tMExCNHpwR1F1SXVYZzVzY3FBbjM2UjJsUmpWZGpRQnBEN3JLX09kckpSZ2tuelNWVm4zN09XWkNUQWFnNFZSMDdzLTljQjFUX0pnUTZHb0Z1RHRRcmhua1VUZ2QtY3FVZUxEazFJbmoy0gHKAUFVX3lxTE0wbTBVQ3hMQXh3clhRLTF4X0I0TUZrb3FUVGpkTW9wdGdsZWhXY29kVGNfTlpwb21QU0hfT2VGVm44VjFUTlQxdmlkN0ZjRU91TzRlWHYzWEszV0xkUzBudS1xT3hJVGdEWkY4VVZOR0o2eVl6aVVzSkg0T3laTThzeWl4Z2JVZjNLLV9kbWFxQjhzNDhzdzZpX1hQUHBsenhJU1pFYnFkSFhqazVYYmE5ZDJHRFo4amhpRHJzdlFZNUx1eEFNN2tQblE?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Traición familiar y fuga por la Ruta 7: cayeron cuatro hombres por robar una chacra en Añelo Lmneuquen.com",
-      "published": "Sat, 05 Dec 2026 12:08:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4db3d7c0f1aa5529ec9dd4a6d1797d07576aa5c4dcb82abd57a79a646571f6f7",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Produce miles de botellas: compró una chacra en la estepa de la Patagonia con sus ahorros y hace vinos que llegan a Estados Unidos - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUlFyUVZvcGJxUlBKemNrS3Y1T2FYRzRwLWoyYmhrdkdEZzU3cTNxckEzRHp2ald5Z1FTb2REbkxxX0M5SWJMQ1QtS3RGd2VqRlNOSUM0R2RIclNDYzdwTjQ2UWNMWkt1Y0RsOGtyclpZT1ZpTlN2YmZveHdUMG1ZOTNXTDVudnR0WHpVQUhVX196czBjYlo4T0dDZ29DbzM3MVZBRWQ0anpRZGtQdGVjUkhSWXJHaDQ2WC1QdE9JZ0x1cndONmdZNUNvOG5VTGFtVFJRa0RBRUppNERSem5RNGhnajZQUQ?oc=5",
-      "publisher": "La Nación",
-      "publisher_home": "https://www.lanacion.com.ar",
-      "summary": "Produce miles de botellas: compró una chacra en la estepa de la Patagonia con sus ahorros y hace vinos que llegan a Estados Unidos La Nación",
-      "published": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "5cecb6ea79aeb8e0dfa1aadd2447b65c5e85ec8d1f7875199e116c86bb048878",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "“¿Para qué traen el desierto al valle?”: El productor Norberto Pontoriero cuestiona a las petroleras que cubren de piedra las centenarias chacras bajo riego en Neuquén - Bichos de Campo",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbXVzanV6djhVVEhYZmtPeFhnQ0lyZVBQQW5nMUxJTWd4bmxKakJ2bi1DVmZiNVF6OXZmYV9pMU5ZelB0NGE3azcxLU15am1KZ1hnUDFTMXEtQTliZWoxNWRiWElvaDd4M2NFMmlVcTNRcDlubUpmU3NaejF6YnNyQzVmb25lZUI5a000WHdhRGlvdHpvQXdIX3RMVVFsbWwwYm9Zek9qNGRPV0RsMHdNejlYbks2S1JjNDIzdGJ0VlV2RzkwUnVUbkwwb3VzUm5XZDdjZ0ZYNDVGN3pxbG5nYS1oVDQwUzRIS212bWRqTk5VanlERkxiRGVPMlJhWXJ0NFdmYzB6M2tBaXRYUkMta0VPazZKaGZn?oc=5",
-      "publisher": "Bichos de Campo",
-      "publisher_home": "https://bichosdecampo.com",
-      "summary": "“¿Para qué traen el desierto al valle?”: El productor Norberto Pontoriero cuestiona a las petroleras que cubren de piedra las centenarias chacras bajo riego en Neuquén Bichos de Campo",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "168e7e62deaebb40fc2f23e63d40a77389a8fbf65cd128b6a18ecba3f2acfac1",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "El DPA promueve el uso eficiente del agua con capacitaciones y visitas educativas en Río Negro - Gobierno de Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc0Jna1dDdEJULVo2SlYxNnEtV0RuYkdSZ2VoQ21CVTNIU3Y4TjZENUVQODZpVHlIM0ZkMTFCUGdrN2o4UWtjNUNwZmlkTzNRbHUzdHhvcEtuWm9MbjdUMHNlalBOeG9CbG5ncFU4QXY2MXd0RnFucWNNWnFxd1ZRT0ZGTDVZa2lvSUxXbzV3eUV6bEgzc001ZXRjTG5XcEw3M0xnUE8yX3V3aERlS1JWSHA5aDVnc0ROeENha0JuTnVoSGVHbXg1bk1yU0tWbnh6N09IbEVGbjE3a3QwRzgw?oc=5",
-      "publisher": "Gobierno de Río Negro",
-      "publisher_home": "https://prensa.rionegro.gov.ar",
-      "summary": "El DPA promueve el uso eficiente del agua con capacitaciones y visitas educativas en Río Negro Gobierno de Río Negro",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "13be5537fb8af05a11d8c3b6e426131fbeb171729c782f42e91cfe3e6e6c37c6",
@@ -1924,269 +953,11 @@
       "summary": "Regional Amateur: San Patricio del Chañar se impuso ante Deportivo Roca en el Maiolino Diario Río Negro",
       "published": "Sun, 20 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1ab7eb82c46a7ca71f5789ba8eca28edfdc77fa24c08c3efc9a4a7cd9b7680ac",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Robo en una chacra de Añelo: intentaron escapar con una heladera, una cocina y un colchón, pero los detuvieron - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzhSMlUxS2hTeEs1enVwT0oyOHFlSHFNQkVYSXctQlV6MGNUZEc3SElVLW5HZmNIeXBfRDJNVDNQNWpVcEQtcjNSZ3NlM2ZlMk5MYnRLTmdGTGJ5WU4yTkxVeGI4Ny1MV3JxQzlyMHVmaGNsYWVYNG9ibWI0MTNCRy1NdjZYOEU3ZG5OTW9EVUc0NUtVSUUxWk5kT1QtMW12M0J6VXFHRngtNVR5aDd2NFdhTVRCYzByVlVQMGRmdmhKTmpoZUxpN3JjUWVSY291UVFkYVp1UFR6dU3SAeABQVVfeXFMTnZiSDl0c1RpVjZWUFlha0dxQzVDQ0FCWnhHSmRyM1RIX3hPYzZMWEFsX0lVanFNdHF3dnFQaXBja3BZd3BYYU8wTXpBc1dTMTdyQjNYQjk3T1M4VTh2UmxOREhRejZqaTFUUU9oWHlSZ2lmRjM1MlVSWFRpX0ZNMGhGY24xUnpQaGZfcUZIa3RTa2VyYnJaY0t5RTZYbFdrQ1JpVlYwNXVyQm95RjNVOFk4V3RDc05LT3lOa1NJZVV6ZUtBN0ZlS1BHUm9yNFVUOXdzMVVoVnBxQzNhNEZxdlk?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Robo en una chacra de Añelo: intentaron escapar con una heladera, una cocina y un colchón, pero los detuvieron Lmneuquen.com",
-      "published": "Thu, 03 Dec 2026 21:30:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8e1aa4667a5556cbdec3ecd114d263c13e117c9bb91a2098b86ceb29c1936f66",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c MejorInformado.com",
-      "published": "Thu, 03 Dec 2026 13:08:53 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4f43420c35c66e55194882666fcfa9af1e5b09950b25edd252fdd7c65d37bb46",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "\"El cambio climático está ocurriendo\": Neuquén abrió la cobertura por granizo y busca sumar más productores - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNGJvWnhVdUowNXF1b0pfNkg5cEdTUFY4OEEtX0ExQWc3UTVJd0JlTHB4UWh0RnFlWXl3YS1aaExBUVhSQUJWVmlIMGVIakdrby1xbm9SODIzQlZCTDNnZlViUTUxc2d1WEp3aUZObmxvOGx1LXlQbVpEZENpUlU4M3lVM1VYSm43S1BpamljT3RVT0ViaVhpbGJHNEkxUERxR3RJNnEwY3VCSzYzU2FhSmU1a0g2Q0ZLUFJXRHJXbGZkcHJFaEFISEt3aEpLNzdNMUFKR3lSUHBueUxqM3lWVW05dHnSAewBQVVfeXFMTlBiYjhmS1l3MFByZ2RPYnh5bkRsVG13Q3ZpQVJ0bWRfT3ZGckN6RXc3eTRmbUhJd0VYb2lEQWNkS0M2LUhOVlRqa3I0Q0pITlkyaDk1Y1VFWHcwcHF2T1NRdmEzY0tJQklKdFZScGQ4Y1lPM0NwUVgzejNxejJkZUJCNExHRU5MWkgxM0RWQVdhOTA5NW44Wm1yQXZiOERjSURPT2hOWGEteExqem1XR2tpVnBRWDZTRWZUa0s2R25HUlgwdjZZY1hqN01EdGxidmp0S1FVVXFXOFgwb0VuLVFoZ2t4Q0VaWmx2TGU?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "\"El cambio climático está ocurriendo\": Neuquén abrió la cobertura por granizo y busca sumar más productores Diario Río Negro",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "85f0f3fb1c0d19e03f9d1a66f39eb83eb00fb4e0b2ed6cfe6179d64a8dbdef3c",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Tierras productivas en Neuquén: se demora el proyecto para controlar los loteos en zonas de chacras - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaGNzMTRDZG1qczVnekpoejl6bW03OUo5aDZCQlk5N0QxVE50SEZ3VWFhbmNuVExzbVlUbEdUNTlSbmJLYU8yVmhZZkJmSGtBbmdRRXZzVExTaGJpVEZlRS1wVjdWVjU1ME5fNU04ajNSN1BoZXdnaVVWd2ZWZUYwcVJYMW81emt5dE82QWxDbnQySVhaZkNXZGRXVnhUOHNCNHpIQlV1V3J6SDJfcTYzSUw4b0VQX09XOEdZWjFjZXdoalU1ZU00WWNOMTJjU1c2YVBKVkdiMFNETEty0gHkAUFVX3lxTFBPQU1hMFBMeGxRNTNrNm5VXzBrMzdwaTBwa21ENWhTTDMyZ2J6cnVFUU9ObF9mNjB1NlViX0UyZFp4eGNQZFk0ZmxxaXpMcHgwbVI4bGVzcHRFZVloS19OSzlKMXhWVW00Tm51OUxrSU9QOFlHbDQ1OHo1ZDQ0VGRCU1JfM2ZtLXo0Ym1RM2RHbzd6Q0dUOUFKSXpBcHlpaGhUQ1hKN09uNXdwbnMzYXo1MlA3YWw4bzdaTE1SY0lwNEFnOTA2ZV9HdjViRXJ3VThuWkdFdGFNb3VoTkhqdEtXMFdjeQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Tierras productivas en Neuquén: se demora el proyecto para controlar los loteos en zonas de chacras Diario Río Negro",
-      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "vivienda_territorio",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4fa540b15c69bfe7eab7a391f7503f61485df8de598149c929623ba4d40e8f32",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "A los 58 años dejó su carrera para comprar una chacra y cumplir su sueño: hoy exporta sus vinos desde la Patagonia al mundo - TN",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVUY3MkUza0JVcmRTZFp4M0xWd3U2TE8tV2FfY0djZHZwSE5OblEwWU8xR0N0b05YeGQxOEtRN0pJUnZEckx3RWVpUmxqdldCdzdhV0diOUY2Z2ZNaFJOam1EZWpCc3BkUkcxY1FTRnBDbVpQVG40bU5oTGE5RzdlTWNlS0MtY2RvSFFsQU9nZzRQemZjVE9qcUd6NHZBMnEweHVybkdTd2Y5UWxpa29nRVZ4ZmhXLVdMck5JeHNaNTVGNi1rV01vUnBuRTdCb2xSRjFYNFUyMkxXdEtaYWRsd3EtSjZreU9uTHcxYlc2MVkxd2PSAYcCQVVfeXFMT0ZNWkI2UnBOTDF6TXIxM0VVWlRSeGlOUHFveDRtUmpGcW05M0hBNzZnWkticlg4ZmE4X25yLXF2YVYySmxDM2dHUEZpM2haNzE0eGpVWFI0cnhFd2FEQzh1cGp3UjNGdENJTHRET3M0T0tXbjdseU5qcEZYN01fOHZNUDdHdzZfY3lCblFncGRsT2ZVa2s0aVFqRGtMMkdoWGcwYkFpY3d2aURCQjhobmZjaVI1WmxNbzdraHRxdGFNS0NTLWVIU3ZYNV81NTloVkk0NUVFV2JfZ3RzZXBTczdQYTk3aGRlazlNUTdJRVlCWGNjR2tMNXFPd2dzZFNEMjRzZlNZN0E?oc=5",
-      "publisher": "TN",
-      "publisher_home": "https://tn.com.ar",
-      "summary": "A los 58 años dejó su carrera para comprar una chacra y cumplir su sueño: hoy exporta sus vinos desde la Patagonia al mundo TN",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8c3cd81362297c8d5e7be5b754761fdf302bd8b0f8636fc2610fe0c44204e572",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "La Amistad e Independiente quedaron afuera del Regional Amateur: todos los clasificados - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjNwYXo3cDg1UlRkd19HaFhoNVYxRDVCeWlqbmdCaHBQM01lOHNFcGk2TThzZTE4eGhuTExrVTdhWklQTnZBYnpaRGtDOTlIRHU5eTFYTkQ2UGtXTEpsOElrbXZTMktqczZMZUpKYmo0dGRTcHVfaERxeFpieEx4TFFXU3RJV056X256aXVNLWhiRXV5S0Y3alllYkJyaUxMSV9WY1U5bW5BWDdyNFMxamJDU1R5M3pqV08xUGFyU2xSWFp5S0JjUdIB0AFBVV95cUxQUThYNXNMV3hhMkxyd3N4M20xSzgzbXNmcmgzZHhFWlVLSVN6WC14VXJOVlUtTnhpNnBNTVpiZnFtcTBlV0syZkQzYl9xM1diRml2N1liTlJNV0xRQ28yRU5PSnpqa0M2Sm5aN2NxNFlQcFV0bzNfZUN3aWlqMnRfZ0lva1FJaFdySWZkVmlYTEtJMkZWbWdTZFQyV0VvN1poUnlvUGhZR3BuclZHLWtqdVJVb2tqUzlTZnRaS0xZVm9XTVdCMGUtNkpkRElvWmdF?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "La Amistad e Independiente quedaron afuera del Regional Amateur: todos los clasificados Diario Río Negro",
-      "published": "Sun, 04 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "c25c3e642cecc8e0bd79eb777f24be40e288eaa69ae2cd84c171808c2ec52c11",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Vinos sustentables desde la Patagonia: cómo una Bodega busca competir en los mercados internacionales - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc0RYWDZ1YUhGSXVxT19CN1kySXFEMklWZWhxTldaY2pqZ0lzM25tSTVQNF9pYnZ4VkVLeGRfUXJTUmhMbDJpWEozLUNPX09BVG9BSkFQeThmazdGMlBRek80ak04dGcydUJqVmluR1hOT2ExMFhJa0EzdUZJNTFZMlpRWkdSYXAyelJ2VUlITzlFRnh2WGpjZjV0UHowZVJ6MXQzYUpGdm9wYUtoV2txZWxOd0hzdXhqUkxCTjBEd3RaY3I4TE0wcWJVM0ZRVmd6cFRpR1lNZUppdDhmNS1j?oc=5",
-      "publisher": "Perfil",
-      "publisher_home": "https://www.perfil.com",
-      "summary": "Vinos sustentables desde la Patagonia: cómo una Bodega busca competir en los mercados internacionales Perfil",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "fe530f56538c4fdea1388d904f022599e8f3b9cd7cceda37cd1a1e362fecbf86",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Tras 18 años de trabajo en Vaca Muerta y de ahorro, Germán cumplió \"el sueño de la chacra propia\" en la Patagonia - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmpuRGhya1lvYWJ1Y2R6SVVMNEZWYUJNTENJNXNyeGxSejF1QXZyLWUxbExMRUFpZ3kxMXhzV3VpcVM0NVpRVzhBV214Mkx4dlg4ZUl1c0dqdjBpV2sxczZ5ZTl5dkRNOGJxZG1weE40OEE0TFBuTHhfQWxDRm9iemtsRUxzR2RScUE3YmZ4Ql9ydDAxODhrRzREakJ1cDlsMHJ4M3p5VWRzcE8zZnlGbHp2LVZPVVZpS1BRYUlCeFk0ckROMDY0eG1OT1hXcW1wekFKMU4xVHVwZWlYQnlr0gHnAUFVX3lxTE92V1Fta0JrVUxFNEhPMV80clhRSnZoSXNvRVZjTzV4UnFiZmJoXzQyMFZqcWxoV3hDc1J4MU1nRGoxSF9XV1Z3V2IzcWdiaXlUNGFsUm1JT3o0S0R1eFhXVkhDM1RMOE5hSDVrOHZnYnk2YVppR1p2RThXQklSNUxqX2RhMDR3NXN2S3l5dFREaUZkQ01RUFNXdnl0T3NvYm5FeTB3MFRmNHZUWDlxc2NrY25Ub1YxcjFxTnpoRVNCYWVpcl9IdkhFQzN5UlNzTVVnWldacWItQ2U2bVpCZ1JaNjVvMEZZdw?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Tras 18 años de trabajo en Vaca Muerta y de ahorro, Germán cumplió \"el sueño de la chacra propia\" en la Patagonia Diario Río Negro",
-      "published": "Sun, 27 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1fa5f0f329a1639caa4c0e1c46de73440a4534c272718afe4f029d4b121ef66a",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Vinos de la Patagonia: 10 etiquetas que hay que conocer del sur argentino - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFFxMGl5Y3VCM2tfWjZDRHRxVTc3Y2RFbXZSdUt2aGFrYURuV0NfNUJDN2U5amNvZkstR0I0bHNpQkNLUVhCQS1FR1R6cDVvSXZ1d09TR2lTOC1XRmZKQ25aVEplSTYtYzZGOHBIRXFtVS04RnU0eG5tV0cwY3ppQ0F5STR2RmI3VmtkX1JMR1hzcWFKTUNxTEV0M2RxOE1VVFBTVFJ2Ym1mQTVpNW5Na2RLaUIwMFBhdlVB0gHWAUFVX3lxTFBXUmN5Vk5zeVc4Njk2NFAxUjEwa0JMOVQ2ZE1sbU5uUm1jdDBMNmNrSnJjVkk2UWQ4eTlIVDhpd1NLd2xxZm9USVpSV2txSmw4TkJNSVdONE5KMlZLdnJoZlhQenhIWXdYYXBMblBCMU9UWWwtWGhVbHA1SzBiWklXWmxSMXdTZ0JJSDl4YWV2TjhXUjdGbzBPeVJDNEZkYWlIRUN0M1V0ZlRhbGY1Mk1mTFRpcW92Yl9wRk4xOVJrZnpuNTdmdjBmV0lLeW9uREVabmN4RXc?oc=5",
-      "publisher": "Infobae",
-      "publisher_home": "https://www.infobae.com",
-      "summary": "Vinos de la Patagonia: 10 etiquetas que hay que conocer del sur argentino Infobae",
-      "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "3d40e2ad1bc76acc4813879f1ae8490374c48fe0c96df49a5c50f805ac0bc7be",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Tierras Productivas: el sector frutícola de Neuquén apoyó el proyecto de Rolando Figueroa - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjloYWhGQXltZVNpMnRwRHAwcjJmd3dROHRBb0pKVVFCM2Njb01TSEVTeUE1WWphb0NoQ2pwMHcxeTJrTGp3dXdlNm45YlFTX1hHUEpFLXVLQS03REZGcGlLNWN3WlBfLXBDb2dzYUNoWUhwQVpXZGVqUUpnOXE2ZExMajdKVUJwcVpwaXpIMEZFUUVZNzVCOXJ1TlNiZC0xeVNwV1NxUFlVTkhvb0xqRGl5eWFHWUZTbDdVYWpodUdUcXVMMEFyOHVhWTZVUks00gHYAUFVX3lxTE9hQ1VZTGg4NXh0ZGZYeXhQbFNQUnJLQVVZTEJIb29JajA1dHB5VWdBZW9sY2tFYllsekt5ZVlWYnhaU1l6ejNVWGY5WXYzNDZZZW84bUxnZGN5MHMtcFhTVGpPUXZzZzdJQUo4Y3A4aWtDY1J0YjEyb3VFMVBBRVA3Vms3NlRGelVCaGxURDd2S3Vva0xERFVtTDhWOEJlendWMS1aWXBGcUdCTEUzTU56ckxqSUtIWjVES3lfb3ZGMHEyVkZHSWhWU1d2ckJDY0J4Y3RoclZWcg?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Tierras Productivas: el sector frutícola de Neuquén apoyó el proyecto de Rolando Figueroa Diario Río Negro",
-      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1d409d1eb69519918147cb7f8e44d089b7d4cac16d49cb6872dc3bfaac6372ac",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Google Pinpoint | Los caminos del vino y de la vida en Río Negro y Neuquén - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzJkLTdMZXd1bUxPTVJfaFBWa3hmc0ZMeEs0bFBxMWR2UkNwMG40Z2cteWJ3OVIzS2VLcjhVamk1WXdJSWU4TzRzR0FTR2lVMVlRRVNLNV8yNDJqMWFHYk9UeFBjOTJwaEJOSU4yY05DWlJYMHctN2pua1FVR1RhNk8wX19HM1hQX2tnOEJ5TmRjZGdXVEtWcldtc2ZpNnpUYUlEYjdvMVVTSlQ4dmVnVWNLbkF1ZGNFclN4blhR0gHGAUFVX3lxTFBMQzFBT0t4QndqemVzUkhOYXE2Z21UNzJLU250MXFzTlEwNEZ1QmJCdEVDNWE3V1hHSDNyVmwyTHc3X0pnYXo4Y3RZdkRBaDBiZWl1eDRfYkhJM3VVby15UkdjVXlVZFNGNzc2Mmx4bnN0akNnRVpsSXo3SXl6LUhmSjk4amlZSFN5RGU3Y1FsNTBtcDBTTHgySHM1b1hydk1SbjNjSzU0S1RGSHJEcmtwYUdiZXJ5Q2VXM0J5VUxvcGMwRWNWdw?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Google Pinpoint | Los caminos del vino y de la vida en Río Negro y Neuquén Diario Río Negro",
-      "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1b59a73cc87c0dd08a8a11b8ced8af7c4df2eba4be0a1ee095b2a42b7ad72b15",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Una familia cayó a un canal de riego tras chocar contra un caballo en la Ruta Provincial 7 - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeEdfbVphai14WWVkdTY2ME1jRWJheVVyNGVKZmdTbkgtMlctY0VVVWhERzZrc2lpczFYTmlmbFN0VHBDV2FxY2ZseGNPZk5lYXlJSnJETEF1dUZ4MzJYcmkxa0pUdHRHMHk3Q2tsSnlFdU96VDN1ODNodkl2c2pERHBRSTI0YXBGS1pfUFJtb3dVVF95OXowd2NveHlWb2szNXVaWnEwY1BHVlJJLUxTeTl2SlZsUzZKenkzNW0wZFJXTnhuanRhSk9qT01oTXBYT3Y0MDlCT0xpTXM5MEdheU1n0gHnAUFVX3lxTE9MTjdYOUVnWjJVXzJMeHkwVm55aHZKWG5YeXdEWWFEb2RaYWZUNnM2ajRhbk1KVGVURFItdkZPcWg1VHFZQk8xNXdFdl9jOHdYWVkyX01MN3lXVWRMV2JGVlU1TDRyTWpubmxrOENPdUxaNGRLcjRoMEFSNEY1MDRzck5GeHZ4R2RueEdxR3FCSElMdXNURDVLSnc2SVdJd1hOVEJobUl0NnduaUhaZVRjWkxHNUllZExGTWh3MVJ5cFVXa1ZtUzNhMm5KY3pVSUlHMnFUdDdOYWVBei12eWIySjhNYVljVQ?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Una familia cayó a un canal de riego tras chocar contra un caballo en la Ruta Provincial 7 NoticiasNQN",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "a0d3425e75b371741a94a23984a3a90c8132fba4fdec522cc609fcfd28ff9c6e",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Figueroa firmó convenios con gobiernos locales para financiar obras y fortalecer servicios - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEhJU3lObmNST196M1FxRmxrUlhJcFl0ZGZYM0hCUDFseXhsZ0ZwTDdKc1Z0RUdyUGs3T3NLbmhvcUVuT3FXSlVXd2VtcGR5X3ZBblJhVTdqQ3ltZDlUa1pCYllOUmVFNlcxNTluQzlEZ2NZSDFBR1dlZ1QxRjNka1dzTGtNOE9HUzVobmVNZ0dUR2tQaktKbXVjb3hGUGFvY0pjLVAxaldGeW5fbXhHanltUTN4RnFqXzdPcU43Sk9FOE96WXVmQjZ4cW9QeUhGSWFid2lvOTdiUlRPaGZkRlNhdmVIZ9IB6wFBVV95cUxQTlF6LVp5ZnNCY3RRdTRpLU4yUWNXalpDenI0ODktTzVLcjFkM1FMdTJQQTZVN0dEZmJ2bVozQ0x0VmNFa0dsMmlkWnBOdUJmYWxpYVFHb05qaHV0SmF0UkZqMlJnOXktSnhhMldib3QtdnRlV3pwR1I2LVlwNTBaMEplbHcxcU5SUkh6dzA5VExpVzV2MDdla1FVSEhHOE1oV2NZd2x5dGxKazBaWUgtdm9PVEpmb05Ja1hrX3BOamxFdEJqWlE5dFY2Q0VFenlIalFINHNqT3V0dGI3QlNleWY2V2RKMy14clI0?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Figueroa firmó convenios con gobiernos locales para financiar obras y fortalecer servicios Neuquen Informa",
-      "published": "Fri, 11 Dec 2026 13:00:32 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "7c044d5bc98698e0eb6452aada0bb101ffbaef4b2531497a6950e025a01d183c",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Figueroa: “Erradicar las aulas tráilers es una de las grandes obsesiones del gobierno” - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0Zwd1hsa2NPTk84TFdqb2pLSC1VV2t3S05wSENCRkh0eGxnb1RVOWcwT2JOS3J0d3ZVZGhEeVE0RzdidnJUeDBLZXhWVHN4UExMRTFKWW9aNTF4dUlTbDBMazg4aDBOOEt6N2tRbTJDUGZvcnY1ZU52Q0FnaktWUjhJTVRXeFI0WDBwZE1vNHBKb3RxQzZDc3gxUGlTeUZuaVkzZWwyV3RYV0tybkJ2TDdXbVdrWFhvX3JVeUZsMjRWekdQWDZFa3hlSWdYbEtJZWhUWE1qNjNlRlMz0gHiAUFVX3lxTFB6TkxZWEFrQWdJZF8ybjM2U1h5d0FVZVc3aXo0bmRHRXE4bEZsVlUyMldTVlFDTDZHLUNIWDdua1JfWEhrSW1pWUlkVE9hNjFYVlZFbnEzdS1jYTlTTWh0YjJZMFdqbXJ6ZF9kMUJuaWVGLUxnVFRNWUFsNkd2WWdOdmNxVUg2Rk9GWW11OG9wQXRkQnpNOHotZ3VBNjlxTTF0V2g4N195cDFhUWpRaFptZFpqSjY4YjJQUlVaeFdsZkJVOHI0SWU4WmdDLVRfOUhyeXFjWGtnWjhXaFhBOWtHc0E?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Figueroa: “Erradicar las aulas tráilers es una de las grandes obsesiones del gobierno” Neuquen Informa",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f97d9321ac5cc7d9ac93c840c273a560d833138966067d029a6abd600c609062",
@@ -2200,12 +971,12 @@
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "e369eb5ab74bbe42528f744807513a31f34b215c68c55dd3c1b118108f043f8f",
@@ -2224,7 +995,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "fc83008b0f47253106f9f05436f6770902ab9862c89a2930dd30ca9e19f6bcc8",
@@ -2242,7 +1014,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2773e407caa276d9340524d5101dd4addece3abeb8be5552fd3d012514f32f9a",
@@ -2258,7 +1031,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ff8e30f7ff388e25299a63a821395a8a741340f290d38a4f4e8b2f8539c460c0",
@@ -2272,12 +1046,12 @@
       "published": "Fri, 09 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "290f1ffdc7f0a1366bb9fa4d84afce77c6817149846f3e3ceb1a9f7830f5ec46",
@@ -2295,7 +1069,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "8c3c51e05da961ff5d19a95b32bc803ef280372efd9fe6feeba7bab4419903b7",
@@ -2314,7 +1089,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "874d02494dfe1986d4dcfbc70bb1abd248519e59a3b141b0ce8b8121e1de1b11",
@@ -2332,7 +1108,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2843e82344536dcd484f0bd4cc17278132921cbd188d7470ad9605bdd76194f1",
@@ -2350,26 +1127,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "0ab1298a96ef2e25bf180d0db9c1f6f7a855fe5a1c76bda8f301c4bebc06529a",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Comenzaron trabajos para la mejora del CEF 10 - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzdwQ0lLMmk3dHpXN1pjT2JoYUtVZTdZVXRBYXNfazVqRVFrTE5paGF4LU5hUmtqSGVMY0FhYThlWWE3dGlEak03ZnQ3b2lnTnJhb1dwZUpFYjVMWnFNSUF3bWhSZVYyMXZQZ2F4UVpyUmVhSF8tOTl6M05TX0tsZDBWZXgtU0dmM1VwQ0dzRTc5Zk9tT1RHZ3dwbkpwMUtyamRTeFdfdVNfZ9IBrwFBVV95cUxQc3BZekJGU3J2V2VGcFBhWFU5ZC0xRlhWT0pwb0JucDc1dlp3d0Z3S2t3YVc3ekE5UmMtR0FlUU5wckd6anBKNGh1bTd1SDlKSjBOTW9DQ0ZDUDdpX3ZtbHBTc3V5ZGpSN2FfbUpyNDlfRmo0TUtuamFSU2tHb2UzQVlUUDFfUU9WVlRHTUdaNjh2UGFnd1ZTbzYySzhTU3BHMWVRcVA0aGlPMFh5QUZz?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Comenzaron trabajos para la mejora del CEF 10 Neuquen Informa",
-      "published": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo",
-        "deporte_organizacion"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "0af2ee2555c90b3e40977b717e6dacd9b7a42c8d2d03d05497809fb546750557",
@@ -2387,7 +1146,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f2390ebe4008e7d143eb686adaa2d1f5bb4a07f398014a110e2e05f5fa7eed29",
@@ -2403,7 +1163,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "0f3c946d7e3df3b3562e027a381cd8b373ec127c8f39eb1fd964ca8cff01d8cd",
@@ -2421,7 +1182,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f87dd2139e591af0040492c43df30395a5ac4b558a7ef7c87633ac7a3dd62d92",
@@ -2439,7 +1201,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ec490d9089dd2952edbc8313ba3307cf56bb4e3c3b586d949f494add958f6f3e",
@@ -2453,12 +1216,12 @@
       "published": "Wed, 26 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "e971b733b7e304793734c95ce7e68c6a3e73b285967555bfcfd3fe21e4c44222",
@@ -2477,7 +1240,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "b08286f13c26e73765b00496caddfe0f6c229362457d185e640b35e885eb0db5",
@@ -2491,12 +1255,12 @@
       "published": "Sun, 02 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2cdfdbf9495a4e427d37092df7566e0f917e1fee718409104714626ef4fdf4c1",
@@ -2515,7 +1279,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "503e137a52b111a03bba4748b71161af9b288fccac5b856aaae8d692482aeef8",
@@ -2533,44 +1298,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "ad2df9ed2c81a22a96ce884dd46a9c56536a3d9d732d2c0943353a167c1364b6",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Figueroa visitó junto a los estudiantes de la EPET N° 26 la obra del nuevo edificio escolar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZXRoVC1aVndEZ1dlcWhDdjNsMGNIaVhqX0VzRFI1bUdRdTRadTdQT2w3emhXeXQ4UUEzQ19UVGhTbGNmQjc4LTF0UkVvb0oxcHhsSnY4eVVUNkpNSk16cjlidElabm44aVRCQmZSZ2tsdS12S1IxcUdwX1lMcnQzMVduSzc2NmxOQmlOYkVHV3BjR1MteWVZZm9uOG1ha3E5OExXZUtLUDMwZzRDTTM0YzAzdmVfWlFtVUZUTEplVVNNa1p4Qjl2SDhxQnRpVmtJbjAyNnJBOXNnamlCNXR1UWV0RFFWQdIB6wFBVV95cUxPck9WMnV4Zmc2ZnFjYk8ycjhyd25sMnZ0ZVlvQ05GWU9aRGNlT3pJTUdHQUR1WkRPMTJnYm9DQmg3RVlSMldzVjR5bG1PbVlHTFQ0NFNUQ0JYRTZEWjRfNWdnSS1ESVZaZ051YU1WQVpOQUZkSFJ6X3d2dlZDYXNTbG9MT1A2UUxpVkRnajVHRVdOZzFoV1NOUHpFOEpKdnlZeG85bHZmYW1ES0lvS0hJZ0pBM0V4NWM2ZG0tcXRQdm5QQ0JiTjVnZ0V6QTE2SlNHYmt4VFM1Y2FYX0cwZFFfN3c3MUoxVDlmSDBr?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Figueroa visitó junto a los estudiantes de la EPET N° 26 la obra del nuevo edificio escolar Neuquen Informa",
-      "published": "Sat, 27 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "64eaed39d59e56a666c3d96dd8c5794024bc6101096512b92170b97c3ea52fbc",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "El Festival Internacional “Danza sin Fronteras” llega al Cine Teatro Español - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMEVIMld1RV9xQzN1MmVTbjFHZ1k0TzVqYW1GZEc4ZFZRaWN0OTVpVk1hRkVJLUg2V0Z3Mkg0ck1SQUQ3OHB3c3VrWU05ZWxSdVFQV0xfVWh6WEVXNWQ2UFhFR0xYTDBKMVA3eWM5OVVmektQd2NSb3hBUEQxVnJJTUJPNUY1ejc0T0t1WWQtbjlsZ1hBemFjckl6eUtUbThCTDVWSWxfWXF1a2RNZUx6clFGWDVveGZCNDRFaXRiaTF0NElUcGxmZWZWemJiOWZ10gHWAUFVX3lxTFA4RGNQN1E3RkdNV3NNYnFfR2F6bDBRbnZsbFB3YzBfZnZfeDc2bjBMX2V3cWFkbXdMc2xkZm9QVmozc2phNUVPZkNtUEFWMy0xLUxkOS1BcTYzOGhfYzJPY2htUlpSUGdROFI0Tm1EOW9KSlNsVVpGZWlvYVVwVUpNNTE5S3lSV19YTkVFM0FQNHRrczFKS1dmWXpJWGZGbGJDRzE3aHhYZDZIUWdEcTJodFBfbXl6ZTZxTklRUVRQQUUzdkQ2M0JkNEgyZ2MxSFlqZUY0QXc?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "El Festival Internacional “Danza sin Fronteras” llega al Cine Teatro Español Neuquen Informa",
-      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "503b9384dfc5826e232baedc071bfde6f5f11ecda9df99117c07d17b733d7cb3",
@@ -2589,7 +1318,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f9f04b28adc45e66ed6e36eace81523312a46f466e038b3273c2062ca34fdc3f",
@@ -2607,7 +1337,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "ad58294bdbde88f28314eb2442935da966523296ab4c13a625f4079e18fddfda",
@@ -2626,7 +1357,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1cf8aa5f4ceabe077bd201abf76f1c66e2f07ddeb055c42f96865a7b86b38d22",
@@ -2639,12 +1371,11 @@
       "summary": "Ramón Soto se postula a intendente de San Patricio del Chañar con Primero Neuquén y un plan para crecer con Vaca Muerta Diario Río Negro",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "0ae32b22deac9257ded94628a31f059f49aaa3b6f35e428e3f57f68715c6bd2a",
@@ -2664,7 +1395,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "542b64501b507798024781833bc2dc18ad37db15829638aaec164a8c739aeff9",
@@ -2679,30 +1411,12 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "servicios_movilidad",
-        "vivienda_territorio",
-        "turismo_cultura"
+        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "e77e514099de0dcf645806c6cfec01a66a32ab654fd2ce0c1379eb2479731b37",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Rolando Figueroa: \"Erradicar las aulas tráilers es una de las grandes obsesiones del Gobierno\" - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0xjQnE2WjdyemdpZ0hvVFh2V0lJMHlhTTlwV3dEYlVIZThGSVJKZENVWExFVGVVQTJRcU93REJFZFhxX2Z4ck44c0hSUHBEb3lQU3RCV3NaU05OV1FURFdGQzdoaWVkZVVSOHE2Y3RYMjV0VVdBZHhXQUUwZV93YXJRWm8tUEVONHdMV2JCTGVhV1Z0aTRUMU1VcjhLYmRMWmstUTRvR3R6cUFFY1R1OWx1MVZCVkJZb1UyZ1RZZTN3LS1FSzAwZXEzUdIB0AFBVV95cUxOc0o4MDhGMFo0YjQ0UzZxdWg4YTlkMi1nbndwbVFLUzlGejdLTExaUWRKTHlycUVJVGFDOWViRGNnRzAzdFZkYnpocWVCc0tsaFZtNTBsdURMaUI1LWlFUlZIRkdtNmYwVTNoNzlGQ3EwUDFfQ3ZhV05tbGpxUk9sNnRoQjVXMml0SzhCdmNsTWpZeVpVM1BkVDBkak1ycWd5WVdoWEZlYzJIdTAzTWo2MWdOQS1OTFNJZ25HenRRMXVGcXpZMmh6SGpFcEtXb0Y4?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Rolando Figueroa: \"Erradicar las aulas tráilers es una de las grandes obsesiones del Gobierno\" Lmneuquen.com",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "b937cfbd5594b03d6de81cec40f35b7aff30b5ed81a6cc076cb2be4f22872d7b",
@@ -2715,12 +1429,11 @@
       "summary": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” Diario Río Negro",
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "5728b4767fdfe2b6b1ca0990ed6decab14a71b545df4eff19a1f0f92178c9721",
@@ -2734,12 +1447,12 @@
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "7449a84a580f1e59f515ba2269ea2643269ed3a6ec9cb541a62f0fc4e42ce83b",
@@ -2753,13 +1466,13 @@
       "published": "Wed, 26 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion",
         "gestion_digital"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "20370408d90e62cb6b80566eab8c0f77f75ffabdffd7b2885b079229786dfd97",
@@ -2772,12 +1485,11 @@
       "summary": "Parque industrial de San Patricio del Chañar: 400 hectáreas Agroempresario",
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "8baa7521c72ce59eadf727f29c631abb6abcb99850ff808afcf44abc1b7b0fc1",
@@ -2796,27 +1508,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "cf967ca331a2d2f55754a5bcf3a854576adc0d2f417dc674c3f53ae462799c04",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Neuquén busca eliminar más de 40 aulas tráiler con nuevas obras educativas - Diario 7 lagos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2w5SWJOR0U0VTZXZVpNbjh5a2dKRm1XM1VGT2U4QTIyOXZBbndLUGZVSmdaNGxwa0VVSDVfMkxxa3d6VHZwY0JjODkwZGhySTh1SWN3UDlOYm5hMno5QjFRdUtrWW9QUUhkZm5udFlBaGRCcnM1aWV2VG0yZ0tvNjVQT2RpamFxNEh1b3lLTUVndXpsaUtReUx1eGxkOW81SzNXNkNGWFM1M2tIOTdlVktNQlRWeVVBX0labGNqQVhvd2Rld1RrUVBSVzPSAdIBQVVfeXFMTmNfS3IzT2VMcmJ3WE9JUnBaYmRlWTdRSy10cmZtb2lYeTk2b1E3VE5RWjJFdGxRTVd3VGxHYjBlNklkZEl4clRfTkQ3aUdpd1EzZ1dVX04tUWh0VENVVHJEcWpQb3VldjZFTUJtem5hTUtQblBSc2RlMURadXpzMkkyTmtrX1d5NGpybXRnN0tWNkdfVXdHVGVGLTA1cmMtRlIxQW9ETnRSemk3QlMycnFEeWpZSnpnNzBmSndWNDhWdmgxcWxKUE9fNlhXU3hKNElR?oc=5",
-      "publisher": "Diario 7 lagos",
-      "publisher_home": "https://www.diario7lagos.com.ar",
-      "summary": "Neuquén busca eliminar más de 40 aulas tráiler con nuevas obras educativas Diario 7 lagos",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "56f4a1aed9a364069383e44e44e275ecd634ec0d9fb827f7a292411de40dd00c",
@@ -2835,7 +1528,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "4fc4445b333840870c9e995a4a99b698cf3243cfe6807acc650d1ff4cc997fa0",
@@ -2850,12 +1544,12 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "produccion_rural",
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "55db027a241aeffef28f06097619b730b897dc1e8b48a844e4eaeebe42c0b600",
@@ -2871,7 +1565,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "f08c11b9aa85a6cd6f7b68d2e899e4ce91e6bcd83ac121ee38db3315d5b93d0d",
@@ -2889,7 +1584,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2944928a3621ea1f395b1d9a8dc9ae3e48325387969cc20a00d7fc1a22f3249a",
@@ -2907,7 +1603,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "884c10b23dfea6378a0c00ad85ddedce1eddd85a6a5a90572f210a247f445759",
@@ -2923,7 +1620,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "d72fcf7c627f420961f162b3f12699b4e0ba95d586bc13c87408f53b3ba4d133",
@@ -2937,12 +1635,12 @@
       "published": "Sat, 26 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "edc2d32f6b083db6ba6be63af1afe3059d7a025eb9cb4271856459dce7cfa53d",
@@ -2960,7 +1658,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1a440c1ae8a4bdf16f56ba9e2712906043eea807936efdb55265d800af27cf17",
@@ -2974,28 +1673,12 @@
       "published": "Sun, 02 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "deporte_organizacion"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "8272c3ecae6607b54f671b46e84a6202de21e2d2ea1a70f32a68cdd6b74e1bbf",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Ramón Soto confirmó su candidatura a intendente de El Chañar por Primero Neuquén - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVkwTzdJM0J6em13cml0UGd1OC1fbzZ1TWlyTjFnUV9MTU44a00zdTB2YVFtQWhHaFB4VDZNYzBiM0ljT0dyYk94SjJEdzJEeWM4Rmw4NVVodktUVW5zWjRzSnVubkx1QXpGenNSZ2FvTzNYTHRGMlNZSTRCd1dsM2I4ZUlSUVBRdVVzcnNPTFJld0lTT3djcmtER0dlTTlMQ0dBdGdSVUluSW1EeXZhUExFNm1zZWFQeldENnNDN2NaZ2FWTVlSNGF4c1VuTURyd0hWONIB2gFBVV95cUxPWGNBSUJnWDhjc2JpbXpkMkdXZnlpVTVSWWdqWVZmbU9mSGFoeDY0R25rU0JDOW11dU1Ecks1NTliVDRzX1BnaFlnUmZYUU5fNk9lLV92TU9LQXZZak9UMy1TU3dYQXpFNGsxY3pTX1BxcFJQdFF2N3V5TF9OVEdTT05BOU1OX1daWm9ORXlxaW5GTnY4YURFUHdLdzVPZl9GaHZhSXRZZ0NQZG5kckFTcU5KeVl5WWhRUTVES2dXby1HMXNGU21OMDFvNVhlaWZsVFJOU0JLODVsZw?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Ramón Soto confirmó su candidatura a intendente de El Chañar por Primero Neuquén NoticiasNQN",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "1773ffebe8c9c91ebc8b1f7f5d9619cfb59ffa5be6f8ed53f2da370c61078a4b",
@@ -3009,12 +1692,12 @@
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "9542ead6ca3f130950480b4ea170618fc1ad325f18dfc499d42f3b97d28bb91e",
@@ -3027,162 +1710,11 @@
       "summary": "Atlético Regina goleó a San Patricio del Chañar: los resultados de la tercera ronda del Regional Amateur Diario Río Negro",
       "published": "Sun, 25 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "a3a28c92bba91c04e8410e2a0c3fdb819eaa6db7589e0f4563f79e29a04bc047",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Junto a los estudiantes que la estrenarán: Rolando Figueroa recorrió la obra de la EPET N° 26 en San Patricio - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnNrWF9OMllvcDI3elBhclhpbGlLMEtJZkhkUFU3NEdwRDhfSG5Xc294dGZvZlFJaW5hQlp2QnlhU3piSHNjYlZ4aUEyTkoydXlDRVZkb3VkaDBOQWxTSzFHdWQzTDFEaUVCdGFkOXJBSnNPWHh1U1VZSUZ3OUI0SFJhRUJkWUl4OGt2R1EwWTRzQWtneEZzOHJsUGpWV0tsam1tVnZQdXU2VVZVenB1ZjNQVElBdkVCR0VRSmdTOFB1U1pwRXA3a2VjU191RmxlTmVibUg2dF9XUdIB2gFBVV95cUxPYnNrWF9OMllvcDI3elBhclhpbGlLMEtJZkhkUFU3NEdwRDhfSG5Xc294dGZvZlFJaW5hQlp2QnlhU3piSHNjYlZ4aUEyTkoydXlDRVZkb3VkaDBOQWxTSzFHdWQzTDFEaUVCdGFkOXJBSnNPWHh1U1VZSUZ3OUI0SFJhRUJkWUl4OGt2R1EwWTRzQWtneEZzOHJsUGpWV0tsam1tVnZQdXU2VVZVenB1ZjNQVElBdkVCR0VRSmdTOFB1U1pwRXA3a2VjU191RmxlTmVibUg2dF9XUQ?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Junto a los estudiantes que la estrenarán: Rolando Figueroa recorrió la obra de la EPET N° 26 en San Patricio MejorInformado.com",
-      "published": "Sat, 27 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "72aae7c3d46bc45e8c87c855a3e3dc4e73a75e631f7f2925a3632d445db3a9e9",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "La obra del edificio de la EPET 26 ya supera el 70 por ciento de ejecución - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0dfOEw0enJxWXdxODkyZ3RpM1d5UVRzTzZxc1Ntd1dRNkw4NjlnRVZZd09VRFhJQk1CSjNuTFdOUnpvSVRyNmZLZDA2dzY4eFZIbEotaHJwdF9IZi0wcHRhWVFON1A5TElqQlgtc05mRWhqRGVQSVN3SGtEVDl4QTdmanN2a3FlYUk0Um9SYmdRUnp5SkFybEtmSjdKOVpOdkhqa1ZzajZMWHRMWE93MlkyUENCbHNfeEFoQ3h2WUZXY3d0QV9PV3BpRmMtTzI30gHWAUFVX3lxTFBxb0VSVFRhM0owdEVSUEhRX1lSTWpLN1J4U0k0ZU1IU3lYS29yZmNXLWVUN3lFbUdJZDZiSjZtYm51QnF6RzlSMlZOa1BTVFBFSFlxY1JueEdTa2djcXd2OUxxbFFmcTJDeFZQTHdaRUdkaHRyT1l2NG5ycFM2bVBJaU1WaXdERGdZeXRFWm5lMFRWX2tjS08wZEZkZURtSFBTalpXWHNuNDQtRVRiQkRtb2djRTY5QVhjeEZTRlJ5ei14X3Bia21QMHdrYVVfVHFKbGlhTVE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "La obra del edificio de la EPET 26 ya supera el 70 por ciento de ejecución Neuquen Informa",
-      "published": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "produccion_rural",
-        "vivienda_territorio",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "1120490a42d75be6e390b9f5a2b1b2a6e2e562390954a3a71b1a2ad2000ee211",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Deportivo Rincón se adueñó del \"1\" y quedaron confirmados los octavos de final - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeW1TWlI1MzQtZVhCU3Q5U0pMeE1FbTltSTZyeC1HRW5QQjBXRlM1Sk1NeWpoQTlVNVdNMldnR0FKbVMtTFZWcmw0cDFsWFFRSVNqSGd4MU9sUmMyVGZ4S3JxaDEzSDhXN3pIU1N6Mk9KWW1iQldZeXQxWGF5dkFjazJxVlFRQjJ3VWNTeG03dExlZjhLSTJWdUZYVlowTFRxX3RRdVZVdmFkdW1DVEdfU2ROVVl6Wm5fMWp5UnJudFlZVjdNNGRvRUx1X2XSAdIBQVVfeXFMTVNmdENzcEZCVVJ0SGFaVE1fSmpGSzY2bFVrY3BlMTNyX1Vic0RGdWNOLTFqdVFFR2gzUjFMd1JZNlEzbnVobnVWQWR4c1FzQkNBRFAxaG9wVzJRekdaeWRxa3hQZ1FQRVJ1alNBdHMtQWFWM0doeHc2ZnBVdDhnQVRzZVRQZ2RDVGhOT3BhTHhHaGtZRWlhX3M5X1FWUk9la2N2MmwwMDlURUg5cnI4ZjlIOUtIV0pmZS11TThXWF94bU8tWVJZd2tWa0lNS0dkQXVR?oc=5",
-      "publisher": "Alerta Digital",
-      "publisher_home": "https://www.alertadigital.ar",
-      "summary": "Deportivo Rincón se adueñó del \"1\" y quedaron confirmados los octavos de final Alerta Digital",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "gestion_digital"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "f78bf7544d779f4d29c4150171c852d084f65da2441a9ede9c7ba001ceca1fef",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Regina fue el único que festejó fuerte: goleada 3-0 ante San Patricio en unos octavos pasados por agua y rojas - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdXAxVzNiUEJZWm9pSXBzem9zMUY5a0gyT0ZqZTZtNTUzS1JJMTk1dzBZRm5Xb3JvRzZEcEVxXzR2OUszTVZib0EzSVNPQTluSlJERjd0TDV4b2xiQ3dobnpBV3h6SXplV1lZMTNrNndFZUx1OWU5UkFZbUhBR0IyMGozZjBfRUFlNHpGb2JlVV8xS0JRZF90MXJXOXFIbm5HelM3UnJaVTh4TmJoR2p2c3Fpd3Q3Zk80dGdjWjY4dzR0MVQxUU9ZVVluejlGaXpYb1RpUHJQNG1fZ3U3eXJ5aDFFdlVQX05QNzFKT1UxblZPS1A5Uy0zUNIB_gFBVV95cUxOWWE4T2xhNzFKbVhlcERRczJFYTB0OW94c2hsZEl6eFJwbUNLYkE0aGp1SzhrX1F4LWh1czhOZHJXNWgxdVpScUpUNlJ5clFFazBSV1hzQU5teWNHbDJOM2hCU0FKZlJGNmRrNGpJZVloZkhHWE9iakx4Y3prbUFURGdNeWNwUUh2cEdObzd6cjZsVXc3RXRXZWFjb1JCY1pNZGxKWl9Dd2Vqa0FRVzFsTkZFMlVrMXd0Yk5WMk9wRFQ0bFlQd3pQaXg2OFRVQnFGN0NnZHNXQmZYWjZlY2JzeWpGMmxvM081eXgzRVNrMGNWUUZ3eHlmM0o5cm02UQ?oc=5",
-      "publisher": "Alerta Digital",
-      "publisher_home": "https://www.alertadigital.ar",
-      "summary": "Regina fue el único que festejó fuerte: goleada 3-0 ante San Patricio en unos octavos pasados por agua y rojas Alerta Digital",
-      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "gestion_digital"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4034dd33c894fba71242d32cff9438b0851784e70a6883ff26524634108fd342",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "La mirada sustentable de Bodega Malma en la Patagonia - El Descorche diario",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3JtUEhhak56aU9JWE5VdFdBamFSd185OHNlMnczNXZuQUZwaFluZmd3Qjl1QnVnZzk5NVprT1VHYXBmd0pseVFKTFdXV3Q0U1g3aGg3SkFsUENqWVFMWlNva2paMHFaZHFQZHZ0SWtxX0pJaXJtbFJjbkxUNDZYekptblUwaVdlZlluOQ?oc=5",
-      "publisher": "El Descorche diario",
-      "publisher_home": "https://eldescorchediario.com",
-      "summary": "La mirada sustentable de Bodega Malma en la Patagonia El Descorche diario",
-      "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "5b33d4cbe88b9afd28fac62037a7afa9fadc033dc81aaa72b49c883b3825b008",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Fundación Huésped y Pampa Energía fortalecen equipos de salud de municipios de Neuquén - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcURhVnFuYVlQcDlHZkFzWk1KWXhJZHk4eloxN19jRVZWZkZxMHRVbEZ4Ukg5cVdlbVVub0dhUTV0clB0V0pQVlRLMFhIdGlvcEQtWTFYcnI2a25mV1JUM1VhbkRvNFo0OGMxd3VsZGxXVHNJdV85cG9jNXlvWHlNbl93TUw4SG1NVFRpY1MtaUY4TkVSeUJ2dUI2ZXFSZTh2Z3VTR3JsbEJic3lvYzA0NXFhZWVrUFlrYlJYWk9SONIBxAFBVV95cUxNandqQVlBdVBfYjZ6WFpIcE1nNDNpVXNDbXRfVFdac1Bac0lLbTRHMk1pcWExRHlwQklvU1MwOE1Famhoc3h0eERScERCVHByUjh3a2REVTVoNUNzdDM0T1ZNUDc0c2FMXy1lNm8zTi1RaEJIcHVnQU8yRUNyUTY0S29SSUVWUS1wSWxneTVFNkctTzltYUdLdW0yU2M1OEQ3YnY3cmtueUJ4VUdfQ0ZBNXZ4UmFTenBSTXpLTl9maDltZXdt?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "Fundación Huésped y Pampa Energía fortalecen equipos de salud de municipios de Neuquén Lmneuquen.com",
-      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "salud_comunidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "4e84354662c25a9abca5354a5c7400e86e53e4ad4b83e2aee9c159aad25971e0",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Neuquén irá a las urnas el 14 de febrero: Figueroa convocó a elecciones generales y Añelo elegirá intendente en la misma jornada - Shale24",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbE1EcFQ3MEdLeFlCNW4xLXBSeVhNd0lWNXhIV3VRb3RPYkxUeWpSdjBFTEtZbE1ndmM2TXlTQVc4WHZmdXRMdThvYWpQelVyU0FnUDUwWlRBaFFFQWgxcXh3OXNSR0tqQXBtZXBLTTk0QXJCSUpjc0hXWTJaQ3lMNk1JTWxlX0doR2ZXMTRMSDU0V2VYVVRpZGZ2NGpUS1YyOTdabWRoTkpKU1h1V0NRdGhJaDNvcERpd08xenNKVmJnTEtfTTJ0dWY2VFh3MlpJX01mTXpfY0pnUTTSAeABQVVfeXFMT1U3bUk2czhNMFNkYlN4Vms1TWNWVHprb0ZDU3lTTTRlVFl2b1VydFNxVFItcXdqcDZSci0zMl9kX1gtb25sQ2NKZVpISk42aDJtYnM0TVZsbzdVN1JJMWNha2tuYUlCNFJHZnpGYTZRVTJtSmtCZ2FPUnZpbVAxTHBDZlJMZHNWSXlkNWk4SDZtaUFJNFVVTE1NZUprSlUtTUhxMmZZWllyUHdmYnhycDlNQUZvYl9RVExtLWt1UFB1R2xuYzVwT1ZKMU1ZRlUwTGNSckI1NHN0ODViRTE5bFo?oc=5",
-      "publisher": "Shale24",
-      "publisher_home": "https://www.shale24.com",
-      "summary": "Neuquén irá a las urnas el 14 de febrero: Figueroa convocó a elecciones generales y Añelo elegirá intendente en la misma jornada Shale24",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "bb965f7f5ae8b0c32e95aa0ac06d6a7e6ec3344afab2a077e0fb95d7eef02448",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Fundación Huésped y Pampa Energía unen esfuerzos para responder a una demanda creciente: la atención de la salud sexual - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTzdzcWlaNy00SHFxNTFPVnVuc1p5T0VzSFFXM0tRNEljVkNUX1FnaXlyNklrXzh3dU9hdW5qRFpQeUtuczdkZ2IxRDBJcktjTHBrVk96bEpmLU1qVzg0SU9EUFQ2d0tZbVlqY01oV1lrVU4tOWxPbkhVMGlULU94WXd0RDhXTjZ3Znd3S2JZWGo1amo1dVFrVnZUV2pQOXRrZXVBaTlzYjJGRktoSGgwbDUzTEFXTm9VU1ZsQ054MFpmRGRPVjVuZFRUMi1rSGk2ZGhzYmNhUVBPZzRkZVF4dGcxV2FCeTJTYmZlZ3ViMjFMdHVOeDhfSnpFYjZmQ1BfT3Frd3dTWDI1dEd0emc?oc=5",
-      "publisher": "Perfil",
-      "publisher_home": "https://www.perfil.com",
-      "summary": "Fundación Huésped y Pampa Energía unen esfuerzos para responder a una demanda creciente: la atención de la salud sexual Perfil",
-      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "salud_comunidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "fe5186547d4fcb1924ea5a640fcbed61b3a69f95acca69d37cc63e00171b1174",
@@ -3198,45 +1730,8 @@
       "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "ef636bc6b220e069a651339b03a050d27157dde796324e39a18ea6018128a61c",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Neuquén planifica el \"post Vaca Muerta\": recibió al Programa de Energía de AmCham y el IAPG - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd013Q2JobGUxSHdaYjdndlZFQmdqS0dWOEpnQVFlT1VNMWgxMW1xSEVBZzRFbG5UdkRadEREQTM1YW5TX0MtWWhXcC1JYTlJbURjV2pBaU9Pa20xejJoc0xaVzF3MUR4UEgwUk1taHN6dVBJYV84bUJPYkdSY1Y0czJyTHMxcF9Od1Z4SDd0MEZPcFZEMmZTOEswTVg0OU94QVRlbEs4MzM3SlpMaWkyYVFCWXdsUlRVb1FHNXVXOS0zem8wcTBNbkhYRlE1ZmxWMGprUVUyd0MzUmpv0gHiAUFVX3lxTE5lS0xUWkpTU3U2dTJSdkpuVnc4UTAyRmhUWFFzWmdVb2ZxcldPdlI4UU9DNFBNT18ybDdBRWdxMll0ZFRkQmxHWjd6V3U5NGxpZ2w5dHVYRnUwLWMwcXdURENCbmpHLUJQVnpUN0hqSVc0QjF4U2NNWkZfMWZ3V19UQ2QyLWstX3JQSmFDMEJweHBxM3JUV0hhc0kxWWJKbkFkcWE5a3FyQXJ0c05zWnZNMnhGY1JtanhnNG5zWmtEdjAxRUdLQjVHMnhDQVMyQ0NucnZYaHVTQXN6UVNxajVLRFE?oc=5",
-      "publisher": "Alerta Digital",
-      "publisher_home": "https://www.alertadigital.ar",
-      "summary": "Neuquén planifica el \"post Vaca Muerta\": recibió al Programa de Energía de AmCham y el IAPG Alerta Digital",
-      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "gestion_digital"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "06f2252489a40734603e9c423028bdda8070937cac9f32eabaab5353623b9f89",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Talleres de riego 2026: siete jornadas gratuitas para optimizar el uso del agua - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRFU5MTMxNzY0Q3BlSFdxMDNKVXA2RE15WmF0cnBBZGRsR2RtdExhcjc0bG5YZnFONlJwdmlfV0lmamtKUlhSdmx6b3dqU1JRdFZqWWFKNlh2RHluajVnUVlteXFZSHhRR2lFSU9IdXMyaWw2VWZTaWROeTlzZ2ZwNHJRbEx3blk3b1drM2Z3SXdtVWNmUGRNTjB5azVoVUNvdmVDZnl0bkVZR3RudW1HSXZrSlhtTjViempZ0gHAAUFVX3lxTFBLY2lXR25iZlIzRm4xUVhMQ3NnQWxSdEVYY1R2aldEbnlQR3luZ0VBWWpOYjhtOHUwVnJHMk42VmkxSEYxNTh4Ui1Sd1pWVTFkd0p4bENhdFBzUDUyZmVqNUZfZ0xRZDktcWp0cTVqYkFicUZ1RU1YamxCREdSTTRDZlBKVGpndjYxbVMyazZYTDBDY1VHSXZjMWV4cXp1VVZMMUxWVXE2bDhiblBRQlNKTnMzYUR2QXFvaElEOXlBLQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://masp.lmneuquen.com",
-      "summary": "Talleres de riego 2026: siete jornadas gratuitas para optimizar el uso del agua Lmneuquen.com",
-      "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "b1d944ba569a69df0f2db6d143dd42d65fd9705c7f299e1aec2e400eeb4d710a",
@@ -3254,25 +1749,8 @@
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
-    },
-    {
-      "id": "725f690b0df16a2494d73828a0a4b1b851e4f6bf0ce066762fca6058e9220a62",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Vialidad Provincial solicita extremar la precaución al transitar por las rutas de Vaca Muerta por las fuertes lluvias - Neuquén News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcE9uWEJVWmJySktidUZnSGlLeEhUUW9YbEQyVUJGaGZPTGVZZ2RtZ2l2Um1tM2x0Y0VsNDlBV3FtVnYtLTJ5a2l0VWFrcDB2WEVCb2FkbGkyaV83bENpbXo1ck1GbnpDV2UtRVZOREE5YmtBWWQ0U3YybjE5QmI4SHIxQXZ4N2VGeEVjcTRZRHJDckJlc2dNU0J2M2tXcnZ6Q2ctbVVuam5sWHlMcFRkekp4SDFmc2NpbkF5d05mQkw?oc=5",
-      "publisher": "Neuquén News",
-      "publisher_home": "https://neuquennews.com.ar",
-      "summary": "Vialidad Provincial solicita extremar la precaución al transitar por las rutas de Vaca Muerta por las fuertes lluvias Neuquén News",
-      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos"
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     }
   ]
 }
