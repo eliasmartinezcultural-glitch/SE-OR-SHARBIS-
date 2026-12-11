@@ -31,6 +31,9 @@ jobs:
       - name: Ejecutar vigilancia
         run: python scripts/monitor.py
 
+      - name: Calcular indicadores y series históricas
+        run: python scripts/analizar.py
+
       - name: Guardar novedades detectadas
         run: |
           git config user.name "github-actions[bot]"
@@ -47,6 +50,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: sharbis-parte-${{ github.run_number }}
-          path: reports/run-report.md
+          path: |
+            reports/run-report.md
+            data/analitica.json
           if-no-files-found: error
           retention-days: 7
