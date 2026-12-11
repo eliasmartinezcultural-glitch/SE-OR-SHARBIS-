@@ -1,149 +1,212 @@
 #!/usr/bin/env python3
-"""Monitor inicial de señales públicas para SEÑOR SHARBIS.
-No usa IA ni confirma necesidades: descubre novedades RSS y las clasifica por reglas.
+"""Vigilancia pública de señales territoriales para SEÑOR SHARBIS.
+
+Este proceso descubre publicaciones RSS y las clasifica por reglas.
+No verifica por sí mismo la verdad de una noticia ni confirma demanda de software.
 """
 from __future__ import annotations
+
 import hashlib
 import json
-import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from pathlib import Path
 from html import unescape
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "data" / "fuentes.json"
 STATE = ROOT / "data" / "observaciones.json"
 LATEST = ROOT / "reports" / "ultimo-informe.md"
 RUN_REPORT = ROOT / "reports" / "run-report.md"
+MAX_HISTORY = 1500
+USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
-    "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "bodega", "fruticultura", "ganadería"],
-    "servicios_movilidad": ["transporte", "colectivo", "movilidad", "conectividad", "internet", "servicio", "agua", "gas", "energía", "electricidad"],
-    "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanización", "obra", "infraestructura", "crecimiento"],
-    "turismo_cultura": ["turismo", "cultura", "festival", "bodega", "circuito", "visitantes", "patrimonio"],
-    "educacion_empleo": ["escuela", "educación", "formación", "capacitación", "empleo", "trabajo"],
-    "gestion_digital": ["digital", "trámite", "sistema", "plataforma", "aplicación", "software", "inteligencia artificial"]
+    "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega", "emprendedor"],
+    "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "ruta", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo"],
+    "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
+    "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "rio", "aves", "dique", "recreacion"],
+    "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante"],
+    "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
+    "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
+    "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"]
 }
 
-def now_iso():
+def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 def clean_text(value: str) -> str:
     value = unescape(re.sub(r"<[^>]+>", " ", value or ""))
     return re.sub(r"\s+", " ", value).strip()
 
+def normalize_url(value: str) -> str:
+    """Remove tracking query and fragment for a stable fingerprint."""
+    try:
+        parts = urlsplit(value.strip())
+        return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), "", ""))
+    except Exception:
+        return value.strip()
+
 def classify(text: str) -> list[str]:
-    normalized = text.lower()
+    normalized = clean_text(text).lower()
     return [tag for tag, words in KEYWORDS.items() if any(word in normalized for word in words)]
 
-def fetch_feed(feed: dict) -> tuple[list[dict], str | None]:
-    request = urllib.request.Request(
-        feed["url"],
-        headers={"User-Agent": "SenorSharbis/0.1 (public-interest research; contact: repository owner)"}
-    )
+def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
+    started = time.monotonic()
+    result = {
+        "feed_id": feed.get("id", "sin_id"),
+        "name": feed.get("nombre", "Fuente sin nombre"),
+        "status": "error",
+        "items": 0,
+        "elapsed_seconds": 0,
+        "error": None
+    }
+    request = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            payload = response.read(2_000_000)
+        with urllib.request.urlopen(request, timeout=18) as response:
+            payload = response.read(2_500_000)
         root = ET.fromstring(payload)
-        items = []
+        parsed = []
         for item in root.findall(".//item"):
             title = clean_text(item.findtext("title", ""))
             link = clean_text(item.findtext("link", ""))
             description = clean_text(item.findtext("description", ""))
             pub_date = clean_text(item.findtext("pubDate", ""))
+            source_node = item.find("source")
+            publisher = clean_text(source_node.text if source_node is not None else "")
+            publisher_home = source_node.attrib.get("url", "") if source_node is not None else ""
             guid = clean_text(item.findtext("guid", "")) or link or title
             if not title or not link:
                 continue
-            fingerprint = hashlib.sha256((guid + "|" + link).encode("utf-8")).hexdigest()
-            items.append({
+            stable_url = normalize_url(link)
+            fingerprint = hashlib.sha256((stable_url or guid).encode("utf-8")).hexdigest()
+            parsed.append({
                 "id": fingerprint,
                 "feed_id": feed["id"],
-                "feed_name": feed["nombre"],
+                "feed_name": feed.get("nombre", feed["id"]),
                 "title": title,
                 "url": link,
-                "summary": description[:1200],
+                "publisher": publisher,
+                "publisher_home": publisher_home,
+                "summary": description[:1600],
                 "published": pub_date,
                 "detected_at": now_iso(),
                 "tags": classify(title + " " + description),
-                "status": "SEÑAL — requiere verificación de fuente original",
+                "status": "senal_requiere_verificacion",
                 "source_type": feed.get("tipo", "rss"),
                 "source_reliability_initial": feed.get("confiabilidad_inicial", "sin evaluar")
             })
-        return items, None
+        result.update({"status": "ok", "items": len(parsed)})
+        return parsed, result
     except Exception as exc:
-        return [], f"{feed['id']}: {type(exc).__name__}: {exc}"
+        result["error"] = f"{type(exc).__name__}: {exc}"
+        return [], result
+    finally:
+        result["elapsed_seconds"] = round(time.monotonic() - started, 2)
 
-def main():
-    config = json.loads(SOURCES.read_text(encoding="utf-8"))
-    old = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"items": []}
-    known = {item.get("id") for item in old.get("items", [])}
-    found, errors = [], []
-    for feed in config.get("feeds", []):
-        items, error = fetch_feed(feed)
-        found.extend(items)
-        if error:
-            errors.append(error)
-
-    new_items = [item for item in found if item["id"] not in known]
-    combined = (new_items + old.get("items", []))[:1000]
-    stamp = now_iso()
-    RUN_REPORT.parent.mkdir(parents=True, exist_ok=True)
-
+def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], errors: list[dict], stamp: str) -> str:
+    ok_count = sum(1 for item in feed_health if item["status"] == "ok")
+    total = len(feed_health)
     lines = [
         "# SEÑOR SHARBIS — Parte de vigilancia",
         "",
         f"- Ejecución UTC: {stamp}",
-        "- Alcance: fuentes RSS públicas configuradas.",
-        f"- Fuentes consultadas: {len(config.get('feeds', []))}",
-        f"- Elementos recibidos: {len(found)}",
+        f"- Territorio prioritario: {config.get('localidad_prioritaria', 'No definido')}",
+        f"- Fuentes RSS consultadas: {total}",
+        f"- Fuentes que respondieron: {ok_count}",
+        f"- Fuentes con errores: {len(errors)}",
+        f"- Publicaciones recibidas: {len(found)}",
         f"- Novedades nuevas: {len(new_items)}",
         "",
-        "> Este parte detecta publicaciones, no prueba que exista un problema ni que haya demanda de software.",
+        "> La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.",
         ""
     ]
+    if errors:
+        lines += ["## Fuentes con errores", ""]
+        for item in errors:
+            lines.append(f"- **{item['name']}** ({item['feed_id']}): {item['error']}")
+        lines.append("")
+    lines += ["## Estado de fuentes", "", "| Fuente | Estado | Elementos | Segundos |", "|---|---:|---:|---:|"]
+    for item in feed_health:
+        lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item['elapsed_seconds']} |")
+    lines.append("")
     if new_items:
         lines += ["## Novedades detectadas", ""]
         for item in new_items:
             tags = ", ".join(item["tags"]) if item["tags"] else "sin categoría automática"
             lines += [
                 f"### {item['title']}",
-                f"- Fuente agregadora: {item['feed_name']}",
-                f"- Publicación: {item['published'] or 'fecha no informada'}",
+                f"- Canal de descubrimiento: {item['feed_name']}",
+                f"- Publicador detectado: {item['publisher'] or 'No identificado'}",
+                f"- Fecha de publicación: {item['published'] or 'No informada'}",
                 f"- Categorías preliminares: {tags}",
                 f"- Estado: {item['status']}",
-                f"- Enlace: {item['url']}",
-                f"- Resumen: {item['summary'] or 'Sin resumen disponible'}",
+                f"- Enlace encontrado: {item['url']}",
+                f"- Resumen RSS: {item['summary'] or 'Sin resumen disponible'}",
                 ""
             ]
+    elif ok_count:
+        lines += ["## Sin novedades nuevas en las fuentes disponibles", "", "Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar fuentes fallidas y consultar fuentes primarias.", ""]
     else:
-        lines += ["## Sin novedades nuevas", "", "Las fuentes respondieron, pero no se detectaron publicaciones nuevas desde la última observación guardada.", ""]
-
-    if errors:
-        lines += ["## Fuentes con errores", ""] + [f"- {error}" for error in errors] + [""]
+        lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
     lines += [
-        "## Próximo paso humano",
+        "## Próximo paso de investigación",
         "",
-        "Abrir la fuente original, verificar fecha y contenido, identificar actores afectados y buscar si ya existe una solución local o comparable.",
+        "1. Abrir la publicación original y verificar quién la emitió.",
+        "2. Registrar fecha del hecho y fecha de publicación por separado.",
+        "3. Identificar el ámbito geográfico exacto.",
+        "4. Contrastar con documento oficial, estadística o actor directo.",
+        "5. Investigar qué proceso concreto podría mejorarse y qué soluciones ya existen.",
         ""
     ]
-    RUN_REPORT.write_text("\n".join(lines), encoding="utf-8")
+    return "\n".join(lines)
 
+def main() -> None:
+    config = json.loads(SOURCES.read_text(encoding="utf-8"))
+    old = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"items": []}
+    known = {item.get("id") for item in old.get("items", [])}
+    found: list[dict] = []
+    feed_health: list[dict] = []
+    for feed in config.get("feeds", []):
+        items, health = fetch_feed(feed)
+        found.extend(items)
+        feed_health.append(health)
+
+    # De-duplicate items across feeds by normalized URL hash.
+    unique = {}
+    for item in found:
+        unique.setdefault(item["id"], item)
+    found = list(unique.values())
+    new_items = [item for item in found if item["id"] not in known]
+    combined_by_id = {item.get("id"): item for item in old.get("items", []) if item.get("id")}
+    for item in new_items:
+        combined_by_id[item["id"]] = item
+    combined = sorted(combined_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
+    stamp = now_iso()
+    errors = [item for item in feed_health if item["status"] != "ok"]
+
+    RUN_REPORT.parent.mkdir(parents=True, exist_ok=True)
+    report = build_report(config, feed_health, found, new_items, errors, stamp)
+    RUN_REPORT.write_text(report, encoding="utf-8")
+
+    # Persistent commits only when new observations arrive; each run report is uploaded as an artifact.
     if new_items:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
-            "version": 1,
+            "schema_version": 2,
             "updated_at": stamp,
             "count": len(combined),
             "items": combined
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        LATEST.write_text("\n".join(lines), encoding="utf-8")
+        LATEST.write_text(report, encoding="utf-8")
 
-    print(f"SHARBIS: {len(new_items)} novedades; {len(errors)} errores de fuente.")
-    if errors:
-        print("\n".join(errors))
+    print(f"SHARBIS: {len(new_items)} nuevas señales; {len(errors)}/{len(feed_health)} fuentes con error.")
+    for error in errors:
+        print(f"FUENTE ERROR [{error['feed_id']}]: {error['error']}")
 
 if __name__ == "__main__":
     main()
