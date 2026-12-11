@@ -22,11 +22,10 @@
       </a>
       <div class="side-label">CENTRO DE MANDO</div>
       <nav class="navigation">
-        <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama general</a>
-        <a class="nav-link" href="#actividad"><b class="nav-icon">⌁</b> Actividad del sistema</a>
-        <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Radar de oportunidades</a>
-        <a class="nav-link" href="#fuentes"><b class="nav-icon">◎</b> Fuentes de información</a>
-        <a class="nav-link" href="#metodo"><b class="nav-icon">⌘</b> Método de análisis</a>
+        <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Inicio</a>
+        <a class="nav-link" href="#actividad"><b class="nav-icon">⌁</b> Actividad</a>
+        <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
+        <a class="nav-link" href="#fuentes"><b class="nav-icon">◎</b> Investigación</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="local-card">
@@ -62,6 +61,14 @@
         </div>
       </section>
 
+
+      <div class="quick-actions" aria-label="Accesos principales">
+        <a href="#actividad"><span>01</span><strong>Ver actividad</strong><small>Estado y actualizaciones</small></a>
+        <a href="#oportunidades"><span>02</span><strong>Investigar oportunidades</strong><small>Problemas y soluciones posibles</small></a>
+        <a href="#fuentes"><span>03</span><strong>Consultar fuentes</strong><small>Documentos y datos locales</small></a>
+        <a href="#metodo"><span>04</span><strong>Entender el método</strong><small>Cómo se verifica la información</small></a>
+      </div>
+
       <section class="status-strip">
         <div class="status-main"><span class="status-light" id="system-light"></span><div><small>ESTADO DEL MONITOR</small><strong id="system-status">Consultando actividad…</strong></div></div>
         <div class="status-item"><small>FRECUENCIA PROGRAMADA</small><strong>15 <span>MIN</span></strong></div>
@@ -77,6 +84,17 @@
           <article class="metric-card"><div class="metric-top"><span>EJECUCIONES RECIENTES</span><span class="metric-icon">◷</span></div><div class="metric-number" id="run-count">—</div><div class="metric-foot">Historial visible de GitHub Actions</div></article>
           <article class="metric-card"><div class="metric-top"><span>INFORMES DISPONIBLES</span><span class="metric-icon">▤</span></div><div class="metric-number" id="report-count">—</div><div class="metric-foot">Último informe y partes guardados</div></article>
         </div>
+      </section>
+
+
+      <section class="section-block analytics-section" id="analitica">
+        <div class="section-heading"><div><div class="section-kicker">02 / LECTURA DE DATOS</div><h2>Qué está mostrando la información</h2></div><span class="section-note">Conteos documentales · no equivalen a demanda</span></div>
+        <div class="analytics-grid">
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">TENDENCIA</span><h3>Señales por mes</h3></div><span class="database-count">12 M</span></div><div id="timeline-chart" class="chart-area"><p class="database-loading">Preparando serie histórica…</p></div></article>
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">TEMAS</span><h3>Distribución temática</h3></div><span class="database-count">TOP</span></div><div id="category-chart" class="chart-area"><p class="database-loading">Calculando categorías…</p></div></article>
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">ESTRUCTURA</span><h3>Inventario del sistema</h3></div><span class="database-count">BASE</span></div><div id="inventory-chart" class="inventory-chart"><p class="database-loading">Leyendo bases relacionadas…</p></div></article>
+        </div>
+        <p class="database-caveat">Una mayor cantidad de noticias sobre un tema no demuestra que el problema sea más grave ni que exista una oportunidad comercial. Las series describen lo registrado por las fuentes consultadas.</p>
       </section>
 
       <section class="content-grid" id="oportunidades">
