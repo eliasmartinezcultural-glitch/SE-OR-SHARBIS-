@@ -11,7 +11,8 @@
     "avance_reportado",
     "inaugurada",
     "operativa_verificada",
-    "finalizada_verificada"
+    "finalizada_verificada",
+    "listed_in_COPADE_instrument"
   ],
   "projects": [
     {
@@ -95,6 +96,16 @@
       "source_id": "noticia_escuela_364",
       "next_check": "Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.",
       "note": "Inauguración reportada por Provincia en marzo de 2026."
+    },
+    {
+      "id": "PROJ-009",
+      "name": "Aula de Robótica",
+      "domain": "educacion_tecnica",
+      "stage": "listed_in_COPADE_instrument",
+      "progress_date": "2023",
+      "source_id": "copade_vaca_muerta_2025",
+      "next_check": "Identificar organismo responsable, institución sede, si se ejecutó, equipamiento, continuidad y actividades actuales.",
+      "note": "El registro de COPADE es antecedente de planificación/proyecto especial; no prueba que el aula esté instalada u operativa."
     }
   ]
 }
