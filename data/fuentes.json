@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "localidad_prioritaria": "San Patricio del Chañar",
   "region_comparativa": [
     "Neuquén",
@@ -59,6 +59,83 @@
       ],
       "confiabilidad_inicial": "media",
       "nota": "Buscar además información directa de prestadores y canales oficiales."
+    },
+    {
+      "id": "news_official",
+      "nombre": "Noticias oficiales provinciales sobre Chañar",
+      "url": "https://news.google.com/rss/search?q=site%3Aneuqueninforma.gob.ar%20%22San%20Patricio%20del%20Cha%C3%B1ar%22&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "institucional"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_works",
+      "nombre": "Obras e infraestructura local",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(obra%20OR%20licitaci%C3%B3n%20OR%20gas%20OR%20cloacas%20OR%20energ%C3%ADa%20OR%20agua)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "infraestructura"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_education_health",
+      "nombre": "Educación y salud comunitaria",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(escuela%20OR%20EPET%20OR%20hospital%20OR%20salud%20OR%20centro%20de%20d%C3%ADa)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "educacion_salud"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_rural_food",
+      "nombre": "Producción, riego y alimentos",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(productores%20OR%20chacra%20OR%20riego%20OR%20alimentos%20OR%20cosecha)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "produccion_rural"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_transport_connectivity",
+      "nombre": "Movilidad y conectividad",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(transporte%20OR%20colectivo%20OR%20conectividad%20OR%20internet%20OR%20caminos)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "movilidad_conectividad"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_tourism_culture",
+      "nombre": "Turismo, cultura y naturaleza",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(turismo%20OR%20cultura%20OR%20aves%20OR%20r%C3%ADo%20OR%20bodega)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "turismo_cultura"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_commerce_jobs",
+      "nombre": "Comercio, empleo y capacitación",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(comercio%20OR%20empleo%20OR%20capacitaci%C3%B3n%20OR%20emprendedores)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "economia_local"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
     }
   ],
   "fuentes_documentales": [
@@ -178,6 +255,116 @@
         "atencion_ciudadana"
       ],
       "nota": "No proponer un chatbot municipal genérico como oportunidad nueva."
+    },
+    {
+      "id": "estadistica_nqn",
+      "nombre": "Dirección Provincial de Estadística y Censos — tablero Censo 2022",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/censo2022/",
+      "tipo": "estadistica_oficial",
+      "temas": [
+        "poblacion",
+        "hogares",
+        "vivienda",
+        "tic",
+        "educacion",
+        "salud"
+      ],
+      "actualizacion": "2026-11-18",
+      "nota": "Contiene cuadros por gobierno local. Revisar geografía, definición y versión."
+    },
+    {
+      "id": "ambiente_inventario_2021",
+      "nombre": "DPV/IATASA — estudio ambiental RP51–RP7/RP8 (abril 2021)",
+      "url": "https://ambiente.neuquen.gov.ar/wp-content/uploads/2023/07/11619-E2-AM-IN-001-0_DGP-Infraestructura-y-Loteos.pdf",
+      "tipo": "documento_tecnico_historico",
+      "temas": [
+        "instituciones",
+        "territorio",
+        "rutas",
+        "servicios",
+        "ambiente"
+      ],
+      "fecha_documento": "2021-04",
+      "nota": "Incluye inventario institucional y actores sociales históricos. No usar como directorio actual."
+    },
+    {
+      "id": "noticia_alimentos_avance",
+      "nombre": "Sala comunitaria de alimentos — avance informado",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "produccion",
+        "alimentos",
+        "infraestructura"
+      ],
+      "fecha_documento": "2026-10-02"
+    },
+    {
+      "id": "noticia_cloacas_347",
+      "nombre": "Licitación de cloacas para 347 lotes",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/14/267315-licitaran-la-red-de-cloacas-para-347-lotes-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "infraestructura",
+        "servicios"
+      ],
+      "fecha_documento": "2026-11-14"
+    },
+    {
+      "id": "noticia_epet26",
+      "nombre": "EPET 26 — avance de obra",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "educacion",
+        "infraestructura"
+      ],
+      "fecha_documento": "2026-09-26"
+    },
+    {
+      "id": "noticia_centro_dia",
+      "nombre": "Centro de Día — inicio de obra",
+      "url": "https://www.neuqueninforma.gob.ar/amp/noticias/2026/07/20/260695-comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "salud_comunitaria",
+        "infraestructura"
+      ],
+      "fecha_documento": "2026-07-20"
+    },
+    {
+      "id": "noticia_centro_deportivo",
+      "nombre": "Centro Deportivo Comunitario — adjudicación",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "deporte",
+        "cultura",
+        "infraestructura"
+      ],
+      "fecha_documento": "2026-10-09"
+    },
+    {
+      "id": "noticia_bomberos",
+      "nombre": "Nuevo cuartel de Bomberos Voluntarios Central 31",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/12/267158-san-patricio-del-chanar-inauguro-el-nuevo-cuartel-de-bomberos-voluntarios",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "emergencias",
+        "instituciones"
+      ],
+      "fecha_documento": "2026-11-12"
+    },
+    {
+      "id": "noticia_epet26_matricula",
+      "nombre": "EPET 26 — matrícula y capacidad proyectada",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/06/27/259822-figueroa-visito-junto-a-los-estudiantes-de-la-epet-n-26-la-obra-del-nuevo-edificio-escolar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "educacion",
+        "demografia"
+      ],
+      "fecha_documento": "2026-06-27"
     }
   ],
   "reglas": {
