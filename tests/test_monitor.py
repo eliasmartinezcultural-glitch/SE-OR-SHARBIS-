@@ -14,6 +14,12 @@ class MonitorTests(unittest.TestCase):
             "https://example.com/story"
         )
 
+    def test_gastronomy_does_not_trigger_gas_network_tag(self):
+        tags = MONITOR.classify("Sunset Malma con vinos, gastronomía y música entre viñedos")
+        self.assertIn("turismo_cultura", tags)
+        self.assertNotIn("servicios_movilidad", tags)
+        self.assertIn("servicios_movilidad", MONITOR.classify("Anuncian red de gas para nuevos lotes"))
+
     def test_classify_detects_multiple_topics(self):
         tags = MONITOR.classify("Productores locales y sala de elaboración de alimentos")
         self.assertIn("produccion_rural", tags)
