@@ -28,6 +28,9 @@ jobs:
       - name: Probar reglas del monitor
         run: python -m unittest discover -s tests -v
 
+      - name: Validar relaciones de la base documental
+        run: python scripts/validar_datos.py
+
       - name: Ejecutar vigilancia
         run: python scripts/monitor.py
 
