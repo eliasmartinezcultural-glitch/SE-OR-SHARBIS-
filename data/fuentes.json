@@ -377,6 +377,50 @@
         "gas"
       ],
       "fecha_documento": "2026-04-28"
+    },
+    {
+      "id": "copade_vaca_muerta_2025",
+      "nombre": "COPADE — Ficha de caracterización Región Vaca Muerta (2025)",
+      "url": "https://www.copade.gob.ar/wp-content/uploads/2025/10/Ficha-REGION-VACA-MUERTA.pdf",
+      "tipo": "documento_estadistico_oficial_regional",
+      "temas": [
+        "demografia",
+        "vivienda",
+        "tic",
+        "educacion",
+        "salud",
+        "economia",
+        "infraestructura"
+      ],
+      "fecha_documento": "2025",
+      "nota": "Contiene datos regionales y tablas por gobierno local. Algunas cifras se elaboraron con resultados censales provisorios; respetar alcance y notas de cada cuadro."
+    },
+    {
+      "id": "economia_ficha_2024",
+      "nombre": "Ministerio de Economía de Neuquén — Ficha municipal San Patricio del Chañar",
+      "url": "https://www.economianqn.gob.ar/contenido/file/10803",
+      "tipo": "documento_oficial_municipal",
+      "temas": [
+        "poblacion",
+        "finanzas",
+        "transferencias",
+        "economia"
+      ],
+      "fecha_documento": "consulta 2026-12-11",
+      "nota": "En el encabezado indica 10.888 habitantes según Censo 2022; difiere en tres personas del cuadro COPADE 2025 que indica 10.891. Reconciliar con la tabla definitiva INDEC más reciente."
+    },
+    {
+      "id": "censo_gobiernos_locales",
+      "nombre": "INDEC — Censo 2022 por gobiernos locales",
+      "url": "https://censo.gob.ar/index.php/gobiernos-locales/",
+      "tipo": "estadistica_oficial",
+      "temas": [
+        "poblacion",
+        "viviendas",
+        "gobiernos_locales"
+      ],
+      "actualizacion": "2026-06-03",
+      "nota": "Distingue gobierno local de localidad censal. Usar el cuadro definitivo más reciente."
     }
   ],
   "reglas": {
