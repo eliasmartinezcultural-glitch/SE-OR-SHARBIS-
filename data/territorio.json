@@ -196,6 +196,17 @@
       "confidence": "high_for_regional_scope",
       "validity": "regional_not_local",
       "limits": "Dato regional, no municipal; no usar para caracterizar individualmente a residentes."
+    },
+    {
+      "id": "TERR-018",
+      "topic": "educacion_tecnica",
+      "claim": "La ficha regional de COPADE incluye un registro de proyecto especial denominado Aula de Robótica para San Patricio del Chañar, año 2023. El documento no confirma ejecución, ubicación, continuidad ni población destinataria.",
+      "source_id": "copade_vaca_muerta_2025",
+      "source_date": "2025",
+      "evidence_type": "regional_planning_project_inventory",
+      "confidence": "high_for_listing_low_for_current_status",
+      "validity": "implementation_status_unknown",
+      "limits": "No proponer una nueva aula, plataforma o programa de robótica antes de verificar si esta iniciativa se ejecutó y qué institución la gestiona."
     }
   ],
   "research_gaps": [
