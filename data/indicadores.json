@@ -150,6 +150,90 @@
       "status": "reported_on_current_municipal_page",
       "confidence": "media_alta",
       "note": "Descripción publicada por el municipio; confirmar estado operativo."
+    },
+    {
+      "id": "IND-013",
+      "name": "Trabajadoras reportadas en Textil Nguilleu",
+      "value": 8,
+      "unit": "personas",
+      "year": 2026,
+      "geography": "Textil Nguilleu, San Patricio del Chañar",
+      "source_id": "rionegro_textil_2026",
+      "status": "reported_may_2026",
+      "confidence": "media_alta",
+      "note": "La nota informa ocho trabajadoras en mayo de 2026. No equivale a plantilla actual."
+    },
+    {
+      "id": "IND-014",
+      "name": "Mujeres con créditos Neuquén Financia",
+      "value": 5,
+      "unit": "personas",
+      "year": 2025,
+      "geography": "San Patricio del Chañar",
+      "source_id": "neuquen_creditos_lavaderos_2025",
+      "status": "reported_december_2025",
+      "confidence": "alta_para_creditos_reportados",
+      "note": "La nota señala que la mayoría invertiría en lavaderos de ropa; no prueba que todos los emprendimientos hayan abierto."
+    },
+    {
+      "id": "IND-015",
+      "name": "Participantes del taller municipal de corte y confección",
+      "value": 30,
+      "unit": "personas_mas_de",
+      "year": 2025,
+      "geography": "San Patricio del Chañar y región",
+      "source_id": "legislatura_decl_costura_2025",
+      "status": "reported_october_2025",
+      "confidence": "alta_para_declaracion",
+      "note": "La declaración legislativa refiere más de 30 mujeres; el valor 30 es umbral inferior, no total exacto."
+    },
+    {
+      "id": "IND-016",
+      "name": "Superficie proyectada del Parque Industrial Verde",
+      "value": 400,
+      "unit": "hectareas_aproximadas",
+      "year": 2026,
+      "geography": "Proyecto privado en San Patricio del Chañar",
+      "source_id": "rionegro_parque_verde_2026",
+      "status": "project_estimate_not_built",
+      "confidence": "media",
+      "note": "Es una superficie aproximada mencionada en una entrevista; no es superficie aprobada o mensurada."
+    },
+    {
+      "id": "IND-017",
+      "name": "Asfalto urbano reportado",
+      "value": 27000,
+      "unit": "metros_cuadrados_aproximados",
+      "year": 2026,
+      "geography": "San Patricio del Chañar",
+      "source_id": "rionegro_parque_verde_2026",
+      "status": "reported_by_mayor_december_2026",
+      "confidence": "media",
+      "note": "La entrevista refiere cerca de 27.000 m2 en 26 cuadras; sin medición independiente."
+    },
+    {
+      "id": "IND-018",
+      "name": "Lotes de obra cloacal: cifras publicadas en conflicto",
+      "value": "340 / 347",
+      "unit": "lotes",
+      "year": 2026,
+      "geography": "San Patricio del Chañar",
+      "source_id": "rionegro_parque_verde_2026",
+      "status": "discrepancia_pendiente",
+      "confidence": "alta_para_existencia_de_discrepancia",
+      "note": "Entrevista del 1/12/2026 refiere 340; comunicación provincial de noviembre informa 347. Revisar pliego."
+    },
+    {
+      "id": "IND-019",
+      "name": "Capacidad proyectada EPET 26: cifras publicadas en conflicto",
+      "value": "700 / 800",
+      "unit": "estudiantes",
+      "year": 2026,
+      "geography": "EPET 26, San Patricio del Chañar",
+      "source_id": "rionegro_parque_verde_2026",
+      "status": "discrepancia_pendiente",
+      "confidence": "alta_para_existencia_de_discrepancia",
+      "note": "Entrevista de diciembre refiere 700; comunicación provincial de junio refiere 800. Revisar proyecto ejecutivo."
     }
   ]
 }
