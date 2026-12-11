@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "rules": [
+    "Cada indicador conserva su ámbito geográfico, año y fuente.",
+    "No trasladar promedios regionales a San Patricio del Chañar.",
+    "Cifras censales con versiones diferentes quedan marcadas como discrepancia hasta reconciliar."
+  ],
+  "indicators": [
+    {
+      "id": "IND-001",
+      "name": "Población del gobierno local",
+      "value": 10891,
+      "unit": "personas",
+      "year": 2022,
+      "geography": "Gobierno local San Patricio del Chañar",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "provisional_reported_by_COPADE",
+      "confidence": "media_alta",
+      "note": "Ficha COPADE 2025 basada en Censo 2022; tabla indica resultados provisorios."
+    },
+    {
+      "id": "IND-002",
+      "name": "Población del gobierno local según ficha económica provincial",
+      "value": 10888,
+      "unit": "personas",
+      "year": 2022,
+      "geography": "Gobierno local San Patricio del Chañar",
+      "source_id": "economia_ficha_2024",
+      "status": "discrepancia_pendiente",
+      "confidence": "media",
+      "note": "El documento del Ministerio de Economía indica 10.888 habitantes. Difiere en tres personas del cuadro COPADE 2025. No elegir una cifra definitiva sin consultar cuadro INDEC actualizado."
+    },
+    {
+      "id": "IND-003",
+      "name": "Viviendas según cuadro COPADE",
+      "value": 4237,
+      "unit": "viviendas",
+      "year": 2022,
+      "geography": "Gobierno local San Patricio del Chañar",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported_provisional",
+      "confidence": "media_alta",
+      "note": "Misma tabla reporta 4.237 viviendas particulares; verificar contra archivo definitivo INDEC."
+    },
+    {
+      "id": "IND-004",
+      "name": "Población Región Vaca Muerta",
+      "value": 47871,
+      "unit": "personas",
+      "year": 2022,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "No es población de San Patricio del Chañar."
+    },
+    {
+      "id": "IND-005",
+      "name": "Población regional nacida en otra provincia",
+      "value": 40.4,
+      "unit": "porcentaje",
+      "year": 2022,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "Dato regional, no municipal."
+    },
+    {
+      "id": "IND-006",
+      "name": "Hogares regionales con internet en el hogar",
+      "value": 70.1,
+      "unit": "porcentaje",
+      "year": 2022,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "La definición del documento incluye banda ancha fija/alámbrica o punto de acceso inalámbrico; no incluye abonos exclusivos de celulares."
+    },
+    {
+      "id": "IND-007",
+      "name": "Hogares regionales con celular con internet",
+      "value": 90.8,
+      "unit": "porcentaje",
+      "year": 2022,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "Dato regional, no municipal."
+    },
+    {
+      "id": "IND-008",
+      "name": "Población regional con computadora/tablet u otro dispositivo",
+      "value": 53.1,
+      "unit": "porcentaje",
+      "year": 2022,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "Dato regional, no municipal; variable censal sobre disponibilidad de dispositivo."
+    },
+    {
+      "id": "IND-009",
+      "name": "Matrícula de secundaria técnica",
+      "value": 2201,
+      "unit": "estudiantes",
+      "year": 2024,
+      "geography": "Región Vaca Muerta",
+      "source_id": "copade_vaca_muerta_2025",
+      "status": "reported",
+      "confidence": "alta_para_contexto_regional",
+      "note": "Suma regional de unidades de servicio; no corresponde exclusivamente a EPET 26 ni a Chañar."
+    },
+    {
+      "id": "IND-010",
+      "name": "Matrícula EPET 26",
+      "value": 262,
+      "unit": "estudiantes",
+      "year": 2026,
+      "geography": "EPET 26, San Patricio del Chañar",
+      "source_id": "noticia_epet26_matricula",
+      "status": "reported",
+      "confidence": "alta_para_fecha_de_publicacion",
+      "note": "Comunicado provincial de junio de 2026. Revalidar para cifras actuales."
+    },
+    {
+      "id": "IND-011",
+      "name": "Familias productoras de la Chacra Municipal",
+      "value": 40,
+      "unit": "familias",
+      "year": null,
+      "geography": "Chacra Municipal Valles del Chañar",
+      "source_id": "municipio_nuestra",
+      "status": "reported_on_current_municipal_page",
+      "confidence": "media_alta",
+      "note": "Descripción publicada por el municipio; confirmar padrón activo y alcance."
+    },
+    {
+      "id": "IND-012",
+      "name": "Invernaderos en Chacra Municipal",
+      "value": 27,
+      "unit": "invernaderos",
+      "year": null,
+      "geography": "Chacra Municipal Valles del Chañar",
+      "source_id": "municipio_nuestra",
+      "status": "reported_on_current_municipal_page",
+      "confidence": "media_alta",
+      "note": "Descripción publicada por el municipio; confirmar estado operativo."
+    }
+  ]
+}
