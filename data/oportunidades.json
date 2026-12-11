@@ -27,6 +27,10 @@
         {
           "fact_id": "TERR-002",
           "meaning": "La sala comunitaria crea un nuevo proceso de agregado de valor cuya operación futura conviene comprender."
+        },
+        {
+          "fact_id": "TERR-031",
+          "meaning": "La entrevista de diciembre menciona certificaciones y trazabilidad como objetivo de la sala comunitaria; revisar requisitos y sistema que adoptará su administración."
         }
       ],
       "existing_solutions_to_audit": [
@@ -35,7 +39,7 @@
         "Sistemas del Centro PyME-ADENEU",
         "Herramientas de gestión que ya utilicen los productores"
       ],
-      "possible_product": "Herramienta liviana de coordinación de pedidos, disponibilidad, turnos y entregas; solo si los usuarios confirman la brecha.",
+      "possible_product": "Herramienta liviana para turnos, cupos, lotes, trazabilidad, registros operativos y coordinación de entregas, solo si la administración y los productores confirman una brecha.",
       "who_to_interview": [
         "Productores de la chacra municipal",
         "Emprendedores de alimentos",
@@ -47,7 +51,10 @@
         "¿Dónde se pierde información o se producen errores?",
         "¿Qué herramienta usan hoy?",
         "¿Quién pagaría por resolverlo y cuánto valor le ahorraría?",
-        "¿Qué ocurre cuando no hay internet?"
+        "¿Qué ocurre cuando no hay internet?",
+        "¿Qué registros de trazabilidad y certificación se exigirán?",
+        "¿Quién será responsable de cargar y custodiar esos registros?",
+        "¿La administración ya seleccionó un sistema?"
       ],
       "business_model_hypothesis": "Servicio de configuración y soporte a una cooperativa, asociación o grupo productivo; validar presupuesto y disposición a pagar antes de construir.",
       "risks": [
@@ -56,7 +63,7 @@
         "Mantenimiento y soporte",
         "Duplicación de herramientas existentes"
       ],
-      "next_step": "Realizar 5 a 8 entrevistas breves y mapear un proceso real de punta a punta. No recopilar datos privados de personas.",
+      "next_step": "Entrevistar a productores y al equipo responsable de la sala; mapear el proceso desde la solicitud de turno hasta la comercialización.",
       "do_not_build_before": [
         "Entrevistas",
         "Mapa de proceso",
@@ -84,6 +91,18 @@
         {
           "fact_id": "TERR-006",
           "meaning": "La EPET 26 tiene reportes públicos de avance."
+        },
+        {
+          "fact_id": "TERR-024",
+          "meaning": "Se anunció un convenio para un Parque Industrial Verde de unas 400 hectáreas."
+        },
+        {
+          "fact_id": "TERR-026",
+          "meaning": "Existe un antecedente distinto de ZEIS 2 cuyo uso de suelo cambió en 2023."
+        },
+        {
+          "fact_id": "TERR-027",
+          "meaning": "Se otorgó un aporte para asfalto del sector Parque Industrial."
         }
       ],
       "existing_solutions_to_audit": [
@@ -111,7 +130,7 @@
         "Confundir anuncio, licitación, adjudicación e inicio de obra",
         "Dependencia de fuentes oficiales"
       ],
-      "next_step": "Construir una línea de tiempo documental de 3 obras y auditar si el portal oficial ya resuelve la consulta.",
+      "next_step": "Armar una cronología documental separando ZEIS 1, ZEIS 2, asfalto del sector industrial y Parque Industrial Verde de 2026; verificar actos administrativos y estado actual.",
       "do_not_build_before": [
         "Auditoría de portales",
         "Definir responsables de actualización",
@@ -322,6 +341,10 @@
         {
           "fact_id": "TERR-018",
           "meaning": "COPADE registra un proyecto especial Aula de Robótica para Chañar en 2023; su estado actual no está confirmado."
+        },
+        {
+          "fact_id": "TERR-032",
+          "meaning": "La entrevista de diciembre de 2026 menciona un Campo Educativo Municipal con oferta universitaria, de oficios y terciaria."
         }
       ],
       "existing_solutions_to_audit": [
@@ -351,12 +374,76 @@
         "Cambios de gestión",
         "Datos de menores"
       ],
-      "next_step": "Contactar canales institucionales públicos para confirmar el estado del Aula de Robótica y mapear oferta formativa vigente.",
+      "next_step": "Verificar el antecedente de Aula de Robótica, relevar la oferta del Campo Educativo Municipal y mapear programas formativos existentes antes de proponer software.",
       "do_not_build_before": [
         "Verificar el proyecto 2023",
         "Auditar oferta educativa actual",
         "Definir responsable y público objetivo",
         "Validar presupuesto y mantenimiento"
+      ]
+    },
+    {
+      "id": "OP-008",
+      "title": "Gestión operativa para microempresas y proveedores locales",
+      "domain": "servicios_a_empresas",
+      "state": "validacion_pendiente",
+      "priority_for_research": "alta",
+      "confidence": "media_para_existencia_de_actores_baja_para_brecha",
+      "problem_statement": "Investigar si pequeñas empresas y prestadores que trabajan para otras empresas locales tienen dificultades concretas para administrar cotizaciones, órdenes de trabajo, pedidos, capacidad, stock, entregas y cobros. Hay señales de actividad textil y de lavaderos, pero no evidencia suficiente de una brecha digital.",
+      "evidence": [
+        {
+          "fact_id": "TERR-019",
+          "meaning": "Textil Nguilleu tiene una operación local y un sitio web con catálogo público."
+        },
+        {
+          "fact_id": "TERR-020",
+          "meaning": "Cinco mujeres accedieron a créditos; la mayoría para equipar lavaderos orientados a ropa de trabajo."
+        },
+        {
+          "fact_id": "TERR-021",
+          "meaning": "Existe antecedente de un taller municipal de corte y confección con más de 30 mujeres."
+        },
+        {
+          "fact_id": "TERR-024",
+          "meaning": "El proyecto de Parque Industrial Verde puede ampliar el universo de pymes y proveedores si se concreta."
+        }
+      ],
+      "existing_solutions_to_audit": [
+        "WhatsApp y llamadas",
+        "Planillas y cuadernos",
+        "Sistemas de punto de venta o gestión",
+        "Catálogos web y formularios",
+        "Portales de proveedores de empresas clientes"
+      ],
+      "possible_product": "Sistema pequeño de órdenes de trabajo y seguimiento de pedidos, con cotización, estado, fecha prometida y entrega; comenzar por un solo proceso y un solo negocio si la brecha se confirma.",
+      "who_to_interview": [
+        "Responsables de Textil Nguilleu",
+        "Responsables de lavaderos locales",
+        "Pequeños proveedores y prestadores de servicios",
+        "Cámara de Comercio y áreas de apoyo productivo"
+      ],
+      "questions": [
+        "¿Cuántos pedidos y órdenes se gestionan en una semana típica?",
+        "¿Dónde se pierden datos o se atrasan entregas?",
+        "¿Cómo se cotiza y se controla el trabajo?",
+        "¿Qué software ya existe y por qué se usa o no se usa?",
+        "¿Quién decide y pagaría por una herramienta?",
+        "¿Cuánto tiempo o dinero se ahorraría?"
+      ],
+      "business_model_hypothesis": "Implementación paga y mantenimiento mensual para microempresas, con un piloto acotado y soporte definido. Validar disposición a pagar antes de convertirlo en SaaS.",
+      "risks": [
+        "No existe una necesidad común entre rubros",
+        "Baja capacidad de pago",
+        "Soporte personalizado excesivo",
+        "Datos comerciales confidenciales",
+        "Dependencia de pocos clientes grandes"
+      ],
+      "next_step": "Entrevistar a 3–5 negocios de distintos rubros y dibujar un flujo real de pedido a cobro; medir frecuencia y costo de errores sin recopilar información personal.",
+      "do_not_build_before": [
+        "Entrevistas y observación de procesos",
+        "Auditoría de herramientas actuales",
+        "Identificar un comprador y presupuesto",
+        "Definir soporte, privacidad y mantenimiento"
       ]
     }
   ]
