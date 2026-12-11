@@ -43,6 +43,11 @@ function renderTerritory(data){
   holder.append(card);
  });
 }
+function renderZones(data){
+ const zones=data.zones||[];set("zone-total",String(zones.length).padStart(2,"0"));
+ const holder=$("zone-list");holder.replaceChildren();
+ zones.forEach(zone=>holder.append(element("span","zone-chip",zone.name)));
+}
 function renderIndicators(data){
  const items=data.indicators||[];set("indicator-total",String(items.length).padStart(2,"0"));
  const holder=$("indicator-database");holder.replaceChildren();
@@ -102,6 +107,7 @@ async function refresh(){
    getJSON(raw+"data/instituciones.json"),
    getJSON(raw+"data/indicadores.json"),
    getJSON(raw+"data/proyectos.json"),
+   getJSON(raw+"data/zonas.json"),
    getJSON(api+"/actions/artifacts?per_page=1")
   ]);
   let connected=false;
@@ -124,7 +130,8 @@ async function refresh(){
   if(results[5].status==="fulfilled")renderInstitutions(results[5].value);
   if(results[6].status==="fulfilled")renderIndicators(results[6].value);
   if(results[7].status==="fulfilled")renderProjects(results[7].value);
-  if(results[8].status==="fulfilled")set("report-count",String(results[8].value.total_count??0));else set("report-count","—");
+  if(results[8].status==="fulfilled")renderZones(results[8].value);
+  if(results[9].status==="fulfilled")set("report-count",String(results[9].value.total_count??0));else set("report-count","—");
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
