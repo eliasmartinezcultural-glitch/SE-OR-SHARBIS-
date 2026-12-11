@@ -177,7 +177,7 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item.get('filtered_old', 0)} | {item['elapsed_seconds']} |")
     lines.append("")
     if new_items:
-        lines += ["## Novedades detectadas", ""]
+        lines += ["## Señales locales confirmadas", ""]
         for item in new_items:
             tags = ", ".join(item["tags"]) if item["tags"] else "sin categoría automática"
             lines += [
@@ -186,7 +186,6 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
                 f"- Publicador detectado: {item['publisher'] or 'No identificado'}",
                 f"- Fecha de publicación: {item['published'] or 'No informada'}",
                 f"- Categorías preliminares: {tags}",
-                f"- Estado: {item['status']}",
                 f"- Enlace encontrado: {item['url']}",
                 f"- Resumen RSS: {item['summary'] or 'Sin resumen disponible'}",
                 ""
@@ -204,15 +203,10 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         lines += ["## Sin nuevas señales locales confirmadas", "", "Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar resultados pendientes y fuentes primarias.", ""]
     elif not ok_count:
         lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
-    else:
-        pass
-    lines += [
-        "## Evaluación automática preliminar de oportunidades",
-        lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
     lines += [
         "## Evaluación automática preliminar de oportunidades",
         "",
-        "> Esta lectura aplica coincidencias temáticas a las novedades. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.",
+        "> Esta lectura aplica coincidencias temáticas a las señales locales confirmadas. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.",
         ""
     ]
     tag_map = {
@@ -337,6 +331,14 @@ def main() -> None:
                 "updated_at": stamp,
                 "count": len(archived),
                 "items": archived
+            }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if new_review_items or moved_to_review:
+            review_items_sorted = sorted(review_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
+            REVIEW.write_text(json.dumps({
+                "schema_version": 1,
+                "updated_at": stamp,
+                "count": len(review_items_sorted),
+                "items": review_items_sorted
             }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         LATEST.write_text(report, encoding="utf-8")
 
