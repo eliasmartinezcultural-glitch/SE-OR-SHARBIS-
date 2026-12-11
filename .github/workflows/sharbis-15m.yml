@@ -2,7 +2,7 @@ name: SHARBIS - vigilancia cada 15 minutos
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -10,12 +10,12 @@ permissions:
 
 concurrency:
   group: sharbis-vigilancia
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   vigilancia:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
