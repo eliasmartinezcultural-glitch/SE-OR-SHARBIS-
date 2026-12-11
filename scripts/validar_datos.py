@@ -60,7 +60,7 @@ def main():
     valid_dependencies = source_ids | fact_ids | project_ids | opportunity_ids
     for task in tasks:
         for dependency in task.get('depends_on', []):
-            if dependency not in valid_dependencies: errors.append(f"{task.get('id')}: dependencia inexistente ({dependency})")
+            if dependency not in valid_dependencies and not (ROOT / dependency).exists() and not (ROOT / 'docs' / dependency).exists(): errors.append(f"{task.get('id')}: dependencia inexistente ({dependency})")
     if errors:
         raise SystemExit('VALIDACIÓN FALLIDA:\\n- ' + '\\n- '.join(errors))
     print(f'BASE OK: {len(feeds)} canales RSS; {len(docs)} fuentes documentales; {len(territory)} hechos; {len(projects)} proyectos; {len(indicators)} indicadores; {len(opportunities)} oportunidades; {len(businesses)} actores productivos; {len(tasks)} tareas.')
