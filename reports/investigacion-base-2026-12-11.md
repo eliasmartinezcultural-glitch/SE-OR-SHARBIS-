@@ -68,3 +68,21 @@ La Dirección Provincial de Estadística y Censos publica un tablero del Censo 2
 - SANPI: https://www.economianqn.gob.ar/contenido/noticia/13273
 
 **Estado de investigación:** base documental inicial ampliada. No equivale a diagnóstico exhaustivo ni a validación de demanda.
+
+## 10. Datos censales y contexto regional (lectura ampliada)
+
+La ficha de caracterización de Región Vaca Muerta elaborada por COPADE en 2025 incluye una tabla por gobierno local basada en Censo 2022. Para San Patricio del Chañar consigna 10.891 habitantes y 4.237 viviendas. La propia tabla aclara que usa resultados censales provisorios. En cambio, la ficha municipal del Ministerio de Economía provincial indica 10.888 habitantes según Censo 2022. La diferencia es pequeña, pero metodológicamente importante: SHARBIS mantiene ambas cifras como discrepancia hasta revisar el cuadro definitivo INDEC actualizado.
+
+La misma ficha COPADE informa para toda la Región Vaca Muerta, no para Chañar en particular:
+- 47.871 habitantes en 2022.
+- 40,4% de población nacida en otra provincia.
+- 70,1% de hogares con internet en el hogar.
+- 90,8% de hogares con celular con internet.
+- 53,1% de población con computadora, tablet u otro dispositivo.
+
+Estos porcentajes regionales sirven para formular preguntas sobre acceso digital y diseño offline, pero no deben atribuirse a los hogares de San Patricio del Chañar.
+
+La ficha también reúne datos regionales de educación 2023–2024, efectores de salud 2023 y condiciones habitacionales. Son contexto de la región, no inventario de instituciones ni indicadores exclusivos de la localidad.
+
+**Próxima tarea estadística:** descargar el cuadro definitivo de población y viviendas por gobierno local publicado por INDEC con actualización indicada al 03/06/2026; preservar XLSX/CSV y metadatos; luego extraer tablas por gobierno local de TIC, hogares, vivienda, educación y salud. Mantener siempre el ámbito geográfico y el año del indicador.
+
