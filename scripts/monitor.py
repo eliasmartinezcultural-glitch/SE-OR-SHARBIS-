@@ -11,6 +11,7 @@ import json
 import re
 import email.utils
 import time
+from concurrent.futures import ThreadPoolExecutor
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -319,8 +320,11 @@ def main() -> None:
     known_review = set(review_by_id.keys())
     found: list[dict] = []
     feed_health: list[dict] = []
-    for feed in config.get("feeds", []):
-        items, health = fetch_feed(feed)
+    feeds = config.get("feeds", [])
+    # Consultar canales en paralelo: evita que un RSS lento consuma todo el intervalo.
+    with ThreadPoolExecutor(max_workers=min(8, max(1, len(feeds)))) as pool:
+        results = list(pool.map(fetch_feed, feeds))
+    for items, health in results:
         found.extend(items)
         feed_health.append(health)
 
