@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "stages": [
+    "idea",
+    "anunciada",
+    "financiada",
+    "licitada",
+    "adjudicada",
+    "en_obra",
+    "avance_reportado",
+    "inaugurada",
+    "operativa_verificada",
+    "finalizada_verificada"
+  ],
+  "projects": [
+    {
+      "id": "PROJ-001",
+      "name": "Sala Comunitaria de Elaboración de Alimentos",
+      "domain": "produccion",
+      "stage": "avance_reportado",
+      "latest_reported_progress_percent": 42.5,
+      "progress_date": "2026-10-02",
+      "source_id": "noticia_alimentos_avance",
+      "next_check": "Verificar avance y fecha estimada de habilitación a diciembre de 2026; identificar administración, reglas de acceso, cupos y proceso de turnos.",
+      "note": "No inferir disponibilidad operativa."
+    },
+    {
+      "id": "PROJ-002",
+      "name": "Red de gas para 347 lotes",
+      "domain": "servicios",
+      "stage": "financiada",
+      "progress_date": "2026-06-25",
+      "source_id": "noticia_energia_gas",
+      "next_check": "Buscar licitación, adjudicación, acta de inicio, avance físico y conexiones efectivas.",
+      "note": "La fuente informa financiamiento; no demuestra finalización."
+    },
+    {
+      "id": "PROJ-003",
+      "name": "Red cloacal para 347 lotes",
+      "domain": "servicios",
+      "stage": "licitada",
+      "progress_date": "2026-11-14",
+      "source_id": "noticia_cloacas_347",
+      "next_check": "Verificar apertura de ofertas prevista para 2026-12-16 y posteriores actos de adjudicación e inicio.",
+      "note": "No presentar como obra adjudicada o iniciada."
+    },
+    {
+      "id": "PROJ-004",
+      "name": "Nuevo edificio EPET 26",
+      "domain": "educacion",
+      "stage": "avance_reportado",
+      "latest_reported_progress_percent": 70,
+      "progress_date": "2026-09-26",
+      "source_id": "noticia_epet26_avance",
+      "next_check": "Buscar actualización posterior, recepción de obra y fecha de traslado de la comunidad educativa.",
+      "note": "El 70% es aproximado y corresponde a septiembre de 2026."
+    },
+    {
+      "id": "PROJ-005",
+      "name": "Centro de Día",
+      "domain": "salud_comunitaria",
+      "stage": "en_obra",
+      "progress_date": "2026-07-20",
+      "source_id": "noticia_centro_dia",
+      "next_check": "Verificar estado de obra, apertura y modelo de gestión.",
+      "note": "Investigar solo acceso a información pública y logística; no datos clínicos."
+    },
+    {
+      "id": "PROJ-006",
+      "name": "Centro Deportivo Comunitario",
+      "domain": "deporte_cultura",
+      "stage": "adjudicada",
+      "progress_date": "2026-10-09",
+      "source_id": "noticia_centro_deportivo",
+      "next_check": "Verificar acta de inicio, cronograma y futuro responsable de gestión.",
+      "note": "No se presume que el espacio esté operativo."
+    },
+    {
+      "id": "PROJ-007",
+      "name": "Cuartel Bomberos Voluntarios Central 31",
+      "domain": "emergencias",
+      "stage": "inaugurada",
+      "progress_date": "2026-11-12",
+      "source_id": "noticia_bomberos",
+      "next_check": "Verificar canales públicos de contacto y servicio; no relevar vulnerabilidades operativas.",
+      "note": "Inauguración reportada por Provincia."
+    },
+    {
+      "id": "PROJ-008",
+      "name": "Edificio Escuela Primaria 364",
+      "domain": "educacion",
+      "stage": "inaugurada",
+      "progress_date": "2026-03-06",
+      "source_id": "noticia_epet26_matricula",
+      "next_check": "Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.",
+      "note": "La fuente correcta de inauguración es un registro distinto; no asumir que la ficha de EPET 26 respalda este proyecto."
+    }
+  ]
+}
