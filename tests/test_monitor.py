@@ -39,6 +39,9 @@ class MonitorTests(unittest.TestCase):
         for feed in feeds:
             feed["url"].encode("ascii")
 
+    def test_local_business_services_are_classified(self):
+        self.assertIn("economia_microempresas", MONITOR.classify("Lavadero textil local recibe pedidos y entrega de indumentaria"))
+
     def test_climate_is_classified_without_river_false_positive(self):
         self.assertIn("ambiente_riesgos", MONITOR.classify("Alerta por viento y heladas en la región"))
         self.assertNotIn("turismo_cultura", MONITOR.classify("Operativo en Río Negro por una banda delictiva"))
