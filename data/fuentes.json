@@ -136,6 +136,76 @@
       ],
       "confiabilidad_inicial": "baja_para_confirmar_hechos",
       "nota": "Canal de descubrimiento. Abrir y verificar la fuente original antes de convertir el resultado en hecho."
+    },
+    {
+      "id": "news_industria",
+      "nombre": "Industria, Parque Industrial y pymes",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(industria%20OR%20%22parque%20industrial%22%20OR%20pymes%20OR%20proveedores)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_employment",
+      "nombre": "Empleo, oficios y capacitación",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(empleo%20OR%20trabajo%20OR%20oficios%20OR%20capacitaci%C3%B3n%20OR%20cursos)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_disability",
+      "nombre": "Discapacidad, accesibilidad y cuidados",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(discapacidad%20OR%20accesibilidad%20OR%20inclusi%C3%B3n%20OR%20cuidados%20OR%20%22centro%20de%20d%C3%ADa%22)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_sport",
+      "nombre": "Deporte, clubes y espacios comunitarios",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(deporte%20OR%20clubes%20OR%20gimnasio%20OR%20polideportivo%20OR%20recreaci%C3%B3n)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_environment",
+      "nombre": "Ambiente, agua, residuos y clima",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(ambiente%20OR%20agua%20OR%20residuos%20OR%20viento%20OR%20heladas%20OR%20biodiversidad)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_entrepreneurs",
+      "nombre": "Emprendimientos, comercio y servicios",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(emprendimiento%20OR%20comercio%20OR%20negocio%20OR%20lavadero%20OR%20textil%20OR%20ventas)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_agriculture",
+      "nombre": "Agricultura, riego, cosecha y alimentos",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(agricultura%20OR%20riego%20OR%20cosecha%20OR%20chacra%20OR%20alimentos%20OR%20productores)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_education",
+      "nombre": "Educación técnica, robótica y formación",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(educaci%C3%B3n%20t%C3%A9cnica%20OR%20rob%C3%B3tica%20OR%20EPET%20OR%20capacitaci%C3%B3n%20OR%20formaci%C3%B3n)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_tourism_business",
+      "nombre": "Bodegas, gastronomía y turismo rural",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(bodega%20OR%20vi%C3%B1edo%20OR%20gastronom%C3%ADa%20OR%20turismo%20rural%20OR%20prestadores)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_transport_rural",
+      "nombre": "Caminos, transporte y conectividad rural",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(caminos%20rurales%20OR%20transporte%20rural%20OR%20colectivo%20OR%20internet%20rural%20OR%20conectividad)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
     }
   ],
   "fuentes_documentales": [
