@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T22:19:06+00:00",
-  "count": 44,
+  "updated_at": "2026-12-11T22:19:56+00:00",
+  "count": 41,
   "items": [
     {
       "id": "9db311a323a4ddccfab25707276c37a7c40eddb638a4d8992f5d8060d88446bd",
@@ -16,44 +16,6 @@
       "detected_at": "2026-12-11T22:09:21+00:00",
       "tags": [
         "ambiente_riesgos"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "f46a1fe0bc3095aba206928e92d4a2e58302a0682e0dd641b45576471f008a69",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Cuatro condenados por vender drogas en San Patricio del Chañar: uno recibió prisión efectiva - ANBariloche",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV2RWa1RPYmkzTHZqQjFzTlRVRjREeWNKSTBwRy1WNFN5R1dmZnJTT292a0dvMkd3TDFpdUU0RWtXbWpzYUZPYXFwR0xjc1N5M0JvdkNwbG5tcTRwMzFpbzJiTFZ0SkZ5ZFZQcUgyUUFVTWlBNl9majkxeU1RRFlWRkhRN0hRdF81S0F4d1R0azI3VTRScnZ3cG11MVNQV0dUY1hySk5SM2xYNWFLTXlyMjc2aHFidDk3S25SM1R2eERSSDV5MWQzWFM1VHV5MlJBM2UybkIwSGFLM1h5QjFLTGFQRdIB6AFBVV95cUxNdzAtNnBvcVVfendMd1p2YUlVdlJEcG1rMzN1RURXZU9MeTBvY1BXYXFLVXRfN1RtT0RTQy1xdk9YTEwwMzBnM3ZMb3RERDlPSGFnbzUwcktlZDJoV2dyUXMyV0xMUGp1SnVCSmJ2YmV1TVJ1eWgyZnNnYmRVWWRkREhhNmh6SVNqMmN2Q1kyMEJFVXBiOE0wam9UV19JOEo5RnJ2eTZRLWZKVHRWVVpfYmZNN014UlhleldMQjR2NWxZc1JqRThCeExQUU1PZG9ZMm5SV2RZLUxJbjVTZ2dqd2k2Nmg4bjha?oc=5",
-      "publisher": "ANBariloche",
-      "publisher_home": "https://www.anbariloche.com.ar",
-      "summary": "Cuatro condenados por vender drogas en San Patricio del Chañar: uno recibió prisión efectiva ANBariloche",
-      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "ff75149a52d5fee6fdfae48b9f26076936a3963473b80d7240786325e13d06b5",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3A2WHYwdlFSUHMyNm5VRGJlb0IzYzhjeUdqNHlQOEVCNTVWVU05NEJLbVlNb21vSU44Nmc2SWhvWm95cFM2U2pCS3VuWkVBNmhaS0wwMmlaSzV4cjJVY0lYc1MtVi11dHhUS25RYVd1Mzd3bzBnTnFYQk9oY080bU1JblA2ZlR0MEs4ckJkX1RXRC1JeW9wVk04ZC1HMVluT29Odl9ZOW92NkZMTFIyRExUck9MUkg2VVoydkI2Rm9IOGZSMEI4UTNvQ3VWYUFRZTJKZjNRR0JUQkZXYXfSAeMBQVVfeXFMTV9QTnczTmJMN2Z4bHI4VlF2cFlKTDdJN2h0YnNvVUE3Y081dlY2VnV0dnBUWUNmU2FBTXJSNmI4RlBoZGEyU25VYnVCS1NXSlV3aFFNaW5odzF3aEl6elpLVzZHTE1oVGVlaTJ4R2V6cmdNUjE2SWJuWFJyQ2FkeVRBSVNFblQwb3c4Mm5oWGc2MlUyenZid2tzcFcwalJvTmk0MU5lU09HcW5lRjVtRGdZVElISktKLWg3d3JhdEc4OWV0QjZJZndEU3NJMnIxLVBOVnNEZ3JnTjc4TThQbTBpb2c?oc=5",
-      "publisher": "Alerta Digital",
-      "publisher_home": "https://www.alertadigital.ar",
-      "summary": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados Alerta Digital",
-      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "gestion_digital"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -361,25 +323,6 @@
       "tags": [
         "vivienda_territorio",
         "salud_comunidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "874d02494dfe1986d4dcfbc70bb1abd248519e59a3b141b0ce8b8121e1de1b11",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Secuestraron drogas y detuvieron a seis personas en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTY3T2dZcVRUQ3MxZ0VJMHB1ZXhsVzFzMzZObkpVWGxadGdqcTVLWVlSemJka2c4c3dEVGtwaTlia1pVYzJ6Nk9zUWZnajcxZFJDSnhRekR3SjBHZW5JUWRRZGluZU9nUHl4cWdyblZUMzdIRFd2TEJFYTFEVlBYc0YzNEdPVnpJUFZlNGI0LThDdzJuSTNVM2Y2VHdNd1FKMFNxbXlSMjh3OGp1TGhVSnB0NWFBbHkzZDM3Z1VJWC1oRVdTVElVUnV4V0Z2dEIzQ1HSAdcBQVVfeXFMTW0tOHlsLXdOeTJBdWpmNnlDYUJEblVqVXZqdkZkdDdxLU5zOXRKRDB5SVVESFBiblA5WjVUajBCb3dlTHdNYlhTdmc4S1M2TEI0Wi1ES1J3RlBrdzFQX1BLdmMtbmdkdnF0c2tESjBSdjh3b3N2djFPbWNqRXduZ1BucUJvbXZ5QkNUZk5Wdkg3OFVuR053ZlUwNWhtX1FVRkZ1MS04RlA0eHoyem12WGtrelN6U3F3TnB5ZDhyOXczSlBXZTJYcnkyek10TUZETTNVWTdrYlE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Secuestraron drogas y detuvieron a seis personas en San Patricio del Chañar Neuquen Informa",
-      "published": "Sun, 26 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",

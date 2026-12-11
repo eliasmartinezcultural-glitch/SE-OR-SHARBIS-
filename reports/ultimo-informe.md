@@ -1,6 +1,6 @@
 # SEÑOR SHARBIS — Parte de vigilancia
 
-- Ejecución UTC: 2026-12-11T22:19:06+00:00
+- Ejecución UTC: 2026-12-11T22:19:56+00:00
 - Territorio prioritario: San Patricio del Chañar
 - Fuentes RSS consultadas: 11
 - Fuentes que respondieron: 11
@@ -8,7 +8,7 @@
 - Publicaciones recibidas: 0
 - Señales locales confirmadas en texto: 0
 - Nuevos resultados pendientes de revisión: 0
-- Elementos actualmente en bandeja de revisión: 140
+- Elementos actualmente en bandeja de revisión: 118
 - Ventana de actualidad: últimos 180 días
 - Publicaciones antiguas omitidas: 0
 - Publicaciones policiales/accidentes excluidas: 0
@@ -19,17 +19,17 @@
 
 | Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |
 |---|---:|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.24 |
-| Producción y productores locales | ok | 0 | 0 | 0 | 0.22 |
-| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.25 |
-| Turismo y cultura local | ok | 0 | 0 | 0 | 0.23 |
-| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.2 |
-| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.25 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.25 |
-| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.21 |
-| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.23 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.25 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.23 |
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.25 |
+| Producción y productores locales | ok | 0 | 0 | 0 | 0.27 |
+| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.24 |
+| Turismo y cultura local | ok | 0 | 0 | 0 | 0.21 |
+| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.23 |
+| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.28 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.32 |
+| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.24 |
+| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.24 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.22 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.32 |
 
 ## Sin nuevas señales locales confirmadas
 

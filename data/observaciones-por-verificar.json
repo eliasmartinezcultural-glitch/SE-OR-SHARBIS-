@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:19:06+00:00",
-  "count": 140,
+  "updated_at": "2026-12-11T22:19:56+00:00",
+  "count": 118,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -13,23 +13,6 @@
       "publisher_home": "https://mercado.com.ar",
       "summary": "Día internacional del Pinot Noir: cuatro etiquetas argentinas entre Patagonia y Valle de Uco mercado.com.ar",
       "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:25+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "c11109175f699bf36478736d5b0bdab23d5f33b3338896a39736eec7e20981f3",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Cayó una banda narco que vendía droga por delivery entre Neuquén y Río Negro: seis detenidos y cocaína valuada en millones - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORE5kd29PaGQ1eGI2WWtPNmpTM1Jkd04xZ2JVS3BKa0xZQkVoNDc5VW5hTFV3ZjNGbGtIeHBsSDl2VWdFMUNfcVFrbzlpNExUMVBzTEhUaXY4LW9GZWV0clJPd0dBZkVxSGc1R2owYzc1OEVxX0N0WUpaYS1QMjB5X1owLUo4RGM4ZWdCWGFlQTNxSE5WWDZCLW1YWWVIX1JQWmVuUFNwcHI3RGk2eXowRkh5VXU3YW9FX2w3cDN5bXR4ZVU0LVJPUEYtVTF5SEZ3NE9oTUlLd1Q1MElnOS1oS0lyS21MR19kNHNYZzBlU2pBT1pvUHlaTzQ3N1E4OWU1bFpYQklLSlDSAaMCQVVfeXFMUGpBUzZrN0dMUkwxRHl1LWtHZ2ZwRFQwNnBFU1VGNnEtdTg5SnZiRUJST2lmZW5rYjR2djVjMm5FOFJRMm1UTzMxT1VFWDU1RkpDMEdLOU1fcVh4V2ZoSGlQTkpEa21ZQnlxZVZWU1JldzBDVWZJUUV4R0FxUUhoSWw3cnNuU29nM1ZrTVZJT0xqeGVxSE55SGtFNl9hWnZhY0dkRDBhbGRoNDdyVllDX0R5Mml2X2dsMkJwQlkwZnFpaVRGNUd1RWhacGJ1a0lNWVdXby1zdzZBblh0LTZtUFZ3Skt6d21VYTUwX25zSTdSa3VYWjdRWllOeExzWG1Wd0FaQXZPMHNGLXZ2NVFmWXFJSm5PVkJqc041OE1iVFRDT2JN?oc=5",
-      "publisher": "Infobae",
-      "publisher_home": "https://www.infobae.com",
-      "summary": "Cayó una banda narco que vendía droga por delivery entre Neuquén y Río Negro: seis detenidos y cocaína valuada en millones Infobae",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:25+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
@@ -52,23 +35,6 @@
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "2a3717fdad75a097006bd41179e2320f8f62bf3c5cbe354c8f499b28d848a63c",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 - Diario San Rafael",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnV0VmpkOFFHWFpqRllQY3J2WWdNQnVlbGtKS05COW5VTWxaMWtWMmk2cGZZaVZ4aWN0dFVXeHlFVjlXVnZ3dXdZQkdHSG9mM3RwMDFtbWRBTzRMcjlxN21BMGNNNlcyazlLNjlpVE02dko3QUJDaFdQR3N2clBEZG5UYkJWVEx6c1RTd09XZERXMUtINm94OXVTNV9LSFdRTEJlOHVqVW5KSGxKeDBkcUFTdDhYdDNzX2tqbw?oc=5",
-      "publisher": "Diario San Rafael",
-      "publisher_home": "https://diariosanrafael.com.ar",
-      "summary": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 Diario San Rafael",
-      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
       "locality_match": "sin_mencion_local_clara"
     },
     {
@@ -412,40 +378,6 @@
       "locality_match": "posible_referencia"
     },
     {
-      "id": "bbb77cfc6163de74b26e83978b4c4c4f21807c672375a9cbfd9ae946b17a4a46",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Elecciones 2027: Fuerza Neuquina y Federal disputará dos intendencias con sello propio y amplía su armado territorial - Diario Neuquino",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObGJtSDhVMnZmRlAtMzlpcWMxdUY1dEowQ0pSLVBFcUJRYUxkNGk3aEJMYVM0REVvUl9ZX04tQms4ZnpPakQ3RTgxMnVETnpvdS1aVXRXOXVFSEtJNHVfZ1VOMm9Da1BEN0kyclJSajlrNTVUTWRQSEhBRDJPT1lqUUI0dUY3S1d5MVdrZGJNaF9VelZSYkVJN3JaRzE0bzAtMnVaUXFyWVVLX3pmZWh3U3ZuTTdLLV9SYWJORTRVVmtPTDk1LURVbVIySE5KSXlsRTZSYjNWQUdlNXZWYUtEbA?oc=5",
-      "publisher": "Diario Neuquino",
-      "publisher_home": "https://diarioneuquino.com.ar",
-      "summary": "Elecciones 2027: Fuerza Neuquina y Federal disputará dos intendencias con sello propio y amplía su armado territorial Diario Neuquino",
-      "published": "Tue, 08 Dec 2026 23:44:04 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "44b38c96b86b4b907d468ba65fb3a240a66aa14094da5176c80a3440aac44714",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - Neuquén Al Instante",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
-      "publisher": "Neuquén Al Instante",
-      "publisher_home": "https://www.neuquenalinstante.com.ar",
-      "summary": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar Neuquén Al Instante",
-      "published": "Thu, 26 Nov 2026 19:14:31 GMT",
-      "detected_at": "2026-12-11T22:08:44+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "f1dcdbff5cc4f911df652ae2edc5614dfb76117ebe92bb55547e1a47e2eab78b",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -463,23 +395,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "bdd62c5f2ac65c4edb9ae4f946fa06cd5a7f78516ae25945aa4df00204cf5058",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Condenaron a cuatro narcos de San Patricio del Chañar: uno quedó preso y deberán pagar $17 millones - Patagonia Press",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYS1yM2ZvYng5eS0wakc3aDU3X3ZQMV9IdmR2OHVfdWRmLVppZU5JdmV5VzhkX0s1dWVxOFJLbno1S0xhenlMOW1NQUhXUHNCeklOel9Yb0NzaDlBYjZYMVcxNHllS1lrb1BTTzZDVHZiOXVrYjFvdzJhd0lDQmFxQWZNZVc1MUJURUhFdGFpSGt1dVpwbWMtM0tWb2daVDM5WDM3c3d4aE9WS0xVZG5SY0tjcDF2enRiS2xYZVZyNk5NUjdpMWVMdVE2bm9MYmFZNG42Vmh3R3hKMzBMYmhoRGZDZzdKNG1wRUdXSmVhSQ?oc=5",
-      "publisher": "Patagonia Press",
-      "publisher_home": "https://www.patagonia.press",
-      "summary": "Condenaron a cuatro narcos de San Patricio del Chañar: uno quedó preso y deberán pagar $17 millones Patagonia Press",
-      "published": "Fri, 13 Nov 2026 17:12:59 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "4df6bbe50e0eafec877e510ca0d5234e9226021de52dc3b1fc8fd0f046eadeae",
@@ -514,42 +429,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "8143e35861e10495fe3600e86e3826271b7491fa12e3886aa62084261b2dfc1a",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Desbaratan una banda narco en El Chañar: seis imputados, cuatro detenidos y más de un kilo de droga secuestrad - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUZDb0dRUl9pVzlrNFA2OEFUVUJnR1hpektEVlljekNVc1U0SGluelU2M3k1aDZkQnV5TWU0M0hPUy1SNXBmVEQtb3hrdHNPbmFMWFpTQ05jMFB3U2stSFJ1QjhEQVU0engzUlZfZ1E3UE1JRXVsUmRrT2dENWxhTl9xd1F1R1FEdkdYX2FJTlFzRE9rVTc4VVVnemp0aWh2MDVSdjNrMW9xendjb3ZVTEhaRHBDTm5mTlZNc0NNTHFCb2hScmlnaGxKaVIwRVdLbmlV0gHTAUFVX3lxTE9NRkNvR1FSX2lXOWs0UDY4QVRVQmdHWGl6S0RWWWN6Q1VzVTRIaW56VTYzeTVoNmRCdXlNZTQzSE9TLVI1cGZURC1veGt0c09uYUxYWlNDTmMwUHdTay1IUnVCOERBVTR6eDNSVl9nUTdQTUlFdWxSZGtPZ0Q1bGFOX3F3UXVHUUR2R1hfYUlOUXNET2tVNzhVVWd6anRpaHYwNVJ2M2sxb3F6d2NvdlVMSFpEcENObmZOVk1zQ01McUJvaFJyaWdobEppUjBFV0tuaVU?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Desbaratan una banda narco en El Chañar: seis imputados, cuatro detenidos y más de un kilo de droga secuestrad MejorInformado.com",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
-    },
-    {
-      "id": "336786d6c99c989bea3bfc0cfd772bfe926eb40fe732a0d2ed96643b2fa30386",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Dictan prisiones preventivas para una banda acusada de vender drogas en Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRGtSV2ljNXBrOHpiZzNHLVFnV3FVaHVWSDF5SHBSYnJUZ05Zb25BU0JJQ3Bzb3ZDQnloNFV1NVBQNENRLS1EekFKdUdxSUo0ZXhaaXJFOHdlTmdXM0xSOFVYVFVNY1pLQjFtbXZpdFEzOXRMX2Z1UWdOeG9zX0JBb0JLQXJubTl4RmtIVm40T3ktX00zd095aWhPLXpLd3NHRHllcm1VclNvNFZGVk1hdlJ0WXpLTmN1a1NfMlktbXNMS2ZZQWFENkk0NmI4Y19teGfSAdcBQVVfeXFMUDNFSHQ3cWVqUkJUWG1qUjExclV5Si1GTFpYMWVMa0cwSm95YlpfcVk1V3gwWmt3anc1X2FWYXE5ZTNrYUc5amV3Y3I5S2dJSzVoeW5mRnNSeDNNS1hyeWNLUjY5UDcwQ1NiT3Mtb0pSajhCcEFtdFQ4TjZLSExnSVJyUEJjckFCN0hKREg2bkJoVmg3MVV0aFdRbEJwbl9aMlhTdHNOOVVpa3dZcGNHMGU0a2ZKcVFqamx0Q0VSWEdHWnpVQUZyaXcxZVY1SDFFQlpKTTVlZ0U?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Dictan prisiones preventivas para una banda acusada de vender drogas en Chañar NoticiasNQN",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
     },
     {
       "id": "39918add6c354fb2d9e71b6454fa959f9112add6aab21f920a6fdfece6faab67",
@@ -620,23 +499,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "96cc8ef0a2c35f3b4067d24b94b42ad71de60df8d210b5c35806087fd809cedb",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - mpfneuquen",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
-      "publisher": "mpfneuquen",
-      "publisher_home": "https://www.mpfneuquen.gob.ar",
-      "summary": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar mpfneuquen",
-      "published": "Thu, 26 Nov 2026 19:07:22 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "2489d6191b5af85cbe224cd863b783207d56ad4d0fc6e39ab12c1dc8877a96c9",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -671,57 +533,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "ea1f76174ad9a86024860b12c6b9ca9baf8322782c8c2d46487053abec218915",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Le robaron el auto a punta de amenazas en San Patricio del Chañar y lo encontraron en Río Negro - ANBariloche",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVndzbV9ZOEVYRVhPNWplenlEb3FKcjhHNmNVSHRUVExjbXpMeWs4VjNuZWloWGl0RVctRU1ZU21IMkc5RjFMYlBjSVI5bzVOWkNGSElfWGJ4Y0xwRnZqUTZRNm5GYnl6eVVobk5rMEdZZHBmMnF0TnB2eEtORWwya3FUWlhIbjE4aHpPc0dRRDIxdEdhSmhyYU0xTlhrREVWd2YxRklNb2p6Z3pHM3NxdGtrdURMZXpxS2JwSW14RkZJV29SVEpWVGNVQlRnckZkYXVCZDJpSVE0d0p5RWNyYmRVMXlvRDhj0gHuAUFVX3lxTE14NlU1RnZkUXUxRFNKRVB3YWxRNlFuUHI4eEFhSnJxQTlMaU01QU9UR2tFVVRPLUdqSFpDcENyOU1xVEpULWpsNldMNEVEZ3RzVmF3d0tVSFlzaHR1c1B1V0hjRGx5akQ1YTAtbmJBb0ZrNkd4RUd2WkJrY1U3dXFPSWdtdGNzVUlWbkVqbmpiSTY2LTVwMk05bTFwbFN4YTFNbjg0c3FkbzY0LTJIMkpsNjAtVVpDb1F6THM0S0wzYU9XM0ZsTFI1d0lwT1NVMjFJakVFSUZ3a2poQk54bllRQ000S3NYLXNPeGRka2c?oc=5",
-      "publisher": "ANBariloche",
-      "publisher_home": "https://www.anbariloche.com.ar",
-      "summary": "Le robaron el auto a punta de amenazas en San Patricio del Chañar y lo encontraron en Río Negro ANBariloche",
-      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "e7eb75cf809a26c8c2cb1913d34c43e5887f34dad18ce11f69d4115af869ee2e",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Investigaban un robo en San Patricio del Chañar, rastrearon un celular y aprehendieron a cinco hombres - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT01zeEtXaTJPNDByUDgtRjB5eHpCcHRnbldlS0hlWHhXclMxM2hWZkhXWEY2S1dfeTQ4dU9mLU9NQjR1RUZUODF3eHc5VHBxLVN0YVhOaW1VV0JCblUtc0RPQXQ0MEY2cVgxeFUyUzBLdTgxemJwZWJyemtVekplQm1BOFBVckVSY3NYZnU5TkhZVFJaaS1pTW1NbHRTN040UU5TRGdzek9QSExBcjhiV1hyQVg4OFd0UzZ4REhkb3czeWN4Y2ZOYWhBMk1EVjV5X1R1Z0JJQ09PM1YzUGVqRDJ0Z9IB6wFBVV95cUxNbTNnNFhPZnkzT3JqTXcwRnc5MzRNakFNa2xQN2ZmZVRjNGhWMXRjbWxHOEZpck9ILU5tZEM2OExYTmNFVGpQMU5hNDFQa084Z1FOQmdZWFdDVVVjSTYyOEdWY3Z2dGtsb2hzSnNtQ3g1bHc5VURIUTBJRi1VU3JrZ1ZnUEF1WW9UQkRCU01aSWtJQUd5Vjc2djhhTnZkUlNlUUwtcU9FQVlvYU1WMExHbTRwdXdlX1hUVk5LbFdBOGVlVHRZY0RGWlhQcU1pNHY2VEJJRHo1d3VvT29aVFoyRWNSV2YyT09UbXE4?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Investigaban un robo en San Patricio del Chañar, rastrearon un celular y aprehendieron a cinco hombres Diario Río Negro",
-      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "f11f96c2b67398b7f0303f703773a57c3ece41105a35bc976dccbc61743cda88",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación - Patagonia Press",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGVjUHU4WXhjRGp2REN5bmxicnFHVUt5ek9KaldrbmJYUXlsUVZPZTRveGl5VzlXTTBZRFhUWHoyY3ZYTG1oMktqczVQUGwtUmRpbjJBc25IU1VvMnl5X2xLVHNBTlU1c2RWSXV3a2FlWVF2NDlRRU14VWZ4ZldxaFJaS2ZLbkNleXJrN1lyT2ZHVXpteEFoV2dhTHc2dm82WTU2RjRLWnZreUUxc1k2VlRYUWUwc3Z5ZklGd2dwZXpJYjQ3ZHVLVEdXckJtOHluQ0NTRm5jaTZCZzlvUDRfMVVyS05YQXhxdjJMOA?oc=5",
-      "publisher": "Patagonia Press",
-      "publisher_home": "https://www.patagonia.press",
-      "summary": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación Patagonia Press",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "5fcd5f6b34aee7587a7c9a10363318ca36dd021ed8302ed96f92064aa7f28685",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -731,23 +542,6 @@
       "publisher_home": "https://www.neuquenalinstante.com.ar",
       "summary": "Piden precaución al circular por rutas 7 y 8 en San Patricio del Chañar Neuquén Al Instante",
       "published": "Thu, 25 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "4f578921175e973ecb7675b6cd8838f9689e8fd6f9a3948747a1b085d4884790",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante - Cutral Co al Instante",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2NzM3JqRFhsR1p1SGMxTG1DU09lSjNWazR3LU05dUxwWTZhMGNMNTVCM3JmeHBRT1dTUVpvT3lEQU4xd0JKMDlBM0xCbzMxbS1UUnRHWTJCS0xucjRqWE50U1BJN0h0Uk4tMWJVYjN2Nm5SbDBmbUc0YmpwbnBjdFdGZ2JFU1h3bTFBdnJKRlFmNWgxWVZzZURvOXBDbC1Ta0pHYzYxMTdhUnZtRVVGem9BRHgwWjFTMVkyc19UTDNmVUNHM2NEdjhwTFJndzRoVl8tbzVTa3R2SmFHVlBMM1hjWDJtVV9WZC10UHpZN2pxdWpEMzBsc1VR?oc=5",
-      "publisher": "Cutral Co al Instante",
-      "publisher_home": "https://www.cutralcoalinstante.com",
-      "summary": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante Cutral Co al Instante",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
@@ -784,23 +578,6 @@
       "publisher_home": "https://www.bariloche2000.com",
       "summary": "Daniel Llanos tricampeón en el rally neuquino Bariloche2000",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "a79faf6c4fc6edf79367e3ced973417ee575d69926e96a123223142a6306c4d4",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTlYTFZ6d0tyRm9YZVNIU191REJUZEJQSXBkRkh3NkZUbEM0WHYwbFVKMEl5NzdUM1ZjZFNZeXBKTDNTSUVoRHV2RW5nZWM2TDAwUFVjaGRic2twM3ZkN3FiQkJXektTNmFrMmZPQUJQb1dXOVQtMFFXZ2hPUFdvMmRFaC02ZHVLZVdnVDRjR2MwRWNJaHBUXzJEMUgwN2VYMnYzUG5aOGlxT0R5ZUk2LW5sa2JNVGJDdTZV0gHAAUFVX3lxTE9xMnRaV0R4OUg3eU01dXkzMndCdFU1NzNIaGdKeU4wWjJpb2NXa2hhSW5xMW9HRmIyV0xDRlE3YnN5TFVHTVlVQnV3ZGpQam9FSGtQRG9lMDRHbk85aks4ZEYwazR1a0hhaUhkMTFZY3Z1bnMzR0Y3OVRuZkhzUVA0c25sWHRYUFBYbVQtN1JZeVRRdmFBMFViZFI2YzJmcEZ1ODhXUk9zVm1iUXE1WFJncm91UDM4bmRoNFZYZ1VnNg?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Quién es la víctima fatal del triple choque en pleno corazón de Vaca Muerta sobre Ruta 7 Lmneuquen.com",
-      "published": "Mon, 15 Jun 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
@@ -854,23 +631,6 @@
       "publisher_home": "https://www.rionegro.com.ar",
       "summary": "Finaliza la tarea en el cementerio de El Chañar, donde buscaban desaparecidos de Neuquén Diario Río Negro",
       "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
-    },
-    {
-      "id": "5652b54e7433a24bb3ad879514c121f5db51e16d2b0282d8c4e7a02c23b9b210",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad Diario Río Negro",
-      "published": "Thu, 26 Nov 2026 20:31:04 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
@@ -1074,23 +834,6 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
-      "id": "36ec197d3f9e6295fdb8c3ea8fa1df768ed17a6e99e01d965b8067999546b5cc",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Duro golpe al microtráfico de droga en El Chañar: hay 6 detenidos en 10 allanamientos - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUpMam9QX1JzeWk0ZjhEU1o0VU9KdVNoWXY0NzM2UGNxSUJ1MXMxLWUtcGdYajgxMHY4QlVSV0pxQk45eHhzdm1FUzFtVTlDcEhhTm5NblJ5eVJuRC1YdHJmbjN3UXFUV0lsVzJyZXRMX2Z4c0dWbHQ2aTNTTVBwUHJhYmUxdTJ2RF92dklqZHEzTXNrMTFoQ0NnWk80a1UwUzE5TnB0U2hLajl5MGVabTdIQy14WU1qYXVQamFmMnk5RF80QWFnNHBjU0XSAdQBQVVfeXFMTlBUN1VidlNkbmJxVVYtZXNKc0VheTItX3FsMVVWeEVmd214ZWM0MlZPN3YwbzhES1J1VThTR0xEVjVkbTZJVTRyZjJpWGM2WDU0dDVzQkR6cU0yblJNU2VCNmxwbHZQUWUxNGEyRHpmSW1vdXVzTEE4R3NoNEdYUXN3WDNueWY0MDZOUGo0ODdMcjFCT05jcnptcU5sc0JHWUhzVzJ3Z09OZ2hVTGgwV04tTThlUzhnUjUwbjVKMllhMVljcXZSMllZNHNmMGFkZmNuLVQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Duro golpe al microtráfico de droga en El Chañar: hay 6 detenidos en 10 allanamientos Diario Río Negro",
-      "published": "Sun, 26 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
-    },
-    {
       "id": "21b8302c4c9e414406dd2afd6e077b1a6ed0181a4eebcd26ac51a48a8a083645",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -1125,25 +868,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "314099f2fa4c3333049b78bf190ae2d1dcfa0d0975f4196e19b9667afb119975",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Gran operativo con seis detenidos en El Chañar: secuestraron un kilo de droga valuada en 38 millones y autos de alta gama - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNGFENHRIX3UtcDhuZ2hRaDNwbWdZNjNOQ0JlNHZ4Y29qdUpmM29zb1AwUnU4ZHAydzNPNF9mV3RiQkU3QkczaTRTdXhMc2o5MGNGVS1RS0ZXdUdTa21JSUFPX2VYMDAxcUoyRWtuX3lHVUFMempFeU1LbW9mMmU0b0lnRmhHS0VLcGZJMUdCTmlTV08waEc3VHJhV3MwdHZhQTBqRlFVRnJsREc1ekNUbGJZUWtlM09QeVZZN1NlTjZWdXpRUHNpMFNmUHdSOURTcG96N0FCZkdaM0c3TTIwWnJ1a3PSAeoBQVVfeXFMT1BGbk45T1EyTUVQeTk0NlhqSTlBOHkySnBXVE14Z2YzRm5NcUlKNnJ1cVhQZHJLODd6LXNXRFlweFl1R1NxYzVUSTBucEZFVzhYcENSMHhqZ05QenBKcUU5ZU4yNk1BNjQwM1BpcmJWTXJhejh4Qy1zeHN0MEFwTXFJVXdCNFBmOVZZR2t2NHc1MmtYa3dMOThPdGJZWkxkUV9meHFBUF9oX0lDZEE4Ylg4eXhtNHhfNUFEVVU0R1dseWxvdm5NellPUjZtX3YxcFFxNHFRNEliSjdhY01IcEo4WGFYZmoxZE13?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Gran operativo con seis detenidos en El Chañar: secuestraron un kilo de droga valuada en 38 millones y autos de alta gama Lmneuquen.com",
-      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
     },
     {
       "id": "bd4b519cee0142e59e21c39ef0c02b915945b1396711bbd5a2f36e53fdbbe5aa",
@@ -1216,25 +940,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "fab9b36281f1a7e5e1744038571a95a75b3fe44cfb013cd597d1edeecfde2127",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Megaoperativo en El Chañar: cuáles eran los roles de los seis detenidos por vender droga - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV9UWHhQN1pjMWtSc0k2VHhIa01ZTmdMZnFER1VicUVkd2NsS2hPdmxMQnhnZDZqSzRWVkFCa3J6YmViTF9JNGM5Z2JFSjE0ckJjcFY2UjhVOVhsMzVVS21GdUJCYUFULXR5MGVMZE04ZVBxYl81dkFuTUx0S2s4SkMyX0JYanVuM0xzVXJaUFdRRWJnRkppQ0pyTzk1T1VqazRTVzNRLXVBRFN6T2dfc2xuNC1lWWRPaDNVZEhwSmTSAcYBQVVfeXFMUFdVRUI5UHZSTnlySWdJYkJGQ3dYbTJyYUVsZTBfTkF1enoyWDROdmkyZzNRVjdsX2MyMHlILURTdkpibzdJUkh4MFk2U3JwT0RHR0NXX19HTm80WVdTNmZGRzA3SDZPN255U09Oa21Ka3dnX0w4Z1lIR2NDeG9UdkxWV0lBXzExU09SN25KcHdGczZwOWtyb0FpOWIzaU14ZFFpM2hiamdhdXVZZGU3VjFJLU8xaEhsakx5aHl4WGN3dE0zdWFn?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Megaoperativo en El Chañar: cuáles eran los roles de los seis detenidos por vender droga Lmneuquen.com",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
     },
     {
       "id": "b96052d5427e3602a0ec546f1c3d64194f9a9eee30475f9bd12e7674fbb6491f",
@@ -1398,23 +1103,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "9cebe9c7eb6e5889745539c7423928e936ca134b7983bd67911d4a75f53aa89e",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Dolor por la muerte de una querida y reconocida vecina de San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGZtOHJfQlJLQ1lSWC05ZE9hSjU0d0d5dEtGTjltZkRSdmdYMGRHYTNzRlZfckxqVDZ6Z0NIY0xXaVNKMFNGSThYaFpseEJBcXJaMUhHb2lIXzZIdW5OcE1CdG1UdC1GTEVZQWlUdTlJdjgwQ0FhZndjTi1nalR6djFrUzg4MWc0TUFwU1llb2VwNXFsb3pvUDg4XzBsMzZsLThiMHMxNnpVUUdVcVdNMEx1dzTSAboBQVVfeXFMTTNpRXZxYll1dzVEY0sya0Q5TGNfbk94Z2pTb3lPbGhMbnZFcTRzejZjVTRneEZoZW5xSVdubV9HbUFOLVF4MWU1NmxjN0R6Nk1rVFRTdEJaNDJwY0FqdE1yWFhqVU1ERHY2eC0yM0hIcXpORVdKYTZUSEFwSkhUaEVZZWRCeTB0bW1DRDhZUTQyd2dxd3RyZ2dwS1EtSXZ2Mm9VLUtoQ1lmM3ludENveThQX2lOeU9pSS1B?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Dolor por la muerte de una querida y reconocida vecina de San Patricio del Chañar Lmneuquen.com",
-      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "45b038d3ec380f468d6e78229743fb548ba9dbbe26a6de319883aad25b057b11",
       "feed_id": "news_education_health",
       "feed_name": "Educación y salud comunitaria",
@@ -1424,23 +1112,6 @@
       "publisher_home": "https://www.lmneuquen.com",
       "summary": "Ataque a tiros en una toma de San Patricio del Chañar: dos hombres quedaron presos Lmneuquen.com",
       "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "a4f349b4e63b7c5d6655d9071bade593f273aa52fa2ed055971b53214a56e52a",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Conmoción por la muerte de un joven en San Patricio del Chañar: qué se sabe - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEpuZW42ckxUUk1Bb0lVeWE0UUszNmVkUUhDSjlqUUo5NTJ6OV8tNG91TDdQTklJd3RXZFd4aHh1LVdXdEs3UWV1QXpHVDRBRzQzcnFpQXh2bTNfWHp4WFEwLUg2dUV1OFNRUGFvMkdOMjI4dzZEbU5PeDBseEFvbDBqSXRJM1hfcG0wOUo5ZWxQYmxRVlVveVJoTmVBS2RyelliYk9TOHF4a1XSAbABQVVfeXFMUFJsRGpyWTZZLWtUTWc0TFRUTVo5bUVtM1F2cHVXM3VfQ1RXR2dTeTJBdHN0V1FDNTFNbnlBM21QUkQ3UThVb2JtMVVibWpldVRZZXNxYjJyUWpZVllSZkFKMHF3QlZLNjNLMk5mLUc2N3hCd2FVa0puTzR6SU5uYUhGQUgtRHRuWGt6Tk9ZZHdGSDltRENKY0F5em80ZXgtUmxTYldBSm5qMTVlc3lnazc?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Conmoción por la muerte de un joven en San Patricio del Chañar: qué se sabe Lmneuquen.com",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
@@ -1571,26 +1242,6 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
-      "id": "9acb12cd4f84c350558d28abf401a0d72c5e5406192a8173a36a7755afb9baa0",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Grave accidente en Ruta 7, cerca de El Chañar: un auto cayó al canal de riego, cómo están los heridos - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVndmT2E2bXdCQVFRLVlwT3NyZnVJZFhtY3puQ2xReXdSak1tNW5tYkM4akNiZno4NFd2Y0ZyRDQyQWNFRVpySWdxYXdNcVFJS0tDdlB2ZjdiRW1fc3pUc0lsZ0ZUcGpaUWgyS09ub2YwaEhQVXFROE9URVJwVUtaUU14ZmxQNEdkQ2VxY21UdlByZ2w4SElkSFh4WlFhd0R2RFppTTd5a2ZNSWtjRDI2OXdmQXFOMlpyTzRXTXZJZ0s1cEVnTDdJT2RlMWdXRmE5YjBFWjFxYnM5T1FVd09R0gHnAUFVX3lxTE1lLUVrSU1SSUpmelVuRTVjRnNpbVpkRUU0WTVlVTAzNE1ZQVpaNU04Z2pmQk4wS3dVajhHWjZUTW5Da050VFNWRDBtTmk4OGVMR1hpdVFBMmxKN00xdzJQVk9qQ21uZ1V4N3ZjUEtXVjBaMnlZOFR0eTVLSThrX0xFc09Bb1UwRWJVckxSU09yaHp0bnQ4UTRjWFNqNGRIRUR2RHcwMVNrSVJZcmVVVHZ6TTlVRE9RZi1ITlFRci1kM2VySm9UUVpwX3kxbWc5bURQclRtcGl5dHFMRkkxemFmOUVpaGNKUQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Grave accidente en Ruta 7, cerca de El Chañar: un auto cayó al canal de riego, cómo están los heridos Diario Río Negro",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "posible_referencia"
-    },
-    {
       "id": "d8e74209a5d23299ab4d8db3cfe1f56fa620b50d2c88ca232db85d84b3a76196",
       "feed_id": "news_rural_food",
       "feed_name": "Producción, riego y alimentos",
@@ -1608,25 +1259,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "posible_referencia"
-    },
-    {
-      "id": "8da785ac2ebfb5ac9b6439a94d92e1486fa333790567c1352438e71a1ab7756e",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Entraron a una chacra y robaron una heladera, una cocina y un colchón: hay cuatro detenidos - Cipo360",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcFRMMmN4WlRpWDMyWmhqSGNndGRkbVE4Z1dMZ3lzc3g2Vld1dXh4OWZPQ3poMWJacEFTR2ZNVGw1WHllTWR3aXBuZWNqMUNrWTRxRVRPMFhmaGNNS1g4Ym50WHJBN2IyaEtSTnlaRGw5QXZ0U29DV2NJMS01UnVaMXUzVWtnVjNvVzY5OFk2ejI5Sm80NFRQbDBZTGZ0d0xVX3pONG8zVE0tN0d3ZFNKa18tcUNmNmhRNlpFRDZhNjU0Y2lUZFRtQ1ZxeHFkSllqM3A2SmhJLU5OZ9IB3wFBVV95cUxQcDFiaUhuMFBDX0RvbVZZaDk1WlR1WmM2QWVLQWZjSWh1RHhXMGNZd0J0TXJZMTZ5ekNla3FwYkYwOVRuWkRKZkxyZU5GZkF1aUtFWWJaZEtsaDUyMlVQaUZMTzE0QmRGNUhWRUpiWFE5OEQ1NnVfMlByZEdUdXg5NUJsbl9XVUdXUlB5bTBmbTdGMDRuRlEzX1N6Ung3cDY2OUdVak5qNHQ3aEFOVFRfMkVkQ01rVkIxZUNiMklESUc0UHlfV2Z1aEcxVXEzR1ZEMmRETTYyT2xCRnBocU1n?oc=5",
-      "publisher": "Cipo360",
-      "publisher_home": "https://www.cipo360.com.ar",
-      "summary": "Entraron a una chacra y robaron una heladera, una cocina y un colchón: hay cuatro detenidos Cipo360",
-      "published": "Tue, 08 Dec 2026 12:39:15 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
     },
     {
       "id": "963cb952bea9fbd04382129ea98f78df656d49f158c096e84cc30983decd1c27",
@@ -1700,25 +1332,6 @@
       "tags": [
         "servicios_movilidad",
         "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "1ab7eb82c46a7ca71f5789ba8eca28edfdc77fa24c08c3efc9a4a7cd9b7680ac",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Robo en una chacra de Añelo: intentaron escapar con una heladera, una cocina y un colchón, pero los detuvieron - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzhSMlUxS2hTeEs1enVwT0oyOHFlSHFNQkVYSXctQlV6MGNUZEc3SElVLW5HZmNIeXBfRDJNVDNQNWpVcEQtcjNSZ3NlM2ZlMk5MYnRLTmdGTGJ5WU4yTkxVeGI4Ny1MV3JxQzlyMHVmaGNsYWVYNG9ibWI0MTNCRy1NdjZYOEU3ZG5OTW9EVUc0NUtVSUUxWk5kT1QtMW12M0J6VXFHRngtNVR5aDd2NFdhTVRCYzByVlVQMGRmdmhKTmpoZUxpN3JjUWVSY291UVFkYVp1UFR6dU3SAeABQVVfeXFMTnZiSDl0c1RpVjZWUFlha0dxQzVDQ0FCWnhHSmRyM1RIX3hPYzZMWEFsX0lVanFNdHF3dnFQaXBja3BZd3BYYU8wTXpBc1dTMTdyQjNYQjk3T1M4VTh2UmxOREhRejZqaTFUUU9oWHlSZ2lmRjM1MlVSWFRpX0ZNMGhGY24xUnpQaGZfcUZIa3RTa2VyYnJaY0t5RTZYbFdrQ1JpVlYwNXVyQm95RjNVOFk4V3RDc05LT3lOa1NJZVV6ZUtBN0ZlS1BHUm9yNFVUOXdzMVVoVnBxQzNhNEZxdlk?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Robo en una chacra de Añelo: intentaron escapar con una heladera, una cocina y un colchón, pero los detuvieron Lmneuquen.com",
-      "published": "Thu, 03 Dec 2026 21:30:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",

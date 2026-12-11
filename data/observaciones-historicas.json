@@ -1,25 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:12:10+00:00",
-  "count": 178,
+  "updated_at": "2026-12-11T22:19:56+00:00",
+  "count": 82,
   "items": [
-    {
-      "id": "6d44447c0cdc6551bdff6fea7ce26556ca1b712e5b33d46159f29ae6017e02ad",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Radar del tiempo de San Patricio del Chañar, Neuquén, Argentina - AccuWeather",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVFzMGVlbnhySkYyeXZQUExxWW8wM1RHZFF3MDcycjd0RXR1eXVKQ0JFdEtoc2EwZWNsbldTaGVieUdINlVqeVFvUmUwZXphQ0xWYm9xandDdDJWZnBDbFB6WDRGczhqTjNLLV9kelZnSFI4VkhyT0hMLWt2N1M5aTM1bThZTTVTcl9aZkhQaVU?oc=5",
-      "publisher": "AccuWeather",
-      "publisher_home": "https://www.accuweather.com",
-      "summary": "Radar del tiempo de San Patricio del Chañar, Neuquén, Argentina AccuWeather",
-      "published": "Fri, 12 Jun 2026 03:36:16 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
     {
       "id": "c067ba76ccf5787f2e6de1df07e3c8d5d27576f3b6c99bccf56604bdc63a0551",
       "feed_id": "news_works",
@@ -34,25 +17,6 @@
       "tags": [
         "servicios_movilidad",
         "vivienda_territorio"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "018465dbf4938a763deb8adf28c87e76d90209f94eecb4a0797d04db37aa8515",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUt2cXh3WDZfSW9YVlVhYldKYjh4VFJEcEE0TlpMRy04ZkhocW9tQlFZZFc5X01ZcHZrOWJwZFd6X3JPeHdmSWFOUVJxRXVNTTdVUFF2M2ZXNnVSeEpPTzF4b25zWDJTR3ZsYWdtWXZTejZ0VmloaHg3VUVsUjB3eFFrVDEtQ25VRjdGOUYzYVRPYTVZYmFzbE1LeUF0UzI3R3hVb1JRNnZuczgtQmJvQ1d3UFJDRG5oRFFReXozMlpUanF1amgtZHNiOXFnMVNfT3pJb2I3QjhodWdKRlNBTdIB5gFBVV95cUxNMHVuZkxEeWI4WEZVaXItTXJsMlg3VW8wdzV3X1RldmxtbS1kLTZVTllPakFIMGpkOG1qNWNzM2NUOHR3OWg5YmJSVnRqQlRveEVhcW5LOUVUQ2FOYWhaTERKSFlwX2FKNjBmNlRLT0JwZldzX2pLa184LWdqV09fNE5qZWx5b01vZ0lGSkNSS3NLWVg0VGhJemxaamo3dEUyZjF4RnlBNDVIUkFFVDNLZHlDUUlEdkZPeGhXdm5NNmdQZW5oa2E1S2w5dkt4Y0RqaWZpVVIza2VEMDJna2hRZWVuOVBBQQ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar Neuquen Informa",
-      "published": "Sat, 30 May 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -81,45 +45,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "405315794741c082e2ad4f5d3a54e49b70c46583175925f444d0293be45feaa0",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Aniversario de San Patricio del Chañar: “Mi vida cambió”, la historia detrás de una fábrica que apuesta al trabajo local - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSkNoWEFIak11bUcxU0N3d1NwNXdxYkFWSGJhdC1VdDd0RDUyY0xrbE8tTnF0eXFNV3pHZzFfekFPV2lZcnBhUWtXaUU5Y1NfUGJFRnhUUl9XaEoxaDdoNXotSUhWLTU1WGFxd1BMc3BwSHcxTXNsUnAtLVNRWmpQU2djaFhiTHpObTRvNVVUb2R5MG9MVzZNYXBlbGpEZEF3ZlNBNmN4d1R3YW1Pamg1d3d6MWRBLVNWaWF1em9WbHh6QnhUcUZMaEF3NWFaQXZtaldFSTQ3SkdROVhpUHU3V1Bfb3pKLVNwbnfSAfIBQVVfeXFMT3hXazhOWTVYQWJDQjNLR3BzY1RCLWpjRlFEUWE5MFVxWjlPQ3hZNE9ueUhPVWk5emRPZUtGRnYxMXFzdUpYbnk1TlU4cmFIZzNocE5LLXNVLUpRSmZ2QTNkQzN5bVNaajNIWGNndFVWbTYtbUZJdGdtTkFta2MwQ2VIcW5VYWJEWGluLUNiVHFWcWtRQVliNDJVNVZKTl9IUWUzbG41bWRtNmRKeDQzYmh1cnl5VkhsLUF3dC1CZlJFdU9Kdlcwb0l1OG9qd3VLMnkyN011S0RWQ2d4WWZMMzhac2RaT1ZuME5LQTJSbjNWX3c?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Aniversario de San Patricio del Chañar: “Mi vida cambió”, la historia detrás de una fábrica que apuesta al trabajo local Diario Río Negro",
-      "published": "Thu, 21 May 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [
-        "turismo_cultura",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b8c3dcad55f50cad1b1272c74754e90f6a679501971f968fde02d681b5494d62",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Aniversario de San Patricio del Chañar: casi la mitad de sus habitantes llegó desde otras provincias - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWMyeDkwYVdDSFNrT1l1b0hMeWFJUl9DeWNfa2xkWlF0UU45di1lLUVtMGxWVU5tM2NsVkZLN2RzcHUwUzZaWXRUM3VWRGdZaDVGWTRVSUFHNVNOVTBqYjYxQXlzdmhCSEpBWkNCQ1pIeFhMNmwzMUt1d1BkWTBoMERMVDRpYlp1VklYZkxSd1hRckhNUVFxMEQyMWU1NXQ4TjBNWDVPZWpNZTYzMWwyU1g0dmtOMHNtN05PVFFjSk9TU2F5dy1iWVgxOGFCNHh3Vl800gHbAUFVX3lxTE1tdnVkV2h1ZHB5c0kwRVpvcGk0UGpoTnBFV2VqVGZQWEtZdnB3Y0QtTmNzWlhzNkVocEZTWmZtU2J5UktUTS1UMDg3aFl2X2NOWWl5RHVTUUNaNjQ0SUJodXl4V2NyZXc1MG16d0FxQzZ5UWJhc21JX2VtclUyYWZtODB0dmlodU9pRm1IU2J1RVQ4cWpPbGhMVXFXdWtiNl8yclhkSHdIWElkZGRKeGowZzJjaDNreEZPcGFUMnZXWmNUUFhtVEtkaGczZFE2aFpETHphaXZaWHRVWQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Aniversario de San Patricio del Chañar: casi la mitad de sus habitantes llegó desde otras provincias Diario Río Negro",
-      "published": "Thu, 21 May 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "9e5cd1fd9d2b4726d5f7d865bd25b78ce5d85064c449fd6333e0eac41c34288a",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -128,45 +53,6 @@
       "publisher": "Diario Río Negro",
       "publisher_home": "https://www.rionegro.com.ar",
       "summary": "Aniversario de San Patricio del Chañar: el nuevo espacio sobre la Ruta 7 que busca atraer a más visitantes Diario Río Negro",
-      "published": "Thu, 21 May 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "a0cea9c0aa5fd77a8f1e4a1bb0287850d4098fa65a646f4370c4ee6013ad36f4",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Aniversario de San Patricio del Chañar: el desafío de expandirse sin resignar su perfil verde y productivo - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDJvSENrbzQ1WDZSQ24xN0RPN1Izd2ZiMV9fZklDREljcWtHdkJMN09TTHJCSkpQVEpRSGV5UEpSQm9wRVJjZzFBQU12aFVzVE5EMEl4Mk94WS1ZeUticVhrdUw0cXBsY3F0MzBTRldzVS12RkdQVzV4WTB5emlkWXJQZkNsVHp2Zy1tLW4wTlI4dC03VHZWMkdOQnNEWEJHaVRCWmVWTEV1X19EMGg2SUF1OU1tREpnYWN6VGVsZnFjMFNnNnlybVVSeldNbGx3RklZWjE2TWhRMkXSAeMBQVVfeXFMT29BaTZ0RGxiYVp0aEtfNHBzRzdwcXIyYXFRU2NtaENPQTd2ZjQ2MTVFUFF5cEE5RV90emw1MGlWQXRHRm1ldldBS2NaWDJQTjQ3ak5lT3pCMmtndWR6N1kxZXVQZEVfVGJmY3RHcWpuRGZhS295TnZfR2s5bWV5SS1NR1p5V3NEWHZMMWkwWjdZMF80Rl9xdGItaklrTklzWEtweHEwYmE0dVZQQkJWUnljOFFRY0d1T2ZaVklyMENmaVNhVkxBbWlkdTl1dC1yRjhzdU1BbGFzY3k5WWx5WlNJdUU?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Aniversario de San Patricio del Chañar: el desafío de expandirse sin resignar su perfil verde y productivo Diario Río Negro",
-      "published": "Thu, 21 May 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "6e54877dc36d07dd157d1d90d3fb1c365be156360a5ad9d84a8bebb486c2cf42",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "San Patricio del Chañar celebra su aniversario consolidado como capital del vino y protagonista de una vendimia histórica - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNM09RX0dDa2ZqMkptdEtJRTExbkZIakV2TnNPOHRxWFNfUEdMM1N5QVV3b1RmUVBnaTNCUW40UW82VnJRTnMtOEhyZEdVdDJiNThnZEV4aGNlaTgwazU0c2pRcmdoOUJFRmdteEpjWkl4azBTTmhpOFI5TWN6TVhKdlhsSFhDenZlZ1d2MTBQdDRlVjBIUUxIRnEzWDZPcXNsWUtNSmdhZmQxalQwOEozX0h1LUZ1ZTExRGI3MFVoMV9IQ25vT3QybkVhTTN6NFYyZUd5RDVEWTZ6M1BqMHlaWU5HeHhBc3N1NGVYMzJDNGR4UGFsaGhsWDRrSEZUSklp0gGIAkFVX3lxTE16QWljUF8tN2txNmlzdEZyMjdwTVphWmM1cGYxUG5yUkZpbVQxWmQ3YWxBNXM5LVdvRThXYUtFMTV0aG1JaFV2YmRoSEhJb3lWWkVUWU8wazgteWVCU2tqdzIycWtJSVpNMldtTHRHaG81cjBBLVZxYURBei1QWHhFUHNyQTRFT3NLOEQ0WG9ORk5rcnk5NFpjbEtqNVhqc0pSWEFFYVpTYkE3YWtzVkRWdUpCUGpmZjZUVGx0VV9CQTRqN2k2V0IzZmZoRnJFOFBJSVBFRUxhek0yNXJKdTRDRV9qbEZINkg1NlRRaUUxN21rc0tmcnpRUGxFdDJudDJEMVEwUy05cA?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar celebra su aniversario consolidado como capital del vino y protagonista de una vendimia histórica Diario Río Negro",
       "published": "Thu, 21 May 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
@@ -190,9 +76,7 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "produccion_rural",
-        "servicios_movilidad",
-        "vivienda_territorio",
-        "turismo_cultura"
+        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -211,7 +95,6 @@
       "published": "Thu, 21 May 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
@@ -252,7 +135,8 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "servicios_movilidad",
-        "salud_comunidad"
+        "salud_comunidad",
+        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -271,115 +155,8 @@
       "published": "Mon, 20 Apr 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "08d947df4954841f2ed4cd71dd9646baf75ad91945d5a5929771ec3d3fa39b1a",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "La búsqueda de una moto robada en San Patricio del Chañar terminó con droga hallada en la casa de un joven - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlGZWxydElxR1hUU3o1MlRWWXNkeGdrM1d5MzF5Z28xMDg3VjhYNy1pa25lWVZRTGQ3blVvdkQ2aXRicnlhWGxzQV9pcHBRMEE5cFgwWWUxeU5jNDZEa3VpdDhSbWFfajRPMG53RDRtMzlSeUxvQm4zVnRDWFAyejBpS29vTk5wUzcxVUZ4d08tNUN3bzdiZENEM3lpdzNYZ0RNODRhdGRVX1hzQjFtUVQwN1VXZU1GRmRMamZRdlJvYjNRNzJTZmlxRS11WFdBMTZ6MGhnMGtfM0d5MlRB0gHnAUFVX3lxTFBBcFJ2dUE0WFE2ODl3b0JfcExyaDJOd3liYU13WVVXN1AtRWk0dXcxQTc4enNwX1N2M3VGd2RwNWI4UThmWE9aYmU0cW5xMng0bTFIa1dEQXBaNHh1LUFQa0EydzJSeEtTcEZrVVBfWTBtWFIzcUZUMGdGOGhHbkpxVkVpU0pEQ0IxQmR0dFYtLVNKV2RLU3FxOGVFWnFtQ1hLbktLSjVNdWgyMXREU0EySElRVWlKcVVBcHhTb3BjNmswWVp6NVJJRm42WWhHZjgxZFlWU3BzTHFQeTE0dU5WN21EVF9oSQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "La búsqueda de una moto robada en San Patricio del Chañar terminó con droga hallada en la casa de un joven Diario Río Negro",
-      "published": "Sun, 19 Apr 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "1440621cc844dd9da4472553842942243f1fb4e8fbb37a53cea0a5658f6bf4ce",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar - IN Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG1JT0M4VHo3UFpHUU81S1JydWNrUDFpTWg4NU00S2tGQ0JCeXp2bkl5dnI3M0p0ZmJtSmdWQUFtM2tQTTUtY3U0LWRrZ1VtQlFlZUNWc29hNEt0aXlhdmtvUHlJX1ctX3R6RXMwVVd3aHhKRDByMFl3NWR5WXhNUVZXWFpsMnhjUFRTYXdKUWJZR2RnOF9KYmJ3czNPcHA5d0dr0gGoAUFVX3lxTFA2UEQ4WG94Q1I3alcxSU5QaG14dXZxWTJ6dkVCN3cyNFVPQThsbGxXTzg1MmQ4RG1PRGtLcjZPX1lYcEhONksxVGpUQXFlOGhVVE83cldzZ1dsZHdUVWRmLWIyRTI2LW9USHRuaDE1SlhyS2ZQYWVIb3VlRE96QlliMnFzUWIyMmdNVG1SSzU3X2dwSjRBQml4emNSTVNWSk14OGs0Um9OYQ?oc=5",
-      "publisher": "IN Neuquén",
-      "publisher_home": "https://inneuquen.info",
-      "summary": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar IN Neuquén",
-      "published": "Mon, 06 Apr 2026 03:02:57 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "1de04b9c853692fa16dd7c7527535ba4ae96d028043bdd5f470f3d3d8dc940e2",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Estelares alza la copa de vino en San Patricio del Chañar para celebrar sus treinta años de música - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVpQZnk0a2RLaVd0YmVZaEVzbXJwN3VSVDlEQVc0Nkg0MDZhcVdwcGdfQ0U0TlhiN3RpT1R4UWh6U3hBQjVyZ2N1aDBydUI2Z0pVSHFNTWlTem5xLVgzV2g3YW8ybXNaVktZSE5LOV8tSjNVSmZMZDRYYnhDV1dpaWhKRDFhOE82cHBuQzBKbjE2d2FVdHZDMHdwSzhtQ1RVVEhKa0pjUFRJTjJlaFUxYnFGdHJ3V3BCQnRpOVJ3OWVqUzJRd1A3a2c5dTR4MlRo0gHYAUFVX3lxTE1HX3VtdEpveGZydGh1LXg0NnMzNVlKQngxb3F6Ul9LalIySEZXaWptWDRBbTNnUEt4X1dxazBIWHlKY3BJdVI1bm53NjNlZ3BjUVNOV1RPMkJLNXVSWjJOOXhXLVROVEIwLUpLN3phdFBBM0tFMS10clVvWE13Tms1SzVTU2xoblR3RlZVT0JXMndocmNWZjZ0NUFZX2xkcmhURkNtcmlsam5TRF9yLVVpbEZLT2s4QXF2ZXVLc0VTMFlHbEZLNzYtbF9YS290RU8zeWh4WG9QZA?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Estelares alza la copa de vino en San Patricio del Chañar para celebrar sus treinta años de música Diario Río Negro",
-      "published": "Sun, 05 Apr 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "e6a3a00c4fd0bada6d98f4c2b4aae5222300ed8087c1d0613ef272d3f861e186",
-      "feed_id": "news_local",
-      "feed_name": "Noticias sobre San Patricio del Chañar",
-      "title": "Copa Provincial: San Patricio del Chañar, nuevamente campeón - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMU5WMnBSbEc4b2diamQ5ZlNMQVdoc0VPa3ZtTVd4ZFExdGJnazZRWVhEQUUtRE5zUW9renF5WmUtbEJtcE15THV2UEp5NGZpWldsWHE3VDNLV0hiMWxzTVdkcE16S3NFMGR5WjN6U2ZUeXd0eWxXeXNuLUdtNzZTazluWWxPbEltdnMzZ1VYTGttY1pJckJKcVhDaDFvLTRvb3ZRVdIBqgFBVV95cUxNdEV3a0xmcExBQXoxcWp5eVhJN1RDNWJzQUdZWDZZVHRaU1pQUWhXNldYdzhERV9LVXE1b1BxSUtfVkZiMDNaRnFTWEplbkdiZkhSMG5BeGNQNVRmQzhyYW16b21KblFmYVdIcFQ3eXFia25ybE5KZWloU184OGJmeXBra3ZHWHN2YUVfVlh0TmxleEtuSjkzSDJYVW94b0FmT3IwUC11STFPdw?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Copa Provincial: San Patricio del Chañar, nuevamente campeón Lmneuquen.com",
-      "published": "Fri, 03 Apr 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "06a42c3a1127c434f02f323099c14d73dac8d523799a3cd7cda81445a9925b92",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEdlUFJxSDBWYXRMQjBzeDhnbHI2SzZRaVphVngwR000R0c3eXdMVTMxZ1VZZ1UzSVEwQV84bDdyeDY1YzF0OTlqbS1mckdKYUZzYTdMbnNBaUtMd2lLQ016ZlVteVFzZkctemhjYTVWME85TkNDVXk3Y3ZGUmhzWWxDNGw1cDlPdE5seVdNNGNQMjl3MWJaZTVWdFdhN3dYOHNGZHhTeURrdnBPUUZnb3V1aGRSc2JLWlc0MnhPZmxScHNrWGducUtB0gHPAUFVX3lxTE53STkzVzJrS0ZfMmFERTd0UW5kNGlwSF9WYnZXcm1reGNWWXZlUFNyNFk5eEcyVjduaWRZbktNNTVsVW83N3lxUlZmWkIzY2YyWTI2S1V2UVlOckJ3QmpmZURmWTJ6OGxsS2cyZ2xGNEJjRFUwT1J5S2xnNjVDOE1MQi1jd0lLTUIzQ0J4YXFjbUZhM2VSMkhhUHRra25ZSXFkcktKeEN4R0dHYmo0eXBvY2ZBVUtKTmJGXzZyVkkxSzhjOGdVZkY0NHhJRU8tRQ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar Neuquen Informa",
-      "published": "Fri, 03 Apr 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "7b74db19f73cc80d86d4d3475cd93ab971a472f35b195baee021283a33839e76",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1VSN2h1WnZTdmszTkl3SHpEQUtfa3RXWUszeW9aamwzTTVWUF8wMWktSVNWbzNTMzVDMm94YjA1ZmM4VE9ob1MxWGJUWjN4bE1FYVgxMDRyR0pKZmIwOGxVQ1JVTkNpeWNVTDZBZkoyX093U0JzWFVnaDVWV0R6OGdHa2lPeS02Q051dGN4c3VOSEVRZGs3a0pibVd6X2VvNG5DZENKbkZRZWpMTVBHbzZiSm12cm1TaURLV3JWQjFPZ9IBxwFBVV95cUxQSi1jZ0pneldwYkw0amRvaGMwMHhFNG9SbUhuQngtd254TUUzcnU5eHBDVG1CelM2VEdGdTNpNnhlcURUYy1pWGh5RW1kemZxdDVIYWQxMDZfNHpjZ1JOTEhjaGNpTlVsWFFqY09fUVJ4VXlGZC1uNHBWMno4cFpWWmNpMFNFTU50dTVwdHh2bFFHcnJIMWIzRW1hV1lDU2E1OG1MTk5yTVdIcDVPQ1pwZWJHLWxxLTktRGNpZHlUUFFtSFdUVUow?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar Neuquen Informa",
-      "published": "Wed, 01 Apr 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -397,8 +174,7 @@
       "published": "Wed, 01 Apr 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "vivienda_territorio",
-        "deporte_organizacion"
+        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -417,65 +193,8 @@
       "published": "Wed, 01 Apr 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
-        "deporte_organizacion"
+        "servicios_movilidad"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "bb67c61d28f3043294d103462e963f0ba9aac76c2192b63510b229f9c8649982",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Shell realiza una donación millonaria para Bomberos Voluntarios de San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmM4RTRRSzRWREMyZFNZZDBPc3QwQURaZUtDUkFWSFZZZzdzaEVNVWpQRWVKOU9Vbkc1VHBCZDdCc2x1NTRsVVFYUi15a3VnVzM2VVZQdlkwWmZiX3VsYjhzQUJhZDhLZHpGWVd6ZGtSbjFOY0t4RnlJdzM0ZVg2SklmcDBvYS1GUWdleXY4Q3pQdnpRRjR4ZlNYWkdVdnBQQnBMNjBTLUVrSnFMY3hhMXFlM203aWhIb1RrZWpCZklzNzdDNUpZQzJFZWZZcnR20gHYAUFVX3lxTE5taFRwSGlFQnJwemstbmRHRElmalFnc3VHMXBWNTFSd0ptTWdXNUJrNW9Ycy1Xb1NLSUJzd3JKTFMtbHBkbUllMWRyWE9uNjVwbW1zeEN4NjVXQnlQcnl2ZkhIcVZWNGZuaTlTWWhqNmo3czBpbjdSa05EbnhvaHQ0eElJeU10VTd0ZUVXcmJxV1FQcnZiQ1hBdExmZW5iNDBLZjE0ZklTeDNua2Znc2RZcno4bkhHSG1JVnVfS19hR3ZSbFgxUDh6Z1JNaGdINXlDY216aHhLaQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Shell realiza una donación millonaria para Bomberos Voluntarios de San Patricio del Chañar Diario Río Negro",
-      "published": "Tue, 31 Mar 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura",
-        "deporte_organizacion"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "a8423bbd085dcc45ebc28d6fa807673e952db38e815e016488adc2acfddb7930",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "San Patricio del Chañar modernizó la gestión con el primer chatbot del interior - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDBCMWdhTng1cG9rWDlBZVBBSVA5dWhXY2tqTm5qczRMczJZbHJ0ZU1ZQUE2WTE5Z3g5SjBlRmZJenBsdllzYVFUVDVTVzlUdEFtR3Z0OTZkY29MdWh3UktGWWZwaHJTTk5sNzZraF9CZzdZQTZJdVlqSWpWLTVTdFN6R0dLeG0wVlp1SGtYSnJQUUU5andQVUVQSU5VRGdURS1DMkFMN0lIeHNMbDVueW4yQ1hWRVJlUm9kQkRGNGNyRUnSAcsBQVVfeXFMTlFhTHBoSGJUUE16djYzclo4MmFER3dkaXlnYVdLcUdPVkZqZFgyV0FDNEZIUFMtYUZQbjE4RnZkMU94c3ZCNmxveUF6bEZpRUJncjhaR0labm9ZaklnMXp1NXJfTVRMY2toeFdPR3l5VXQ0a01WTWc1Qjh3SG1yUkJTTTNldGI0cWNUbjU0MzRPb3JiY1FlamFrRmhhZGh6S0htODBUdGJyZ3RpZWxHc19WZGlBaVZMeUhZYXJzeHdqd3dDcFEtcGFSckk?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar modernizó la gestión con el primer chatbot del interior Diario Río Negro",
-      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b28b92ddcf36f6c7221ae4ecf4b2fdf5d88f58ba3ff85790b04f13954b906a4b",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Comenzó el recambio a tecnología LED en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0xvUFY3VGNKXzI0WU13a090Q1ZsUVA2Yl9yRFp6QzJzbk0zazg5c1lyVFNmX1BHeU9ZQmZETktGNFc4M1pmcHV5R2tjRUM4M0ZIdG9YUDNGNlJRYVBRMzlOUXNiYjBCOGNQblM5TktNY1RwaHZxOUtjem1aUTEzUnY4WFpQUXZRTDRSTl9rWWxsWXMtWm01Q0pfQWNWel9MVjRrMXFGQmVhRDdVUmJBZldxalBiNHlCLUsycjJKTklSd9IBxwFBVV95cUxQc185cVZjYkRCMTBRdlEwZTVYc0F1YmFYRmRTUnpsTklVV1ZQNUpHWVNCaDVRYkVqS0xNT3Awb3l2ZkNDYVpYeG1DdElQT0hRUy0xYjAzOHJxbkJpQ0swYWNxa1ZWVUQyUDk2M0trNjRLWFk5Y1R0S0pWeXdfSW1MTGp0bE84MVNoRGhNRVNKdEZWWnZIenNjQmxPNkI5U09hdGRkT0JLbF8xYmJFakp0WGd0YWZEX1h5ZUVzSjBiNUFYX0pkOXBJ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Comenzó el recambio a tecnología LED en San Patricio del Chañar Neuquen Informa",
-      "published": "Thu, 12 Mar 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -578,23 +297,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "202612371c4e77b754c57bf923e8848e581802e99178135420cc291b1ebc4f4c",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Cuatro muertes por suicidios en San Patricio del Chañar y una comunidad en alerta: \"Estamos conmovidos hace bastante\" - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVU90U2dCVWFGSlNNVXRlNjFWT0gtTElTMDljVDBLVDVZNE5Tc3VucWsyeHRUMEN5RTh6NXQ0MU85blV1OG15ZV9HTlNqRkY3NlRuWWZ6RmNINjV2Nl96Q2J3Z19yNm1qbDhNWXZEZU1wRjJPc3JOQktHdWdNcFJXNGlvRHNKLUllQjBvX0F0enlpUEhLVDZHU0tPSjBoenFUenUxQU05TXA1dEpiN19RMl9wUHNHeEozcVlpXzBkQkVzVU9xdmpFcHR6M0RuMW1GZ2Q0LS1WNVlJWFVjZXlRR9IB5gFBVV95cUxNZ2R6NV92ZjlDQVl6M19JQW52a3RQOHlpdWl6cHFEbEtVakZEeEVhMWp4Q0FRUUdLQnV5bnltekd6NWozRlRRZnF6RU1SOERCQ241WngtNFlzM01TY28wZEs0Mk1CRUxfd05PWW5JQW9FTGthM05yNU51MkRkUzBGbmVJMTE4Wjh0ZHVjWnNPaTVWWU5SM0JNMkVZZHhEdkVnODhldUFSQUFleWsyNGdfN3N4ZGJ1aDB3cmFTSzZQa0dYLXVWRFVicTRrZVp1NUl2cHpmWmNRZTRMZVlDTEJMdFlSMm1EUQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Cuatro muertes por suicidios en San Patricio del Chañar y una comunidad en alerta: \"Estamos conmovidos hace bastante\" Lmneuquen.com",
-      "published": "Wed, 18 Feb 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "098e740c12cbeb5f501e75ab4c95bb6cc2c27b6322d15ada154d9bea5fbdf5c2",
       "feed_id": "news_rural_food",
       "feed_name": "Producción, riego y alimentos",
@@ -607,25 +309,6 @@
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
         "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "069de44aa4c84ac2121f49cff5ca621cbaec01517d0bb1251be2050bb9ef81dc",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Trabajan para fortalecer el sistema eléctrico de San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUM3RUlaWndRUXoxRkxkZ05xVlF5TzkzSGtWampYUURESkRPbFl1X0J1eDBib3hTa1JROU9ucWhBT0hqNC02eldvd25pclFrbU5SakRSUG9aVDdFT1dZcEhRenFHY0dSVDRCZXI2eUpSLU1TdlJjNm0zMnhTNGNBcnp3RmZFZ3RSaVhRWUZRWmZIczZ2ajBBUVlJZE9CMW1xaE05bHE4Z0J3SzNxODVMTEVINW55c1R6b2xITW1vSF9nQWs0LWlxaUhZZHRaQdIB0wFBVV95cUxQaHhfQzVYNjZ1SEcyN1BXcE5rTm5EQ3lhU0Q1cXRINE9PRy01WXk5WjhOdmRuMFNac3NXcF83TmdtWm9XN2RpZE5xTzRIb1RiTTN1S3hWb2l6YnhPUDhyMzBxVzJBVVdpTWREZDkya0x0NlV1Wk1nUmJ6aldScWNVVDd3aWRvTXlKU01ibUNCZmdmMXlQS0IzbVVkS2hZcWVMd3hCVU5KcWROSWhKRmZhV2tsS2ZVZjQzSmMwNGNURm5rREtLV05zdDRwZ3RGcUJmcW44?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Trabajan para fortalecer el sistema eléctrico de San Patricio del Chañar Neuquen Informa",
-      "published": "Fri, 13 Feb 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "gestion_digital"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -653,23 +336,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "586e1a7d76dc90e8b44f6eab0c85c010000341b0a2bb3f21201615b88eec29eb",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "El EPEN continúa trabajando para restablecer el servicio en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdE1oOEI4aVVRM2xzM0RXdzBoQ096QzNaUk9NbmlZYjk5Y0t0LVhoamNBOTM3eEF2bzV3U2NiSU1wc2lCVkg5YmRWd2JpUW5DcktndW1VQlNjRFFFeUlBU2ZFdy1qd2szNEZkMGw4NE9yb2RmeHpfcjd1VHU3WDBFRzg3dHI0SXI4M1BOYWFOeXVoOWJPTFF5bUtzcUFBXzl3VWxQVmNLalpnZXdTRDlVdkRhZzVzeWdaNUJyUlRxSXdVNmhtYXFPVl9ObG40Y0xPZ2YzbHZBc0xIcm1f0gHiAUFVX3lxTE91cG0yZ1lYTUVmc054cE4yZksyOWFEcXNieGNxbDlEVFVrU3pEZWFVdG5sX19VZWhfRUV2Q2lBR21JZl9FU1RQbHpYbGVCVEtkMkVNbFAwMVlHVzJ4OTBmMEFQM3ljNmwxZDN6T1lPWU9oUFN1a0N4ZGdkeHpKeWJnMVNXWWxPYWEySWlnSy1kbThUa3pEN0Y4ckxrUUQtem80Y1h6QktvN3gtckFhOG9TZVRINkx4elpzc3VzakFVSkR1VDluSk1JTkNJakhEZ2pqd3FBZ3ljRXBiX2U4ak9fa1E?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "El EPEN continúa trabajando para restablecer el servicio en San Patricio del Chañar Neuquen Informa",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "1120f2b4d748f78cda624ae117c0e4585e44f2055bb28a469bf07df44a29067a",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -689,40 +355,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "b68851fcdf65d745df1ff3ac03128118be477336b1baf59ace89372f1476a8b7",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Caos y preocupación en San Patricio del Chañar tras casi 24 horas sin luz - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGUxUzRNdXJSV2Fic2Z0Y2EtcUJaM1VpdE1DTG5CMXZEbWIwTi1PQU5ONjJoUndfdjZfTVQyNUhlemREb2xJWll6bXRmMHk2bHZkblppSmdVc0xzM3FfSmluRmpoVDdkQ2x3Y2M4QXNGZF95eEdSTnlGM1lFUDVNaGM1SFdQTmNOb2tLY3RVR0UzZ0YxQ21mMXVMeEdPZE0zLUlwOC03MNIBrAFBVV95cUxPczBJZkJLbzgwODVsR1FpenRuZnpxMWVkeXo1VldXcmR4Mnd0QTl1d2tQQzh0cDc1QkF6ZG4wQk02dDNVZDlpR3dLRmlvRXB4ZFA3VG4zaTVzc2VJUFczZG1qM0piODdvOGg2Mng2LTNyby00bThhUVgwY2hqdVQzekt6WVBKYi1MN1hSSVViWEphT01zVElDYXZFYWNCZ2hjS3RBQWVWNy0xUU9h?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Caos y preocupación en San Patricio del Chañar tras casi 24 horas sin luz Lmneuquen.com",
-      "published": "Sat, 31 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "90ff604e9224c663e12dd692cdc0e0bda193fa03cfa0fa93367e1a9abaf41d2d",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "La querían desalojar de una casa en San Patricio del Chañar y amenazó con saltar al vacío - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUJzUThXc0dUcDN4Zno2eWZBT0JGYTdhbUNkNThuRnVDU0hrZ05zc0llOGZvam5HWllCMGZoUUNZcktPcU11RkxGM2dZUlYtdUFKR2RsOTZmNTd5aFhNMjY3cnFZaWF2ME1EenpEVXhqQ3BOS3ZvXzBqWER0M0NBUDVSWl84MjRJWmlGNDkzMkFfTWdRSkhYU3hNMDl1LWZ6bERSVk9qTmRGX3QxVUR2WUtRdUxsd1dvcnFxcy1VMNIBxAFBVV95cUxQNmZpTUtfVlo5VGNYcTBfak02MWRaTDN3VnFDdWxka2VhOFIxQVVuZlp4V3hCMnNydU1FZjFuZnk4VjVVTE5mNnVRYTVZRWszSGxwNWhTc0JsX3FTUlpxZTBhUkRRUllBX1hZbUsxT2ppc3BwRWxXVC1pRU1IanhxS0NONkFtUVd6ZWJtejdYVzhSQmcwejlHb250WFc0N2FWSWtfNVpUVVJPQS14dDlZY3RzOFpsVDZyMzdBdWtBM2hLSGVx?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "La querían desalojar de una casa en San Patricio del Chañar y amenazó con saltar al vacío Lmneuquen.com",
-      "published": "Fri, 30 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "cb94329c0337595b45d7da0002d745339d9785169edcf420ec0ec4382bb4edab",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -734,7 +366,6 @@
       "published": "Wed, 28 Jan 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
@@ -782,59 +413,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "e2a38e35a9f8c9ada624f1fe52f3b1783a465f52dd86ba0357a4f5b26c04694f",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "San Patricio del Chañar: crearán un Parque Industrial Sustentable - Vaca Muerta News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPek5CVTBMUlA5dXRMNExsd2tleHg0NmxDTHBsNmdUQnFtOVkwVU1Xc1ZnSW5peGRyR0R6Mm1BS1c1NUo2bWdjUEpGUkpRV0pFWDdtSnppUVJKOURZalRCQ1pLTXJvLTBEeTIwWDFEZHhLcnFfQk8tYU1qLTdqZHdWeE1ESGlOU3hjcE9STzhxeFJ5WUpTUXlTY1BYWi1uazBOS3pVUEwwSVpjd9IBoAFBVV95cUxQWmIwbjJicDI3UGRtREZ4QnpKNUhmTVpNX1NubU0zVWVoYUNSWmZVRlFpZ1hHWnRaSXpFLTRxVnkyN0FaemhKdDZ5M21NdDJJMFhqWHhhc3lURFNJZUxjMURlYnNNdl92SlBCend6VUNiT3dPaDZndXBISVZydXktajdubFNoaS1Pa3E1WV9YMG1BaEtpUVZXcUY2SDRVbDRJ?oc=5",
-      "publisher": "Vaca Muerta News",
-      "publisher_home": "https://vacamuertanews.com",
-      "summary": "San Patricio del Chañar: crearán un Parque Industrial Sustentable Vaca Muerta News",
-      "published": "Tue, 20 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b0256ffc7e32f24bf035610afb080cfd5d2122ba13cf64a5af68fc6f19838727",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "San Patricio del Chañar: crearán un Parque Industrial Sustentable - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQenBQOGtHVXYzMWo4NGdSSWtxNmktVG9yWWhwY2wzOHNiSEdOTFlRRXdKODhCdFMzNFZXZ3VJNHJGbDBrMHVJNThKN1QyVDN6dHVPNVJwRl94NENYWHloS3AxMGZWOWw0TnlpRVVaZnBzQk1KRk16ZE9ZNWhnaHJ3dnZEMzBXeTRaWjVLa1FxNWtjQUVtTnVZTUdCNUZKd3NVQUJXV0tXYmdvZlBHTHfSAbMBQVVfeXFMUGxLUjZMSjVZek91eVpSMnp3Z25MU3YxUk5kam1HV2ZiZU9wNGlvXzR0S2ZQTXBHeHJpTHFOak9IMGZYcFdDV2FpNmRVV0lWNXJWRjQtSFpET3R0UE9pUEVZZzBRaGUxNHhoaFpwZFR6R3JFOFVvNmhySVZ1VGIzendWQjV3VktBVXM1UHAyZUY3WU9NTV9ZamU0VGpJYTNRRGpIbGNLRUtWUTBvZFVXMUs3Mm8?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "San Patricio del Chañar: crearán un Parque Industrial Sustentable Lmneuquen.com",
-      "published": "Mon, 19 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "62765020dc347e3868eb820b643d766b4763420a5835d004cce9dfe09dc4e347",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Con la mirada en Vaca Muerta, San Patricio del Chañar firmó un acuerdo para el avance de un nuevo parque industrial - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0J2SHMzdWZOcXNnNVU0U0FPVHk4MnZwWHpHX2s2MmxfNWpxVmk1WmFIZk0wcVZUcm90QkpuLXdGbEhWVWtfbm5JM2lOMU9jWFFRZG0yNEY3dko2b3VvM2traG5DLVVoMngyMzNFUWh0dnZsTlpwZGlJbTREbzh5bGpET0pod1FPaHZBS3FxTjg3QVdBcHQ3VlpzUFIzYXg0cy14LVRGQk1nbXpkWmJwUkV1T2h1VlRWWl9qTC1hdW1STnhRRVdaN1FHSGFrREJNVDNjTnNCMFdiU1NONG1pX2xiaEsybXRtUjU3eNIB9AFBVV95cUxPVFlaLWRmSEVvWVphbTdtaHU1a3lpUzI4SHNVbE03U0FvTzNFWlBGS0RJc2lKUm84N0xLM3B2YlBDcUw0S2FqWDIwMzFpaWxxdG9oeUNsaGR4QXNackViT2toUE1zbV9iMFNZOWota24xNHdySmZmNEo2RlBxdG1VdWpfbXd2N0lmVFJob1hzcmpJVkFxLVhRT3NmRFA5dG03U1UyVVUtVGtmZWcyVzFZUFA3ODFXREdEV09HcHAyWmN2ckxBZHU2VTRKbWZuMVlqV0lSTHZfaG1vSVJGQUJudkhXS25zUVVkaWF6THBRdVNhcWN6?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Con la mirada en Vaca Muerta, San Patricio del Chañar firmó un acuerdo para el avance de un nuevo parque industrial Diario Río Negro",
-      "published": "Mon, 19 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "a2a32dd93aaf24dd4933cc1dce1d5e97fdaebe3d156fb0c72439b400ec28e908",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -854,95 +432,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "d56472c84fcb12bc55e7bce84c3dbc1131ad538e762080dddfd1165ea1db13fe",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHFRclZxXzg1aG41VF92SzBxT19kWjFfTlRZLV9xazhoVmNPbmJyVFdNUlp6WF9yNzN2V1F1eEEyVWw0a1R0LXozcUxLRGlxMWpibHhjRS1CYXQ2clB2TF9tZVFCenFmSFF6TzQwN1Z3MnVHZVMyZjVhTW8xOTFjTmc0anZEaTBjeVVvUEs0VnNhU1VfdkJ2NWMxSlVKbjBkOUFzbWVnM0xuVDJOZWdrYnYyY0lVMjdkc2hBbVItYjdVT1NUUm4wVHZlQmltb3M1X2fSAdcBQVVfeXFMTWVTb0Fkb0RkV3lVV25WQU1KR3NFV2VOSExNLXAwRjFDdDBzUU1IQzBVWndHUjJkT0czQmUxdi0zaS1NZXZ4cU14cHhtRGhTWjVjeGZsSDJXVlByYTM1eUFwNG8ta3prMlhpRmdYOGVlNmN2ZVBnWE5ER3o0UEpyaTFXNHlEUWNPNkJTUVh5aVNMREVjVmpsSUJCYVRkYVF5VHVIMjdHeGxPbkprek9VQktJdkw3QWxSYWQ3Qjh3bkxrdUd0YThnMDRQMTM3dlRUd2R3RTB5ODA?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley Neuquen Informa",
-      "published": "Wed, 14 Jan 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "f9529af7e7bd7889eb48d7ef2e73af38e8602b97fcd3a8362d8661c99f50595b",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "A solo 45 km de Neuquén: San Patricio del Chañar, el destino perfecto para una escapada de verano - Minuto Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWpzX2pfaFhRTFg2MzhqNHR6cV9aZUl0TmZXalI2cnpUU2k4bWI5R2E3NlRLanJLWFVMb1NORW5ZQl91TDlqRFhQRnBhVklSeVRJRlNONEREaGFnM1ZCMzlISmRoZGtCSC1pbUdsZUJkT3ZHNHdidHhpcDBrZGo0dzBMVmRKd0JaM21iSGFXRDJsRTNqTGQtQ05qUVVYSDZQS3ZZN0l6bjE2elY4bmFHUExnUW9tSFlVZURpOHBvemNQYzE3QzU5cnQ2ZVlWUndmb25yTGRITFZaOUV4elVxdV80bGpuaF8t?oc=5",
-      "publisher": "Minuto Neuquén",
-      "publisher_home": "https://www.minutoneuquen.com",
-      "summary": "A solo 45 km de Neuquén: San Patricio del Chañar, el destino perfecto para una escapada de verano Minuto Neuquén",
-      "published": "Sun, 07 Dec 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "07a89cd8bfc03773bce0ba6656d026b01a0296e9a5eaa0c812fcfa8835a9f249",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "A 45 km de Neuquén, San Patricio del Chañar abre sus puertas al verano - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWxESktUaXl5QjhfNEpkQmZkTUlEZEdrWFpFNUVsNFVrZ3N2Y0xLdUhZcVRDeG5YSGh1VnFuc1dyakpDelBSMy1GSXc0MEJqOHIwbU85WS00UHU3RVdHbTcwY0x6RjlkQnpUSDA4bDhVRTE0NkwtT0Q3VTZ6aUF2NFZQWWFMaWVLNTZ1RUZ3TC1QOVFtR0VlWU5NNUxfWFlYSHpHa2xPRklnRlVNZkF3ZHY4YWpiT0tyM3fSAcIBQVVfeXFMTXV0c0xhUVUxV3R0d2JWWFB2cUFDUFNaZk1pVW55M21ITHJfdWY1ZjVYMkRWOU54aGJxY1dma0ZETkZ6a3dNdWd4bUt0S0c3UGNwX1VodjBRaUFPS3EyRHVEZGU0dmZEcnhGN1FjQTBwc1VDMlVFZE4zNEd5UHN4RDhIbUZvOHQxaThNWUlWNGpUd0hBam13b05NNjJ5SFEyRWNVWUtkTG1YTEg1dC1IVE9yLVZ6TERqRDdhSGJKUnpLX0E?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "A 45 km de Neuquén, San Patricio del Chañar abre sus puertas al verano Diario Río Negro",
-      "published": "Wed, 03 Dec 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "ea3818e8190559a18befc3a67100a561e0a3b6ad0b4b71c2b675307d5f712cd8",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Tormenta de granizo azotó San Patricio del Chañar y daña cultivos frutícolas - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVFjam9mcjFfYm1DajFoZmUwN1c3aWZXZGR4ajhaS3FobmRGakNnSlktQnJ0TENaRi02ZkR0Qy1HZjh0YlF2TFlmam50cmc0WVpmcXNTUXo1dHZzSnUwWGlsQ0RJS1FRTlFVeTRhSnIwdDlZUkphZEp4MzFJckctVkUtR01yUGFQYVZtd24tMDIzUF9USGQxUVVDNlNVQjlUSlhhV1R3cjViLXlMcHBfM0l6V1lfTzBqYy14WXQ3SdIBxAFBVV95cUxNX3R0b3dSZnRnRWpPQzZ3T1JyR2dEbEtrNk55My10NGhZLXdtNW5iYzJjLWtEMll0bzBIa2k0RUZsVGNNSXFReW5xTVNxbUFGU2lJLWFLU3UtXzFyNEtjc3FEWmo3bXhnMFJCcmtzZHZfeTY5dUt3WTV1bEVrMnp6Ti04SnlZM1RSU0c5NFBja3BnRmg3UklMeXNFOU5ZRnY0VjUtV09HMFlmQmt6NEJuRFl4NUVXR3k5WUcwbF91TXY2UmZj?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://masp.lmneuquen.com",
-      "summary": "Tormenta de granizo azotó San Patricio del Chañar y daña cultivos frutícolas Lmneuquen.com",
-      "published": "Fri, 07 Nov 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "5ae3507037341b3973d77f8d412bed7ff340fbd77423ec6fee848e4795ab7306",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "San Patricio del Chañar: hallaron sin vida al hombre que se arrojó al río Neuquén - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUc4Z2RQR25xTHB2X3FUMFJMQzBld3RqamJ4MmItSVNwSExBM0dmREthdFZnR3lZbnVQR3Q3Q1hMT0xVX1VlQ28tZU9FUHRBOWFsdExfRnptV3VJcWJ2R3ZSRUZNZDRUamQ4dC1wZW9fQXBJQmZrSVNLUFJzdWtKcGJKT3c4NDdpR3hiY0U5UGNTMnVaMWNNQ24yVHhNY1Y1Yk56b2hVbXNqM2xpN0tXOF9UbDF5MzZBTnhN0gHAAUFVX3lxTE1aUkxnOHhpMmw1bzdWT3FFckhXVHpqdEF4cUZIc21iY0NyZHhILW9GTjctN0NzM2FHd0xqeHdrZG85d1RURFZPYURqd1dXNHlHTUNqZ2RCTVhjUVhPV3pEWjJtd2pXRE9wemZCWlhiYW5kYmZ6c3RJNkNYdTlIdTI5enRnTDhqMGxLeklTQmhueWVHMktacjYzMVhvcDBEaEw3RzhaQlBWZXRtZDFQdWM4T1gwT3dNVVpPME8yZkwxUQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "San Patricio del Chañar: hallaron sin vida al hombre que se arrojó al río Neuquén Lmneuquen.com",
-      "published": "Tue, 21 Oct 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:25+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "a76276ea6b2a570a3ce70e096deba5b855f359cb3fcb9cb1dbb1b1f874a0e9dc",
       "feed_id": "news_rural_food",
       "feed_name": "Producción, riego y alimentos",
@@ -954,8 +443,7 @@
       "published": "Tue, 21 Oct 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -973,77 +461,9 @@
       "summary": "San Patricio del Chañar: nueva fábrica textil para Vaca Muerta emplea a mujeres jefas de hogar NQN3",
       "published": "Tue, 07 Oct 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:25+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "034d046ed46a751e1096d2b5cac501b98d8e95bfed9e6bea89051e2505636e08",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Jefas de hogar de San Patricio del Chañar trabajarán en una nueva fábrica de mamelucos para Vaca Muerta - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXJXWi1KM1I3RU9Xb1JGTy1vUXBaa3JnRWhjR2I4VEFZN2RBMU9HbmRxOHpTbnBJcS1OWGVJME1ucGJlei16cy1IN01MTmVkYXN3ZGlzbkZCaHZFd29DR2xrc3M4dUtUVW00ZHVuMzl0ZE9UTDBTZDR6SGNzZF9NOVRCSWx6cEZTcFNWSUhfc2E0OFgxVEFVRWF2ajU2US1TTmV1RDU1TnA2aDN0Xzljd1AzaHF1Rnl6VlJzOEV2VjlzOU8yVmZTQ9IBzgFBVV95cUxPdG1MZHdpc05rdjNid1RoN3V6YUhNZXRtblNBdl9OZFFJQnRpQ2N5R2dMaGVGRW1MS3FWeGNCYmZMQmVFR1o1OEZ6X3pjcG5VdVlXU1Y4aGQxT1RaU1RIRWtzTlRMZWxCVnhJZFlKZm9kYUtTclpIekRDNmJ0NXpOT1pKTW1EUzl4UElzWC1PNFJiWHZSSlhTTFJfblEtSHFDdWExbnZrOFdSa1JnVW45WXZEaGZicGZIbmd0b1VBWmtLbFVMWlRXNTZVRk9XQQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Jefas de hogar de San Patricio del Chañar trabajarán en una nueva fábrica de mamelucos para Vaca Muerta Lmneuquen.com",
-      "published": "Tue, 07 Oct 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "3dcc0e4ac2ff769978b8067ca6660fc0fcc2c9ca53dc9870cf14558c3be191c7",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "San Patricio del Chañar avanza en un proyecto de desarrollo estratégico junto a empresas de Vaca Muerta - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOTI1eUMxSWhOMHpwS3JydXdxUjFVWkZEbVNEM2JlUFFQa3FyWVJQVTQ3SGpaVk9zYkFpMmVfNkJmOTF0VzR4ZHJ6OGZHeVpNeEx6ZWlDYW1qeFZZRE9Jc0t3S0tiMklfbGFmRHlTeVZTbGhucGkwSFIyVVNHNGhaVWp6MUxhNlppTUs4amdBdFZKaDNITkJBdkk2SU5pUU8yTmFNQzJLTU1XT29ySDR3MGJoMHZXRzN5aUM1U3hCSHBBTTZmTTdRRG80ejFPdG1waEo40gHYAUFVX3lxTE8xLVlZOUYyWElORFlOc2ExV2RUbWZyY1RoeGlCcVc4QmoyVUdlRlcxbU9zbXN6cjlScjZSM3h6T0FINTYxNVlhMGM5ZS10ajk2M285enZRVFFfanNFemhkLUlMWTNuRHlOcWtjZzBxWWxEbkFkYndqSnFUX0tDdnJiM3RZYTZxN0ZOLTl1LTFtekdJMVNudjViNjhxclBLdnI5NjRlUWdQT2VJOHBDM3JqeFBycmZTY0VPUEJhNE9UZ0NxYktMOUhsaGFLemtDU1ktay1pcnAwNQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "San Patricio del Chañar avanza en un proyecto de desarrollo estratégico junto a empresas de Vaca Muerta Lmneuquen.com",
-      "published": "Tue, 26 Aug 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "859c32c4960643b29027a230bb74d371b2a5e9e504a42b87e3c9e032151d2534",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Las petroleras también se suman al plan para pensar el futuro de San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUVJVldXZ2xFOWFwTnBkekswb1RvQ2pUMnlLT2pyZHJ3SXBobU5DWWZxdk4xNTBxMU1nbjhVYzh5c3FQTDl5NlJBQjVFd0FUZTl1ajdSdGN1VmZndHZwWGJlR19ZS1VNSFVWN1dHTWJwZmwtQzhFMkE3dW94M2xUOXUxU3F5VVJpdTJhU1dtNm4wb2VOREg3UnhhMkNndkctVU9nMkRFN0NsNVh0cm43SW1lU0VKMmNfeVBCN3E3NHdUZGIwWU0tMTc1VzlNUdIB1gFBVV95cUxNQl9nRzJzRDNXMHpRV3V3TVpvVVU0cUpPaWl2MHAzTnZFRkEzNHVxbU9SdFpnaGlYRFdEVkhKUHdzR3FhN2ZrVk5VOWpvRHBDSC15cjRTZTNramF4ekV1aWVfb1NPbGh1ZHBfb3R2SEhuTThmMEgtemIzRUVMUmo5R3UzcmtjOVdFd0ZBYmUzcmxiLW5yQVN2QUNVblFDSEdkaThQdjJpX0FCelBnbk5MQVpfaUwyU3ZRTmdkRzFGYUVUc3ltSmVUQ2pTbGdsV3pmQWR5VTlR?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Las petroleras también se suman al plan para pensar el futuro de San Patricio del Chañar Diario Río Negro",
-      "published": "Mon, 25 Aug 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "turismo_cultura"
+        "economia_microempresas"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "48906aa944470d827aa2d293f3a0541ee923e82246f19bda427c808ac95adeb1",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Nueva oficina de Registro Civil en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmxlSW5VTjl4RzNQSEpjMmZlNF9uU1V2UVEzNlBjWVhwMlRIcm9VTkZDYkEwRTQ0am5FaDdTSkoydDFFbm1IelZmMDBQcTZNck1FZUZtOURWazEwczhyZ3RsRG1HTGg1SG0xdXJlSWlhcW1iT0VHOFd6cDBKQzV5U0VhekdsdnQ4SHhqellWd2l0TENTek0taFpHVXYwR3NjZGU3ekpxek1oVVlJMUpSUjFGYnJZeUhYM3p30gHAAUFVX3lxTE1HaE5mVnhWdTdELVkwQ1BzcUpETEFQN21JSEpwcDZfZTJ2UWFld2dMd3JJUk1SUU1maUdIZjFGVWs1Q3NCWkN2VnIyUFFuYV9XSWY2Wk9JcGNuWW8xc3k4bmpia1dvSGpHREpCY3RtalhGWTFXWFZnai1fQW5EcG1yeTk0SDN2WG1xQnZaa1ZWZjZZRlZ1NUxFRzNUdVhlV2hfMGxpVGJjd2JEcXFvUG5Cc1k5bTljYVM5TTlIRDlkWQ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Nueva oficina de Registro Civil en San Patricio del Chañar Neuquen Informa",
-      "published": "Thu, 21 Aug 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1060,121 +480,12 @@
       "summary": "San Patricio del Chañar: nueva autobomba para incendios industriales Neuquen Informa",
       "published": "Mon, 18 Aug 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b0b186562f2ee34ff584474eb127796ca47b828ece2f515aa1453daf3c908e31",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Dos muertos por un choque en San Patricio del Chañar - LU5",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDbjY4eTgyWnJZeDFNLUg5eTB5RzMtLUh0V2ExNjc0cFJpOElrRnBCTDF6YjBoSElnWkpxNVlRSjBlYkh6TzltRnNScU9rQWFXS205X3g0TEJ1MW01S0p3Z3BjUWZCMkVoNlJPMTU3MXM1QzNYQzl4UXFfVQ?oc=5",
-      "publisher": "LU5",
-      "publisher_home": "https://lu5am.com",
-      "summary": "Dos muertos por un choque en San Patricio del Chañar LU5",
-      "published": "Fri, 01 Aug 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b0cee51a229cd772dffeb4f08c842e4eeb762bb768ca1a847076c2c485944b30",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Grave choque en San Patricio del Chañar: murieron dos estatales que iban camino a un acto oficial - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3Z3c29iRXBBMzBqOVFOVjZsZHlSZ3JTZTZfR2w4YVNyTmpZMWF3THVzQ0lsX3AxUFkyaTRhc1JsZzg2akVaNWNKb1U0QUV1SXJQd0hIUGFaUWJHUlpMU1h4dGM4MExwOWdFcjV5QWtQVkdpbmNvM2x0dVhVOE5tNllBczlzT0tORkhHVElFaTNtYzRyU2FUN2VvWHpEbEFaTGJfeDhGMmNJZndvb184eEVMRl9xZkdlU193a0o2bFJpVHlsNmxDelFUZGZGcTM5WHE00gHYAUFVX3lxTE9PVnBKN2k0T216NHRBQmFzWDRVV2dDb3ZjX3lDdnpmUUVfVThiQjdqejlCeVZzaUc1U3h6X2lOWjV4VHl0aURnemx0X0thVENUYy01UF9uN2Nrc1g4T1E5bk5yalNPNnNOX2tSR2dZdVpOemttNENZWWpfdFd5amFsMndYaEZaVDZtWE51YVIyTXVUZVVETmQ2TkU3aUtuUWQ1Vlo5RW5rTjZiQ1c3ZUJHSkVrUGFvNXItWklydTdxQzZndTRVTDgwT2wxRTcwdUZ6YndCb3ZpWQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Grave choque en San Patricio del Chañar: murieron dos estatales que iban camino a un acto oficial Lmneuquen.com",
-      "published": "Fri, 01 Aug 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "servicios_movilidad"
+        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "01ae40b6aac9a9965f6e6ec9bf2cbed40d1178e42018798a4f570df07ffc1383",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Despejaron la Ruta 7 camino a Vaca Muerta, tras un choque múltiple: dos muertos en San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdXg0TWx0RGdfSHBGa1hDZWVEYmQ2Q2pyaDd2c1plbExDbzdOaXNHRkZUSzhqTWFLYjlPVk4ya3NBRjZocmEtMGZ1bkVBckxfZjJBZy1YYzBwX3NPVnliaEdXakMzMDRwWW9QMEdPY1pscG81bHJXM250OHB6X1U2VlJ0dDNVNGFoaGJjS2J2MURDU3UteEN6c1JWWnUzYV9TTWtuV1NWb0RWR3JFcnVXMzBtc2pxZ2hFMGpPYVBmV0NQcWxHVUVOaGRtN09ENVZZZVZYNGhibWhZblYz0gHkAUFVX3lxTE9OV1RwblVFek5GYkhobDMwQ25RZjFQZFRSOE5TczYzVWo2VWxUNkFCSTBEdGt2TFdaM25GSDFkQ0lVMU8xWkZDZXFRRHEtc2swTFhWSGVEel9BejRFWWhWdERicmNGYktWendqMkRRZVVEYWxZeXcyWlI5YVdJUi1OckFTeUg1enFPTEFMM0JvWEpUM0hEVm5rQl9Td0ZjcDdCUmVqTWhHanpHMHlIYlpYMmJZQUR3b2tWekp6b2dVY2owOGpmQ3FDazFybi12M2tpWVpBQk1ZbkpfMjFXMnRmbFpmMw?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Despejaron la Ruta 7 camino a Vaca Muerta, tras un choque múltiple: dos muertos en San Patricio del Chañar Diario Río Negro",
-      "published": "Thu, 10 Jul 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "d4474ad99fdbc0d9f88118326cec0c0879dce30dd9f11025e9cad6ae4554ca39",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Grave choque fatal en Ruta 7, en San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnZva3lBOElpeURVWEVxZms4U1dSZDJ5SVJkOGI5OHpJMWlNeU1nV2pkTnBoTDkyREJjMjd1a2NOYWhWcm1IdkpNc21OOVBWMVY4ZE9seUlFcGdLeVNYTFhDV1M1alhmeFhnN0xKMURTaWlkdVM1OWgwNXBfUmdsLXZzbUE0R2NlTFhDS1AyUi1kMXBPeDRXZXY1MNIBoAFBVV95cUxQelRqdnh6SmVaWGtxSWR4TUhDVUp3UXVaejZkOWlJc1Y0UHlqY3llSjFEcXVtS1c5T09ORVNiTHhqQmpuN0dRaXBOV29EUWhoQU1YQ0pQWjhGSzZCYVR5MjVwcnNKNkZuYzhYdGluRzFjMTdUZTlzZklMODI3ZUszNHd2R2hubGRWY0NzVnZReWhfY2xZcUFuaWRKRlJ0MVNP?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Grave choque fatal en Ruta 7, en San Patricio del Chañar Lmneuquen.com",
-      "published": "Thu, 10 Jul 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "5abdef54dc38a160dd6354bb5f76fe91556a1b135d99f57c659352c3bc8f47fe",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "El lúpulo se afianza como cultivo emergente en Neuquén: ensayo exitoso en San Patricio del Chañar - Agroempresario",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT05NaDYtaW9OYnJJMXNSMEtVQk1VVGNsVTZSRXR0emlwQTM3TTF0cW1ELTBFZURDa2llaGM3ZC1NU2daRWVlOXotUkxTaFJfMmJLZ21Sa1NQOGtGT2hndlh4eVB1YmtqZFhqNWZYaUNDNC1SU3lGMElVR1l1QjBvN0k2VUdjc0J5WnQ5TTdHelpYeEZ3enlaNVhmaXg5SnpZdV9hRjJGcnhIdmV1cGdFa1ZySkhfS3Q0UmZ3aUItaUtCQ2NndGFLcUtrTzVHQngzSHFYZnE2VHlEeEU?oc=5",
-      "publisher": "Agroempresario",
-      "publisher_home": "https://agroempresario.com",
-      "summary": "El lúpulo se afianza como cultivo emergente en Neuquén: ensayo exitoso en San Patricio del Chañar Agroempresario",
-      "published": "Mon, 07 Jul 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "6e25487b95d35fa4b9f5229b16ba86ac6335b7d35dd6f66e49898be6a6450fac",
-      "feed_id": "news_productores",
-      "feed_name": "Producción y productores locales",
-      "title": "Atraparon al repudiado ladrón de San Patricio del Chañar con herramientas robadas y lo volvieron a liberar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUNoSUhCMkw3ZGdXWXZsZWVLRW16RnRRNUI4OFk5dC0xZWpaOXRNZENiZzZYYTNTdE0zS1NFUDVTSlBfaHJVQkVjcWNUT1RyLXZsZHJKWDM4dVNweDNBVV9SRnM4YkRIenQyNDBLZEIxNkkxaERtOUZwZmxYVEhoaGtIZGJMeG81SkthLWRlTm52RjM4VjZXWlRXVWt6eGZkUlAtamdwYzJlMHZacFA4c1dqUkt6alJFMGVqZ21zZEdsRmFUUU50a2NRaFR2QTBCMGY0TldLLUZjRGvSAeABQVVfeXFMT3I1NGNLQnBHVXBPdHlsRGxfM3NXRVV5ODFCc0RFWVlPN09iNTM0ekR0dkxtdkh0STZ6UUVZUmFXTG1xOVdmTzJoVGFtc3Vxb3o1dUJfNjloRDNCTlp6SDczVlBYRkZCZ0dTYTJudEhzYU5nSkREclBLRGFTVEZKV2h2YVlDS0Yyek1wYktMUnNYWUcxZjVpZlJmR3pGMElfUjg2RWlFU2FXWDU0cER5UndVMTh2YURBQnZTaGF4bnp4YjMxQU1yQlMtX0Z3MXo1YU9tSEpvN2hKSDhKQmJSbEI?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Atraparon al repudiado ladrón de San Patricio del Chañar con herramientas robadas y lo volvieron a liberar Lmneuquen.com",
-      "published": "Fri, 04 Jul 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
       "locality_match": "confirmada_en_texto"
     },
     {
@@ -1190,25 +501,6 @@
       "detected_at": "2026-12-11T22:09:23+00:00",
       "tags": [
         "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "f258fbcf816969b1fff0547dcb0f8f5b56e4dbe44de1759eebf7489140c80a79",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Corte en Ruta 7 en San Patricio del Chañar: los sectores bloqueados - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdXdrWndiVlEtRzZ2SzZ4WExBMGNvdDJOblZVajRiRnZraFF5S3E0STRGdHRsQ1ZvVnQwN0dwclV5aHlkckVmRHlyYUF3dXE0T05GbF9EZEZqMzk3MWh1WUd2dTNzRWFUNF9Rb2xhZ3ptWXRDU3ZwZllXUHRVcEZNb1RkVWlLNTRGQVBnYnEwWTN0X3ZFQWJHOVRaSktYaTlEdmtUb01B0gGrAUFVX3lxTE9IMFhycDlRUWU4ZE0wQ1FJcTh2NFBWdHEtdnhEUEpSbXdKMzNyWVhza0hMV29Ta25vMnFfZ2RmMF9HMVFNWUJpZmsxZlVuWjBzV2lkeDdzU19UY0x4eENOeFJCRGVyb0xGbHFQbW9WN1k5cUFrMEhUV0VsRXZXV192cVFHZ29pNkhXa2VpQzZzamowQksxc0RDMTlZQk1NUDlvZG9HRHZnREt1TQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Corte en Ruta 7 en San Patricio del Chañar: los sectores bloqueados Lmneuquen.com",
-      "published": "Tue, 24 Jun 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1235,25 +527,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "d3980ad8148339136535546437e44433ff17ab9e818fb981b6fe7af49eb30f7a",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "La Policía desbarató una banda que vendía drogas en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcDRTc0hncEt1eW1tNlZUV3pva2J0aTBiU0V1a2piMVFaRFo5WUtzeWVncm5scmd4YWFDS3lvbzl3bXZtN0RRTVNLYjlqaEctYkJKZ1ZNWjdCWE45bXY3alJMOEhDcC1GY3dWSTBwaURCWnBPcDVicGlYZVhvdVBLaHZRalotZzNoTUpiNVFIeFp2MGRCOFprcHNHWktWMTU5QUIwOV9oRE9heEJtcHVQeGpGaFEwZVBJR2JRcDZSWlVtNkJRVEZiazUzLVFqV3U0SkHSAdcBQVVfeXFMT1k5QVplWG1jdWhyVWJhdXZXMzZ1QVVTdTRpN1RlSVozcy1mZ0Y2VXVwYVpZLU4wbU9BNnVRNWNDMlUzWmkza2pzTGo2LUNpYk5Ja0RqekJpVHVUMEZScUdnTXhfVXJPUlpGTnpBT194WUhhdzN2Qnd0c1N3WU9IQ0tzWlNhdDRBN1lJcmZnVy0xbU96R3RWZVhVREwzaVN1eGxnc0N4dkxXSEVlREt2dktvWkpzX1pWQmFXeFplX2RyOTRiU0NNaG56dC0wWjVUWkk2VnAzZWs?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "La Policía desbarató una banda que vendía drogas en San Patricio del Chañar Neuquen Informa",
-      "published": "Wed, 04 Jun 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "aecb36266e5a3b6a2bc7da80c04d7b3c873e48b317ef143f3642b82d233e1fce",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -1267,23 +540,6 @@
       "tags": [
         "produccion_rural"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "fe12bdcf78fb9a44a261dd8f33b0ebdb8e8d2057c344aa4fcba145f97d5f5d79",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "En sintonía con la Provincia, San Patricio del Chañar profundiza su desarrollo - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWU5la0c3RTVHQ2dDYzVMbnFTRmlOdXpXQTIwQmZTU0x6ZE1xTmc4WGpQQjNTeFVsMFlmaXE4SFAxQ2dxVVNLM25hNFFiRWNpbjAzSGthVWFDZU9pM0hSOEZ6clZQbXNPWjBXWGYzUUVZLWpLdWpxU1FTMi0zSHR3elRYVGRUeDJBdDJwYlRpZ1Bpd2M4Z0c2R19UTFF3YlFta3dUN3BCU2plclRwYkFGdkhjcE9PWDZfOHdvM28tUDg5Y0JoemZtTHo4Z293RHp2TU5FcNIB2gFBVV95cUxQN0lLRWV2d1Bfb0UzM3FDcnRPaUYtV3NWSjlJemY3dVZnWU1TV0FuNmxfYTVyNkZITkdRQ1F4WHpubUpxV3VBOUZtTG5FcndrNHRXUkcyVGxVY3R6YUpLcUx1MnNaYTdCWFJiVjJBNTltRUsxbUZSU3pqUTBmdXNYMzVZMmJoVTVUYVVaMm1Vdjd1eUFIM2RINldraEZGUFo2b012THpzNHFsNk1rVXZsSE05a3p5SUpwRkJRbjZmSVVRUHBZTDk3V0V3YXNRZjN2M2FPTUtoZ2VoZw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "En sintonía con la Provincia, San Patricio del Chañar profundiza su desarrollo Neuquen Informa",
-      "published": "Fri, 23 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1309,23 +565,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "004d6f18b117bdf755a76de3df81f789bb4626c6754f080eab93b491cf78d14e",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar es reconocido a nivel nacional por su modelo de desarrollo turístico - IN Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX01WNDc0R3JFZHVwYkptOEVHVTQ4YzR6dFVUWDR5SnBZQ0w4SWtRMG9ZcUFaWTNYWkhJTTBibi1YaGt1Ui1xOUxRRGJveHBNMnp2Q1A2MDdIdlA1ektUOWt1eURXQnJnd0NTaERsTFMyQTVwRmlIWklscGNWMy1MWXBOT29NVjd1NTJackVnS2xta3VPM1dvMHgtY3MwNlhHUEJTMUMybDdsSWQwdDh1OFdOTmZ5R2MyQ0JXbjB3Q3BVQdIBxwFBVV95cUxPY0ZDcFRIS0xQZ1UzRXZDSllWTzZPdnBlTGV0Y2Q5ZGFtMHhIX3QzSXQtUk5zeGs1N1NNTVhwREl5cEVoWWZEbmZzTUN5dTBhWElZZFpud0FtZFlsQXNYWWUySDhYblpEYjV3ZnViMTM5d2hWS1VrRnBhWjFGNE9wUl9ZNTl1OHBVYkxMZ0JZODlra3dDeWRRZWxuXzdPOWJXTFQwdDh2U3B5VUEtc2FiVnRxQjZNUkpBM2xZLVhTSmJSTDRQRHlF?oc=5",
-      "publisher": "IN Neuquén",
-      "publisher_home": "https://inneuquen.info",
-      "summary": "San Patricio del Chañar es reconocido a nivel nacional por su modelo de desarrollo turístico IN Neuquén",
-      "published": "Thu, 22 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "b87d7b49f64ff5075c39e030f4a0d527586244de0e10ba0c0b75a269dbebef96",
       "feed_id": "news_servicios",
       "feed_name": "Servicios, transporte y conectividad",
@@ -1337,69 +576,11 @@
       "published": "Wed, 21 May 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:22+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "1f9c0e311a5194ea8d07fdc062b941933f26b20fc6c992b75304eb3b493f2596",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar gana reconocimiento nacional por su desarrollo turístico integral - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUVRrNmw3M0pZQ2xQaVFUbi1YOHFvUmdvRjg3d01tV3dhNUhOMkExbkNya0h5OGZFRXNFSGJqclQxcUxsbGFkN2NyYnB5ZXlmTnpjUTI4MEVEMmxpM2RNN1p1V0w1TTBVT3l3aXdEQlFWUnpDN1p3b3VLd3FGa0lsc0o2M2pYV2JVOUhFQm1VcXJJcC1BYVhHVkE3OFVOQWp2RUFEMmI1UElsbkZUeVdFMmNvcG5jUEtjaTFES2k5Q1lkT2hZbkHSAc4BQVVfeXFMTkF0VG1QWHNnVjhLZHktOXVzeUdPUU5RX0pTbnhTd2ZXQjBJSW9jSEEtSUZsRE1MeGg1SUxQZF82aTZvUW9KcmNCMGotZkdWdzFjQUVWakVaTmFpVnBoX0xKTU9lYXozNXVPZXJjUDNxTW80YmExUTdXUVBzMjg1YkU4dEllNmpnTjJvUGhKR0xDUE5oYmlXbkQzandyYnhCRkl1UzNCRDhSaEZZMzQzQnhYYU9XMGFIUlNrUy02UGtzTmh6UFIwbjFLbW5xbWc?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar gana reconocimiento nacional por su desarrollo turístico integral Diario Río Negro",
-      "published": "Wed, 21 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "658e2ff14b488a1e94662efe35088f18ecf06f6c828e375292eb8d1c345c324d",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Gírgolas: la joya gourmet de producción sustentable que se produce en San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazZrbk1aVkQ4RS1Oc1c0OXFQaUxLa1ItVnFKeWFQY3ZqX2FVdXR1UXF3a191clFBeGJHRWsyOExkaGl2MjluVEJiOTY3aVMxMV9mak1faFh2ZlRvS19mbUxQNmtldUhUWFNDNmJkVWg4Q002TnZsNWk5c29SSU9fMHhUTkRPbDRnbUxDU1RpWWE0d9IBmgFBVV95cUxNMktnN3lPaU1EUVlIWnlNeXNYRHZQWjJMZG5iNG1aWFpubjVsakFjc2FTdEVRdEhLdE55Z2JpcXV5b1NranU1OWJMU2VZWVdWcFJXSlZ1bFhqVWhpaVFzUkRhNExfenA2NUxJd3ozYm00YmR2THVUTDUzRFpKd0ZkWllrMjdEVXQwTVE3VEN2YXpDZ3VWUF9hRTBn?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Gírgolas: la joya gourmet de producción sustentable que se produce en San Patricio del Chañar Diario Río Negro",
-      "published": "Wed, 21 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "1e097ce9ab9c08988b31a9e833c823dbdb7c18e15bcd6cfab4f367392b57a562",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "San Patricio del Chañar y su reinvención productiva constante - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3pJZmNhak5vdTd3RDJ4TG9GRl9yLWUxNlJITTdGekhWZHlSVlZsM2F1VkV6UHBmaFpLWGV0WndLT3B4SUgyNjlsTFVKRHAtQzhIVXlqUUprdURGSF9HQjVrNFBpT0Vpa3hXRHNqNi1DUUF3OWVhQXRoOUhLa1RPTUt0Mmt4TEZsMUJrb1lFeGtmMjBSY2h0eG1kOU5BYzM10gGoAUFVX3lxTFBOUUZSMldNZFNPLWtKSTR3M3psZ2c3UVFfUkZrak1yeHJRWHVtUm5VTjd5dHJGS2s1NkdFdlJiWlNRZ204R01ycldfeDZsT01HSjF0bU5CNDd0cXVTaEE4MWJKTWMxTUd2RkEyOWllZGZ2Z3ExcjhMN2VVNXhTa3lHc3dxVXA5N3RCTDhQSXh3dmVPcTg4M1RtUW92SUVsdE1XTkpyWHVXZg?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar y su reinvención productiva constante Diario Río Negro",
-      "published": "Wed, 21 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "confirmada_en_texto"
     },
     {
@@ -1414,8 +595,7 @@
       "published": "Wed, 21 May 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1453,45 +633,7 @@
       "published": "Sat, 10 May 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "20063c806850eea82f5a400bddc3a21b8dab8bbc8f9bb5ed15642b39608e4fd2",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "San Patricio del Chañar: construirán 700 departamentos para trabajadores de Vaca Muerta - Vaca Muerta News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlpsT1FYMU5qc01HalVDOGhlUGlPekx3R3ozSHhlQ01nZHlpZHVKVG91UXRkN0JqR3FtaVZYbGhDdWFOWS1SMUd1V2FrU2NJLVdXN0xqZW5UOTk1VEVLYmVzWU1aNTFhUUlwRk1UdjUzSm1lbWVlX1o5aFdXRVpVSDlIcXV5bkRjellOVDQzanRjZkZER3J4bVBOTndZVjFTSkpWeGdBV0dibEgybUdPZDVXcFAyZWJaT2E3UTlzOEFyYlRqUDVB0gG-AUFVX3lxTE9ucThheFRSR0tpUlYzVU9SWmlSdlhRQzF0RkY3Q3dXcDQtWGlza1FIWllhcUxpNm5lVlB5cUhmWVZNc3NNNXVVQWQwbERfVmVDY2ttcHVOUkl3S2YwR1RORTdlcDB0VnBiQ2FEQ0tnRElfRU1KT3pGYzQ4WUFCWmc1b01lQ2VCcGpxUXItLTg0VkRNUkkxaHVkakI3VHpLbGkwcFR3REM1eVYycG45bl80clRJN2JZOHRsOGF3SUE?oc=5",
-      "publisher": "Vaca Muerta News",
-      "publisher_home": "https://vacamuertanews.com",
-      "summary": "San Patricio del Chañar: construirán 700 departamentos para trabajadores de Vaca Muerta Vaca Muerta News",
-      "published": "Thu, 08 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "10f297900b790d86963c6141c85b849e8c08461a1072fa8db8747071ef58da64",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Tragedia en San Patricio del Chañar: murió un hombre mientras colocaba un cartel en la Ruta 7 - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZGlSYlRkd0E3X1RjLTNlU1V4X2Vab0dtNFJGQXNiSGF1cUJBX3VZaEk5NmFQbEN6cmMzcVpmeG04VnhKY0x6T2dfeGNod2h1c0wyUF9ScWRyYUhQbkxvWFd6R01LeWRvQ3VZTENERm5DQ0IxVENsSnB4Ull6RTFhWFBqb2Q3T1U4U2otdEUtYmRscWR4X2pUb0tZaEl4UnNDV0l6enAxOE82bVVBU2lEanp0M0Rrc0VVQjZFalVYQ3NxMENxai16ONIBzgFBVV95cUxPaWcxcHdGVm9yY3pzZ2VaTTh1cEM0cjFpcDZqSVM3NkprTmk5MVZqUTF5dEJqdzAtNVhnUnQ1MU96VW1LYU5fajYxdmx4V2VQYk5OMFpYdmRKNm4tSzIycFJHaHJRT3BJR29GVUhxUm1SOUtOWDNDTVdteDFFRDdkZkd3dWpVUjJNZmRSWUlLZ3NGY21Hamtpa1dUZkVJM1lweF9hME1Td05MS0NvenpXSlh5UDhmbTF0V1IzR0NROHVZY1hQbjdVMXFDZGhLZw?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Tragedia en San Patricio del Chañar: murió un hombre mientras colocaba un cartel en la Ruta 7 Lmneuquen.com",
-      "published": "Thu, 08 May 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1613,25 +755,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "39dfcd7ed757466572ac2f415a7853fe38f891fb030d0afa7998f492f823b8ef",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Visita a emprendedores turísticos en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnhCWWN6djlRdlBpdU90d2hoS2FnNk9JeG0tVUZxTlpuSWptSlpURWJuZ0dhd3NxTzZDWktPOWMydV9SY1FpOUZjeEVXZHMyZmtSUF9QWjBSS3M5ekdkUEd6M1YyQ2tPZk9PcnJGTU16a2xUQmE4QTVRTnh5WFFmdVFETlU2WVZ1UTUwX1BqOEVxaGhxNDVxRExCVzNJekJUVzVmXzlseEhDLWduTVdYdHVXeHBfM3NOYVhjZU9B0gHDAUFVX3lxTE5ubHdfUXFVaXRFbzlqYkFrQWRnTWI3V3prNVhMcVliNk51OFFQUHJjM1pxRXVwM2NNWVZJV0RqVFN1QUs4dlo0QzJTa05Qa25oaEZCaVVfSlp5OGF6djVwVFV2S2FKNXBPdUhpLWR6cURVYmRPOFE2X0IwSzlvdF9ZZTNOQnMwOS03Qk11MXptVXN1ZTE0a1Y3V3FzaEg0NXluZ1kwQjBIT0t4aldOZmFxWDB4VHZrTENvYW9wcVE3MWx0NA?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Visita a emprendedores turísticos en San Patricio del Chañar Neuquen Informa",
-      "published": "Mon, 07 Apr 2025 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "a292252b307b549da5c09e69d978b2acb040e708702b9f19e58e2a8ca38a674b",
       "feed_id": "news_education_health",
       "feed_name": "Educación y salud comunitaria",
@@ -1643,7 +766,7 @@
       "published": "Fri, 04 Apr 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "turismo_cultura"
+        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1662,7 +785,8 @@
       "published": "Sun, 23 Mar 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "educacion_empleo"
+        "educacion_empleo",
+        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1681,7 +805,8 @@
       "published": "Sun, 23 Mar 2025 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "educacion_empleo"
+        "educacion_empleo",
+        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1706,25 +831,6 @@
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "719db0e32e09cb19f70482454f5f93abe638f934bd6fe4c9a130199a2fec2b1c",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "Talleres de pesca con mosca en San Patricio del Chañar, Vista Alegre y Centenario: ¡Ya te podés anotar! - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN1A4SEpQTmRYNGVNUTBha2NCTzFMWFlRakJsMy10UWlpLXBNc2FmN3ZXRU14R0Q3Z3J6S3dCUE1YZTVLcWljVTVocUI4b25SWmhYRDdTajRrdWVKaEt6aFkyczVMVEl2X19VTzlDTGVxWk5BcFhjR0NQT1lXTExhLTRrOFpFRWltaGtBcFZfS0NhbEVEc0MzUVdEc0ZyTzYtMWNGdm9uQ3dzMmQ4NFBQb0txeHJVNTZ5bXJnV3dwa1NVTFB2Q0hhUDROd0xFVmJNVHp1YmFFUktGZDZyNnJwcnhR0gHqAUFVX3lxTE1yRkw1UXg4dWZQRVIxRE80VE5RSG5Cbm9nUlZJT1dHRXAzeERzOUNXQldmM1ZhckRPdm9hNV9jdWVid05UTzlNNnV5a3NPdTNTb1A2RUFXRWhaanNQbGVZT0lId25uVGN5clBaZEYyVnUzYUhsWWo5MUU3SVh6Vi0tVEJsdnZEZThTWHpZUU9wT040Uk4taVY5SkJENVNtdDhRRWIyUXoxaXJvVV81R1VYNDhLSVRPN1NkMEc2cVIwUk5TU2NFZElNUDRkU2Z2N3BLdHN0VUJfQ3FYeHRsWlhFcm9XSjFtcmFIZw?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Talleres de pesca con mosca en San Patricio del Chañar, Vista Alegre y Centenario: ¡Ya te podés anotar! Diario Río Negro",
-      "published": "Wed, 29 Jan 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
       "locality_match": "confirmada_en_texto"
     },
     {
@@ -1758,62 +864,8 @@
       "published": "Fri, 17 Jan 2025 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
+        "produccion_rural"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "0317c2f148c0c247b6e975f3d36212cb69f280050f74700bd4390b7fa5662100",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Así es el nuevo camping y balneario de San Patricio del Chañar: Lo que tenés que saber - Mejor Informado",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdzNGZlo3TlNVTVhaVTdfSzY0VGR6WDI0ZU9TclBSMEJLOGxPOXJWcURXbjFZN1BtNG4wUnBkY0xSREw2TUxReTNEWE9zVFZWaGtGNGwwVnFiMU9WUTdUTmFBWGhnM2o3R2RLbUFmNUdSLWtIOTQ5ZUZoSlRCc0tGZnFoM0RPdUZfSlBGemNDRGZ5TDV3Z21SMnUyNVA2Rk1qQWZhbk1WcElieURkcjZiYWV3alB5MEJIdHlRblhoVHRTZWs4Y1h4YTFFREYtdFpsSzRyNlVfM1lVeTRZb0R2RtIB4AFBVV95cUxNdzNGZlo3TlNVTVhaVTdfSzY0VGR6WDI0ZU9TclBSMEJLOGxPOXJWcURXbjFZN1BtNG4wUnBkY0xSREw2TUxReTNEWE9zVFZWaGtGNGwwVnFiMU9WUTdUTmFBWGhnM2o3R2RLbUFmNUdSLWtIOTQ5ZUZoSlRCc0tGZnFoM0RPdUZfSlBGemNDRGZ5TDV3Z21SMnUyNVA2Rk1qQWZhbk1WcElieURkcjZiYWV3alB5MEJIdHlRblhoVHRTZWs4Y1h4YTFFREYtdFpsSzRyNlVfM1lVeTRZb0R2Rg?oc=5",
-      "publisher": "Mejor Informado",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Así es el nuevo camping y balneario de San Patricio del Chañar: Lo que tenés que saber Mejor Informado",
-      "published": "Mon, 13 Jan 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "cdd49d705fa42b17c951c29510bff62994b62dc6709ac08257d3cc407715ed67",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Habilitaron camping en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdkNPZnUwVVJiYjBGTW9FbHc5NmhTb2U1QVJlT05xTWhCQllUR2xBeHJ1bXdkV0dOenZuNGtfVG9OMUZqQzIwNGFJMXZNMEpmRk5jdjlwNVRkNkNqNGkxX1ZhUHdVWGlITGtoa2FOWWNLQmp3eEtNZ3p0MW1teFQ0VjZodUxaOG5qbkFELVdZaXlBaWR3SDNSenJvNVI4al9wQ3BmcUhSMEJ0ZGvSAbABQVVfeXFMTTRndDdodHN6M1JBZmpVLTNxa0FFS2pPWlR5a0UySmJkazhTNXlMcUcyamJRbUswV0ZETEkyeG1WcGxzd1B3eEU2Ul8wSGxSY1VfR1RlbXN6cUtCVDFtT3hFdEd6TGpId01heFlPSl9ZZEdJamhEYnBsZ242YTZDcGdVRno4YlZQeXV2QTlMY0drMnVvODRxcDBfVG9PXzY5cy1LNXJKMU91M0V5eUpxT2E?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Habilitaron camping en San Patricio del Chañar Neuquen Informa",
-      "published": "Mon, 13 Jan 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "bf5b4b583df04b348686f3a68649b090dc7afb34f1c53c9bbefb879f5a2ed259",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMGl1N3oxVEt3Um5yYnJWX0lVa284bm5HNW1fQUtuQ2ZMcHI5TTJjU1FZejlzMVp0VF9kTkpacUg1Uk9WQ3ZDTC1kMXVoejVtVUx2TTVmbUFDNnB4NVdxbi15WVEybThzekR4ckhqX0R0bE13OFAweFZCcGg1VERLdV90bU9vWWRVeGtMY2pjTmpUbXJITmx1OVZPZ3VoN3NjcE52ZEw4U3JrU0FrVVVEOFVva0Z0YWhTdGN0eWlQWWhlNkNuaEhEX19MWkRwS3hhRkHSAdcBQVVfeXFMUDJjemRCb2pHaUp2dG1LRlozY0RLMnJWN19PcTdJT2FFRllsbk1ST2NGZVc4WklYX3QyR2FUNlUzSVBjcmN2Z3ZnaVJHeGhTLTUyRVdIVXpnRkFjYk9fYmREVVRPWnJieExLV3BweEdzZDZDLUE3M0d1aTJwZmo1ZjUxZVRYR1RBWGRHM0ZXRHJRX1B5THM3U0pmanRwWWhhYkJTLUlsZjlLWFlsZWoxVWoxMHMxS1RuY0VXYkFQS3FhSlBfQ3BmUEJ4ZEkyMHpGZ2ZmR1M5QXc?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley Neuquen Informa",
-      "published": "Thu, 09 Jan 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1839,25 +891,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "87a10e1583051ae3f92e7cb5bd76efdb62598b44081aed4b65a2d6e816f9b0a0",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "Verano en San Patricio del Chañar: Conocé las tarifas del Balneario Municipal para 2025 - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdm1tcHgya3ZTTzFScWhGSVdpSE1CWk1WRDU1U19aUXhBeHUxRzYzNmg2ZWtOMklzU0liMk81S1MyNWFrNmRrT2lma25XLTNubXh3SEtOak51aV90N0cwSTdCcWZrLWQ5VnFVek1oWmxtSnZnT2pSODl2bTNXbzhSLThucDhHeVlWSG52OUJodWtGS2JWZDd3RzFpcndLaFNUSXZQajV6VTNWY01nRlZuZU9DMjdmU0ZHaXMwbHk5WnFIUmFqYzZQazNGVTBzdW5QRjRPQ1RUZE9yOFJY0gHiAUFVX3lxTE5feU1Cd1RtcF9mNHBlaGRhdmctQjN4UTF2bndBTEdWSFlLSHNkMnlNZlI3UzFCaUliNmstOVF1V0JiNS1QWVduYkdXMFJyT0lGSHE0R3JZMmlOcGRYcnBwOFNaemJvVGhOcHRXSFlrWXA2dzNxRzIydjN4bktWbjA5dzRacnFGLVFwVDlGeGVoYTU4UnBUeWR5VDRKVFFCUUt1WURWVDlLaVVtaGJWaVlOZlJ6Q0d6UVNqdndQV25PZjVCVFZsSC0xV0F0UHZrSFh4SjFhUEZ6cVBaY09KdVRFRlE?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Verano en San Patricio del Chañar: Conocé las tarifas del Balneario Municipal para 2025 NoticiasNQN",
-      "published": "Wed, 01 Jan 2025 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "a79eed977762c587be28c60842b559f3a216069a7aee6feefd9bca112c7aee75",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -1877,61 +910,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "6ccc41175f5626b62614bf9605cc022896e5a170f0bdbe1fa94b0831b6c54f64",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Arribo de un gigante de los supermercados a San Patricio del Chañar y Fernández Oro genera expectativa y más competencia - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNF9lU3NJQVhxbl9ybmVjSVl6SVZ0ZnR0eWktamZ1QkNMMkhoZ0hCaXlpc0tLYUQ0aVRRN1hZcktsLXoxX3JSS1BaNGswekJ5STdydVI5cUJxeDlveXZNdkJGcExzeTUyNEhGYTFubmltRi0zR0ZQM0V3WHFYczRqZXpVWUtsRVdibkxqZjJueFl6N2pZaExEeDhPLUVOWTYtTmRJREpaLWJtU3JQZEdncVdFb3NhVG11ZHdZVzVkalBmV2tPRHktYll4TWpvNnVtSWlYNmJ3NXZuVm5HYWRqMVZZTERXS0VLWC1fNUtrdTMydzZNSENKNmxPakZRd9IBhgJBVV95cUxNWlNpMmxZbW9yVWNpTkE1OFhwZ1R2MzBVU05WRFd0dk1sSGJ0ZTBuTENKcXUySmhlT2EzaHN2OUJDbmhldDZVQnJ6Z1l2bHhORGk2MFRCSUFjQ19KNEdOUWhNNjFXT2R0SC1ldmViMzc2R2hQVEJRMkxTUE5mbU5EWFVpdnBzcTc1el9NWklRcDlaemdodUR2V0hsazIxcUJwRkpjT2JOX2F6aUtXQkFTNkZlYzY0c1FCTEtJaDNnbG5QUWVvY0hHU1ljaWZhME9FZ0lLcWkxTlI0THRjU2MzM3d5bFZSU19DR3h4d1BwS0ZyR3RZRWx1RXY5R0s2S216cFI1d3d3?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Arribo de un gigante de los supermercados a San Patricio del Chañar y Fernández Oro genera expectativa y más competencia Diario Río Negro",
-      "published": "Fri, 22 Nov 2024 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "2c1b340f1550ce9bf04a4dd002347537f4da9f8af77358ef7a03e9e253d366b2",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Rolando Figueroa inauguró nueva sucursal de La Anónima en San Patricio del Chañar - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEZ4LTJYRUVNZ1J2LUtCMGNhMmpMVkpRTXRSZG8xeGtDZkJCanRfM2lDOVo1QUsxdkQtQTU4V0JJUGdObUc3QlNzYk5hRlZZMGVpVjNBeV9OaUpqX0dfaFBra0JkTWQwUUp6b0w2MkhtNzd4aVFxVHZrRWR0dU1TNTk0MzloWC1KSDd2ZF81eGhJaDJGMm12T3A1Y19LaVVVYVJ5cFlqbGdaWUtsQ01KWVpYc2RibktYdUVZeDZhMnZtN19FazI4RThUaDM0Z1hDV21OMjFn0gHbAUFVX3lxTE9BY19CODdHVzQzcjZsQzc5QTM1Vm9jU2xhc1gwaTNmaVdKTWJrcHc5ZXMtYVV5NUlZX0g4QnhYZ2xrRkFKYjI5TEhfRFpKWEtpLUx1YWVBZ21TZlhmeVFhb1VjcTZfNkdsTzdmSlIwWHFFOWxGNFU5dXFkNTZmNThHR0poRXJiTlI0djhEaW5LZEQ3QnBpaGNqcVFSVVBvU1VqSGg2TXBYRVkwMmVZcmExNzc5VWU3OTZLeHpET0pWNDdlMEpXLXA3SExSal9lcWNEVEVUcGQ4U3JWOA?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Rolando Figueroa inauguró nueva sucursal de La Anónima en San Patricio del Chañar NoticiasNQN",
-      "published": "Thu, 21 Nov 2024 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "189f41ce01be39e87089aab303ffa7ecf4a26850384271ffc75caba15022f06e",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Vandalismo y robos en el hospital de San Patricio del Chañar generan preocupación - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlFnRC1KLXZSazZ5VHBwUjhDbjdDUGJPckdkOUlCMFlTTXdOaDJrQ01VOGFYVXVkMmVPWkEyeFhLbUc1TlV0MHV5aW1DMkVKSkszd05iVGY1OUp1NmlfUFlsZXV5WHVscjZGWnlEeU9OQkR6d3JtZTU5RlhrYnlNUkFaUXE4ankzTUJXVEJlWXpicHFHT1pHemQ2UlYtbWZCSUlBemJMZU1RZ2szdmNPNjlxUjlWRWR6bWfSAb8BQVVfeXFMTW5lRVo2M1NuanVMZlBGNUZrU2dZTHBlS3F2VWV1MldlQWwza3R3eXF6U0w0aHo4M1Rvc2F3Y1Q0MnBKMDFWR0ozbVBzdVlLSU5PTjNHZHRyY0V0aUxtLVZmUjN4eFVIU1M1ZGQ5QUlLOEtwLWhKSy1tYjZIMWpERzd0eEp3NmlUNzl4dklxTk4tOGswMHFlN1ZMRHJYYmNzY3JtR1plWXZWQ2lIb25TTUtpX3dMZFFSTUxSUEVnQzA?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Vandalismo y robos en el hospital de San Patricio del Chañar generan preocupación Lmneuquen.com",
-      "published": "Thu, 14 Nov 2024 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "salud_comunidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "14ae3679234b9cfda2a3c4ff0fd549eea72b99e8f3dabfd96e88a9516b3d3ba8",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -1944,7 +922,6 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "vivienda_territorio",
-        "turismo_cultura",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
@@ -1974,80 +951,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "ea59585e75a24a532f14cc48b7722c7276e99c532ab7d064ed7c1816d7440a89",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Vialidad Provincial repara la Ruta Provincial 7 en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU2p3SEt5NlB2UHJLb2R3bzNvNGhROVdvX0JRV2U3eFJNSURLM1lzaUtkMnUtaHJocVRmNGN3QTZkcTc3cGJYay0zMk8xdnNjYk9SbGxady11VURMUHE4TzhGNnNpWnJYR0RUZk9TS3liZERIUk94Q0xrTTBwZFJMVGtXZHhWdDZKVjVaaVNxSldUTE8tZENMeFp6M1p3QUx2UExJTlVpSm16NFZVZ0NfN3JFLTkzQUZHYTRXT2NlU0FZNVVIam5JakJMTmI4S2ty0gHWAUFVX3lxTE1DSnB4ajcyY1JWSXYwVktYeHdOd19pS0J4c3VObEdNck1Wb2xzY1ZSbGd0WERUblB0aXVpcDJaTjN2X0NvMjlJOEtDbGpqazg4YXFCODNIa2phNG9WV0hqM3cteFBUQjNwdFB1aEV5TGNxU05qMlhlVng3UXFxenZXUXBhWkJ4cGkwOF91LW9oVkxBUVFyZWhNWUdLekcwSUJvZ2xwQmhJWlNRWkV4aXo5RndQUVhudVViQVJCU2QtYVRoTFR5bGxPU0ZwOTBKUnk3eVJnRkE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Vialidad Provincial repara la Ruta Provincial 7 en San Patricio del Chañar Neuquen Informa",
-      "published": "Sat, 24 Aug 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "3e213f3c91aecf605540b6e95b1569836ee35f4bc0753bb4034c2b8cba7969a6",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Relevarán ocupantes de la toma en San Patricio del Chañar, en Vaca Muerta: empezarán este martes - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWVvSzhUcnRtdVhjdlc5eEhsNGN2Xy0xTDh0N2JCWklQRlczSkF3emhNdWFNZnhac2wtRGpGc3JhX0N3aEtrX2kybHJGNHE1MlBGMDhHZndDRXBPdGk3N190TTkxQ2JMLTRJZzVOYXlxYzZ2Z3JBMDFYSVRNY0xyQlVEcl9MUERhMUNtbWhOLW43cHhfSV9Rd21GX0VTeWRYVVZpVmJLVGx1R2ctb3lVT3hHWWNWSlppZ1Qyak14ZTJaVE1LSmRmXzlXemJOdndfeXU2MUhHcTFBR3RoUFBnVk9Gdmw2OTDSAe8BQVVfeXFMTUJfek4tRTFNWWswME1TYnpjeEZ0ZHhGWkUtdFBuLWVUUVZzeWxhZGl6eTRhbkZQSEZnYURieDNvT1h3X0dadEZqc0I3QlhnOXRCUTVrLVh6ZHlWbFM5UDJ6SGxFZWpKb2dpZ01yMjhfSUxMT2RQX1F1dUtZUHVEU3NjaVBVVG1WLWM3anh0T25FTWN3WTRLSy1DeUU3TjJOMUQ2WUd3ZHdYR3dnS2VQdmJtejEyMEVzMGtZWm12Mng1RnNTOWFCQjJWLTBoUHVfZFlqdVhQR0tfbnl5LWwxWlpPTi0tS0NxeUFGc0Z1N28?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Relevarán ocupantes de la toma en San Patricio del Chañar, en Vaca Muerta: empezarán este martes Diario Río Negro",
-      "published": "Mon, 29 Jul 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "5fb005359feff80aab6ed76c2250c62d324b719b42eff3dff99ab8c3e3529e94",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Murió un trabajador petrolero en Vaca Muerta, cerca de San Patricio del Chañar: qué pasó - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTNmMVIwdGVKOEhWTnBzOVE1MW9BcEJjVmx1Rkx6bTJEdURzSFNKSG5meU1td0JfVHY5cmJDdmlVUFZjeEFoZzlvX0l4YV95T2hQZkZ6Sjk2bkpJM1U1UDJNNnBDTFlVdmd1RUtwOE5vME9hUjJKdmViTUR0LXc0N0w5WlVjUDlBQS1HcXU0T0kwd0xOZDlmNDA3VnhaXzlwTDlXUWxDU09Ob0JVNkl4aUpqblAzcHhwWHY0UndYcnJQN1o5MG1tS1IzbzZoOGNyMU4wY3J3SdIB3wFBVV95cUxQVENJUk43bC04U2JFX0VvdXF0eTBDT2c3d09tbXVkU0dEQmlnR0JjX2ZZUC1pRlBGYmowN21oQ1kyUjlRV2kxZTNaQ3YwS2xDTWp3TTEwUjVCM1JzcC1feU5rUVIzRVR1VFFDTF9TcDU2MDViY05BeFRpakdDQmg5cWJRREZDSTlKZHBOU0JCUmZSOEotczFadGRUMTc5TmR1NHI2YmVLOUFDdHBUakdOZS1yMC1sTVdfTHBsdTNTNE5YQ0ZmenhnN2hqRFJNcndaWHM2cjU1b3FFU2E1czZN?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Murió un trabajador petrolero en Vaca Muerta, cerca de San Patricio del Chañar: qué pasó Diario Río Negro",
-      "published": "Thu, 04 Jul 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "7399536ce3b10e12bd0c2567120aebaef29c0e093896ae40f6fa3218aca312c1",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Polilla de la vid: buena noticia para San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0c3Wm92ZG8xdzhsRF95Wi1UREoyNUlnYzBVSkJ0RWRJSS13UG9JSVRNd3RBQjFJa2h4dF9qZWEtZW9zWER6UGx6QkxVN0lkVzdZVmFjZmxybURia0VreU00N0xmV0ZxZzZmaVFubllMRHFtNl96NUEzS3B1VU1MS0lNS19PWFVJbTlCV0RKNk9XSmtONUlrZ05IM1Vjb2t4dlJ4RWpya9IBrAFBVV95cUxOb1RjMkRxNGtHT25qanRwcENIb05JYXlZS2tCdkJoYXlxNmgtTVo2Nl9KSzI1VWR5bkV4RTd2NmNURmVjbUlwcnJWcDQ2OFRzeHpwV0hCLXBBaWk1TG5McDdPMWg2QTRHcEs3dnVKNEo1SlpXc0stWWhsRUpDUV9oY1Ywc285eVhwcFRsNGE2Z0pKc1Z0MVVVUlNoRUgyVTJvNDVMSVZTWFlRTkhz?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://masp.lmneuquen.com",
-      "summary": "Polilla de la vid: buena noticia para San Patricio del Chañar Lmneuquen.com",
-      "published": "Mon, 01 Jul 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "ff43277bf7c4afdbb143952a54d9979634098f9c1adab2ab67c43e9a7db8d528",
       "feed_id": "news_commerce_jobs",
       "feed_name": "Comercio, empleo y capacitación",
@@ -2060,101 +963,8 @@
       "detected_at": "2026-12-11T22:07:43+00:00",
       "tags": [
         "vivienda_territorio",
-        "turismo_cultura",
         "deporte_organizacion"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "d12cb9ca14ee3242c432c19659ba32c651f848d8ea53ea523490d62fc84bc1a9",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "San Patricio del Chañar: tiroteo en una toma terminó con un herido y allanamientos - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRmZBQlZiQUlIX1pDVUF0VThxQlFFb2RPLW5xVzkyUHRBOXBENWxkaXV3MmZ1WURiRW5JSXBXOC05NXplLW5kcXNNT3EzMFBRWUZMQjFpaC1VanBxNG1vS1d0RkZseHFPazdveGpQYm1IWGU1bVlDVERLYlV4cmZxOTZxREVZQ0UyWFlrcUZEVmNGb3F5NHplMk1HRE54ODNUY1RoZVZQdC1CYTF3aFo1TG9udXdVZVQxSkNISNIBwgFBVV95cUxNbE5sbm8tTTM4WlhDWGtSdUxKNVdVZzh1b21LaVQtMldqLTFROHhmQlNxTmNRd0tkSWRKVWtvTkplcWlhNF9famhkMzgyQk9YZzJDY3pIc3RSNVkxUEFXRllvYzhiUlZBOUxBTVlGek9iVUx1enNWa196Wlc3NHQzWlVOZnI5U1VYbm01dWJoMEZDT0V1ZXRib1U4dXlfcjhFOExpZWwwMmNTb0F3d1c4UVIwZkhXTFhVMzV0RFRUS0pOUQ?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "San Patricio del Chañar: tiroteo en una toma terminó con un herido y allanamientos Lmneuquen.com",
-      "published": "Fri, 03 May 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "a191f7910d5b53b8e9246c09fe9cf9aa395a9a42d3fd50bf186bcab13663ceb9",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Ruta 7: murió una persona tras un terrible choque a la altura de San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkZtZnhPUm9RNkNoY2FuVFUxX3Uwa0xOci1TWFd2OTdxa1NkNWpLMXotdEFONk5VTXNtcWpBcGZVQVY2VkxPUFJpWUdNckFIcmpxZVE3cjNlcU9OLTYwa202WFdfaEQwbmFEb2duZGJjM042bk5FWGkxN1o2QjlDRmhVdVlUNV9sbG9seHFqV1lzekVmZDJYRmpRX1RZb1hNS0tXWmZzMlI3QlBqMVZ0VUxqV01LZ1BYbUdyZWlwUXTSAcYBQVVfeXFMUEp6YkxMc3RuN3FNeXVLc0hIcFk2MzlFNkVodTgwbzlZbkluZnBzRnU2Zzh5TjhrcUFJTjVDNXM4VDlCVFRRQzBubzM3NDd1NW9oZnZIZXdnNHNwZ0hQeWVPaTJvLVZtWmtyN3V0VmZBSEFDcmFmR3lPRUpCd1Y5dElmV2syT1owdW55NWRQZnlhaTl4Tld2bG5Lck9iTnNDd2pWLTF0SU9BRHFENWlfMUctSG5LMFZOZms1R0NzQnc3TDU5b2NR?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Ruta 7: murió una persona tras un terrible choque a la altura de San Patricio del Chañar Lmneuquen.com",
-      "published": "Sun, 14 Apr 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "3ab194e2b366015e4720c521368364654ad1b45f808e0eb450ee414d41a740ff",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar: el encanto vitivinícola de Neuquén - Agroempresario",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJZNVBic1EwNUxibFM0cmVIaGtQUjNKMWZjRFFBbnNmVHJ5cGFaaFFqMWRnU1c0NE0wYS1YOGNfQ3J1T0twRERDekdUYU0tLVAwS3VJZzlKRHRaWGVERVRUaDhBMzNUOGIxbWpteHhiTjIxNTBpMG1lNXhBbW0zWTQ4R0ZjWGN2eXNXRndkRTZqYk13ZmpnZk1WVVBzUUJPSTc2U1NiUQ?oc=5",
-      "publisher": "Agroempresario",
-      "publisher_home": "https://agroempresario.com",
-      "summary": "San Patricio del Chañar: el encanto vitivinícola de Neuquén Agroempresario",
-      "published": "Thu, 04 Apr 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b7281dd4c2dbe888898bd7227da1f251c8d022a94006d6875dd552426458851f",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "San Patricio del Chañar, entre la pelea por el campeonato y el reclamo de apoyo - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFdpYkN0X1didWd4WnJ3ampzVFJNSG9qMGthOW1IcDJCSXUtek1QTjl4emZTYUw1UTBZc0M1VXJMWWJWb0NkRFZ6Y3plbGNTMVpJQllhWmxjNHdBXzRSX1RnRVhYMGJ0ZjY0TzRfRE9ITmJ2dlBnWFlsc2ZKNzRiSkF5OGh6LVd0NVdLS2Y2VzJLWktNeFlnVF9xWWhBRy02MzdhN0RFazlwSlRGZVNBd0RtendmX01FbDZ1N05wU2RiVkZoVkxXVHFOc9IB0wFBVV95cUxOaG44Z3RjTm9fRm40T3pQazFzZGNvaEdSS1RWNXpFci1aR3F5bTA3WndoSVg0UlI4cU9KaW1pZ3Q3S04zaXFUYkJGdkN4bnVHYzN6czVMN0xEUk1QQnpMd2QyTUdDT3otd0ZQRFBqZTFMczFDbEthTE1sUDMzLVJZVjktNnhjVWlXTnllMmRDQU1QOEtiRzVtc0IxeGlJTkJjZG5WWTV3cWUwV0hWVEJOX3BWMy1rdTg2QVdiRENYLXhMUTJSVWhMV1VzUTROMGcyOXBz?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar, entre la pelea por el campeonato y el reclamo de apoyo Diario Río Negro",
-      "published": "Tue, 26 Mar 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "82fffa1cf306e199195a0ec18e068a24ba46c1679521c52ad64043028806fc75",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "Relanzaron la Tecnicatura en Hidrocarburos y Geociencia en San Patricio del Chañar - Vaca Muerta News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZXhyQTVOZlExd2poa0FkdXZkbDVBcmcxZldubXozQzBaY3NpLXJRLUNkb2dLazVGdTVMbno2cURVcVc2NnNXNU1oeGVjZDJMa29fblRmVFJjeHo5MUh6LVJQdmlTNEd2Xzg0RzJ1VS0wa2JIdkMzYWJsOFVNVmlrWktDRGx2OEpJN1AyUlpQR0xvYlZvYm5Sb3ZlY3h0aHU2RFJaNkxESDFEMG9nb2ZYUG9JMV9JM3dkLUhiY1ZHZVJ5Z9IBuAFBVV95cUxNTzRScXliOUZ0ZU1YOG0yVWxnbzJZR3F0RkhkZUN3Q1k0TzNLUndCS3pnaVVab1RUVWZuZldQbGx4ZDVGQVNXV2hrb2ZyZGFqcE94YjJhRG1TSEFadHBneFMzbGs5ejJKMFNOQTJvaDFxeDdiRmw1Z2xYMnZkakJYUHZBekdMVEx5cWN4c1ZrYW1RYTRmTl9yRjVzOTg0NjE2dU9KOWtyWjJtZzMyUWJZTzZfU09LNzRP?oc=5",
-      "publisher": "Vaca Muerta News",
-      "publisher_home": "https://vacamuertanews.com",
-      "summary": "Relanzaron la Tecnicatura en Hidrocarburos y Geociencia en San Patricio del Chañar Vaca Muerta News",
-      "published": "Sat, 23 Mar 2024 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -2229,8 +1039,7 @@
       "published": "Thu, 08 Feb 2024 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -2287,8 +1096,7 @@
       "published": "Tue, 30 Jan 2024 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -2315,74 +1123,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "0ae12f1c67f4e42d8ffb37158c00773c88dd58d948590d642f0662a304a86afa",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Llega el primer supermercado para San Patricio del Chañar - Vaca Muerta News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3M1N3hMaG13NEItWUVzMXRqOExueG9FT0J3Uml0dy1oRkRSSUpPVGlJUnRHYkxlY3JTd0lHSUVIV0hMdDllYnQzRVEzWmxpSUZsWGgxNzctdXNDMVBGYjhHaUlZN3RPaFZ2QWFFSDFvYWRTa1BRaHdpbWhHRlZIWmgtZ0N5NkppYjI3QU8weWpiOG1ZOWc2Ti03Y25oR3d30gGXAUFVX3lxTFA5Mm0yNDE0SFBfeTN4dU9WOURralNtbDItM2Z6Z1VvbHdBQVVnMTJMeGtPcjZBa0hYRG1uVm9HcVpFVGstRE9abTVtQWRFOUlRTzhCeVhseTV1cEdEUHRiR2drbkJZbVRBR2JhZjg4YTc2b0NCVnBfT1NiVTVLdjNBanBYUHdqaTRvU250RWlBM3pqRW5nRjA?oc=5",
-      "publisher": "Vaca Muerta News",
-      "publisher_home": "https://vacamuertanews.com",
-      "summary": "Llega el primer supermercado para San Patricio del Chañar Vaca Muerta News",
-      "published": "Mon, 27 Nov 2023 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "8193d8310534d3d21f9fc235bfff7eac4da785717d06d55f5df339f9d0de1eeb",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "El casamiento del año: qué vistieron Nicole Neumann y Manu Urcera en la ceremonia de San Patricio del Chañar - Neuquén Al Instante",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdDJLX1JNNjdqZ0tfWTktd0hFN1hYYUpablBnc1BaNDhKTmh3R0VDMkhJemNwaGJsd0JHaTFlVXJKNVlXN3BlamUyQWFvQmZQd2h5WHpYNEdxUlpuaG1qWFhZMGlrbEZ0YnJ0aXZpc0FONWFSdEkxaVNPYzRkZVhxeGU2RFBoYk5CcGw2NjR4WGd2eVNmTGdncDlSX1ZPd2IxMXJ2c0xFdWRROWxmM3NqM1ZVUGt1cjM2bFY3R19NWmhuSUJoRHpKYy14blgwUkEtamNMTWRiZ2gzZG53LTRORjN2Y2Y0b2szN085dTFDLUw3LWg5aFpEZDBBM3FMRXo50gGGAkFVX3lxTFA0TW9OakVLcTBKc2RYNVFtMy1wS2hNeC10cElienVhb0hSV01LODcxOGEzdHRJZzFNa2s2ZUNfWFdET2YwYXVfdzhvT084NWRjNnFWRHdqeHNDVTRPNmZuZ09YMURRX2NvSjBmTkwxUWpJUkg3bTFZLUlETFNUanpQbUJGY1VDNHNRdUo0Z29LQUdmLWh6ZlMyVUJxSkZLam9QMEZFM1lBeUR4Uld2d1VzU3dOTDFLWEJ5RGZHSjN6bnBUNmR1clBFbUhOTWp6TlM5R2NmOEZxU05Ibk9EZUtVcDBqSUFCXzJMR0U5c2Y2SkpjSTlGaFFTVVc2MHpLNDZJcExIUXc?oc=5",
-      "publisher": "Neuquén Al Instante",
-      "publisher_home": "https://www.neuquenalinstante.com.ar",
-      "summary": "El casamiento del año: qué vistieron Nicole Neumann y Manu Urcera en la ceremonia de San Patricio del Chañar Neuquén Al Instante",
-      "published": "Thu, 09 Nov 2023 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "ccef92ee4e4a924b358a21536914f5deebf4aed58f9a902257252024280e11f6",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar tiene el primer Tribunal Municipal de Jurados en Argentina - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYUl0c1RwUXdVNEhRb2p5TkhCU29ieXZjOE9MTVRNaEc3aHdvNXFqdzBSZ0xhM19JQWFBVGRyb0lUakNxYktnd0tuQTkwOGM5ZzhPQzZBdmRPZnRvY2RqYnVBTUhqbVJPNGxYbVN1Z2R3b01VbHRfYjI4VjBBTlVZcTBxdkJuYnF6YXVpMG1SbldSam85RjJHc2FPT2hBdFhzbDQ3ZjdVVGFlallWSXMxVC1WN2w2eUhRNDR1ODBMU0J1UFV0RVZCTi16aVRzQVBpZ3RhNWcxbnRfck0?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar tiene el primer Tribunal Municipal de Jurados en Argentina Neuquen Informa",
-      "published": "Wed, 01 Nov 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "b6b0ecd4ba66795777807f870e9c657c0f5ebf63ec2d0667e9fc03fb7fa79dbf",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "San Patricio Del Chañar, un faro en la producción - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWpwX2h2Mng0UzZ4TlNpbFhjVnM2ODQyZEppaXVwRzhoYWhGMk9hNF9NaFVqWWJ0NGRNbm5IdWNNNzlNeG90dWJHY2YtZzkzeGZtWEk1c0U5M2ZxSnpTR3RtWnVoSzZkUnVMbVRqRV83eXBBNTVFeVViY094NGcxSlpmZEo4MlNoZHZGbzNOYVpsd9IBlwFBVV95cUxQaVIzLURtcGRxVURSeDVlLTgwOGtqX3ZvQWNTVTdnYlhpSzEzNURuam5ZQkpBSEs3TFZxVUFLTnBNWmZtYVVPSHV2Yk4zOWIzd0ZPUUdTaUpxUk5YSmUyZEhuMUhuR1BnYm5YcTUzSmYxazFzRUVjeFlBSVJ0MUNzQ2taVTJNYmQwVXJSZVJjM0FsaHUxQkpz?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "San Patricio Del Chañar, un faro en la producción Lmneuquen.com",
-      "published": "Sat, 26 Aug 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "457c9a999c99a783a63a0dc800d41befb226c6d35a3d78170d53a12c4db5b1a4",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -2394,7 +1134,6 @@
       "published": "Tue, 15 Aug 2023 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
@@ -2422,40 +1161,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "9292dece68f1a3eef7da9990fed8150da59b37d4d7642e6d1e11ed8389e4d8d0",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "La nieve tiñó de blanco los viñedos en San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclBkLVlldHk2RWhoVmFyenJCTUR3Z3BYU2pQVXl4S3F3a0paX0d3dDBGYzNhR3J4dnhkZmVRTi10TE1fc2NNVUg2dXNGYjJGc0tVWXNXSXpnTWJwa0hOeVRBSHI5cUs3cmNzT3pEazNqRi0xWjJWOHlnb05Oa1hkUk1LNW9WRHJUSVpodDFaV2Z4NF8zVEVfOEN1SVY5VEpF0gGmAUFVX3lxTE1HQTY3SWJsVm1PQmtEckZZMVNKdFU1bTMzX2VSRGxxaDY1dHVMWEo4ZGdRVVBtQ0JfY0JkTlo2cGFHLWdlY1RaZ3FfTVIyZnV0RG9Ea1BwalZMSTRLZVAxcVlaLVlxLVZZR1JpWFdYX3hzandrMzlIajBoZ09aUkJQdVNjYkpjTTlZSHJLdmZyVDlPOWdhajJ4a1QyR0tGOThCRXktdVE?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "La nieve tiñó de blanco los viñedos en San Patricio del Chañar Lmneuquen.com",
-      "published": "Thu, 13 Jul 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "a26c3e58a77c95dfce7a9416e2a8f5704ad3d531d1afd7939921e30f8bdcae71",
-      "feed_id": "news_servicios",
-      "feed_name": "Servicios, transporte y conectividad",
-      "title": "Los intendentes electos de Añelo y San Patricio del Chañar buscarán ampliar su poder territorial sobre Vaca Muerta - econojournal.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUhJRVQxdkNtT0NsR2dGZEtJNll4ZGxGanpfMTVlXzRTSzlCZW4yUmlyN2hGcFE3TFVXU1F5Z2tpSk05eUdhTHFuOWs2MGRrVWpCOVZiRlZYZG5UaHZCNXdFVjMxaGhJbV9qSEdFV3NZalZRVkFOb21lUE1GZGNGa3JVMm5RQ0N2RXpzQU5HdDRDX2hrZzJrMWVYT01rdTk0UDNfTTFEQ2hxbl9EU1I2OXFZTTVYQnhQSjVucmNheWxsR0Y0SUFmLThUbFd3Mi1UTzdkU3I3NllpZWpoMmdXYmdpZ3c?oc=5",
-      "publisher": "econojournal.com.ar",
-      "publisher_home": "https://econojournal.com.ar",
-      "summary": "Los intendentes electos de Añelo y San Patricio del Chañar buscarán ampliar su poder territorial sobre Vaca Muerta econojournal.com.ar",
-      "published": "Tue, 06 Jun 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "7fbf8c9dc0251940e0c514d8fd542c652041051f8ddeba7dd94b091f5e85317a",
       "feed_id": "news_education_health",
       "feed_name": "Educación y salud comunitaria",
@@ -2468,80 +1173,6 @@
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
         "vivienda_territorio"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "4a2034829c3799a241e72bc8e44408da11d8d0b54687b7f6cd9bb4dc0d47da5a",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Quiénes sostienen el desarrollo productivo de San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0dZcWVWcTl5UEpYeHVsM3hFclRDeHN3UTkwSkNuaUhValFrTXN3alZlNDRkRTJOMi1rVFRXNEczS3FZelpOU0xMZ282U1hlSWppOFRyeGxBUlJLc0JFOW0yanhwTHJFU0MxQlhtQ2x2Q0xNamViaDZ4Y2J6VGxBTVZ1X2ZlN2JGY1FQeGhmZ2FZa2JSWjR6SXJyQ0ZMdWpCQ2lvOHpzZTA3d1VMWjAxZjdOZTRzY0ROc1HSAcIBQVVfeXFMUDU4QXVULWxmbDN3eDZWWTdQME9wS3V3OGFHZkRrQXhUUkE4NzJtbVluR21oM2FkelVQdWFoWHI3b2VlSUwzRFVMZHFNMGVnYnlYUG9tTlhDSFkxOHdzZkd2eW9SMElLOS1RaTNCWnltZzZRX2tNSDNvWWNPQ2kzNGdnSFlWUDJlc1Nscm1VSG1JbEZJMHRIWXhQUmNfSm5hTnB4TWtpcVltWUw1cndCUzE3NW5PVWJqYXJZQTRDa3NZNEE?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Quiénes sostienen el desarrollo productivo de San Patricio del Chañar Diario Río Negro",
-      "published": "Sat, 20 May 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "aff5fdc0ce1c2a2edc6eb6cd302ec2cfbb36767f5923ef7a2c9c4ea5be71616d",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "San Patricio del Chañar festeja los 50 años con numerosas actividades - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWm55WmJYbTBpQlVCd0JDT2tKV3ZPU0Z2cVVoYV9BOEFTMDREem5FOUd2WlJxUHZVWThGbldHY3ZoQ2Z0ajVyX1NXejdPRWNPcy0zZ2J0N1ZUdVlNa09zWkdES0N0SHFMQklOTV94b056SHlEOHo3ZG9CY3Zab3Zqa3hPREZ5YVRRakVyblNoamFKN2VxNnp5NHlfcDhadENUTW1XcWQwT0wxRGpX0gGyAUFVX3lxTE5VeXM0Q3lDeUR2SEZzLTBXaXlvOGlnZkxjXzlxdTVFcUVCU0c1Vmw3ZnZkWDlvS2RrN3JITWREMDhFOHd6Mmp5Ym5oS05lY0xPZHVsVTRqLXRrOVc4REdQcmRDdEE5dUtCX195Q2J2NGJUMnVtRWllZTlZeW9qc1FUNmlseTc3NENSLS1jZzBKRTBQLVNvZWphX3hPNDhPcnNCX1lTWE1fWmsxdGtTcl9kS2c?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "San Patricio del Chañar festeja los 50 años con numerosas actividades Lmneuquen.com",
-      "published": "Tue, 16 May 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "304b4aa34134a60ddd41b63d7e38b0dc6f52063256eba31ff0149008b9a01204",
-      "feed_id": "news_productores",
-      "feed_name": "Producción y productores locales",
-      "title": "Liberaron el edificio municipal de San Patricio del Chañar, pero no descartan volver la semana próxima - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZG1fMkl4eVNSZktxUFBETE1ndENrdXhQbEU0cDZwbS1SMFdWa0p3WDJfMS1HbUtLVktHbnRCQU5SMy1NUGRab2dmTE94ZXVXczZjZGc0QnVfd0VYSHNyZ3p6Q3ZBM2c0TmJ1bnhaS1JEcG44emhzVXVURVFBVjhPc2Zfdmc5LWo3ZmlWbUVUTzhCeDFRSHliZWxBSUhQeWdWU21keNIBrAFBVV95cUxPa0pfZnpCX0t0eWhuN3dRd0w0RW1Qd1J0eTk5OTlwQ0xjQ2hWSksyY3ptQkxkSVp4NWtnLXMwSmFhNzlveE51eEUxNjZad1k4X2dEVDdMUnlYR1VaaEpHRThaOFNoX0ZTY054NVNnM0hNOWI4eTNkQ2JUajdqTHVlWnhkNV9FRkIzNFdlSUp2N180RnZFYXRRT3JGVGN0ZVoxdlNELXNYNGtaMjJr?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Liberaron el edificio municipal de San Patricio del Chañar, pero no descartan volver la semana próxima Diario Río Negro",
-      "published": "Fri, 21 Apr 2023 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:21+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "529bb3315856591823a2e88cff5cf6dfc91493a98d62c1cc6675877e2562a869",
-      "feed_id": "news_education_health",
-      "feed_name": "Educación y salud comunitaria",
-      "title": "Gutiérrez inauguró un natatorio en San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGtERGZjd3pKMmhwZnFYSmExbDF2X1F4b01BZHhnOUNLY1h3YTRPdkREOXR0QjJFYmNHWEtybml6MkJESjJNZzRadE5pdksxVndzcE5xOHVSamgwUnVjTFBrNEptUVc5QTRCWEQ5R29mNHZtcUw0RmdpY3YwcHhia2tiOW9jNzJ1QjRSMUc2bEJ3d0XSAZgBQVVfeXFMTkl5LWdaNWthX3pYNWc2RDVXYTM3TUpiUHl0NFd4SXpONnk3SlRWZnN3S1lJRGJxRkF6WHJzd2REbjE5dVlRUzZmdUJIZ0NYLVltcFpSQ1NNSDFES3hrRnUweXhENXlsS2lSOElPSk0yVmhrOGotZ2Rod1VFQkFGT3VUdWFoTkYwTzFDLWQ4c3NROUxjTlJ3OTE?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Gutiérrez inauguró un natatorio en San Patricio del Chañar Lmneuquen.com",
-      "published": "Tue, 31 Jan 2023 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -2587,59 +1218,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "84fe10bc8991c2674ee9b6a63de5bfb2f31f5dcdcfdb0492cd0fffdfeb82fdb0",
-      "feed_id": "news_commerce_jobs",
-      "feed_name": "Comercio, empleo y capacitación",
-      "title": "No se registraron nuevas capturas de Lobesia botrana en San Patricio del Chañar - Argentina.gob.ar",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDIzeHU4NFV5LU1Qa3VGTzVFd2VpcVJCWGg0b1lZN0xDazRRcEVpRFk0TmJCTU1WaDZHeTY1WXRNTFF2aDRFdDVsaUYzU2JaNzByajZkYUNDRzJOcTBZTDF3aTdDc3NJaWswVnNEYnZSX3dVUjdLU0pjMmNMLTluUWFtenBzazFvR1lrVEZsX3ZQclNjTDNhVEpMdklFa3pESE9SMml1c3ZPbWdVN2JCcERIeEo4Sk5F?oc=5",
-      "publisher": "Argentina.gob.ar",
-      "publisher_home": "https://www.argentina.gob.ar",
-      "summary": "No se registraron nuevas capturas de Lobesia botrana en San Patricio del Chañar Argentina.gob.ar",
-      "published": "Wed, 23 Nov 2022 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:43+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "1b89968be3d49078014de1aa106173b2a483416caf77d892fe58df854e21504d",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "San Patricio del Chañar tiene su primera garita sustentable - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXVpaTJHajdEVWlRLV9hOC1zX2RMa09JcEdqYUczNWlneG0waFRSNFBiLTVNTXdGaHMwZVNhU3NXdEtTUjMwMjZ0a2NXc1J3cllxaGoxb29vLW5zb0ctbTZiMDVraHVTRmFvdmJpcWtpeUw4TngwTTMzcUNBSjRYdkF1YzJQR3Q5dUtXWDI0ZkNtYmIwVGdaUkJGYjcwSGl6UmhnblZ3QdIBrwFBVV95cUxNczl1WV9MNE00akRwRUxjZGZXUExFMXlMWG5yM1JWY01HNEkxTmdmUzJjYkJUMVNkMXNDMHdvMUdhbEdSS21ZYmlSMGpmWWxnX3k4eFNGZy1POVVtVk95blhpU1BtZmdmQlFzLWluWjhBQnVDVTVRc2k5SE5kRWZpU1lqc3VtMWhMN1A4UEFzZFRsenVxa0lKenlZSHRtejRZMTYxd2Y2aUUwdjdYbFlF?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar tiene su primera garita sustentable Diario Río Negro",
-      "published": "Fri, 10 Jun 2022 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "e817c1cc4b5d0901962f63b6dca60d6d003bb9328ce57a36869419f720639b44",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Shell inauguró una garita sustentable en San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmF5ejV6TlpHd19VY19leUpmMjZLWC1SUzdBSXJGamZOYXJCSjd6TEtMSzFwTGpXdTZSN1pKa3ZjLVk1S1ZQeWU4WXRhd3Q1VjhVMWg0RURhdGV6NjFHS05HMzFXWElodDVrMFQtenZCMnRsMHR1c0JCM01jYTI0Yy1qOWloc3NJR2VhMkZDSENrN1hSbncwcWFLcDdNbGN1N0c1MNIBqgFBVV95cUxPOFF1bHRjZHBtMlNLakNZUm5OX3h0NlphZ0JFVVJQY182THh4MFpIUjNXelhPTzNZUDc3dlhJVWw0LVZmcHk1Q2FEUFRTVkJRX2JGTGFaYVNMU2hZb0pvSmwxQTZMY01SeGlvdGR3QVRRX2t0TkUwYlpuS2E3LTloMEMtU3VQdmV1UkxaTzNIRGpzQ25DOHdIVG13NTByX0JGVDdtdVgxcTJ0dw?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "Shell inauguró una garita sustentable en San Patricio del Chañar Lmneuquen.com",
-      "published": "Fri, 10 Jun 2022 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "288040a1f9b9db5cb8275bc9787a4783059cff614d9cc0bfce4ae48d9bb9e790",
       "feed_id": "news_turismo",
       "feed_name": "Turismo y cultura local",
@@ -2651,8 +1229,7 @@
       "published": "Sat, 21 May 2022 07:00:00 GMT",
       "detected_at": "2026-12-11T22:09:22+00:00",
       "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -2671,51 +1248,11 @@
       "published": "Sat, 21 May 2022 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "73fc0413c6320b41160dfe48aca9f2459f0e2c69c87cd898c95fa0f908300e04",
-      "feed_id": "news_transport_connectivity",
-      "feed_name": "Movilidad y conectividad",
-      "title": "Levantaron el corte de Ruta 7 en San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGlxbERycmVVd1pjVHFONnZXbXRyektEQTBGUU5TSV9pMnNHOFJGb0JJbTJ4cTZBeHFpbnoyT0lzRVdVZDZSa0FUNnhQQnNxYnpsZldHZG9oZll0NjZqSUl1UndCWTFnZEhqR2JxN0FlSG1WOFJVZElkQV9ydHdtcjhOUkhNWmkwWmM4YkJvUmltaWRSYUd5cG5uUEpERzQyRTh4U0NWYmU5RVJOWE5ldUtZeXJRUUtId2oxdjRSRXZILWp3NlZTQ9IB0AFBVV95cUxPTmhaUUl3SnhVeFZIQkxrOVd2VnlsRWdXUjhLS2VIc01reXl5NXY0MGJBNzRaNnNjTFBwU2FUdFlwdmlSa2FCU1N4VkFEYXJXbTdDUmlvTWtYSzBFcDlIa2JOQ0UwT1RyUkxRd3Q3NGVoNFdMRFBKVklSMDFOekZ1Q1lveWNyVlpDc05mRjdJWmRqMEhheUk0YjV6UkpENXAxdnVMRjU5ejhYOUJCWE9qcG5fYVBmTmJreDJtNHNnX1MzandmN3RSWk8ydHRhVVh5?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Levantaron el corte de Ruta 7 en San Patricio del Chañar Diario Río Negro",
-      "published": "Wed, 30 Mar 2022 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "8a17ef65efd72ec6b8ef03909964620696b10a5022d53d2078ccf83ccb5bd8ce",
-      "feed_id": "news_turismo",
-      "feed_name": "Turismo y cultura local",
-      "title": "Ya se aplican multas con el radar que controla la velocidad en San Patricio del Chañar - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFMtUGxEZGdtclM1cXRhSmM3VmZfVFZPMl9nR2huUE9GRmY2RWt2VVhZVWpobHhXYW9hU0VNeUlDTS1IZ3huT2dyOUpLZEczaERUdWlmQWhJVzV4TGN5djllZHR5RFY0Z3ZwRHFxLU8tZWhRWUlvNk11a3ZITDQ1bVg3UDZQUDRreWRxMVMzbk1Pd3FWdF9lcGRwWWZzSXRoeFFSenRocFBiRld1QzZMZ0dVdjUtaW5wR3l5ZUJNUnI3QWtwQ0hKc2VHcGI1QUFR0gHYAUFVX3lxTE84VUxpSktvRTMtczQyQnREaE9rVXI2eFU0c3hkQk0xbXA4dm5DSzV0bzNZdkZBaDhlem1QZmtRb3J1eVBFUFVRM1pBZFZWYW9TS29CNkNPWHNPYWhMZTFidy1QWmJaM0xrZkR5S3lGbjgtQ3kwdEF3b1pVTWE1US1JMkM4d1hnV0N6VW9VQnVmX3ZxOHBVNUI0N3ZmSXlHdWRGQjNTamt3dlMxRGUxUy1vWTdmSzgzLUV0UzgzTENHRGNuUDlhRzhrajlSUnRCT0NWU2NuX0x2QQ?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Ya se aplican multas con el radar que controla la velocidad en San Patricio del Chañar Diario Río Negro",
-      "published": "Wed, 16 Feb 2022 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
       "locality_match": "confirmada_en_texto"
     },
     {
@@ -2729,97 +1266,12 @@
       "summary": "Unieron San Patricio del Chañar y Villa Manzano en Kayak Lmneuquen.com",
       "published": "Sun, 13 Feb 2022 08:00:00 GMT",
       "detected_at": "2026-12-11T22:09:22+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "media",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "3d2c20020b04fc0c130c1dd45cea151bf449e9fad6662c6554eb0c28a868bfe3",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar celebra la Fiesta del Trabajador Rural - NQN3",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTBCaWJlV1BLNjUydlZ2V3FRUTNyM1ZaZ2ZyQXJlLWpGcHRMZ0hHUnY2eGV2dWxGNW9nSjh5RXQ1WjI3N2hGcjhub2xrZFJKNS1WUmpoQ3RGUFFjd09CWGdBaXhmRHVUNTJWdkt2eld6dmxnQ3liZFI4ZGI4TlRTSHE2NGFpM0lGZ09LQlg1OXh0TVRESEd5V2d30gGQAUFVX3lxTE82VnduV0VuV0pOMDFLU0FUdG1lTzk3VkIxcVM3Y1hTSzJGM185dTNMLWhGX2VDYXFmQXhzZlNZZmJydWVHZUtQMElfd2dLZDJpVUdTalRfU2w5NmxJend3RFQ2ZmNSX0hhOTZrempHNzVOT3E1U0Z1cEF5WVBOSTRNZWdsR0FOX050ckFuRU0tcg?oc=5",
-      "publisher": "NQN3",
-      "publisher_home": "https://nqn3.com",
-      "summary": "San Patricio del Chañar celebra la Fiesta del Trabajador Rural NQN3",
-      "published": "Wed, 09 Feb 2022 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "da280dcd364285c599adbf1ca29eed9c032d0a994a3434f933314a442a41bdff",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar celebra la Fiesta del Trabajador Rural - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS1A2SlBaSklXSTczaVM5UVYwdG5VdDRac0RTS1lHZnd1YUZGQ2c1Z1ZhNkllOXZJWTdwVEdzanMzelhDWjJJWVdfQ2U3Y0UzY3liVURXWnJqUmRPRkoycVRaZnJxcng2OFRSR3dEcFZxUDJJd3BDYW9HTnU3bEZPcDVjdjFDUXcyVEVKWlkyNVF0MFNNcjFPT0ZrZGRNV3gza1IzcjczTzFqSlo2UjVIV0FUU3JlU3QyTnh4SlNIZTnSAcYBQVVfeXFMT2ZwZkFWdjFIZ283OWVNc0NyTmV6OHduWWhpT2hmaU9nMTZvcmlrRDJ6NVN5RmtfQWRkcHROWWZTSVpkU2tFb09BUnZvNTFFWjVLUEhqWUlUdXRoTnoxZG9xUFFpRTEzMjNSRzdZYVpYbzNnUW55SG9DN052aFBkb0o1akhWbzQ1S25LNTRvZklHX0FtaVE3TzFjTmU2d3RVTndWcEpBTHBkZkV1ajJRd1pvRmlVMzc0bGotSE01Vm9tbVBSYkh3?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar celebra la Fiesta del Trabajador Rural Neuquen Informa",
-      "published": "Wed, 09 Feb 2022 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "ce96e6d4885a34ada4cab4504b952e808f11d150022a945340f76dbdeccb14dd",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "El odontomóvil atenderá hasta el 21 de enero en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejdMRk9INjExQTdEeDN5UlBjbjV3UjZ4bXFUa3F3aDZaVWFHRXVKckN4LWVPeVdRamVnalRtNmY4bHgwMERkVFpkX2lYTV9UMEFYVXhNdXJzdl9icjZ4RS1oVlp3T1R2MjRzQUs5RTJCYWp0Zk5EVVB6Q0M0YVl4ZTNxY1k3Y0t5R0JLcnV5NVE1dkZFbmU2NkwxRW0zaUtlLTNyVXRKTGdfU3A1Mmx4WDFicy1qblcxaGxrUkpfXzBmOUd0aC1ibUJ0U3g?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "El odontomóvil atenderá hasta el 21 de enero en San Patricio del Chañar Neuquen Informa",
-      "published": "Thu, 16 Dec 2021 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "f9a05c783d60f21d9590b6db21ba7b211606dc5d210ec102c027b1cabd74af7e",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar: una ciudad que apuesta a un futuro sustentable - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGRBSjZ1R2dvRHBrRk1DZDZ2ZGZTd2xETTEwUmdsZXJiVHBxQ0VvNi1BSDNHemswSHB6S1pOTzlWS1BhaUlHODBqV1N5TWc3US1SMDJXRV9DTWJFTHZpeHQ3RnAyY1pydVZwa2lNYU1janpsbTFHUnNrN05VcFB4SHVTczE3aFNyMmJvUHRLakVpMTctc3UtdFdCcmhOVUd2b3luSXVuSnVGcnPSAbMBQVVfeXFMTUxTVTFvZ1piQnowU0NZREZ6SXFDcVFFalZBVmFhdnVGQ0xMNzI4dk1QQktSTHAwcjZpcUNRVzJEX25hM0RJRF9OVFZscGVOVTF5RnZRTTdOYWFWSUlRekRZNDUxQXV4Z3NiUWxKajhmU2xEOHJzM3RTa0dUcW9DQUtfR19oaEtCT0EtZ0trNXBacktpSWZlZkV4MnZ3N1FyV0JCeE1HWHlCMVpRM0h3WnRqSmc?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "San Patricio del Chañar: una ciudad que apuesta a un futuro sustentable Diario Río Negro",
-      "published": "Mon, 13 Dec 2021 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
         "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "8b97e5b9939f901f9157f7beeca67c83bd5157885c5554c5e1541533b076b61f",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Acuerdo con 144 familias de la ocupación de San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTJDbVN2NnA0dVc3M2pmSmh4Y1dJWGt2QTUwbXlaTDBqcXBMNUVtcUxkQngycHFMcDZXXzZWQlo1bV94ckExb1kxTW1FYnkyQkJTNTBUS08tWmZORkxxdTVuRG93eDE4cExzVU1uaVBNTmpwMFVZOUViN2FPeC1mRlJweUZaUDU4VEpJVnBrXzNsNkpOTnl2ZW9mQTBTMTdIdUoxOGQ1MDQ0WnVCVzNjSEN1WVNjS2t4QmF1RGltSmlwWlZxSkIw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Acuerdo con 144 familias de la ocupación de San Patricio del Chañar Neuquen Informa",
-      "published": "Sat, 27 Nov 2021 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "source_reliability_initial": "media",
       "locality_match": "confirmada_en_texto"
     },
     {
@@ -2861,42 +1313,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "711c9e9c8f7735457a2b18e101260e5a7298c1e6b5359cc4dd7afe4c72919e92",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Gutiérrez inauguró el Jardín de Infantes N° 67 de San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1BOYnNEdHMtVHktb3ZZMnZMQ0ZCT05iMURJMDIybEdKbTZDZmR0OC1sLVNkUTZKdjV2cldsQm85NHZBX1ExbTRDejRSRW8zcW1KWl9FRDZYRUNxdFh6WW42MjUxU3RENzhiQWU3aGljdWtCaUpqWVJ0VGZFWHBiYm01VThjaHBhS3Z1aFZVbzVoMjdOckRjUFUwM1U2ZlJKb29hUkhBV1lBVERRbjNIc0tnMVpsMEMxSUFuZ2l5V1BNMHBlTllfam5mRUwxUdIB0wFBVV95cUxPT1dtbEpXdUl6a2xRS0NWMDRlVE1IbjZLX2hNc21vM0JiNU5XTlpka1U1S1B3RUpYUndta0R1bUJjOHVGd3FNaG1QRkNFeFBhR1JmMTFIaU1KRE40cFg4OU80Ym5oMXBOVEpUZzBoeUxELXpCWmVmdlJQRzlKenNSWXRhbFFPNlBZLXVzd2NKd3JRWGp6cXgwcnR0NmJhQkh4UWVjcDdqTDZia0MtUWpwRmlEb1lveVpucnN6N0JmdjVCaGthS3NsaVJPQkR2UkVOS1Jn?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Gutiérrez inauguró el Jardín de Infantes N° 67 de San Patricio del Chañar Neuquen Informa",
-      "published": "Mon, 01 Nov 2021 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "9446cca67fba1cbade02e4e90da48815ec945dcfb70fefe56624f7782969bc83",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Se aprobó la creación de la EPET N°26 de San Patricio Del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXy00ZUo5NVJwYXVIWEdKSElPRUtnMVczOGphYzRwZWZqaWVycHJTM0E1a2pNNTJpdGpjMmVDa2tzSkZueHZDbTk3Y0JtQkw3RTBmR1N5Z2NHZFdiRFVSUWsyYnNjeVF4VS1FMXZqZVMya0VJdTAwX0dMNDgzZ0xpalhxWFY2Z19hSXRJX201MDV3MllIdjM2dC00T3hMX0FmbEZhRFRXMXBfcWZ6S0ZqNDkyYUZiZ0R4ZGxZOU01eVZOd9IBxwFBVV95cUxQRmVhMy1yb28ySzhzQjZEaFdmRjZEaGxuaFQyN2ZiYUFUZUFXVWt6b1RxVEhJSS1CdnVFZXF5Q1B0YUt6dk9ucm1xODJEZjNPdE03ZktJMVpmcE9pbE8teTJZRmZtUjNJb2l5dGpBWVN2R3JQV2xydDdOMmtjejRWWjBYRmY4bXQ5WEJZQm1wUEljaUtjMzF3U0QzSDdKUGVQUllPS0xSWFJ3X3RGTWoxX0J0dzcxSFJ6R0NsODZqQ2l6LXJVNFU4?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Se aprobó la creación de la EPET N°26 de San Patricio Del Chañar Neuquen Informa",
-      "published": "Fri, 15 Oct 2021 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "31270ef71d2461b6f59954ae5dd0742a8aba6fbc9286d5ccae094fa723568757",
       "feed_id": "news_education_health",
       "feed_name": "Educación y salud comunitaria",
@@ -2908,26 +1324,8 @@
       "published": "Wed, 04 Aug 2021 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "turismo_cultura",
         "educacion_empleo"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "611795a7912e520cbb7e042bc1644e323f8f560c886ecf8e9faf522793012666",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar posee 2000 hectáreas disponibles para urbanizar - Vaca Muerta News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWw0TjB4cFREbzVVSVBHbEJpenJ4RG5qT1d4Z1BpSE9GR0c5VUg5QmlpbVc3ajhhSkFWTnBMc0tTckdfcHF6MVZwc0lGX0JYN1p5S19oajV0a0N3eDlkTWQ5SVNlaXVnc3ppRlpZbkhFa040a2dMT195cXhOeTlCX1JsWFhKb0JNempYN3lDSF93UzN5N056OUtiZGZjemZiNzU5OW03LWtRZG9pZTg5bDhGb9IBqgFBVV95cUxNcjAtOUREcHltLTE0ZEZNaDFxUGluVWZGSGo5ZmtLU0k1ZHBNNy1XaW5XT0hYQUFkT08zWUJ1cWRhZ0ZQb3hoNDhEekQzSTJHOWJxcmdCaVFWSWoxRmxlWUJ1cmRzWEpRUUxKZ29Hb0w5czJfTDdrbnpnTTVkbnJkUllUcVZISTV3emEwYWhnRVN6UWFDbmtza3FLT1FuVXJSV0VtNnM5OUhmUQ?oc=5",
-      "publisher": "Vaca Muerta News",
-      "publisher_home": "https://vacamuertanews.com",
-      "summary": "San Patricio del Chañar posee 2000 hectáreas disponibles para urbanizar Vaca Muerta News",
-      "published": "Thu, 10 Jun 2021 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -2945,8 +1343,7 @@
       "published": "Fri, 21 May 2021 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -2965,27 +1362,7 @@
       "published": "Fri, 21 May 2021 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "148dabd9ce8125f5a294c0f70bb578c80ff67151b354c934401f0c865065ad6a",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Aniversario de San Patricio del Chañar / Bertoya: “Queremos retomar un rol importante en la zona” - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaW9oVUc4SjF0bE1SQ2VBZmpaamx3MFBET0tWUUkzNC1EUDQzMDVzQU5KR3lBczNlVnF5dk8td0c5UU13RzJySlJrcjdHZThXMktXSi14N2Y0UFRJWkJ5VHJIM2h4dV9uYWhMSlZOQXJuaFI1MUc0Q19jZEFuVzFpOHR1Y2ZILVFjbVNxX3dUbWlZdXdTVU5KOEdRMkQzclVLcWVxVHZZdl8zTS1wVWlzdGJMY01CNm1LZTQ3azRVQUFWNDU5RUV1R9IB0AFBVV95cUxOZlUyUER1UlA0Rm1oSjZ2clBjWTMyRDY0Q0NRWThQNXFLOUZYaFVmOG83NkRFYU5PVDg2a2lsVTUzd2p0TGVwSnhISVM1NkdxbXlONEk2UTlMWHlXNElDWTFGVUY2T01RZ09UN3daUU4xdU94SzZ2eldLdnU3Ty1jcDdxZGpRNHBUX3FQMkVyMVJfN3RKXzREdmVaWnVaRXlIWkNyblpyMUtpLWVDX3VNbi1IWHktZHlYb3dvNU5CUHhsNlJnaG1SR181Q1VFbU52?oc=5",
-      "publisher": "Diario Río Negro",
-      "publisher_home": "https://www.rionegro.com.ar",
-      "summary": "Aniversario de San Patricio del Chañar / Bertoya: “Queremos retomar un rol importante en la zona” Diario Río Negro",
-      "published": "Fri, 21 May 2021 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "turismo_cultura"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -3004,27 +1381,7 @@
       "published": "Fri, 21 May 2021 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "454face5e3903b30b18c406383b17f75c3d5cbe24e4df1e10bea8adf43454f60",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar, un polo de frutas y vinos en la Patagonia a la sombra de Vaca Muerta - Clarin.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXlUdzVjOThORks0MWsyakZ6enFXa0tnNGV6eEdQT1pPLVhMOWJSUGF3UEFvRVFIaUFzMWMtNUVtUzBOTDRuWVltTzNjS2ZRNVl2UjJoVVFvVk14QzRQVEVVbTdtRGE3RmRSQXJWY3o3Q1J2UnBPQThiSzFrWURTbW8zWHVpR0hYcXMyMlVxQXBfMXhsSUh2cnBzVXdfYVIwRG1yTWxSZFdrTlRiYmlRQjhB0gG3AUFVX3lxTE9VQW9uZ2U2dHE5TTZmYi1Zc3pyejBGZm9sSTZEdm13WkNuQTVzOVlLUjJtalI1M3pRWVZRZlVhbldMdzRWcUZQdW01SThaV1h1bVFsTjk5dWt3SnpWc3VwRXB3RTd4YjF4NDVNVGk1cTVDenpENE9VZy1BcG5uRmNkN3RWbWRtVTRVY0tfRXd6Y2ZLdmRMSWdTaUJQbHR2VFQ0QmcyQmZDeWpLS1NObFJtVGtIdWluMA?oc=5",
-      "publisher": "Clarin.com",
-      "publisher_home": "https://www.clarin.com",
-      "summary": "San Patricio del Chañar, un polo de frutas y vinos en la Patagonia a la sombra de Vaca Muerta Clarin.com",
-      "published": "Sun, 07 Feb 2021 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "servicios_movilidad"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -3043,7 +1400,6 @@
       "published": "Mon, 31 Aug 2020 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "turismo_cultura",
         "salud_comunidad"
       ],
       "status": "senal_requiere_verificacion",
@@ -3071,23 +1427,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "4ce53fcb04337c1ac67a7ad49708aa18f47e9448256f8062e5252ced27c12c9d",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Compra dudosa en San Patricio del Chañar - La Tecla Patagonia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZzMUJXaXlvaHlNeHVkYUNQdVZ3T1NFYjZDZEJBTEhsSTFISG1PNWZPV0Z4cVVSbVdmam5ubmc2QWJ2M1hoM2RkX3dRSXN1WFFubmlWY3BIQ2kzd1U0VUF3VV90MWI4WEdiNHV6TXJnM2VOUU05Ny1oXzNHT2RRb1h5clFSUnlhMWc?oc=5",
-      "publisher": "La Tecla Patagonia",
-      "publisher_home": "https://www.lateclapatagonia.com.ar",
-      "summary": "Compra dudosa en San Patricio del Chañar La Tecla Patagonia",
-      "published": "Wed, 09 Oct 2019 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "f120df16065054895350b764fa0d689049a82d701001c7ff248fba3a87dbd04b",
       "feed_id": "news_rural_food",
       "feed_name": "Producción, riego y alimentos",
@@ -3100,6 +1439,7 @@
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
         "produccion_rural",
+        "servicios_movilidad",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",
@@ -3128,57 +1468,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "1eb8aecec028a20b20bcbd33ed2a314183c260f1a9f2e4e8c41e6d67fc174b48",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Exitosa jornada de producción ganadera en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0lGMGNHc2RJWDRhTF9tZEhZaW9CZ3NFWlhwSWtlZThfWkNsYXVzakc4NmdrbmwtX0ZmbDgyZWFhTDk4YlhCU3d5Zkx2S0RfTFFGWndLc0FyOHZyTllsZlA3d2o2NUJDdlRVdGI5QmJMTFRVUW03Tk1aZF8xWXpoSk0tYlM3SnBJS3ladVNhTWQ3ZjIyUDV3ZmJONUVkUnRxc1c2UGxhN0FuaWhmbEZWazVPRDlkb2hvMDJHZ3d2dGtlUEXSAcgBQVVfeXFMT1B6Y0UwUXdwZWdfUVhNaDk2Mk5qeHVTUzg4X1RfdW9pM2ZGWXEyOEw5Z3F2UFFaQUFZbzZoN2lwazFtek9YcGNNVThkLWVpc2JIdjMzSC0ydDA2dHpxbi1SZVdoTGxoak5Nb1RUaU9CaldaZGFDdEdROUlYNzRva3RoNV84S05xOHJNb0QxZTBzUmJhVm5wRUlmT0NQdjMxWlhCNjljMnYwU0VHbkVCdWc1QUoyQ2J2REphVlFVQ2d2NS1TWk40UGo?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Exitosa jornada de producción ganadera en San Patricio del Chañar Neuquen Informa",
-      "published": "Wed, 24 Aug 2016 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "bfbcc1bfa97d30b4cd71126b66006aeabf9b82edebb16843911a2e9e6d9c1864",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar suma dos salas para niños de 4 años - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmFmX3ZJR0hwMGZtWTZCTVpPZWtDekJONVpTeXZDNVVEWVk0UlRlNVhSem15a1hXZW40MHcwU2hpMjRkaXdKWnBSOXhJVmdrZ2VIYkRsQ1A3OHVuVjhNZ1lNaEFqOW1EUTk5Y3NPWGZkRU8wdm5rV0RRa2ZmakdVeS1yMVE4MGh2WDlhX2FERVVkY1I1b19OeHo2djhXTTFIdUU4eWRSd216S05udUZ4OFFrTl9qQ0RXUjMw0gHAAUFVX3lxTE43VEZyWUtseHJRVXJiZEh2NjVuQWdzTlNBUC03RmNidXJwei1ubl9ISUdGS3JWQkNGdVdJajNEMmFZR0Q2c1RUQmhnRXVZa2V4RVltRXpLRUhLVVNiazhmTlR2VFducUVsUG5wblhBemxhTzE3UDhCTzR5U3FNOURJU1o0dXZrcmMzVDQwQnFFU0hmODg4ZVF1ZWpjcm1LY3R1Uk1NdWNiX2QyX3hHRUc5SlAyaF9tZzlvSjlXZ01WOA?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar suma dos salas para niños de 4 años Neuquen Informa",
-      "published": "Thu, 26 May 2016 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "feb2ab4eb403eeef8a2198628d145944e0b8a01e7dab9951c8b638cf636f2ab3",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "San Patricio del Chañar festeja mañana sus 43 años - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFpZSVVaRXhRMUhyRkVkLUcwNDRUT08wV1RHMjhfOGlFZHl5dDRuSUFUby05T1ZLc3hTSmstaFRxN2FwQWFtbnZibnQtRzA2RDRCY1RmQWI2NzVzMWNwRVZhOFFSQ255Q0E3c1NsZThUbWszWkFidDNKT3lzcTBoMWIwM0JFNkNWcGliVHRwWGFqSnNIWWx3cFFxNmlEOURUQjdKVWpDQ1pKZy1qZldv0gG0AUFVX3lxTE9wNG51ckFOY1ZvQUxkS3pmTUdHN0dyRVRlWGhsdGZtOWFLM2xmS3hMOGF1V1RvUXI0a3M0Y25GdVc2cEZFZzdHMEtydjJCem5RZWE2Ulk3SVBWMXRLZFRRdE82S2ROQ0VoNjU3Ql94SHRPemluVWdLaXNVV01hNEctZWZTdFpEVUFJdGtZVVNLRnl0Y2xhRklrY2lrbkdOeTNxWnYtS2xPZDdkM2xLTGtVUGtLVw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "San Patricio del Chañar festeja mañana sus 43 años Neuquen Informa",
-      "published": "Fri, 20 May 2016 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "f9cdbd1a77048a1124ab45d545d1078ffc998da42d8120dac2ff5a6ada4a7254",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -3191,25 +1480,8 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "produccion_rural",
-        "gestion_digital"
+        "servicios_movilidad"
       ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "9c33161f2a27cf4b24a770cb4c13c75f32981cd08ba75867f6ffb24e5a9eea27",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Instalan una red de medición de la napa freática en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUlBETTNWVnFraGluNXhaaVV5NmdkMExMSFpIZGtHZGNnY2NVVF9VWHE3bFgxNkxnSk5RWTJRYTU1VERxdjBHaWNYU001ZzA0RE5yU19RUGZfb1ZsSTJlNGE4REtTakdGLXlvX2t2UTAzVmZHZVVGejdBUlRPN3VHVDZiOW9ybC1KbURRVXRaa1VoLU5fTGhER2tTMUZPUXBXWGxrT3BER3dlRXhiNXhtemRDTW5VeTRMMGJXZXpaNFhZeXMwVWtLUllNSzdnWldy0gHWAUFVX3lxTE5SaTNHck1DQ01OczNRQnY2SXBTTG5zSVhYTUNRc3dyUldpUWNzWFhQUFdJR3RfMXFmT01kTGlwYWJIeTJKbzBFMTBac0Z1OWhCZFBPSGNqUFMwYmh3U20xMjNZaTc3Z2UtWU5CVFpBc3ZSV09zVWFGSjFpV2FFazY3azNicWVMVm9MYVRIZWsxVlRCZDNUMXc1SGJCazRBUnNjMGg4ejgzZlc1UmtSZnBKRVp0aVJZcDdGZXJObmtOeTQwSUg4SnRLMUhDeEUtczJ6b0QtcUE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Instalan una red de medición de la napa freática en San Patricio del Chañar Neuquen Informa",
-      "published": "Mon, 06 Apr 2015 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -3247,6 +1519,7 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "produccion_rural",
+        "servicios_movilidad",
         "vivienda_territorio",
         "educacion_empleo"
       ],
@@ -3268,7 +1541,7 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "produccion_rural",
-        "gestion_digital"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -3306,27 +1579,7 @@
       "published": "Wed, 12 Feb 2014 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "servicios_movilidad",
-        "gestion_digital"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "77425648328c4152ae8746248e13c0128fd257c0e216d9eb7677bcbf5d01816c",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Ana Pechen preside la ceremonia aniversario de San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbU54TlpaY2xsSW9ZQmppM3RCZXBWZ3FEMmZldXpGb3M3eDJRZnVpQ1hnRS0wZURqSzhQUlkxbjV1bXd6LWdYeG9sdzlYY0VMdWVUQmQ0NkZPSy1Bb2lkcHBDVkNzR1pHRkxVUkhFYmRpTFV1N2U0dlN3ZnJGc2RmdVFiU0RWd2dwcjRxTUZYVm1hRC1OYkNDT3g1MnJnUWNFT0R6d3RKYThvQ2c2ekN6WWViaExTUGNVNHhxLTBkbDVTaWs5TjhhZ2xn0gHPAUFVX3lxTE5iSWZaaTM0aUJ6a3hGaURkYmhTSU43VzFSb2tESW52R0dSbk95c0lzUGNGanlCMFlBenBXNzRyTjBJUE9pbEFfcWo4Q2VMSmJYbjJ6RU9ZaDYtM1hNS24yMWIxTHdET2JpN1o0bjRkLW1jQTNEaHFieEJMaEltOWRBbVdkOEwwSlhEWU9fdDY0UW9TVWN2VktZWURuWGozUnJMa05ObmNIU1N5NEhKMG5sR0RJMlFsc2JFMmp6TmYydWlCaWpBRjBUMWxNUlI3TQ?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Ana Pechen preside la ceremonia aniversario de San Patricio del Chañar Neuquen Informa",
-      "published": "Fri, 17 May 2013 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "turismo_cultura"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
