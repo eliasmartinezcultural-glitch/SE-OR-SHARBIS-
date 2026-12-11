@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "localidad_prioritaria": "San Patricio del Chañar",
+  "region_comparativa": [
+    "Neuquén",
+    "Patagonia",
+    "Argentina",
+    "otras localidades comparables"
+  ],
+  "feeds": [
+    {
+      "id": "news_local",
+      "nombre": "Noticias sobre San Patricio del Chañar",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "general",
+        "territorio",
+        "servicios",
+        "economia"
+      ],
+      "confiabilidad_inicial": "media",
+      "nota": "El agregador ayuda a descubrir noticias; cada hallazgo debe verificarse con la fuente original."
+    },
+    {
+      "id": "news_productores",
+      "nombre": "Producción y productores locales",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+productores+OR+chacras+OR+agricultura&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "produccion",
+        "ruralidad"
+      ],
+      "confiabilidad_inicial": "media",
+      "nota": "No demuestra por sí solo necesidades de productores."
+    },
+    {
+      "id": "news_servicios",
+      "nombre": "Servicios, transporte y conectividad",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+servicios+OR+transporte+OR+conectividad&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "servicios",
+        "movilidad",
+        "conectividad"
+      ],
+      "confiabilidad_inicial": "media",
+      "nota": "Contrastar siempre con municipio, provincia u organismo responsable."
+    },
+    {
+      "id": "news_turismo",
+      "nombre": "Turismo y cultura local",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+turismo+OR+cultura+OR+produccion&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "turismo",
+        "cultura",
+        "economia"
+      ],
+      "confiabilidad_inicial": "media",
+      "nota": "Buscar además información directa de prestadores y canales oficiales."
+    }
+  ],
+  "fuentes_documentales": [
+    {
+      "id": "municipio",
+      "nombre": "Municipalidad de San Patricio del Chañar",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "tipo": "oficial",
+      "temas": [
+        "servicios",
+        "instituciones",
+        "obras",
+        "turismo"
+      ]
+    },
+    {
+      "id": "municipio_nuestra",
+      "nombre": "Nuestra ciudad",
+      "url": "https://sanpatricio.gob.ar/nuestra",
+      "tipo": "oficial",
+      "temas": [
+        "territorio",
+        "chacra_municipal",
+        "cultura",
+        "recreacion"
+      ]
+    },
+    {
+      "id": "municipio_turismo",
+      "nombre": "Qué hacer",
+      "url": "https://sanpatricio.gob.ar/quehacer",
+      "tipo": "oficial",
+      "temas": [
+        "turismo",
+        "bodegas",
+        "circuitos"
+      ]
+    },
+    {
+      "id": "economia_nqn",
+      "nombre": "Ficha municipal Ministerio de Economía",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "tipo": "oficial",
+      "temas": [
+        "economia",
+        "estadisticas",
+        "informes"
+      ]
+    },
+    {
+      "id": "informe_2026",
+      "nombre": "Informe municipal mayo 2026",
+      "url": "https://www.economianqn.gob.ar/contenido/file/12774",
+      "tipo": "oficial_pdf",
+      "temas": [
+        "economia",
+        "finanzas",
+        "estadisticas"
+      ],
+      "fecha_documento": "2026-05"
+    },
+    {
+      "id": "plan_cfi",
+      "nombre": "Plan de Ordenamiento Territorial y Ambiental CFI/COPADE",
+      "url": "https://www.mininterior.gob.ar/planificacion/pdf/planes-loc/NEUQUEN/Plan-de-Ordenamiento-Territorial-Ambiental-para-las-localidades-A%C3%B1elo-San-Patricio-del-Cha%C3%B1ar-y-Sauzal-Bonito.pdf",
+      "tipo": "documento_tecnico",
+      "temas": [
+        "territorio",
+        "ruralidad",
+        "transporte",
+        "servicios",
+        "ambiente"
+      ],
+      "fecha_documento": "2006-10",
+      "confiabilidad": "alta_como_antecedente_historico"
+    },
+    {
+      "id": "indec_censo",
+      "nombre": "Censo 2022 Neuquén",
+      "url": "https://censo.gob.ar/index.php/datos_definitivos_neuquen/",
+      "tipo": "estadistica_oficial",
+      "temas": [
+        "poblacion",
+        "vivienda",
+        "hogares"
+      ]
+    },
+    {
+      "id": "datos_nqn",
+      "nombre": "Portal de Datos Abiertos de Neuquén",
+      "url": "https://portaldatosabiertos.neuquen.gov.ar/",
+      "tipo": "datos_abiertos",
+      "temas": [
+        "estadisticas",
+        "datos_territoriales"
+      ]
+    },
+    {
+      "id": "boletin_nqn",
+      "nombre": "Boletín Oficial de Neuquén",
+      "url": "https://boletinoficial.neuquen.gov.ar/",
+      "tipo": "oficial",
+      "temas": [
+        "normativa",
+        "obras",
+        "servicios",
+        "instituciones"
+      ]
+    },
+    {
+      "id": "sanpi",
+      "nombre": "SANPI - asistente municipal documentado por Provincia",
+      "url": "https://www.economianqn.gob.ar/contenido/noticia/13273",
+      "tipo": "servicio_existente",
+      "temas": [
+        "tramites",
+        "atencion_ciudadana"
+      ],
+      "nota": "No proponer un chatbot municipal genérico como oportunidad nueva."
+    }
+  ],
+  "reglas": {
+    "frecuencia": "cada 15 minutos",
+    "no_publicar_datos_personales": true,
+    "requerir_verificacion_de_fuente_original": true,
+    "no_afirmar_inexistencia_de_software_sin_auditoria": true,
+    "separar_hecho_indicio_hipotesis": true
+  }
+}
