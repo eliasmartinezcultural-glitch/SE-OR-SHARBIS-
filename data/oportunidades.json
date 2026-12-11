@@ -2,7 +2,14 @@
   "schema_version": 1,
   "updated_at": "2026-12-11",
   "method": "No asignar puntajes de demanda sin datos. Priorizar evidencia, recurrencia, impacto, brecha, viabilidad, mantenimiento y posibilidad de pago.",
-  "states": ["señal", "hipotesis", "validacion_pendiente", "validada", "descartada", "en_desarrollo"],
+  "states": [
+    "señal",
+    "hipotesis",
+    "validacion_pendiente",
+    "validada",
+    "descartada",
+    "en_desarrollo"
+  ],
   "opportunities": [
     {
       "id": "OP-001",
@@ -13,17 +20,49 @@
       "confidence": "media",
       "problem_statement": "Todavía no hay un problema operativo específico demostrado. Investigar si productores y emprendedores necesitan coordinar disponibilidad, pedidos, turnos de elaboración, acopio, entregas o trazabilidad en procesos que hoy llevan de manera fragmentada.",
       "evidence": [
-        {"fact_id":"TERR-001","meaning":"Existe una chacra municipal con escala y procesos productivos documentados."},
-        {"fact_id":"TERR-002","meaning":"La sala comunitaria crea un nuevo proceso de agregado de valor cuya operación futura conviene comprender."}
+        {
+          "fact_id": "TERR-001",
+          "meaning": "Existe una chacra municipal con escala y procesos productivos documentados."
+        },
+        {
+          "fact_id": "TERR-002",
+          "meaning": "La sala comunitaria crea un nuevo proceso de agregado de valor cuya operación futura conviene comprender."
+        }
       ],
-      "existing_solutions_to_audit": ["Registros en papel y planillas", "WhatsApp", "Sistemas del Centro PyME-ADENEU", "Herramientas de gestión que ya utilicen los productores"],
+      "existing_solutions_to_audit": [
+        "Registros en papel y planillas",
+        "WhatsApp",
+        "Sistemas del Centro PyME-ADENEU",
+        "Herramientas de gestión que ya utilicen los productores"
+      ],
       "possible_product": "Herramienta liviana de coordinación de pedidos, disponibilidad, turnos y entregas; solo si los usuarios confirman la brecha.",
-      "who_to_interview": ["Productores de la chacra municipal", "Emprendedores de alimentos", "Centro PyME-ADENEU", "Administración de la sala comunitaria cuando esté definida"],
-      "questions": ["¿Qué tarea se repite y lleva más tiempo?", "¿Dónde se pierde información o se producen errores?", "¿Qué herramienta usan hoy?", "¿Quién pagaría por resolverlo y cuánto valor le ahorraría?", "¿Qué ocurre cuando no hay internet?"],
+      "who_to_interview": [
+        "Productores de la chacra municipal",
+        "Emprendedores de alimentos",
+        "Centro PyME-ADENEU",
+        "Administración de la sala comunitaria cuando esté definida"
+      ],
+      "questions": [
+        "¿Qué tarea se repite y lleva más tiempo?",
+        "¿Dónde se pierde información o se producen errores?",
+        "¿Qué herramienta usan hoy?",
+        "¿Quién pagaría por resolverlo y cuánto valor le ahorraría?",
+        "¿Qué ocurre cuando no hay internet?"
+      ],
       "business_model_hypothesis": "Servicio de configuración y soporte a una cooperativa, asociación o grupo productivo; validar presupuesto y disposición a pagar antes de construir.",
-      "risks": ["Adopción baja", "Datos de producción/comerciales sensibles", "Mantenimiento y soporte", "Duplicación de herramientas existentes"],
+      "risks": [
+        "Adopción baja",
+        "Datos de producción/comerciales sensibles",
+        "Mantenimiento y soporte",
+        "Duplicación de herramientas existentes"
+      ],
       "next_step": "Realizar 5 a 8 entrevistas breves y mapear un proceso real de punta a punta. No recopilar datos privados de personas.",
-      "do_not_build_before": ["Entrevistas", "Mapa de proceso", "Auditoría de herramientas actuales", "Confirmación de responsable y presupuesto"]
+      "do_not_build_before": [
+        "Entrevistas",
+        "Mapa de proceso",
+        "Auditoría de herramientas actuales",
+        "Confirmación de responsable y presupuesto"
+      ]
     },
     {
       "id": "OP-002",
@@ -34,18 +73,50 @@
       "confidence": "media",
       "problem_statement": "Hay anuncios públicos de obras con etapas distintas. Investigar si vecinos, proveedores o instituciones tienen dificultad para encontrar información oficial consolidada y actualizada sobre estado, organismo responsable, plazos y próximos hitos.",
       "evidence": [
-        {"fact_id":"TERR-003","meaning":"Se anunciaron acuerdos de energía y gas para sectores y 347 lotes."},
-        {"fact_id":"TERR-004","meaning":"Se publicó una licitación cloacal para 347 lotes."},
-        {"fact_id":"TERR-006","meaning":"La EPET 26 tiene reportes públicos de avance."}
+        {
+          "fact_id": "TERR-003",
+          "meaning": "Se anunciaron acuerdos de energía y gas para sectores y 347 lotes."
+        },
+        {
+          "fact_id": "TERR-004",
+          "meaning": "Se publicó una licitación cloacal para 347 lotes."
+        },
+        {
+          "fact_id": "TERR-006",
+          "meaning": "La EPET 26 tiene reportes públicos de avance."
+        }
       ],
-      "existing_solutions_to_audit": ["Portal municipal", "Boletín Oficial", "Portales de obra pública provincial", "Comunicados de los organismos ejecutores"],
+      "existing_solutions_to_audit": [
+        "Portal municipal",
+        "Boletín Oficial",
+        "Portales de obra pública provincial",
+        "Comunicados de los organismos ejecutores"
+      ],
       "possible_product": "Buscador o tablero de fuentes oficiales con historial de actualizaciones y enlaces al documento original; no un sistema paralelo de gestión de obras.",
-      "who_to_interview": ["Vecinos interesados", "Comercios/proveedores", "Organismos responsables de publicar avances"],
-      "questions": ["¿Qué información concreta falta?", "¿Con qué frecuencia se consulta?", "¿Qué dato es oficial y quién lo actualiza?", "¿Qué pasa cuando una fecha cambia?"],
+      "who_to_interview": [
+        "Vecinos interesados",
+        "Comercios/proveedores",
+        "Organismos responsables de publicar avances"
+      ],
+      "questions": [
+        "¿Qué información concreta falta?",
+        "¿Con qué frecuencia se consulta?",
+        "¿Qué dato es oficial y quién lo actualiza?",
+        "¿Qué pasa cuando una fecha cambia?"
+      ],
       "business_model_hypothesis": "Servicio institucional de organización y visualización de información pública; no asumir que el municipio contratará.",
-      "risks": ["Politización", "Datos desactualizados", "Confundir anuncio, licitación, adjudicación e inicio de obra", "Dependencia de fuentes oficiales"],
+      "risks": [
+        "Politización",
+        "Datos desactualizados",
+        "Confundir anuncio, licitación, adjudicación e inicio de obra",
+        "Dependencia de fuentes oficiales"
+      ],
       "next_step": "Construir una línea de tiempo documental de 3 obras y auditar si el portal oficial ya resuelve la consulta.",
-      "do_not_build_before": ["Auditoría de portales", "Definir responsables de actualización", "Probar utilidad con usuarios"]
+      "do_not_build_before": [
+        "Auditoría de portales",
+        "Definir responsables de actualización",
+        "Probar utilidad con usuarios"
+      ]
     },
     {
       "id": "OP-003",
@@ -56,17 +127,47 @@
       "confidence": "media",
       "problem_statement": "Investigar si la información pública de servicios, instituciones, ubicaciones, horarios y canales de contacto está dispersa, desactualizada o es difícil de encontrar, especialmente en zonas rurales y para personas con baja alfabetización digital.",
       "evidence": [
-        {"fact_id":"TERR-011","meaning":"Existe un inventario institucional histórico de 2021 que permite iniciar el relevamiento, pero debe actualizarse."},
-        {"fact_id":"TERR-012","meaning":"La planificación territorial histórica identificó desafíos de acceso rural; no prueba la situación actual."}
+        {
+          "fact_id": "TERR-011",
+          "meaning": "Existe un inventario institucional histórico de 2021 que permite iniciar el relevamiento, pero debe actualizarse."
+        },
+        {
+          "fact_id": "TERR-012",
+          "meaning": "La planificación territorial histórica identificó desafíos de acceso rural; no prueba la situación actual."
+        }
       ],
-      "existing_solutions_to_audit": ["Portal municipal", "SANPI", "Mapas y directorios provinciales", "Canales oficiales de cada institución"],
+      "existing_solutions_to_audit": [
+        "Portal municipal",
+        "SANPI",
+        "Mapas y directorios provinciales",
+        "Canales oficiales de cada institución"
+      ],
       "possible_product": "Directorio móvil, accesible, liviano y con fecha de verificación; eventualmente una versión imprimible y utilizable con conectividad limitada.",
-      "who_to_interview": ["Vecinos urbanos y rurales", "Instituciones", "Personas mayores", "Referentes comunitarios"],
-      "questions": ["¿Qué información buscan con más frecuencia?", "¿Dónde la buscan hoy?", "¿Qué dato suele estar mal?", "¿Qué canales usan quienes no tienen datos móviles?"],
+      "who_to_interview": [
+        "Vecinos urbanos y rurales",
+        "Instituciones",
+        "Personas mayores",
+        "Referentes comunitarios"
+      ],
+      "questions": [
+        "¿Qué información buscan con más frecuencia?",
+        "¿Dónde la buscan hoy?",
+        "¿Qué dato suele estar mal?",
+        "¿Qué canales usan quienes no tienen datos móviles?"
+      ],
       "business_model_hypothesis": "Financiamiento institucional, patrocinio transparente o servicio de actualización para organizaciones; no monetizar datos personales.",
-      "risks": ["Información desactualizada", "Publicación de datos personales", "Duplicar SANPI", "Confundir servicios de emergencia con orientación general"],
+      "risks": [
+        "Información desactualizada",
+        "Publicación de datos personales",
+        "Duplicar SANPI",
+        "Confundir servicios de emergencia con orientación general"
+      ],
       "next_step": "Auditar el portal municipal y SANPI; actualizar una muestra de 15 fichas institucionales con canales públicos.",
-      "do_not_build_before": ["Verificación de cada ficha", "Revisión de privacidad", "Definir responsable de actualización"]
+      "do_not_build_before": [
+        "Verificación de cada ficha",
+        "Revisión de privacidad",
+        "Definir responsable de actualización"
+      ]
     },
     {
       "id": "OP-004",
@@ -77,16 +178,42 @@
       "confidence": "baja",
       "problem_statement": "Investigar si visitantes y residentes no encuentran información integrada y vigente de experiencias, horarios, condiciones de acceso, contacto y agenda local.",
       "evidence": [
-        {"fact_id":"TERR-014","meaning":"El portal municipal ya presenta parte de la oferta turística y natural."}
+        {
+          "fact_id": "TERR-014",
+          "meaning": "El portal municipal ya presenta parte de la oferta turística y natural."
+        }
       ],
-      "existing_solutions_to_audit": ["Portal municipal de turismo", "Redes de prestadores", "Mapas y plataformas comerciales"],
+      "existing_solutions_to_audit": [
+        "Portal municipal de turismo",
+        "Redes de prestadores",
+        "Mapas y plataformas comerciales"
+      ],
       "possible_product": "Capa de información verificada y agenda, integrada o enlazada al canal existente; no duplicar fichas que ya estén actualizadas.",
-      "who_to_interview": ["Prestadores turísticos", "Bodegas", "Emprendimientos rurales", "Visitantes"],
-      "questions": ["¿Qué consulta se repite?", "¿Qué información no se encuentra?", "¿Quién puede actualizarla?", "¿Hay demanda fuera de temporada?"],
+      "who_to_interview": [
+        "Prestadores turísticos",
+        "Bodegas",
+        "Emprendimientos rurales",
+        "Visitantes"
+      ],
+      "questions": [
+        "¿Qué consulta se repite?",
+        "¿Qué información no se encuentra?",
+        "¿Quién puede actualizarla?",
+        "¿Hay demanda fuera de temporada?"
+      ],
       "business_model_hypothesis": "Servicio de producción de contenidos, mantenimiento de fichas o micrositios para prestadores; validar demanda y precio.",
-      "risks": ["Estacionalidad", "Fichas vencidas", "Baja adopción", "Dependencia de prestadores para actualizar"],
+      "risks": [
+        "Estacionalidad",
+        "Fichas vencidas",
+        "Baja adopción",
+        "Dependencia de prestadores para actualizar"
+      ],
       "next_step": "Auditar 20 fichas/canales existentes y entrevistar a 5 prestadores.",
-      "do_not_build_before": ["Auditoría del portal", "Validar demanda de prestadores", "Definir modelo de actualización"]
+      "do_not_build_before": [
+        "Auditoría del portal",
+        "Validar demanda de prestadores",
+        "Definir modelo de actualización"
+      ]
     },
     {
       "id": "OP-005",
@@ -97,16 +224,41 @@
       "confidence": "baja",
       "problem_statement": "Cuando el nuevo Centro Deportivo Comunitario esté operativo, investigar si su agenda, disponibilidad, inscripción o comunicación requieren herramientas digitales simples.",
       "evidence": [
-        {"fact_id":"TERR-008","meaning":"La obra fue adjudicada y tiene un plazo anunciado; todavía no está operativa según la fuente consultada."}
+        {
+          "fact_id": "TERR-008",
+          "meaning": "La obra fue adjudicada y tiene un plazo anunciado; todavía no está operativa según la fuente consultada."
+        }
       ],
-      "existing_solutions_to_audit": ["Sistemas municipales existentes", "Agendas de clubes y espacios comunitarios", "Herramientas de reserva ya utilizadas"],
+      "existing_solutions_to_audit": [
+        "Sistemas municipales existentes",
+        "Agendas de clubes y espacios comunitarios",
+        "Herramientas de reserva ya utilizadas"
+      ],
       "possible_product": "Agenda pública o sistema de solicitudes sencillo, únicamente si la futura administración identifica una brecha.",
-      "who_to_interview": ["Futura administración", "Clubes", "Talleristas", "Organizadores comunitarios"],
-      "questions": ["¿Quién administra los espacios?", "¿Qué reglas de uso existen?", "¿Cómo se asignan horarios?", "¿Qué canales se usan hoy?"],
+      "who_to_interview": [
+        "Futura administración",
+        "Clubes",
+        "Talleristas",
+        "Organizadores comunitarios"
+      ],
+      "questions": [
+        "¿Quién administra los espacios?",
+        "¿Qué reglas de uso existen?",
+        "¿Cómo se asignan horarios?",
+        "¿Qué canales se usan hoy?"
+      ],
       "business_model_hypothesis": "Implementación y soporte institucional con alcance acotado.",
-      "risks": ["Diseñar antes de conocer al operador", "Cambios de gestión", "Complejidad de permisos y reservas"],
+      "risks": [
+        "Diseñar antes de conocer al operador",
+        "Cambios de gestión",
+        "Complejidad de permisos y reservas"
+      ],
       "next_step": "Esperar definición del modelo de gestión y mapear el proceso de asignación de espacios.",
-      "do_not_build_before": ["Centro en operación o responsable designado", "Proceso documentado", "Presupuesto de mantenimiento"]
+      "do_not_build_before": [
+        "Centro en operación o responsable designado",
+        "Proceso documentado",
+        "Presupuesto de mantenimiento"
+      ]
     },
     {
       "id": "OP-006",
@@ -117,16 +269,95 @@
       "confidence": "media",
       "problem_statement": "Auditar si quedan necesidades de acceso, comprensión, seguimiento o canales alternativos no cubiertos por SANPI. No construir un segundo chatbot.",
       "evidence": [
-        {"fact_id":"TERR-013","meaning":"SANPI ya ofrece un canal municipal de consultas y gestiones por WhatsApp."}
+        {
+          "fact_id": "TERR-013",
+          "meaning": "SANPI ya ofrece un canal municipal de consultas y gestiones por WhatsApp."
+        }
       ],
-      "existing_solutions_to_audit": ["SANPI", "Portal municipal", "Atención presencial y telefónica"],
+      "existing_solutions_to_audit": [
+        "SANPI",
+        "Portal municipal",
+        "Atención presencial y telefónica"
+      ],
       "possible_product": "Material de alfabetización digital, guías accesibles, asistencia de uso o herramientas complementarias fuera del alcance del chatbot.",
-      "who_to_interview": ["Usuarios voluntarios", "Personas mayores", "Personas con baja alfabetización digital", "Área responsable de SANPI"],
-      "questions": ["¿Qué trámite o consulta no pueden resolver?", "¿En qué paso se traban?", "¿Qué alternativa usan?", "¿Qué canal prefieren?"],
+      "who_to_interview": [
+        "Usuarios voluntarios",
+        "Personas mayores",
+        "Personas con baja alfabetización digital",
+        "Área responsable de SANPI"
+      ],
+      "questions": [
+        "¿Qué trámite o consulta no pueden resolver?",
+        "¿En qué paso se traban?",
+        "¿Qué alternativa usan?",
+        "¿Qué canal prefieren?"
+      ],
       "business_model_hypothesis": "Servicio de accesibilidad, contenidos y capacitación para instituciones; validar antes de cotizar.",
-      "risks": ["Duplicación", "Cambios de plataforma", "Privacidad", "Dependencia del municipio"],
+      "risks": [
+        "Duplicación",
+        "Cambios de plataforma",
+        "Privacidad",
+        "Dependencia del municipio"
+      ],
       "next_step": "Relevar capacidades públicas documentadas de SANPI y hacer pruebas de experiencia con usuarios voluntarios.",
-      "do_not_build_before": ["Auditoría funcional de SANPI", "Pruebas de usabilidad", "Definir una brecha no cubierta"]
+      "do_not_build_before": [
+        "Auditoría funcional de SANPI",
+        "Pruebas de usabilidad",
+        "Definir una brecha no cubierta"
+      ]
+    },
+    {
+      "id": "OP-007",
+      "title": "Tecnología educativa, robótica y formación digital local",
+      "domain": "educacion_tecnica",
+      "state": "validacion_pendiente",
+      "priority_for_research": "media",
+      "confidence": "baja",
+      "problem_statement": "Investigar continuidad, alcance y necesidades de formación tecnológica local, empezando por verificar el antecedente de Aula de Robótica registrado por COPADE en 2023. No asumir que falta una solución ni crear otra iniciativa paralela.",
+      "evidence": [
+        {
+          "fact_id": "TERR-005",
+          "meaning": "La EPET 26 tiene matrícula local documentada y un nuevo edificio en obra reportada."
+        },
+        {
+          "fact_id": "TERR-018",
+          "meaning": "COPADE registra un proyecto especial Aula de Robótica para Chañar en 2023; su estado actual no está confirmado."
+        }
+      ],
+      "existing_solutions_to_audit": [
+        "Aula de Robótica registrada por COPADE",
+        "EPET 26 y ofertas de educación técnica",
+        "Centro de Capacitación Agropecuaria",
+        "Programas provinciales de formación digital y robótica"
+      ],
+      "possible_product": "Material didáctico local, herramientas educativas simples o soporte de gestión para talleres; únicamente si docentes y responsables identifican una brecha.",
+      "who_to_interview": [
+        "EPET 26",
+        "Institución que haya alojado el Aula de Robótica",
+        "Docentes y formadores",
+        "Estudiantes solo mediante canales institucionales y sin recopilar datos personales"
+      ],
+      "questions": [
+        "¿El Aula de Robótica se implementó?",
+        "¿Qué institución la gestionó y sigue activa?",
+        "¿Qué equipamiento y contenidos se usan?",
+        "¿Qué capacidades quieren desarrollar?",
+        "¿Qué herramientas educativas ya están disponibles?"
+      ],
+      "business_model_hypothesis": "Servicio institucional de contenidos, capacitación o herramientas de apoyo con presupuesto identificado; no vender a estudiantes ni recopilar sus datos.",
+      "risks": [
+        "Duplicar programas existentes",
+        "Dependencia de equipamiento y docentes",
+        "Cambios de gestión",
+        "Datos de menores"
+      ],
+      "next_step": "Contactar canales institucionales públicos para confirmar el estado del Aula de Robótica y mapear oferta formativa vigente.",
+      "do_not_build_before": [
+        "Verificar el proyecto 2023",
+        "Auditar oferta educativa actual",
+        "Definir responsable y público objetivo",
+        "Validar presupuesto y mantenimiento"
+      ]
     }
   ]
 }
