@@ -92,9 +92,9 @@
       "domain": "educacion",
       "stage": "inaugurada",
       "progress_date": "2026-03-06",
-      "source_id": "noticia_epet26_matricula",
+      "source_id": "noticia_escuela_364",
       "next_check": "Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.",
-      "note": "La fuente correcta de inauguración es un registro distinto; no asumir que la ficha de EPET 26 respalda este proyecto."
+      "note": "Inauguración reportada por Provincia en marzo de 2026."
     }
   ]
 }
