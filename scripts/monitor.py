@@ -306,7 +306,7 @@ def main() -> None:
         unique.setdefault(item["id"], item)
     found = list(unique.values())
     new_items = [item for item in found if item["id"] not in known_local and item.get("locality_match") == "confirmada_en_texto" and item.get("tags")]
-    new_review_items = [item for item in found if item["id"] not in known_local and item["id"] not in known_review and item.get("locality_match") != "confirmada_en_texto"]
+    new_review_items = [item for item in found if item["id"] not in known_local and item["id"] not in known_review and (item.get("locality_match") != "confirmada_en_texto" or not item.get("tags"))]
     combined_by_id = {item.get("id"): item for item in active_old if item.get("id")}
     for item in new_items:
         combined_by_id[item["id"]] = item
