@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Probar reglas del monitor
+        run: python -m unittest discover -s tests -v
+
       - name: Ejecutar vigilancia
         run: python scripts/monitor.py
 
