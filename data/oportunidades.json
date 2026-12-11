@@ -31,6 +31,10 @@
         {
           "fact_id": "TERR-031",
           "meaning": "La entrevista de diciembre menciona certificaciones y trazabilidad como objetivo de la sala comunitaria; revisar requisitos y sistema que adoptará su administración."
+        },
+        {
+          "fact_id": "TERR-033",
+          "meaning": "Existe una iniciativa de polo hortícola bajo cubierta presentada para evaluación; investigar su estado, operador, agua, trazabilidad y logística sin asumir que necesita software."
         }
       ],
       "existing_solutions_to_audit": [
