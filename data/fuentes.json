@@ -432,6 +432,150 @@
         "infraestructura"
       ],
       "fecha_documento": "2026-03-06"
+    },
+    {
+      "id": "textil_nguilleu_web",
+      "nombre": "Textil Nguilleu — sitio y catálogo oficial",
+      "url": "https://www.textilnguilleu.com.ar/",
+      "tipo": "sitio_oficial_empresa_local",
+      "temas": [
+        "textil",
+        "indumentaria_laboral",
+        "comercio_digital"
+      ],
+      "nota": "El sitio presenta productos, novedades y canales de contacto. No asumir ausencia de gestión de pedidos o sistemas internos."
+    },
+    {
+      "id": "rionegro_textil_2026",
+      "nombre": "Diario Río Negro — Textil Nguilleu y empleo local",
+      "url": "https://www.rionegro.com.ar/sociedad/aniversario-de-san-patricio-del-chanar-mi-vida-cambio-la-historia-detras-de-una-fabrica-que-apuesta-al-trabajo-local/",
+      "tipo": "periodismo_regional",
+      "temas": [
+        "textil",
+        "empleo",
+        "formacion",
+        "economia_local"
+      ],
+      "fecha_documento": "2026-05-21",
+      "nota": "Reporta planta en operación y ocho trabajadoras en mayo de 2026; verificar cambios posteriores."
+    },
+    {
+      "id": "neuquen_creditos_lavaderos_2025",
+      "nombre": "Neuquén Informa — créditos para emprendimientos y lavaderos",
+      "url": "https://www.neuqueninforma.gob.ar/amp/noticias/2025/12/03/253321-mas-mujeres-acceden-a-creditos-para-impulsar-sus-emprendimientos",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "microempresas",
+        "lavaderos",
+        "mujeres_emprendedoras",
+        "financiamiento"
+      ],
+      "fecha_documento": "2025-12-03"
+    },
+    {
+      "id": "rionegro_parque_verde_2026",
+      "nombre": "Diario Río Negro — entrevista sobre desarrollo industrial y territorial",
+      "url": "https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/?amp=1",
+      "tipo": "periodismo_regional_entrevista",
+      "temas": [
+        "parque_industrial",
+        "pymes",
+        "urbanismo",
+        "infraestructura",
+        "educacion"
+      ],
+      "fecha_documento": "2026-12-01",
+      "nota": "Entrevista al intendente; distingue anuncios y declaraciones de actos administrativos."
+    },
+    {
+      "id": "noticia_parque_verde_2026",
+      "nombre": "Mejor Energía — convenio para Parque Industrial Verde",
+      "url": "https://www.mejorenergia.com.ar/noticias/2026/01/19/5019-san-patricio-del-chanar-avanza-con-un-acuerdo-publico-privado-para-crear-el-primer-parque-industrial-verde-de-neuquen",
+      "tipo": "periodismo_regional",
+      "temas": [
+        "parque_industrial",
+        "inversion",
+        "pymes",
+        "ordenamiento_territorial"
+      ],
+      "fecha_documento": "2026-01-19"
+    },
+    {
+      "id": "boletin_zeis_2023",
+      "nombre": "Boletín Oficial — Ordenanza 1369/23 y antecedente ZEIS 2",
+      "url": "https://boletinoficial.neuquen.gov.ar/BoletinDetalle?Id=1546",
+      "tipo": "normativa_oficial",
+      "temas": [
+        "parque_industrial",
+        "uso_suelo",
+        "vivienda",
+        "urbanismo"
+      ],
+      "fecha_documento": "2023-11-22",
+      "nota": "La ordenanza 1369/23 modifica el uso del suelo de un lote previamente destinado a ZEIS 2; no confundir con el Parque Industrial Verde de 2026."
+    },
+    {
+      "id": "decreto_asfalto_2025",
+      "nombre": "Boletín Oficial — Decreto 347/2025, aporte para asfalto sector Parque Industrial",
+      "url": "https://boletinoficial.neuquen.gov.ar/LeyesDecretosDetalle?Id=423107",
+      "tipo": "decreto_oficial",
+      "temas": [
+        "infraestructura",
+        "parque_industrial",
+        "asfalto"
+      ],
+      "fecha_documento": "2025-04-01",
+      "nota": "El decreto otorga aporte reintegrable municipal para la obra Asfalto Sector Parque Industrial. Verificar anexos y ejecución."
+    },
+    {
+      "id": "legislatura_decl_costura_2025",
+      "nombre": "Legislatura de Neuquén — Declaración 4293, taller municipal de corte y confección",
+      "url": "https://www.legislaturaneuquen.gob.ar/svrfiles/neuleg/DiariosSesion/DS_P_64_R2424_3236.pdf?var=426#page=108",
+      "tipo": "declaracion_legislativa",
+      "temas": [
+        "formacion",
+        "textil",
+        "mujeres_emprendedoras"
+      ],
+      "fecha_documento": "2025-10-01",
+      "nota": "Declara de interés el taller municipal que nuclea a más de 30 mujeres de la región."
+    },
+    {
+      "id": "neuquen_red_costureras_2025",
+      "nombre": "Neuquén Informa — Red Neuquina de Mujeres Costureras",
+      "url": "https://www.neuqueninforma.com.ar/noticias/2025/01/22/247759-fortalecen-proyecto-de-costureras-de-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "textil",
+        "economia_social",
+        "emprendimientos"
+      ],
+      "fecha_documento": "2025-01-22"
+    },
+    {
+      "id": "neuquen_fungus_fresh_2025",
+      "nombre": "Neuquén Informa — emprendimientos turísticos y Fungus Fresh",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2025/04/07/248734-visita-a-emprendedores-turisticos-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "produccion",
+        "alimentos",
+        "turismo",
+        "economia_local"
+      ],
+      "fecha_documento": "2025-04-07"
+    },
+    {
+      "id": "boletin_zeis1_2023",
+      "nombre": "Boletín Oficial — licitación de lotes ZEIS 1",
+      "url": "https://boficial.neuquen.gov.ar/Boletines/Firmado_bol2307284187%281%29%281%29%281%29.pdf#page=62",
+      "tipo": "normativa_oficial",
+      "temas": [
+        "parque_industrial",
+        "uso_suelo",
+        "lotes_industriales"
+      ],
+      "fecha_documento": "2023-07-20"
     }
   ],
   "reglas": {
