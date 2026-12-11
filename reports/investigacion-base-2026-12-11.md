@@ -86,3 +86,9 @@ La ficha también reúne datos regionales de educación 2023–2024, efectores d
 
 **Próxima tarea estadística:** descargar el cuadro definitivo de población y viviendas por gobierno local publicado por INDEC con actualización indicada al 03/06/2026; preservar XLSX/CSV y metadatos; luego extraer tablas por gobierno local de TIC, hogares, vivienda, educación y salud. Mantener siempre el ámbito geográfico y el año del indicador.
 
+
+## 11. Antecedente de Aula de Robótica
+La ficha de caracterización regional de COPADE incluye en su inventario de proyectos especiales una entrada “Aula de Robótica” para San Patricio del Chañar, año 2023. El documento no confirma que se haya ejecutado, dónde funcionó ni si continúa activa.
+
+**Decisión SHARBIS:** antes de proponer talleres, plataformas o equipamiento educativo, identificar institución responsable, continuidad, infraestructura y programas vigentes. Este antecedente evita duplicar esfuerzos y abre una línea de investigación sobre formación tecnológica local.
+
