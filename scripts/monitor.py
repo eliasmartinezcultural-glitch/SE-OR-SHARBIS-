@@ -31,7 +31,7 @@ PROJECTS = ROOT / "data" / "proyectos.json"
 MAX_HISTORY = 1500
 MAX_ARCHIVE = 10000
 RECENCY_DAYS = 180
-EXCLUDED_TERMS = ["condenado", "condenados", "narco", "microtrafico", "drogas", "allanamiento", "detenido", "demorado", "policial", "robo", "homicidio", "crimen", "choque", "accidente", "fatal", "muerte", "fallecio", "arma", "amenazas", "disparo", "herido"]
+EXCLUDED_TERMS = ["condenado", "condenados", "narco", "microtrafico", "droga", "drogas", "cocaina", "estupefaciente", "allanamiento", "detenido", "demorado", "policial", "policiales", "policia", "robo", "homicidio", "crimen", "delito", "delitos", "imputado", "imputada", "choque", "accidente", "fatal", "muerte", "fallecio", "arma", "amenazas", "disparo", "herido", "violencia"]
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
