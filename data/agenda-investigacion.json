@@ -184,6 +184,51 @@
       ],
       "output": "Mapa de actores productivos y necesidades agregadas sin datos personales",
       "status": "pendiente"
+    },
+    {
+      "id": "TASK-016",
+      "priority": "alta",
+      "area": "produccion_horticola",
+      "task": "Verificar la iniciativa de 4,4 hectáreas bajo cubierta: evaluación, predio, agua, operador, financiamiento, permisos y cronograma.",
+      "depends_on": [
+        "noticia_invernaderos_2026"
+      ],
+      "output": "Ficha de estado del proyecto y brechas operativas demostradas",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-017",
+      "priority": "media",
+      "area": "infraestructura_comunitaria",
+      "task": "Seguir el Centro Deportivo Comunitario desde adjudicación hasta acta de inicio y futura administración.",
+      "depends_on": [
+        "noticia_cdc_adjudicacion_2026"
+      ],
+      "output": "Cronología de obra y mapa de responsable operativo",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-018",
+      "priority": "media",
+      "area": "infraestructura_barrial",
+      "task": "Verificar transferencia, contratación y avance del cordón cuneta de Barrio Jardín conforme al Decreto 1843/2026.",
+      "depends_on": [
+        "boletin_cordon_cuneta_2026"
+      ],
+      "output": "Estado administrativo y físico con fuentes oficiales",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-019",
+      "priority": "media",
+      "area": "turismo_regional",
+      "task": "Relevar continuidad del Consejo Regional de Turismo y aprendizajes de la Feria Sabores y Amigos.",
+      "depends_on": [
+        "noticia_feria_turismo_2026",
+        "noticia_consejo_turismo_2026"
+      ],
+      "output": "Mapa de prestadores, coordinación regional y necesidades de información",
+      "status": "pendiente"
     }
   ]
 }
