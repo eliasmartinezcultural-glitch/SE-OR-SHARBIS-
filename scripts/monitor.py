@@ -31,17 +31,18 @@ PROJECTS = ROOT / "data" / "proyectos.json"
 MAX_HISTORY = 1500
 MAX_ARCHIVE = 10000
 RECENCY_DAYS = 180
+EXCLUDED_TERMS = ["condenado", "condenados", "narco", "microtrafico", "drogas", "allanamiento", "detenido", "demorado", "policial", "robo", "homicidio", "crimen", "choque", "accidente", "fatal", "muerte", "fallecio", "arma", "amenazas", "disparo", "herido"]
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
-    "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega", "emprendedor"],
+    "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega"],
     "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "pavimentacion", "asfalto", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo", "riego"],
     "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
-    "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva"],
-    "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante", "robotica", "aula", "tecnologia educativa"],
+    "turismo_cultura": ["turismo", "festival", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva", "agenda cultural", "centro cultural", "biblioteca", "museo"],
+    "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "estudiante", "robotica", "aula", "tecnologia educativa"],
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
-    "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
-    "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"],
+    "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "cooperativa", "camara"],
+    "gestion_digital": ["digital", "tramite", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"],
     "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"],
     "economia_microempresas": ["lavadero", "lavanderia", "textil", "indumentaria", "proveedor", "microempresa", "emprendimiento", "cotizacion", "orden de trabajo", "pedido", "entrega", "comercio", "empresa local"]
 }
@@ -77,6 +78,11 @@ def is_recent_pubdate(value: str, now=None) -> bool:
     reference = now or datetime.now(timezone.utc)
     return parsed >= reference - timedelta(days=RECENCY_DAYS)
 
+def is_excluded_content(text: str) -> bool:
+    normalized = unicodedata.normalize("NFKD", clean_text(text))
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
+    return any(term in normalized for term in EXCLUDED_TERMS)
+
 def locality_match(text: str) -> str:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
@@ -99,6 +105,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
         "status": "error",
         "items": 0,
         "filtered_old": 0,
+        "filtered_excluded": 0,
         "elapsed_seconds": 0,
         "error": None
     }
@@ -121,6 +128,9 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
             publisher_home = source_node.attrib.get("url", "") if source_node is not None else ""
             guid = clean_text(item.findtext("guid", "")) or link or title
             if not title or not link:
+                continue
+            if is_excluded_content(title + " " + description):
+                result["filtered_excluded"] += 1
                 continue
             stable_url = normalize_url(link)
             fingerprint = hashlib.sha256((stable_url or guid).encode("utf-8")).hexdigest()
@@ -166,6 +176,7 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         f"- Elementos actualmente en bandeja de revisión: {review_count}",
         f"- Ventana de actualidad: últimos {RECENCY_DAYS} días",
         f"- Publicaciones antiguas omitidas: {sum(item.get('filtered_old', 0) for item in feed_health)}",
+        f"- Publicaciones policiales/accidentes excluidas: {sum(item.get('filtered_excluded', 0) for item in feed_health)}",
         "",
         "> La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.",
         ""
@@ -175,9 +186,9 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         for item in errors:
             lines.append(f"- **{item['name']}** ({item['feed_id']}): {item['error']}")
         lines.append("")
-    lines += ["## Estado de fuentes", "", "| Fuente | Estado | Elementos | Antiguos omitidos | Segundos |", "|---|---:|---:|---:|---:|"]
+    lines += ["## Estado de fuentes", "", "| Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |", "|---|---:|---:|---:|---:|---:|"]
     for item in feed_health:
-        lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item.get('filtered_old', 0)} | {item['elapsed_seconds']} |")
+        lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item.get('filtered_old', 0)} | {item.get('filtered_excluded', 0)} | {item['elapsed_seconds']} |")
     lines.append("")
     if new_items:
         lines += ["## Señales locales confirmadas", ""]
