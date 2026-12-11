@@ -31,6 +31,14 @@ class MonitorTests(unittest.TestCase):
         tags = MONITOR.classify("Inauguración de la sala de elaboración de alimentos")
         self.assertIn("produccion_rural", tags)
 
+
+    def test_feed_urls_are_ascii_encoded(self):
+        import json
+        feeds_path = Path(__file__).resolve().parents[1] / "data" / "fuentes.json"
+        feeds = json.loads(feeds_path.read_text(encoding="utf-8"))["feeds"]
+        for feed in feeds:
+            feed["url"].encode("ascii")
+
     def test_report_does_not_call_no_news_when_all_sources_fail(self):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
