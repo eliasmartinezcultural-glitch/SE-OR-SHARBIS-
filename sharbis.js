@@ -1,31 +1,110 @@
 (() => {
-const api="https://api.github.com/repos/eliasmartinezcultural-glitch/SE-OR-SHARBIS-";
+"use strict";
+const owner="eliasmartinezcultural-glitch", repo="SE-OR-SHARBIS-";
+const api="https://api.github.com/repos/"+owner+"/"+repo;
+const raw="https://raw.githubusercontent.com/"+owner+"/"+repo+"/main/";
 const $=id=>document.getElementById(id);
-const set=(id,v)=>$(id).textContent=v;
-const format=v=>v?new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(new Date(v)):"Sin ejecuciones";
-async function json(url){const r=await fetch(url);if(!r.ok)throw Error(r.status);return r.json();}
-function decode(o){const b=atob(o.content.replace(/\s/g,""));return new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)));}
-async function update(){
- const btn=$("refresh");btn.disabled=true;
+const set=(id,value)=>{const el=$(id);if(el)el.textContent=value;};
+const fmt=value=>value?new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(new Date(value)):"Sin ejecuciones";
+async function getJSON(url){const response=await fetch(url,{headers:{"Accept":"application/json"}});if(!response.ok)throw Error("HTTP "+response.status);return response.json();}
+function notify(message){const node=$("toast");node.textContent=message;node.classList.add("show");window.setTimeout(()=>node.classList.remove("show"),2300);}
+function element(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
+function renderOpportunities(data){
+ const items=data.opportunities||[];set("opportunity-total",String(items.length).padStart(2,"0"));
+ const holder=$("opportunity-database");holder.replaceChildren();
+ items.forEach(item=>{
+  const card=element("article","db-opportunity");
+  const top=element("div","db-opportunity-top");
+  top.append(element("strong","",item.title),element("span","db-tag",item.state.replaceAll("_"," ").toUpperCase()));
+  const description=element("p","",item.problem_statement);
+  const meta=element("div","db-meta");
+  meta.append(element("span","db-tag mint","PRIORIDAD "+item.priority_for_research.toUpperCase()),element("span","db-tag","CONFIANZA "+item.confidence.toUpperCase()));
+  card.append(top,description,meta);holder.append(card);
+ });
+}
+function renderInstitutions(data){
+ const records=data.records||[];set("institution-total",String(records.length).padStart(2,"0"));
+ const holder=$("institution-database");holder.replaceChildren();
+ records.slice(0,12).forEach(record=>holder.append(element("div","institution-chip",record.name)));
+}
+function renderTerritory(data){
+ const facts=data.facts||[];
+ const groups=[
+  {key:"produccion_rural",label:"01 / PRODUCCIÓN",title:"Chacra y agregado de valor",copy:"Procesos productivos y sala comunitaria de alimentos."},
+  {key:"infraestructura_urbana",label:"02 / INFRAESTRUCTURA",title:"Obras y servicios",copy:"Gas, energía y cloacas: hitos oficiales por verificar."},
+  {key:"instituciones",label:"03 / INSTITUCIONES",title:"Red comunitaria",copy:"Inventario histórico para actualizar con fuentes actuales."},
+  {key:"estadistica_demografica",label:"04 / ESTADÍSTICAS",title:"Censo y datos abiertos",copy:"Tablas oficiales para estudiar población y hogares."}
+ ];
+ const holder=$("territory-grid");holder.replaceChildren();
+ groups.forEach(group=>{
+  const relevant=facts.filter(f=>f.topic===group.key).length;
+  const card=element("article","territory-card");
+  card.append(element("span","",group.label),element("strong","",group.title),element("p","",group.copy+" "+relevant+" registro(s) documental(es)."));
+  holder.append(card);
+ });
+}
+function renderSources(data){
+ const count=(data.feeds||[]).length+(data.fuentes_documentales||[]).length;set("source-count",String(count));
+ const holder=$("source-cards");const ids=["municipio","economia_nqn","indec_censo","datos_nqn"];
+ const selected=(data.fuentes_documentales||[]).filter(source=>ids.includes(source.id));
+ if(!selected.length)return;
+ holder.replaceChildren();const symbols=["⌂","▥","◫","⌘"];
+ selected.forEach((source,index)=>{
+  const link=element("a","source-card");link.href=source.url;link.target="_blank";link.rel="noopener";
+  const symbol=element("span","source-symbol",symbols[index%4]);
+  const wrap=element("span"),title=element("strong","",source.nombre),description=element("small","",(source.temas||[]).slice(0,3).join(" · "));
+  wrap.append(title,description);link.append(symbol,wrap,element("b","","↗"));holder.append(link);
+ });
+}
+function renderRun(run){
+ const holder=$("activity-summary");holder.replaceChildren();
+ const icon=element("div","empty-orbit",run.conclusion==="success"?"✓":run.status==="in_progress"?"◷":"!");
+ const title=element("strong","",run.status==="in_progress"?"Vigilancia en ejecución":run.conclusion==="success"?"Última ejecución completada":"La última ejecución requiere revisión");
+ const paragraph=element("p","","Ejecución #"+run.run_number+" · "+fmt(run.updated_at||run.created_at)+" · "+(run.conclusion||run.status||"Sin estado"));
+ holder.append(icon,title,paragraph);
+ const details=$("activity-details");details.replaceChildren();
+ [["Flujo","Vigilancia cada 15 minutos"],["Rama",run.head_branch||"main"],["Disparador",run.event||"No informado"]].forEach(([label,value])=>{
+  const row=element("div"),a=element("span","",label),b=element("b","",value);row.append(a,b);details.append(row);
+ });
+}
+async function refresh(){
+ const button=$("refresh");button.disabled=true;button.innerHTML="<span>↻</span> Consultando";
  try{
- const results=await Promise.allSettled([
- json(api+"/actions/workflows/sharbis-15m.yml/runs?per_page=10"),
- json(api+"/contents/data/observaciones.json?ref=main"),
- json(api+"/contents/data/fuentes.json?ref=main"),
- json(api+"/actions/artifacts?per_page=1")
- ]);
- if(results[0].status==="fulfilled"){
- const data=results[0].value,run=(data.workflow_runs||[])[0];set("run-count",data.total_count||0);
- if(run){set("last-run",format(run.updated_at||run.created_at));set("last-result",run.conclusion||run.status);set("system-status",run.conclusion==="success"?"Última ejecución correcta":run.status==="in_progress"?"Monitor trabajando":"Última ejecución con observaciones");$("system-light").classList.toggle("warn",run.conclusion!=="success"&&run.status!=="in_progress");const box=$("activity-summary");box.innerHTML="";const title=document.createElement("strong"),p=document.createElement("p");title.textContent="Ejecución #"+run.run_number+" · "+(run.conclusion||run.status);p.textContent="Actualizada "+format(run.updated_at||run.created_at);box.append(title,p);}
- else{set("last-run","Sin ejecuciones");set("last-result","No verificado");set("system-status","Aún no hay ejecuciones registradas");$("system-light").classList.add("warn");}
- }else{set("system-status","No se pudo consultar GitHub Actions");$("system-light").classList.add("warn");}
- if(results[1].status==="fulfilled"){const d=JSON.parse(decode(results[1].value));set("signal-count",(d.items||[]).length);}else set("signal-count","0");
- if(results[2].status==="fulfilled"){const d=JSON.parse(decode(results[2].value));set("source-count",(d.feeds||[]).length+(d.fuentes_documentales||[]).length);}
- if(results[3].status==="fulfilled")set("report-count",results[3].value.total_count||0);
- const toast=$("toast");toast.textContent="Consulta actualizada";toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),2200);
- }catch(e){set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");}
- btn.disabled=false;
+  const results=await Promise.allSettled([
+   getJSON(api+"/actions/workflows/sharbis-15m.yml/runs?per_page=10"),
+   getJSON(raw+"data/observaciones.json"),
+   getJSON(raw+"data/fuentes.json"),
+   getJSON(raw+"data/territorio.json"),
+   getJSON(raw+"data/oportunidades.json"),
+   getJSON(raw+"data/instituciones.json"),
+   getJSON(api+"/actions/artifacts?per_page=1")
+  ]);
+  let connected=false;
+  if(results[0].status==="fulfilled"){
+   const payload=results[0].value,runs=payload.workflow_runs||[],latest=runs[0];set("run-count",String(payload.total_count??runs.length));
+   if(latest){
+    renderRun(latest);set("last-run",fmt(latest.updated_at||latest.created_at));set("last-result",latest.status==="in_progress"?"En curso":latest.conclusion||"Revisar");
+    const healthy=latest.conclusion==="success"||latest.status==="in_progress";
+    $("system-light").classList.toggle("warn",!healthy);
+    set("system-status",latest.status==="in_progress"?"Monitor trabajando":latest.conclusion==="success"?"Última ejecución correcta":"Última ejecución con observaciones");
+    connected=true;
+   }else{
+    set("last-run","Sin ejecuciones");set("last-result","No verificado");set("system-status","Aún no hay ejecuciones registradas");$("system-light").classList.add("warn");
+   }
+  }else{set("system-status","No se pudo consultar GitHub Actions");$("system-light").classList.add("warn");set("last-run","No disponible");}
+  if(results[1].status==="fulfilled")set("signal-count",String((results[1].value.items||[]).length));else set("signal-count","—");
+  if(results[2].status==="fulfilled")renderSources(results[2].value);else set("source-count","—");
+  if(results[3].status==="fulfilled")renderTerritory(results[3].value);
+  if(results[4].status==="fulfilled")renderOpportunities(results[4].value);
+  if(results[5].status==="fulfilled")renderInstitutions(results[5].value);
+  if(results[6].status==="fulfilled")set("report-count",String(results[6].value.total_count??0));else set("report-count","—");
+  notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
+ }catch(error){
+  set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
+ }finally{button.disabled=false;button.innerHTML="<span>↻</span> Actualizar";}
 }
 function clock(){set("clock",new Intl.DateTimeFormat("es-AR",{hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone:"UTC",hour12:false}).format(new Date())+" UTC");}
-$("refresh").addEventListener("click",update);clock();setInterval(clock,1000);update();
+$("refresh").addEventListener("click",refresh);
+document.querySelectorAll(".nav-link").forEach(link=>link.addEventListener("click",()=>{document.querySelectorAll(".nav-link").forEach(item=>item.classList.remove("active"));link.classList.add("active");}));
+clock();window.setInterval(clock,1000);refresh();
 })();
