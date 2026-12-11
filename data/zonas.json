@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "scope_note": "Inventario inicial de referencias territoriales nombradas en fuentes públicas. No es un mapa completo, catastro ni delimitación oficial. Las zonas y sus límites deben verificarse.",
+  "zones": [
+    {
+      "id": "ZON-001",
+      "name": "Chacra Municipal Valles del Chañar",
+      "type": "productive_rural_site",
+      "reference": "Picada N°5",
+      "source_id": "municipio_nuestra",
+      "source_date": "consulta 2026-12-11",
+      "status": "documented_reference",
+      "notes": "La página municipal describe el predio de 10 hectáreas, familias productoras, invernaderos y acopio. No incorpora coordenadas ni polígono oficial."
+    },
+    {
+      "id": "ZON-002",
+      "name": "Centro de Salud Picada 19",
+      "type": "health_service_reference",
+      "reference": "Picada 19",
+      "source_id": "ambiente_inventario_2021",
+      "source_date": "2021-04",
+      "status": "historical_reference_pending_verification",
+      "notes": "Aparece en inventario institucional de 2021. Confirmar vigencia, ubicación pública y denominación."
+    },
+    {
+      "id": "ZON-003",
+      "name": "Costa Verde",
+      "type": "urban_neighborhood_reference",
+      "reference": "Picada III",
+      "source_id": "noticia_energia_gas",
+      "source_date": "2026-04-28",
+      "status": "official_project_reference",
+      "notes": "La Provincia informó obras de energía para Costa Verde en Picada III. No es un límite barrial georreferenciado."
+    },
+    {
+      "id": "ZON-004",
+      "name": "Dique Compensador",
+      "type": "natural_recreation_area",
+      "reference": "Acceso por RP7 y RP8",
+      "source_id": "municipio_nuestra",
+      "source_date": "consulta 2026-12-11",
+      "status": "municipal_reference",
+      "notes": "El portal municipal lo identifica como Área Natural Protegida Municipal. Verificar accesos, permisos y condiciones actuales antes de publicar recomendaciones."
+    },
+    {
+      "id": "ZON-005",
+      "name": "Corredor productivo rural RP7 / RP17",
+      "type": "rural_corridor",
+      "reference": "Planificación territorial microregional",
+      "source_id": "plan_cfi",
+      "source_date": "2006-10",
+      "status": "historical_planning_reference",
+      "notes": "El documento histórico describe franjas productivas y necesidades de centros de servicios rurales. No demuestra condiciones actuales ni cobertura de servicios."
+    },
+    {
+      "id": "ZON-006",
+      "name": "Ejido municipal de San Patricio del Chañar",
+      "type": "administrative_area",
+      "reference": "Gobierno local / municipio",
+      "source_id": "copade_vaca_muerta_2025",
+      "source_date": "2025",
+      "status": "official_statistical_reference",
+      "notes": "Para cartografía y estadísticas usar la geometría y definición oficial vigente; no sustituir por localidad censal ni departamento."
+    }
+  ]
+}
