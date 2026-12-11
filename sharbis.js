@@ -108,6 +108,7 @@ function renderAnalytics(data){
  timeline.append(svg);
  const category=$("category-chart");category.replaceChildren();const topMax=Math.max(1,...topics.map(x=>x.count));
  topics.forEach(item=>{const row=element("div","chart-bar-row"),label=element("span","chart-bar-label",item.topic.replaceAll("_"," ")),track=element("div","chart-bar-track"),bar=element("i","chart-bar-fill"),value=element("b","",String(item.count));bar.style.width=(item.count/topMax*100)+"%";track.append(bar);row.append(label,track,value);category.append(row);});
+ const deepSummary=$("deep-inventory-summary");if(deepSummary)deepSummary.textContent=(data.inventory?.active_signals??0)+" señales · "+(data.inventory?.documentary_sources??0)+" fuentes documentales · "+(data.inventory?.projects??0)+" proyectos · "+(data.inventory?.indicators??0)+" indicadores";
  const inventory=$("inventory-chart");inventory.replaceChildren();
  const labels=[["Canales RSS","rss_channels"],["Fuentes documentales","documentary_sources"],["Señales activas","active_signals"],["Pendientes de revisión","review_items"],["Oportunidades","opportunities"],["Proyectos","projects"],["Actores productivos","business_records"],["Indicadores","indicators"]];
  labels.forEach(([label,key])=>{const card=element("div","inventory-tile");card.append(element("small","",label),element("strong","",String(data.inventory?.[key]??0)));inventory.append(card);});
