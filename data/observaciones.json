@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T22:19:56+00:00",
-  "count": 41,
+  "updated_at": "2026-12-11T22:20:53+00:00",
+  "count": 39,
   "items": [
     {
       "id": "9db311a323a4ddccfab25707276c37a7c40eddb638a4d8992f5d8060d88446bd",
@@ -73,7 +73,7 @@
       "published": "Fri, 11 Dec 2026 04:49:01 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
-        "servicios_movilidad"
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -138,25 +138,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "60edee665a1a1c2468f988a552179bc8dcae6fb78d087936c3683f2c42a3d854",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSVp3MmhCZHBMa0tGM2RIMGF4UTRaWVNGSE02QlIwYWhJQ19PTTJSSmVLSmpRTHptZGhlTVlzZzdob3pUb0FzaDhBUzFkZ21yMUxORmNNSnpFMVNXUHo4RUFkSFlRODVFTl9fajdLbFNsdkZ1TG9ZTjR3RmRQX01FdkV1QzJoZjdseU9mYmZTNC1OREFadDExcEk5UmotdUNMVXNWd1JZNUVFR0xsNWp0V3FxWWYxbktTY2hvcU5kdTU4dExFeVg2VW5SRGdycjDSAdQBQVVfeXFMTVpwOWZwVWV0WE1ZdzNYSERmdFdKZ3pSWU5UTWpNeEZUeXRldGFVdGxqdG9xRDJFTTVjdHVMLWVIcWtiUWZTWHlHelEyalpLRTU0VHhxSE9nM3NENnl4THRkelhMNUp1N0RMN0tnc3A5amgwQnJncjdEbEl2dE05Z19NUVVZZ1FSdVpLR256Q0ZMRDRFNWhjYWRQMkNEZ3RINHhNU01tVVVOSXVmTExlUlU3RE1Rc0JTeDkzS2hVWU56TlliSnVVWUlPU3VhWTVMUVFUZ3g?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://www.lmneuquen.com",
-      "summary": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche Lmneuquen.com",
-      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "1b0603c2774af52c188a9910aa989704f6b26b74b635f57377e36367e1d6b0de",
       "feed_id": "news_tourism_culture",
       "feed_name": "Turismo, cultura y naturaleza",
@@ -195,25 +176,6 @@
       "locality_match": "confirmada_en_texto"
     },
     {
-      "id": "064272134d633a36cefddaed8c3f25030d0b63cda590521db380e88f4ac681ee",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina MejorInformado.com",
-      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
       "id": "3a11fffcced9af659769c6a43932ffd5def7fa869dd49a4ec6abbd21f41ca1c0",
       "feed_id": "news_rural_food",
       "feed_name": "Producción, riego y alimentos",
@@ -244,7 +206,6 @@
       "published": "Sat, 14 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
         "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
@@ -495,7 +456,6 @@
       "published": "Sun, 15 Nov 2026 21:30:29 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
         "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
@@ -574,7 +534,6 @@
       "published": "Sun, 15 Nov 2026 11:13:20 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
         "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
@@ -634,7 +593,6 @@
       "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "servicios_movilidad",
         "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
@@ -654,7 +612,6 @@
       "published": "Sat, 19 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "produccion_rural",
         "educacion_empleo"
       ],
       "status": "senal_requiere_verificacion",

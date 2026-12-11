@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:19:56+00:00",
-  "count": 118,
+  "updated_at": "2026-12-11T22:20:53+00:00",
+  "count": 120,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -431,6 +431,23 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
+      "id": "60edee665a1a1c2468f988a552179bc8dcae6fb78d087936c3683f2c42a3d854",
+      "feed_id": "news_tourism_culture",
+      "feed_name": "Turismo, cultura y naturaleza",
+      "title": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSVp3MmhCZHBMa0tGM2RIMGF4UTRaWVNGSE02QlIwYWhJQ19PTTJSSmVLSmpRTHptZGhlTVlzZzdob3pUb0FzaDhBUzFkZ21yMUxORmNNSnpFMVNXUHo4RUFkSFlRODVFTl9fajdLbFNsdkZ1TG9ZTjR3RmRQX01FdkV1QzJoZjdseU9mYmZTNC1OREFadDExcEk5UmotdUNMVXNWd1JZNUVFR0xsNWp0V3FxWWYxbktTY2hvcU5kdTU4dExFeVg2VW5SRGdycjDSAdQBQVVfeXFMTVpwOWZwVWV0WE1ZdzNYSERmdFdKZ3pSWU5UTWpNeEZUeXRldGFVdGxqdG9xRDJFTTVjdHVMLWVIcWtiUWZTWHlHelEyalpLRTU0VHhxSE9nM3NENnl4THRkelhMNUp1N0RMN0tnc3A5amgwQnJncjdEbEl2dE05Z19NUVVZZ1FSdVpLR256Q0ZMRDRFNWhjYWRQMkNEZ3RINHhNU01tVVVOSXVmTExlUlU3RE1Rc0JTeDkzS2hVWU56TlliSnVVWUlPU3VhWTVMUVFUZ3g?oc=5",
+      "publisher": "Lmneuquen.com",
+      "publisher_home": "https://www.lmneuquen.com",
+      "summary": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche Lmneuquen.com",
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "detected_at": "2026-12-11T22:07:42+00:00",
+      "tags": [],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
+    },
+    {
       "id": "39918add6c354fb2d9e71b6454fa959f9112add6aab21f920a6fdfece6faab67",
       "feed_id": "news_transport_connectivity",
       "feed_name": "Movilidad y conectividad",
@@ -649,7 +666,9 @@
       "summary": "Día del Vino Argentino: Neuquén brinda con un Pinot Noir de Familia Schroeder premiado con 95 puntos Lmneuquen.com",
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
+      "tags": [
+        "turismo_cultura"
+      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -684,7 +703,8 @@
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
-        "produccion_rural"
+        "produccion_rural",
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -757,9 +777,7 @@
       "summary": "Investigan a la viceintendenta y una concejal de El Chañar por presuntas maniobras con tierras Diario Río Negro",
       "published": "Tue, 11 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "vivienda_territorio"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -776,7 +794,9 @@
       "summary": "Vinos de la Patagonia extrema: las condiciones de Sarmiento que marcan su identidad Lmneuquen.com",
       "published": "Sat, 28 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
+      "tags": [
+        "turismo_cultura"
+      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -861,9 +881,7 @@
       "summary": "Vacaciones de invierno II: experiencias de enoturismo en la Patagonia El Planeta Urbano",
       "published": "Thu, 02 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "turismo_cultura"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -881,7 +899,8 @@
       "published": "Fri, 23 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
-        "produccion_rural"
+        "produccion_rural",
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -899,9 +918,7 @@
       "summary": "Un solo neuquino invicto, un recuperado y definición abierta en los grupos del Regional Amateur Lmneuquen.com",
       "published": "Mon, 21 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -918,7 +935,9 @@
       "summary": "Exporta a EE.UU. y Europa: trabajó con algoritmos y en multinacionales, se retiró y ahora es creador de vinos top en la Patagonia La Nación",
       "published": "Mon, 17 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
+      "tags": [
+        "turismo_cultura"
+      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -971,7 +990,9 @@
       "summary": "A los 58 años decidió empezar de cero: creó un viñedo en la Patagonia y exporta sus vinos al mundo Cadena 3 Argentina",
       "published": "Mon, 10 Aug 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
+      "tags": [
+        "turismo_cultura"
+      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1061,12 +1082,30 @@
       "published": "Mon, 27 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
+        "turismo_cultura",
         "economia_microempresas"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "sin_mencion_local_clara"
+    },
+    {
+      "id": "064272134d633a36cefddaed8c3f25030d0b63cda590521db380e88f4ac681ee",
+      "feed_id": "news_rural_food",
+      "feed_name": "Producción, riego y alimentos",
+      "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
+      "publisher": "MejorInformado.com",
+      "publisher_home": "https://www.mejorinformado.com",
+      "summary": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina MejorInformado.com",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "detected_at": "2026-12-11T22:07:41+00:00",
+      "tags": [],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
     },
     {
       "id": "2c6a7ee7df0b7c76af9d9138b3a21465b508276acff185bb28daf8260fafef20",
@@ -1182,8 +1221,7 @@
       "published": "Tue, 24 Nov 2026 13:00:46 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "vivienda_territorio",
-        "educacion_empleo"
+        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1291,7 +1329,8 @@
       "published": "Sun, 06 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural"
+        "produccion_rural",
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1330,8 +1369,7 @@
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "servicios_movilidad",
-        "educacion_empleo"
+        "servicios_movilidad"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1369,8 +1407,7 @@
       "published": "Thu, 15 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural",
-        "ambiente_riesgos"
+        "produccion_rural"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1388,10 +1425,7 @@
       "summary": "Tierras productivas en Neuquén: se demora el proyecto para controlar los loteos en zonas de chacras Diario Río Negro",
       "published": "Wed, 02 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "vivienda_territorio"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1409,7 +1443,8 @@
       "published": "Wed, 14 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural"
+        "produccion_rural",
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1445,7 +1480,8 @@
       "published": "Fri, 04 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "produccion_rural"
+        "produccion_rural",
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1482,7 +1518,9 @@
       "summary": "Vinos de la Patagonia: 10 etiquetas que hay que conocer del sur argentino Infobae",
       "published": "Sat, 14 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [],
+      "tags": [
+        "turismo_cultura"
+      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1517,7 +1555,7 @@
       "published": "Thu, 23 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:41+00:00",
       "tags": [
-        "servicios_movilidad"
+        "turismo_cultura"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1778,9 +1816,7 @@
       "summary": "Figueroa: “Erradicar las aulas tráilers es una de las grandes obsesiones del gobierno” Neuquen Informa",
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1855,9 +1891,7 @@
       "summary": "Rolando Figueroa: \"Erradicar las aulas tráilers es una de las grandes obsesiones del Gobierno\" Lmneuquen.com",
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "educacion_empleo"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
@@ -1875,8 +1909,7 @@
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "vivienda_territorio",
-        "educacion_empleo"
+        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
@@ -1932,7 +1965,6 @@
       "published": "Sat, 26 Sep 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
-        "produccion_rural",
         "vivienda_territorio",
         "educacion_empleo"
       ],
@@ -2107,9 +2139,7 @@
       "summary": "Vialidad Provincial solicita extremar la precaución al transitar por las rutas de Vaca Muerta por las fuertes lluvias Neuquén News",
       "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "ambiente_riesgos"
-      ],
+      "tags": [],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
