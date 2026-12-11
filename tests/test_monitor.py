@@ -1,0 +1,37 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "monitor.py"
+SPEC = importlib.util.spec_from_file_location("sharbis_monitor", SCRIPT)
+MONITOR = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MONITOR)
+
+class MonitorTests(unittest.TestCase):
+    def test_normalize_url_removes_tracking(self):
+        self.assertEqual(
+            MONITOR.normalize_url("https://Example.com/story/?utm_source=x#section"),
+            "https://example.com/story"
+        )
+
+    def test_classify_detects_multiple_topics(self):
+        tags = MONITOR.classify("Productores locales y sala de elaboración de alimentos")
+        self.assertIn("produccion_rural", tags)
+
+    def test_classify_detects_education_and_infrastructure(self):
+        tags = MONITOR.classify("Avance de obra del edificio EPET 26")
+        self.assertIn("educacion_empleo", tags)
+        self.assertIn("vivienda_territorio", tags)
+
+    def test_report_does_not_call_no_news_when_all_sources_fail(self):
+        report = MONITOR.build_report(
+            {"localidad_prioritaria": "San Patricio del Chañar"},
+            [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
+            [], [], [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
+            "2026-12-11T00:00:00+00:00"
+        )
+        self.assertIn("Vigilancia incompleta", report)
+        self.assertNotIn("Sin novedades nuevas en las fuentes disponibles", report)
+
+if __name__ == "__main__":
+    unittest.main()
