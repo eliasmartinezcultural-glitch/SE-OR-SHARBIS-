@@ -22,6 +22,7 @@ from urllib.parse import urlsplit, urlunsplit
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "data" / "fuentes.json"
 STATE = ROOT / "data" / "observaciones.json"
+REVIEW = ROOT / "data" / "observaciones-por-verificar.json"
 ARCHIVE = ROOT / "data" / "observaciones-historicas.json"
 LATEST = ROOT / "reports" / "ultimo-informe.md"
 RUN_REPORT = ROOT / "reports" / "run-report.md"
@@ -74,6 +75,15 @@ def is_recent_pubdate(value: str, now=None) -> bool:
     reference = now or datetime.now(timezone.utc)
     return parsed >= reference - timedelta(days=RECENCY_DAYS)
 
+def locality_match(text: str) -> str:
+    normalized = unicodedata.normalize("NFKD", clean_text(text))
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
+    if "san patricio del chanar" in normalized:
+        return "confirmada_en_texto"
+    if re.search(r"\\bchanar\\b", normalized):
+        return "posible_referencia"
+    return "sin_mencion_local_clara"
+
 def classify(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
@@ -124,6 +134,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
                 "published": pub_date,
                 "detected_at": now_iso(),
                 "tags": classify(title + " " + description),
+                "locality_match": locality_match(title + " " + description),
                 "status": "senal_requiere_verificacion",
                 "source_type": feed.get("tipo", "rss"),
                 "source_reliability_initial": feed.get("confiabilidad_inicial", "sin evaluar")
@@ -136,7 +147,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
     finally:
         result["elapsed_seconds"] = round(time.monotonic() - started, 2)
 
-def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], errors: list[dict], stamp: str, opportunities: dict, projects: dict) -> str:
+def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], review_items: list[dict], errors: list[dict], stamp: str, opportunities: dict, projects: dict) -> str:
     ok_count = sum(1 for item in feed_health if item["status"] == "ok")
     total = len(feed_health)
     lines = [
@@ -148,7 +159,8 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         f"- Fuentes que respondieron: {ok_count}",
         f"- Fuentes con errores: {len(errors)}",
         f"- Publicaciones recibidas: {len(found)}",
-        f"- Novedades nuevas: {len(new_items)}",
+        f"- Señales locales confirmadas en texto: {len(new_items)}",
+        f"- Resultados con localidad pendiente de confirmar: {len(review_items)}",
         f"- Ventana de actualidad: últimos {RECENCY_DAYS} días",
         f"- Publicaciones antiguas omitidas: {sum(item.get('filtered_old', 0) for item in feed_health)}",
         "",
@@ -179,9 +191,23 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
                 f"- Resumen RSS: {item['summary'] or 'Sin resumen disponible'}",
                 ""
             ]
-    elif ok_count:
-        lines += ["## Sin novedades nuevas en las fuentes disponibles", "", "Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar fuentes fallidas y consultar fuentes primarias.", ""]
+    if review_items:
+        lines += ["## Resultados que requieren confirmar la localidad", "", "> El resultado apareció en una búsqueda relacionada, pero el texto recibido no menciona claramente San Patricio del Chañar. No se incorpora al registro de señales locales confirmadas.", ""]
+        for item in review_items[:20]:
+            lines += [
+                f"- **{item['title']}** — {item.get('publisher') or 'Publicador no identificado'}",
+                f"  - Fecha: {item.get('published') or 'No informada'} · Categorías: {', '.join(item.get('tags', [])) or 'sin categoría'}",
+                f"  - Enlace: {item['url']}",
+                ""
+            ]
+    if not new_items and ok_count:
+        lines += ["## Sin nuevas señales locales confirmadas", "", "Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar resultados pendientes y fuentes primarias.", ""]
+    elif not ok_count:
+        lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
     else:
+        pass
+    lines += [
+        "## Evaluación automática preliminar de oportunidades",
         lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
     lines += [
         "## Evaluación automática preliminar de oportunidades",
@@ -201,7 +227,7 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
     opportunity_items = opportunities.get("opportunities", [])
     for opportunity in opportunity_items:
         tags = tag_map.get(opportunity.get("domain"), [])
-        matches = [item for item in new_items if any(tag in item.get("tags", []) for tag in tags)]
+        matches = [item for item in new_items if item.get("locality_match") == "confirmada_en_texto" and any(tag in item.get("tags", []) for tag in tags)]
         lines.append(f"### {opportunity.get('id')} — {opportunity.get('title')}")
         lines.append(f"- Estado de investigación: {opportunity.get('state', 'sin estado')}")
         lines.append(f"- Prioridad de investigación: {opportunity.get('priority_for_research', 'sin definir')}")
@@ -236,17 +262,36 @@ def main() -> None:
     config = json.loads(SOURCES.read_text(encoding="utf-8"))
     old = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"items": []}
     archive = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"items": []}
-    archived_by_id = {item.get("id"): item for item in archive.get("items", []) if item.get("id")}
+    review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {"items": []}
+    archived_by_id = {}
+    for item in archive.get("items", []):
+        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
+        if item["locality_match"] == "confirmada_en_texto" and item.get("id"):
+            archived_by_id[item["id"]] = item
     active_old = []
+    review_by_id = {}
     moved_to_archive = []
+    moved_to_review = []
     for item in old.get("items", []):
+        item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
+        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
         if is_recent_pubdate(item.get("published", "")):
-            active_old.append(item)
-        elif item.get("id"):
+            if item["locality_match"] == "confirmada_en_texto":
+                active_old.append(item)
+            elif item.get("id"):
+                review_by_id[item["id"]] = item
+                moved_to_review.append(item)
+        elif item["locality_match"] == "confirmada_en_texto" and item.get("id"):
             archived_by_id[item["id"]] = item
             moved_to_archive.append(item)
+    for item in review.get("items", []):
+        item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
+        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
+        if is_recent_pubdate(item.get("published", "")) and item.get("id"):
+            review_by_id[item["id"]] = item
     known = {item.get("id") for item in active_old}
     known.update(archived_by_id.keys())
+    known.update(review_by_id.keys())
     found: list[dict] = []
     feed_health: list[dict] = []
     for feed in config.get("feeds", []):
@@ -259,10 +304,13 @@ def main() -> None:
     for item in found:
         unique.setdefault(item["id"], item)
     found = list(unique.values())
-    new_items = [item for item in found if item["id"] not in known]
+    new_items = [item for item in found if item["id"] not in known and item.get("locality_match") == "confirmada_en_texto"]
+    new_review_items = [item for item in found if item["id"] not in known and item.get("locality_match") != "confirmada_en_texto"]
     combined_by_id = {item.get("id"): item for item in active_old if item.get("id")}
     for item in new_items:
         combined_by_id[item["id"]] = item
+    for item in new_review_items:
+        review_by_id[item["id"]] = item
     combined = sorted(combined_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
     stamp = now_iso()
     errors = [item for item in feed_health if item["status"] != "ok"]
@@ -270,11 +318,11 @@ def main() -> None:
     projects = json.loads(PROJECTS.read_text(encoding="utf-8")) if PROJECTS.exists() else {"projects": []}
 
     RUN_REPORT.parent.mkdir(parents=True, exist_ok=True)
-    report = build_report(config, feed_health, found, new_items, errors, stamp, opportunities, projects)
+    report = build_report(config, feed_health, found, new_items, new_review_items, errors, stamp, opportunities, projects)
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Keep active signals recent; move older records to a separate historical archive.
-    if new_items or moved_to_archive:
+    if new_items or new_review_items or moved_to_archive or moved_to_review:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
             "schema_version": 2,
@@ -283,7 +331,7 @@ def main() -> None:
             "items": combined
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if moved_to_archive:
-            archived = sorted(archived_by_id.values(), key=lambda x: x.get("published", ""), reverse=True)[:MAX_ARCHIVE]
+            archived = sorted(archived_by_id.values(), key=lambda x: parse_pubdate(x.get("published", "")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)[:MAX_ARCHIVE]
             ARCHIVE.write_text(json.dumps({
                 "schema_version": 1,
                 "updated_at": stamp,
@@ -292,7 +340,7 @@ def main() -> None:
             }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         LATEST.write_text(report, encoding="utf-8")
 
-    print(f"SHARBIS: {len(new_items)} nuevas señales; {len(errors)}/{len(feed_health)} fuentes con error.")
+    print(f"SHARBIS: {len(new_items)} señales locales confirmadas; {len(new_review_items)} resultados por verificar; {len(errors)}/{len(feed_health)} fuentes con error.")
     for error in errors:
         print(f"FUENTE ERROR [{error['feed_id']}]: {error['error']}")
 
