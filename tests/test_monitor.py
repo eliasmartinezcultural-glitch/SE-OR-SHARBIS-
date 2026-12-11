@@ -39,6 +39,11 @@ class MonitorTests(unittest.TestCase):
         for feed in feeds:
             feed["url"].encode("ascii")
 
+    def test_locality_match_requires_full_local_name(self):
+        self.assertEqual(MONITOR.locality_match("San Patricio del Chañar"), "confirmada_en_texto")
+        self.assertEqual(MONITOR.locality_match("Bodega El Chañar"), "posible_referencia")
+        self.assertEqual(MONITOR.locality_match("Río Negro"), "sin_mencion_local_clara")
+
     def test_old_pubdate_is_filtered(self):
         reference = MONITOR.datetime(2026, 12, 11, tzinfo=MONITOR.timezone.utc)
         self.assertFalse(MONITOR.is_recent_pubdate("Tue, 10 Nov 2020 08:00:00 GMT", reference))
@@ -48,7 +53,7 @@ class MonitorTests(unittest.TestCase):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
             [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
-            [], [], [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
+            [], [], [], [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
             "2026-12-11T00:00:00+00:00",
             {"opportunities": []},
             {"projects": []}
