@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "scope_note": "Áreas para organizar fuentes y preguntas; no implican que exista un problema ni que falte software.",
+  "areas": [
+    {
+      "id": "produccion_primaria",
+      "name": "Producción primaria y chacras",
+      "questions": [
+        "ciclos productivos",
+        "riego y agua",
+        "insumos",
+        "cosecha",
+        "acopio",
+        "comercialización"
+      ]
+    },
+    {
+      "id": "agregado_valor",
+      "name": "Alimentos y agregado de valor",
+      "questions": [
+        "turnos y cupos",
+        "habilitaciones",
+        "certificaciones",
+        "trazabilidad",
+        "lotes",
+        "logística"
+      ]
+    },
+    {
+      "id": "microempresas",
+      "name": "Microempresas y proveedores",
+      "questions": [
+        "cotizaciones",
+        "órdenes de trabajo",
+        "stock",
+        "capacidad",
+        "entregas",
+        "cobros"
+      ]
+    },
+    {
+      "id": "industria_pymes",
+      "name": "Industria y pymes",
+      "questions": [
+        "parques y suelo industrial",
+        "servicios",
+        "proveedores",
+        "permisos",
+        "logística",
+        "empleo"
+      ]
+    },
+    {
+      "id": "empleo_oficios",
+      "name": "Empleo, oficios y formación",
+      "questions": [
+        "oferta vigente",
+        "inscripción",
+        "cupos",
+        "certificaciones",
+        "intermediación laboral"
+      ]
+    },
+    {
+      "id": "turismo",
+      "name": "Turismo y enoturismo",
+      "questions": [
+        "prestadores",
+        "agenda",
+        "reservas",
+        "accesibilidad",
+        "información vigente",
+        "estacionalidad"
+      ]
+    },
+    {
+      "id": "cultura_patrimonio",
+      "name": "Cultura y patrimonio",
+      "questions": [
+        "agenda cultural",
+        "espacios",
+        "archivo",
+        "memoria local",
+        "producción cultural"
+      ]
+    },
+    {
+      "id": "movilidad",
+      "name": "Movilidad y transporte",
+      "questions": [
+        "recorridos",
+        "horarios",
+        "conectividad rural",
+        "accesibilidad",
+        "traslados"
+      ]
+    },
+    {
+      "id": "infraestructura",
+      "name": "Obras y servicios urbanos",
+      "questions": [
+        "agua",
+        "gas",
+        "energía",
+        "cloacas",
+        "cordón cuneta",
+        "estado administrativo y avance"
+      ]
+    },
+    {
+      "id": "ruralidad",
+      "name": "Servicios y conectividad rural",
+      "questions": [
+        "acceso a información",
+        "conectividad baja",
+        "servicios públicos",
+        "distancias",
+        "alternativas offline"
+      ]
+    },
+    {
+      "id": "salud_comunitaria",
+      "name": "Salud comunitaria y cuidados",
+      "questions": [
+        "acceso a servicios",
+        "turnos públicos",
+        "información de dispositivos",
+        "orientación",
+        "privacidad reforzada"
+      ]
+    },
+    {
+      "id": "accesibilidad",
+      "name": "Discapacidad y accesibilidad",
+      "questions": [
+        "acceso físico",
+        "información accesible",
+        "trámites comprensibles",
+        "canales alternativos"
+      ]
+    },
+    {
+      "id": "educacion_tecnologia",
+      "name": "Educación y tecnología",
+      "questions": [
+        "oferta educativa",
+        "robótica",
+        "alfabetización digital",
+        "herramientas docentes",
+        "equipamiento"
+      ]
+    },
+    {
+      "id": "deporte_espacios",
+      "name": "Deporte y espacios comunitarios",
+      "questions": [
+        "agenda",
+        "cupos",
+        "uso de instalaciones",
+        "actividades",
+        "gestión de espacios"
+      ]
+    },
+    {
+      "id": "ambiente_agua",
+      "name": "Ambiente, agua y clima",
+      "questions": [
+        "riego",
+        "residuos",
+        "biodiversidad",
+        "viento",
+        "heladas",
+        "riesgo climático"
+      ]
+    },
+    {
+      "id": "servicios_digitales",
+      "name": "Servicios digitales existentes",
+      "questions": [
+        "auditoría de SANPI",
+        "accesibilidad",
+        "integración",
+        "canales alternativos",
+        "brechas reales"
+      ]
+    }
+  ]
+}
