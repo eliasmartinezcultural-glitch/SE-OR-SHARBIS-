@@ -92,3 +92,48 @@ La ficha de caracterización regional de COPADE incluye en su inventario de proy
 
 **Decisión SHARBIS:** antes de proponer talleres, plataformas o equipamiento educativo, identificar institución responsable, continuidad, infraestructura y programas vigentes. Este antecedente evita duplicar esfuerzos y abre una línea de investigación sobre formación tecnológica local.
 
+
+## 12. Tejido productivo, microempresas y servicios a empresas
+
+La investigación reciente agrega un grupo de actores económicos locales que conviene estudiar en conjunto:
+
+- **Textil Nguilleu:** abrió en septiembre de 2025 y empleaba a ocho mujeres en mayo de 2026. Su sitio ya publica un catálogo de ropa de trabajo y canales de contacto. No corresponde proponerle otra página web sin auditar sus procesos internos.
+- **Lavaderos de indumentaria laboral:** en diciembre de 2025 cinco mujeres accedieron a créditos provinciales; la mayoría proyectaba equipar lavaderos para atender ropa de trabajo de empresas de la zona. Hay que verificar qué emprendimientos efectivamente abrieron y cómo gestionan pedidos.
+- **Taller municipal de corte y confección:** la Legislatura declaró de interés el taller, que nucleaba a más de 30 mujeres de la región en octubre de 2025.
+- **Red Neuquina de Mujeres Costureras:** una comunicación provincial de enero de 2025 informó la participación de mujeres de Chañar, Pilo Lil y Villa Traful.
+- **Fungus Fresh:** emprendimiento local de cultivo de gírgolas visitado por Turismo provincial en abril de 2025.
+- **Campo Educativo Municipal:** en una entrevista de diciembre de 2026 se informó que allí se dictan carreras universitarias, de oficios y terciarias. Falta un inventario vigente de cursos, cupos e inscripciones.
+
+### Hipótesis B2B para validar
+Podría existir una oportunidad de herramientas operativas para microempresas y proveedores: cotizaciones, órdenes de trabajo, pedidos, capacidad, stock, entregas y cobros. La hipótesis no es “crear un marketplace”. Es detectar una tarea repetida y costosa que varios negocios resuelvan mal y por la que alguno esté dispuesto a pagar.
+
+**Prueba recomendada:** entrevistas a 3–5 negocios de distintos rubros; mapear un pedido real desde que entra hasta que se cobra; registrar herramientas actuales, frecuencia de errores, tiempo perdido, comprador y presupuesto. Si cada negocio tiene un proceso distinto, no construir un producto común.
+
+## 13. Parque Industrial Verde y antecedentes industriales
+
+En enero de 2026 se informó un convenio urbanístico para impulsar un Parque Industrial Verde de aproximadamente 400 hectáreas, con inversión privada y una participación municipal anunciada del 10% de las parcelas útiles. La cobertura indicó que debía tratarlo el Concejo Deliberante. En una entrevista del 1 de diciembre de 2026, el intendente volvió a describirlo como un desarrollo privado de 400 hectáreas con participación municipal en un fideicomiso y orientado también a pymes.
+
+**Estado SHARBIS:** proyecto anunciado/convenido; aprobación, mensura, fideicomiso, servicios y ejecución deben comprobarse con documentos primarios. No se registra como parque terminado.
+
+No confundir este proyecto con:
+- ZEIS 2, creada por Ordenanza 1293/22, cuyo lote fue afectado a uso residencial por Ordenanza 1369/23 tras más de diez licitaciones desiertas;
+- ZEIS 1, que aparece en antecedentes de venta de lotes;
+- la obra de asfalto del sector Parque Industrial, para la que el Decreto provincial 347/2025 otorgó un aporte reintegrable.
+
+La distinción es esencial para no mezclar polígonos, lotes, convenios y etapas administrativas.
+
+## 14. Discrepancias que SHARBIS debe mantener abiertas
+
+La entrevista del 1 de diciembre de 2026 refiere 340 lotes para la obra cloacal, mientras una comunicación provincial de noviembre de 2026 informa 347. La misma entrevista refiere capacidad para 700 estudiantes en EPET 26, mientras una comunicación provincial de junio de 2026 informó 800. No se debe seleccionar una cifra sin revisar pliegos, proyecto ejecutivo y documentación oficial.
+
+También se informó en esa entrevista que se ejecutaron cerca de 27.000 m² de asfalto en 26 cuadras; es una declaración pública que debe contrastarse con certificados y mediciones si se usa para indicadores.
+
+## 15. Prioridad de investigación actualizada
+
+1. **Microempresas y proveedores locales (B2B):** alta prioridad de entrevistas por la presencia documentada de textil, lavaderos, costura y otros emprendimientos. Brecha digital todavía no validada.
+2. **Sala comunitaria de alimentos:** mapear turnos, lotes, certificaciones y trazabilidad, y averiguar qué sistema adoptará su administración.
+3. **Parque Industrial Verde:** obtener convenio, expediente, aprobación, mensura y etapas; explorar qué servicios necesitarán pymes y proveedores si el proyecto avanza.
+4. **Servicios territoriales y SANPI:** actualizar instituciones y auditar brechas sin duplicar el asistente municipal.
+5. **Formación tecnológica:** verificar Aula de Robótica y oferta actual del Campo Educativo Municipal.
+
+La línea B2B puede ser más compatible con ingresos recurrentes de Ocarina que desarrollar gratuitamente una aplicación general para toda la localidad, pero solo si se demuestra que existe un comprador, un proceso repetible y capacidad de mantenimiento.
