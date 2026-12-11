@@ -8,7 +8,7 @@
 - 18 hechos territoriales con fuente, fecha, alcance y límites.
 - 7 oportunidades de investigación.
 - 25 registros institucionales históricos por verificar.
-- 13 indicadores locales/regionales y 9 proyectos en seguimiento.
+- 12 indicadores locales/regionales y 9 proyectos en seguimiento.
 - Guías de metodología y validación territorial.
 
 ## Hallazgos de mayor interés
