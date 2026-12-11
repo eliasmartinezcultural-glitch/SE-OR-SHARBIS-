@@ -163,6 +163,39 @@
       "confidence": "high_for_published_content",
       "validity": "offerings_and_access_conditions_to_recheck",
       "limits": "La presencia en un portal no garantiza disponibilidad, horarios, permisos, accesibilidad ni actualización."
+    },
+    {
+      "id": "TERR-015",
+      "topic": "estadistica_demografica",
+      "claim": "COPADE reportó 10.891 habitantes y 4.237 viviendas para el gobierno local San Patricio del Chañar en su ficha regional 2025, con nota de que la tabla se basa en resultados censales provisorios.",
+      "source_id": "copade_vaca_muerta_2025",
+      "source_date": "2025",
+      "evidence_type": "official_regional_statistical_report",
+      "confidence": "medium_high",
+      "validity": "requires_reconciliation_with_latest_definitive_INDEC_table",
+      "limits": "El Ministerio de Economía provincial publica otra cifra de 10.888 para Censo 2022. Mantener ambas como discrepancia hasta revisar el cuadro definitivo."
+    },
+    {
+      "id": "TERR-016",
+      "topic": "conectividad_digital",
+      "claim": "COPADE informa para Región Vaca Muerta en Censo 2022: 70,1% de internet en hogares, 90,8% de hogares con celular con internet y 53,1% de población con computadora/tablet u otro dispositivo.",
+      "source_id": "copade_vaca_muerta_2025",
+      "source_date": "2025",
+      "evidence_type": "official_regional_statistical_report",
+      "confidence": "high_for_regional_scope",
+      "validity": "regional_not_local",
+      "limits": "No atribuir estos porcentajes a San Patricio del Chañar; obtener desagregación local antes de concluir brechas."
+    },
+    {
+      "id": "TERR-017",
+      "topic": "demografia_migracion",
+      "claim": "COPADE reporta que en Región Vaca Muerta el 40,4% de la población nació en otra provincia, según Censo 2022.",
+      "source_id": "copade_vaca_muerta_2025",
+      "source_date": "2025",
+      "evidence_type": "official_regional_statistical_report",
+      "confidence": "high_for_regional_scope",
+      "validity": "regional_not_local",
+      "limits": "Dato regional, no municipal; no usar para caracterizar individualmente a residentes."
     }
   ],
   "research_gaps": [
@@ -174,5 +207,37 @@
     "Estado real a diciembre de 2026 de sala de alimentos, red de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo.",
     "Procesos y herramientas que usan productores, comercios, prestadores e instituciones; requieren entrevistas voluntarias.",
     "Auditoría de SANPI y de los canales digitales municipales para delimitar brechas sin duplicación."
-  ]
+  ],
+  "regional_context": {
+    "source_id": "copade_vaca_muerta_2025",
+    "scope": "Region Vaca Muerta, no exclusivamente San Patricio del Chañar",
+    "indicators": [
+      {
+        "name": "population_2022",
+        "value": 47871,
+        "unit": "persons"
+      },
+      {
+        "name": "household_internet_access_2022",
+        "value": 70.1,
+        "unit": "percent"
+      },
+      {
+        "name": "households_with_mobile_internet_2022",
+        "value": 90.8,
+        "unit": "percent"
+      },
+      {
+        "name": "population_with_computer_tablet_or_device_2022",
+        "value": 53.1,
+        "unit": "percent"
+      },
+      {
+        "name": "population_born_in_other_argentine_province_2022",
+        "value": 40.4,
+        "unit": "percent"
+      }
+    ],
+    "warning": "Estos valores describen la Región Vaca Muerta. No son indicadores propios del municipio."
+  }
 }
