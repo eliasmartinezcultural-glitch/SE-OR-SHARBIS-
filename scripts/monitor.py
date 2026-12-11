@@ -35,15 +35,15 @@ EXCLUDED_TERMS = ["condenado", "condenados", "narco", "microtrafico", "droga", "
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
-    "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega"],
+    "produccion_rural": ["productor", "productores", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "alimentos", "sala de elaboracion", "bodega", "bodegas"],
     "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "pavimentacion", "asfalto", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo", "riego"],
-    "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
-    "turismo_cultura": ["turismo", "festival", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva", "agenda cultural", "centro cultural", "biblioteca", "museo"],
+    "vivienda_territorio": ["vivienda", "viviendas", "lote", "lotes", "barrio", "urbanizacion", "obra", "obras", "infraestructura", "crecimiento", "servicio publico"],
+    "turismo_cultura": ["turismo", "festival", "feria", "evento", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva", "agenda cultural", "centro cultural", "biblioteca", "museo", "vino", "vinos", "vinedo", "vinedos", "gastronomia", "musica", "artesania"],
     "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "estudiante", "robotica", "aula", "tecnologia educativa"],
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
     "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "cooperativa", "camara"],
     "gestion_digital": ["digital", "tramite", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"],
-    "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"],
+    "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "heladas", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"],
     "economia_microempresas": ["lavadero", "lavanderia", "textil", "indumentaria", "proveedor", "microempresa", "emprendimiento", "cotizacion", "orden de trabajo", "pedido", "entrega", "comercio", "empresa local"]
 }
 
@@ -95,7 +95,7 @@ def locality_match(text: str) -> str:
 def classify(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
-    return [tag for tag, words in KEYWORDS.items() if any(word in normalized for word in words)]
+    return [tag for tag, words in KEYWORDS.items() if any(re.search(r"\\b" + re.escape(word) + r"\\b", normalized) for word in words)]
 
 def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
     started = time.monotonic()
