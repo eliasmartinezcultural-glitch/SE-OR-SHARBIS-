@@ -42,7 +42,8 @@ KEYWORDS = {
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
     "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
     "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"],
-    "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"]
+    "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"],
+    "economia_microempresas": ["lavadero", "lavanderia", "textil", "indumentaria", "proveedor", "microempresa", "emprendimiento", "cotizacion", "orden de trabajo", "pedido", "entrega", "comercio", "empresa local"]
 }
 
 def now_iso() -> str:
@@ -218,6 +219,7 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         "turismo_cultura": ["turismo_cultura"],
         "deporte_cultura": ["deporte_organizacion", "turismo_cultura"],
         "educacion_tecnica": ["educacion_empleo"],
+        "servicios_a_empresas": ["economia_microempresas"],
         "servicios_digitales": ["gestion_digital"]
     }
     opportunity_items = opportunities.get("opportunities", [])
