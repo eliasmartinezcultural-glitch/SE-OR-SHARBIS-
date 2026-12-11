@@ -80,3 +80,11 @@ No desarrollar primero y buscar comprador después. Antes de construir, identifi
 6. qué pasa si Elías deja de atenderlo.
 
 Preferir pilotos pequeños, pagos por implementación y mantenimiento explícito. Evitar sistemas críticos que exijan guardia, soporte permanente o disponibilidad garantizada sin recursos para sostenerlos.
+
+## Filtro de actualidad y localidad
+- La vigilancia RSS busca publicaciones recientes y descarta las que superan 180 días.
+- Si el texto contiene literalmente “San Patricio del Chañar” y tiene una categoría temática útil, ingresa al registro de señales locales.
+- Si la localidad aparece de forma ambigua, o no hay una categoría útil, el resultado va a `data/observaciones-por-verificar.json`.
+- Las señales locales que superan 180 días pasan a `data/observaciones-historicas.json`.
+- Un resultado de Google News no se vuelve hecho solo porque haya aparecido en una consulta local.
+- Las categorías se recalculan con reglas transparentes. Las coincidencias son indicios de tema, no clasificación editorial definitiva.
