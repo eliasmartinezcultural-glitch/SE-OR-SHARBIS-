@@ -1,8 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T22:07:43+00:00",
-  "count": 449,
+  "updated_at": "2026-12-11T22:08:44+00:00",
+  "count": 452,
   "items": [
+    {
+      "id": "44b38c96b86b4b907d468ba65fb3a240a66aa14094da5176c80a3440aac44714",
+      "feed_id": "news_tourism_culture",
+      "feed_name": "Turismo, cultura y naturaleza",
+      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - Neuquén Al Instante",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
+      "publisher": "Neuquén Al Instante",
+      "publisher_home": "https://www.neuquenalinstante.com.ar",
+      "summary": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar Neuquén Al Instante",
+      "published": "Thu, 26 Nov 2026 19:14:31 GMT",
+      "detected_at": "2026-12-11T22:08:44+00:00",
+      "tags": [],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos"
+    },
+    {
+      "id": "f1dcdbff5cc4f911df652ae2edc5614dfb76117ebe92bb55547e1a47e2eab78b",
+      "feed_id": "news_tourism_culture",
+      "feed_name": "Turismo, cultura y naturaleza",
+      "title": "Nació en Río Negro, estudió en Mendoza, cosechó en Europa y hoy es enólogo de Bodega Schroeder - enolife.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGdZaV9YWkVWN3NoNmdhN0pYNkptTlJXTWhydzhaT1FuWGxBY0RmcVJQREFkY1BrOEpsSEUwdFpkaGI1bFBMYmYzVUFlUkw4WGRiQjBWb1VhbER3YkhZOFFVSzlJSWlJUElrRHlWWWtLdVpyYk9RU0hKUWcybXVCRGUydWhDTTJUX1lWNWxpdVVKclNnSVNlbHB3NG9HSUFDSElmR0x0Y0Vhb2xsaWhZU2RhOGVUQXpQWDRR?oc=5",
+      "publisher": "enolife.com.ar",
+      "publisher_home": "https://enolife.com.ar",
+      "summary": "Nació en Río Negro, estudió en Mendoza, cosechó en Europa y hoy es enólogo de Bodega Schroeder enolife.com.ar",
+      "published": "Wed, 25 Nov 2026 11:26:28 GMT",
+      "detected_at": "2026-12-11T22:08:44+00:00",
+      "tags": [
+        "produccion_rural",
+        "turismo_cultura"
+      ],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos"
+    },
+    {
+      "id": "c1e73da0cd4abbafd16bcc4e4f0b81f4187d804fdf582021ddb038775d702576",
+      "feed_id": "news_education_health",
+      "feed_name": "Educación y salud comunitaria",
+      "title": "Entrega de Certificaciones de Perforación en el Campus Educativo - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3BBa2djR3paUXhMN1J0ck93RElvQmh4bHRQM2dkUU9UNzBfcWlKdTlPWHZYVldQOFh4cjU1bkRrdWF6enVieUc4ajE3WXhSMGpESV8wbnUyaVd2MXhBMDBTelpjWkRpYzhoN1RncFpFUnllX3FxbEhrTFZha1k2UmwyUWJhSmVMVk45MDg2VlQ2WXhtZ1hCYjZvZS0tMEnSAaQBQVVfeXFMTXZJZ3lQNEN2ek9LcWRRa3ZoV1VlZVZMWl82Z3ZxZEZXSTBHN3BmSTJhNGNWNEZxd1VnRno1RTJ3YldSaUpVb1FRVHNGV2twRFFnUzVWLUVqSTE1QnRXY3BTUjZQd2dCR0R2Q1BtVkZDekF6NlVMc3VYY1Jab0ZZWmdsLUdsN3dkRXVoancyN1dfOXFuNV9iNVJVekI0cW5odWxBbmU?oc=5",
+      "publisher": "Lmneuquen.com",
+      "publisher_home": "https://www.lmneuquen.com",
+      "summary": "Entrega de Certificaciones de Perforación en el Campus Educativo Lmneuquen.com",
+      "published": "Sun, 22 Dec 2024 08:00:00 GMT",
+      "detected_at": "2026-12-11T22:08:42+00:00",
+      "tags": [],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos"
+    },
     {
       "id": "405315794741c082e2ad4f5d3a54e49b70c46583175925f444d0293be45feaa0",
       "feed_id": "news_commerce_jobs",
