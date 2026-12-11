@@ -18,7 +18,9 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/territorio.json`: hechos territoriales documentados, fecha, fuente, confianza y límites.
 - `data/instituciones.json`: inventario institucional semilla; requiere verificación actual.
 - `data/oportunidades.json`: seis líneas de investigación con evidencias, riesgos, preguntas y próximos pasos.
-- `data/observaciones.json`: historial persistente de señales detectadas.
+- `data/observaciones.json`: señales locales con mención textual inequívoca y categoría útil.
+- `data/observaciones-por-verificar.json`: resultados con localidad ambigua o sin clasificación temática.
+- `data/observaciones-historicas.json`: archivo separado de señales locales antiguas.
 - `data/indicadores.json`: indicadores censales y regionales con alcance geográfico explícito.
 - `data/proyectos.json`: obras y proyectos locales con etapa, fecha y próximo control.
 - `data/zonas.json`: referencias territoriales nombradas, sin pretender ser un mapa o catastro oficial.
@@ -37,7 +39,7 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 ## Vigilancia automática
 GitHub Actions está programado cada 15 minutos. Consulta 11 canales RSS de descubrimiento, deduplica publicaciones, clasifica temas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. El historial persistente se actualiza solo cuando aparecen novedades.
 
-**Límite importante:** los RSS de Google News son canales de descubrimiento, no fuentes de confirmación. El monitor registra el enlace, publicador cuando está disponible, fecha, resumen y estado de verificación. El parte también informa cuántas fuentes respondieron y cuáles fallaron. Una ejecución sin novedades no equivale a ausencia de problemas.
+**Límite importante:** los RSS de Google News son canales de descubrimiento, no fuentes de confirmación. El monitor limita la búsqueda a publicaciones recientes (180 días), registra el enlace, publicador cuando está disponible, fecha, resumen y categoría. Separa las menciones locales inequívocas de resultados ambiguos y guarda estos últimos en una bandeja de revisión. El parte también informa cuántas fuentes respondieron y cuáles fallaron. Una ejecución sin novedades no equivale a ausencia de problemas.
 
 Antes de la vigilancia, el workflow ejecuta pruebas unitarias:
 `python -m unittest discover -s tests -v`.
