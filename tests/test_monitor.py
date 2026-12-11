@@ -23,15 +23,22 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("educacion_empleo", tags)
         self.assertIn("vivienda_territorio", tags)
 
+    def test_classify_ignores_accents(self):
+        tags = MONITOR.classify("Inauguración de la sala de elaboración de alimentos")
+        self.assertIn("produccion_rural", tags)
+
     def test_report_does_not_call_no_news_when_all_sources_fail(self):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
             [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
             [], [], [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
-            "2026-12-11T00:00:00+00:00"
+            "2026-12-11T00:00:00+00:00",
+            {"opportunities": []},
+            {"projects": []}
         )
         self.assertIn("Vigilancia incompleta", report)
         self.assertNotIn("Sin novedades nuevas en las fuentes disponibles", report)
+        self.assertIn("Evaluación automática preliminar de oportunidades", report)
 
 if __name__ == "__main__":
     unittest.main()
