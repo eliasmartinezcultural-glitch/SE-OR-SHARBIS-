@@ -1,40 +1,61 @@
 # SEÑOR SHARBIS
 ### Mano derecha digital de Elías Martínez · Universo Ocarina
 
-**Misión:** investigar San Patricio del Chañar de forma continua, detectar necesidades y procesos mejorables, estudiar soluciones existentes en otras localidades y producir informes verificables sobre oportunidades de software.
+**Misión:** investigar San Patricio del Chañar de forma continua, detectar necesidades y procesos mejorables, estudiar soluciones existentes y producir informes verificables sobre oportunidades tecnológicas.
 
-SEÑOR SHARBIS no es un chatbot municipal ni un agregador de noticias. Es un observatorio de oportunidades tecnológicas con prioridad local.
+SHARBIS es un observatorio de inteligencia territorial y oportunidades de software. No es un chatbot municipal ni un simple agregador de noticias.
 
-## Principios
+## Centro de mando
+El panel web se encuentra en la raíz del repositorio:
+- `index.html`: interfaz principal.
+- `sharbis.css`: diseño adaptable a móvil y escritorio.
+- `sharbis.js`: consulta datos públicos del repositorio y el historial de GitHub Actions.
+
+Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch → main → /(root)**. La URL esperada será `https://eliasmartinezcultural-glitch.github.io/SE-OR-SHARBIS-/` una vez habilitado el servicio.
+
+## Base de conocimiento
+- `data/fuentes.json`: registro de fuentes y consultas RSS.
+- `data/territorio.json`: hechos territoriales documentados, fecha, fuente, confianza y límites.
+- `data/instituciones.json`: inventario institucional semilla; requiere verificación actual.
+- `data/oportunidades.json`: seis líneas de investigación con evidencias, riesgos, preguntas y próximos pasos.
+- `data/observaciones.json`: historial persistente de señales detectadas.
+- `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
+
+## Investigación y método
+- `reports/investigacion-base-2026-12-11.md`: investigación documental inicial ampliada.
+- `docs/diagnostico-inicial.md`: diagnóstico preliminar y preguntas de investigación.
+- `docs/inventario-institucional-historico-2021.md`: actores e instituciones citados en un documento técnico de 2021; no es un directorio vigente.
+- `docs/metodologia-y-modelo-de-datos.md`: jerarquía de fuentes, estados de evidencia y modelo de datos.
+- `docs/guia-validacion-territorial.md`: entrevistas y validación de problemas.
+
+## Vigilancia automática
+GitHub Actions está programado cada 15 minutos. Consulta 11 canales RSS de descubrimiento, deduplica publicaciones, clasifica temas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. El historial persistente se actualiza solo cuando aparecen novedades.
+
+**Límite importante:** los RSS de Google News son canales de descubrimiento, no fuentes de confirmación. El monitor registra el enlace, publicador cuando está disponible, fecha, resumen y estado de verificación. El parte también informa cuántas fuentes respondieron y cuáles fallaron. Una ejecución sin novedades no equivale a ausencia de problemas.
+
+Antes de la vigilancia, el workflow ejecuta pruebas unitarias:
+`python -m unittest discover -s tests -v`.
+
+## Principios obligatorios
 1. Evidencia antes que ocurrencia.
 2. Una noticia no demuestra una necesidad.
-3. No afirmar que una solución no existe sin buscar y documentar.
-4. Diferenciar hechos, indicios, hipótesis y recomendaciones.
-5. Priorizar problemas concretos, población afectada y utilidad demostrable.
-6. No duplicar servicios digitales existentes: SANPI es una herramienta municipal ya documentada.
-7. No publicar datos personales, sensibles o privados.
-8. Toda ficha debe incluir fuente, fecha, confiabilidad, límites y próximo paso de validación.
+3. No afirmar que una solución no existe sin auditar el mercado local.
+4. Diferenciar hechos, señales, hipótesis, validaciones y recomendaciones.
+5. No mezclar ejido municipal, localidad censal y Departamento Añelo.
+6. No duplicar servicios digitales existentes: SANPI ya fue anunciado como asistente municipal.
+7. No publicar datos personales, sensibles, clínicos ni privados.
+8. Toda afirmación debe incluir fuente, fecha, confiabilidad y límites.
+9. No construir antes de identificar usuario, proceso, responsable de mantenimiento y posibilidad real de pago.
+10. No recomendar un producto que dependa de soporte permanente si no existe capacidad para sostenerlo.
 
-## Primera automatización
-GitHub Actions ejecuta un monitor de fuentes públicas cada 15 minutos. El monitor consulta canales RSS de noticias, detecta elementos nuevos, clasifica señales mediante reglas y genera un parte de ejecución. Los hallazgos nuevos se guardan en el repositorio; los partes de cada ejecución se conservan como artefactos de Actions.
+## Frecuencia de trabajo
+- Cada 15 minutos: vigilancia de señales.
+- Diario: consolidación de novedades y errores de fuentes.
+- Semanal: informe de oportunidades y cambios de evidencia.
+- Mensual: revisión de fuentes, datos obsoletos, duplicaciones y decisiones.
 
-**Importante:** el monitor inicial es una vigilancia automatizada basada en reglas. No es todavía un agente de IA que comprende toda la web ni confirma por sí mismo la existencia de demanda. Las oportunidades deben validarse con personas y fuentes primarias.
-
-## Estructura
-- `docs/diagnostico-inicial.md`: contexto territorial y líneas de investigación.
-- `data/fuentes.json`: registro de fuentes y consultas monitoreadas.
-- `data/observaciones.json`: novedades detectadas.
-- `scripts/monitor.py`: monitor RSS, deduplicación y clasificación inicial.
-- `.github/workflows/sharbis-15m.yml`: ejecución programada.
-- `reports/ultimo-informe.md`: último informe con novedades confirmadas como señales, no como demandas probadas.
-
-## Frecuencia
-- Vigilancia: cada 15 minutos.
-- Informe: cada ejecución produce un parte descargable; solo se actualiza el registro permanente cuando hay novedades.
-- Análisis profundo: siguiente etapa, una vez comprobada la estabilidad del monitor y ampliada la biblioteca documental.
-
-## Privacidad y costos
-Este repositorio es público. Solo debe almacenar información pública y resultados de investigación no sensibles. No guardar claves, tokens, datos personales ni información confidencial. GitHub Actions puede tener límites de uso y los horarios programados pueden retrasarse.
+## Costos, privacidad y continuidad
+Este repositorio es público: almacenar únicamente información pública y resultados no sensibles. Nunca guardar claves, tokens, contraseñas ni información confidencial. GitHub Actions puede retrasar ejecuciones programadas y está sujeto a límites de servicio. No se ha incorporado API de IA paga: el motor actual es Python con reglas explícitas.
 
 ## Autoría
 Un desarrollo de Universo Ocarina · Elías Martínez.
