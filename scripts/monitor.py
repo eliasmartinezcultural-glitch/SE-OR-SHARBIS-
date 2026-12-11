@@ -33,7 +33,7 @@ KEYWORDS = {
     "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "ruta", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo"],
     "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
     "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "rio", "aves", "dique", "recreacion"],
-    "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante"],
+    "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante", "robotica", "aula", "tecnologia educativa"],
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
     "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
     "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"]
@@ -169,6 +169,7 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         "infraestructura": ["vivienda_territorio", "servicios_movilidad"],
         "turismo_cultura": ["turismo_cultura"],
         "deporte_cultura": ["deporte_organizacion", "turismo_cultura"],
+        "educacion_tecnica": ["educacion_empleo"],
         "servicios_digitales": ["gestion_digital"]
     }
     opportunity_items = opportunities.get("opportunities", [])
