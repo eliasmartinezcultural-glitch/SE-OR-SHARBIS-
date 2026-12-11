@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-11",
+  "method": "Conteos descriptivos sobre registros documentados; no son estimaciones de demanda ni de población afectada.",
+  "inventory": {
+    "rss_channels": 21,
+    "documentary_sources": 40,
+    "active_signals": 39,
+    "review_items": 120,
+    "archived_signals": 76,
+    "opportunities": 8,
+    "projects": 19,
+    "business_records": 8,
+    "institution_records": 25,
+    "indicators": 24,
+    "territorial_references": 6
+  },
+  "signals_by_topic": [
+    {
+      "topic": "vivienda_territorio",
+      "count": 31
+    },
+    {
+      "topic": "educacion_empleo",
+      "count": 28
+    },
+    {
+      "topic": "produccion_rural",
+      "count": 25
+    },
+    {
+      "topic": "servicios_movilidad",
+      "count": 17
+    },
+    {
+      "topic": "turismo_cultura",
+      "count": 15
+    },
+    {
+      "topic": "deporte_organizacion",
+      "count": 8
+    },
+    {
+      "topic": "salud_comunidad",
+      "count": 7
+    },
+    {
+      "topic": "ambiente_riesgos",
+      "count": 5
+    },
+    {
+      "topic": "gestion_digital",
+      "count": 5
+    },
+    {
+      "topic": "economia_microempresas",
+      "count": 1
+    }
+  ],
+  "signals_by_month": [
+    {
+      "period": "2026-01",
+      "count": 3
+    },
+    {
+      "period": "2026-02",
+      "count": 3
+    },
+    {
+      "period": "2026-03",
+      "count": 5
+    },
+    {
+      "period": "2026-04",
+      "count": 5
+    },
+    {
+      "period": "2026-05",
+      "count": 3
+    },
+    {
+      "period": "2026-06",
+      "count": 2
+    },
+    {
+      "period": "2026-07",
+      "count": 9
+    },
+    {
+      "period": "2026-08",
+      "count": 6
+    },
+    {
+      "period": "2026-09",
+      "count": 5
+    },
+    {
+      "period": "2026-10",
+      "count": 4
+    },
+    {
+      "period": "2026-11",
+      "count": 12
+    },
+    {
+      "period": "2026-12",
+      "count": 2
+    }
+  ],
+  "signals_last_30_days": [
+    {
+      "date": "2026-11-12",
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 1
+    },
+    {
+      "date": "2026-11-14",
+      "count": 1
+    },
+    {
+      "date": "2026-11-15",
+      "count": 2
+    },
+    {
+      "date": "2026-11-16",
+      "count": 0
+    },
+    {
+      "date": "2026-11-17",
+      "count": 2
+    },
+    {
+      "date": "2026-11-18",
+      "count": 1
+    },
+    {
+      "date": "2026-11-19",
+      "count": 1
+    },
+    {
+      "date": "2026-11-20",
+      "count": 0
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 1
+    },
+    {
+      "date": "2026-11-24",
+      "count": 1
+    },
+    {
+      "date": "2026-11-25",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 2
+    }
+  ],
+  "top_publishers": [
+    {
+      "name": "Neuquen Informa",
+      "count": 43
+    },
+    {
+      "name": "Lmneuquen.com",
+      "count": 17
+    },
+    {
+      "name": "Diario Río Negro",
+      "count": 14
+    },
+    {
+      "name": "Alerta Digital",
+      "count": 5
+    },
+    {
+      "name": "Neuquén Al Instante",
+      "count": 3
+    },
+    {
+      "name": "NoticiasNQN",
+      "count": 3
+    },
+    {
+      "name": "Diario Neuquino",
+      "count": 3
+    },
+    {
+      "name": "Clarin.com",
+      "count": 2
+    },
+    {
+      "name": "Neuquén News",
+      "count": 2
+    },
+    {
+      "name": "MejorInformado.com",
+      "count": 2
+    }
+  ],
+  "opportunities_by_state": [
+    {
+      "state": "validacion_pendiente",
+      "count": 6
+    },
+    {
+      "state": "hipotesis",
+      "count": 2
+    }
+  ],
+  "projects_by_stage": [
+    {
+      "stage": "avance_reportado",
+      "count": 2
+    },
+    {
+      "stage": "inaugurada",
+      "count": 2
+    },
+    {
+      "stage": "financiada",
+      "count": 1
+    },
+    {
+      "stage": "licitada",
+      "count": 1
+    },
+    {
+      "stage": "en_obra",
+      "count": 1
+    },
+    {
+      "stage": "adjudicada",
+      "count": 1
+    },
+    {
+      "stage": "listed_in_COPADE_instrument",
+      "count": 1
+    },
+    {
+      "stage": "convenio_firmado_aprobacion_pendiente_de_confirmar",
+      "count": 1
+    },
+    {
+      "stage": "uso_de_suelo_modificado_por_ordenanza_1369_23",
+      "count": 1
+    },
+    {
+      "stage": "aporte_reintegrable_otorgado",
+      "count": 1
+    },
+    {
+      "stage": "operating_reported_may_2026",
+      "count": 1
+    },
+    {
+      "stage": "red_productiva_reportada",
+      "count": 1
+    },
+    {
+      "stage": "operating_reported_april_2025",
+      "count": 1
+    },
+    {
+      "stage": "reported_december_2026",
+      "count": 1
+    },
+    {
+      "stage": "presentado_para_evaluacion",
+      "count": 1
+    },
+    {
+      "stage": "adjudicado_inicio_a_verificar",
+      "count": 1
+    },
+    {
+      "stage": "aporte_no_reintegrable_otorgado",
+      "count": 1
+    }
+  ],
+  "limitations": [
+    "Los resultados RSS son señales documentales, no hechos verificados.",
+    "La cantidad de publicaciones no mide gravedad, prevalencia ni demanda.",
+    "Los registros institucionales y empresariales requieren actualización en terreno.",
+    "Las fuentes agregadoras no equivalen a fuentes primarias independientes."
+  ]
+}
