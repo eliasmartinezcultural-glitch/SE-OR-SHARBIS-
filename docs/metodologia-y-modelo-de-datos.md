@@ -1,0 +1,82 @@
+# SHARBIS — Método de investigación y modelo de datos
+
+## Propósito
+Convertir fuentes públicas y validación territorial en decisiones de desarrollo de software. El sistema no debe maximizar cantidad de alertas: debe reducir incertidumbre y evitar construir productos sin demanda.
+
+## Capas de información
+1. **Fuente:** organismo, medio, dataset, documento o canal público.
+2. **Observación:** publicación o dato encontrado, con URL, fecha, fecha de captura y hash.
+3. **Hecho territorial:** afirmación concreta respaldada por una o más fuentes.
+4. **Pregunta de investigación:** dato que falta para comprender el problema.
+5. **Oportunidad:** posible solución asociada a evidencia y usuarios.
+6. **Validación:** entrevista, observación o prueba con consentimiento.
+7. **Decisión:** continuar, reformular, descartar o desarrollar.
+
+## Jerarquía de fuentes
+- A — Primaria oficial: INDEC, Dirección Provincial de Estadística, boletines oficiales, documentos técnicos, portales de organismos responsables.
+- B — Primaria local: municipio, instituciones, cámaras, cooperativas, prestadores y productores en sus canales públicos.
+- C — Periodismo local/regional: útil para descubrir señales; verificar el hecho con fuente primaria.
+- D — Agregadores y redes: sirven para descubrimiento, no para confirmar hechos por sí solos.
+- E — Antecedentes históricos: valiosos para formular preguntas; no describen automáticamente la situación actual.
+
+La confiabilidad se asigna por afirmación, no por prestigio general del sitio. Una noticia oficial puede confirmar que se anunció una obra, pero no que se terminó.
+
+## Estados de evidencia
+- **Hecho documentado:** la fuente afirma directamente el hecho y está fechada.
+- **Señal:** publicación o indicio que requiere contraste.
+- **Hipótesis:** explicación posible, todavía no demostrada.
+- **Validación pendiente:** hay que entrevistar, observar o medir.
+- **Validada:** evidencia directa suficiente, triangulada y actual.
+- **Descartada:** no hay brecha, ya existe solución adecuada o no es viable.
+
+## Ficha mínima de fuente
+`source_id, nombre, URL, organismo/editor, tipo, temas, periodicidad, fecha de consulta, fecha de publicación, fecha de actualización, confiabilidad, límites, método de extracción, estado de acceso`.
+
+## Ficha mínima de observación
+`observation_id, source_id, URL original, título, fecha publicación, fecha captura, resumen, tema, ubicación, texto relevante, hash, estado de verificación, observaciones`.
+
+## Ficha mínima de hecho territorial
+`fact_id, afirmación, ámbito geográfico, fecha de vigencia, fuente(s), confianza, límites, fecha de revisión`.
+
+## Ficha mínima de oportunidad
+`opportunity_id, problema/tarea, usuarios afectados, evidencia, frecuencia, impacto, soluciones existentes, brecha, alternativas, factibilidad, costos de mantenimiento, modelo de ingresos, riesgos, próxima validación, decisión`.
+
+## Reglas de calidad
+- Nunca inferir demanda de software a partir de una noticia de obra o de crecimiento poblacional.
+- No confundir el ejido municipal, la localidad censal y el Departamento Añelo.
+- No usar cifras de un documento de 2006 o 2010 como si fueran actuales.
+- Guardar la fecha de consulta y la fecha del dato; no son lo mismo.
+- Registrar errores de consulta y fuentes que no respondieron. Una ejecución sin novedades no es una ejecución sin errores.
+- No deduplicar solo por título: preferir URL canónica y hash de contenido.
+- Cada dato publicado debe permitir volver a su fuente.
+- No copiar datos personales de vecinos, estudiantes, pacientes, trabajadores ni beneficiarios.
+- No recopilar información clínica, ideológica, financiera o privada.
+- Para entrevistas, registrar solo notas agregadas y consentimiento; evitar nombres si no son necesarios.
+- No almacenar credenciales, tokens ni claves en un repositorio público.
+
+## Geografía y estadística
+Antes de comparar cifras, comprobar:
+- unidad geográfica;
+- año de referencia;
+- población en viviendas particulares o población total;
+- definición de hogar y vivienda;
+- fuente y versión de la tabla.
+
+El Censo 2022 tiene cuadros por gobierno local y variables de población, hogares, vivienda, educación, salud, TIC y condiciones habitacionales. La extracción debe conservar el XLSX/CSV original, metadatos y fecha de descarga.
+
+## Cadencia recomendada
+- Cada 15 minutos: monitor de señales y estado de fuentes.
+- Diario: consolidación de novedades y fallas.
+- Semanal: informe de oportunidades, cambios de estado y preguntas abiertas.
+- Mensual: revisión de fuentes, datos obsoletos, duplicaciones y decisiones.
+
+## Criterio económico para Ocarina
+No desarrollar primero y buscar comprador después. Antes de construir, identificar:
+1. quién tiene el problema;
+2. quién decide;
+3. quién paga;
+4. qué presupuesto o ahorro justifica la compra;
+5. quién mantiene el producto;
+6. qué pasa si Elías deja de atenderlo.
+
+Preferir pilotos pequeños, pagos por implementación y mantenimiento explícito. Evitar sistemas críticos que exijan guardia, soporte permanente o disponibilidad garantizada sin recursos para sostenerlos.
