@@ -32,6 +32,7 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/series-historicas.json`: snapshots diarios de evolución del inventario.
 - `data/agenda-investigacion.json`: tareas priorizadas para profundizar la investigación.
 - `scripts/analizar.py`: motor de análisis descriptivo, series temporales e inventario.
+- `scripts/validar_datos.py`: control de integridad referencial antes de cada vigilancia.
 - `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
 
 ## Investigación y método
@@ -42,6 +43,7 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `docs/guia-validacion-territorial.md`: entrevistas y validación de problemas.
 - `docs/lectura-estadistica-y-alcance-geografico.md`: lectura de datos y diferencias entre gobierno local, región y departamento.
 - `docs/registro-de-proyectos-locales.md`: criterios para seguir obras sin confundir anuncio con finalización.
+- `docs/arquitectura-del-observatorio.md`: arquitectura, flujo de datos, controles y límites operativos.
 
 ## Vigilancia automática
 GitHub Actions está programado cada 15 minutos (minutos 7, 22, 37 y 52 UTC). Consulta 21 canales RSS de descubrimiento en paralelo, deduplica publicaciones, clasifica temas, calcula métricas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. Los datos persistentes se actualizan cuando cambian las señales o el snapshot diario.
