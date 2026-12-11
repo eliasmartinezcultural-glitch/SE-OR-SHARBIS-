@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "sectors": [
+    {
+      "id": "SEC-01",
+      "name": "Horticultura y producción primaria",
+      "evidence": [
+        "TERR-001"
+      ],
+      "actors": [
+        "BUS-004"
+      ],
+      "research_line": "Coordinación productiva, acopio, disponibilidad y comercialización."
+    },
+    {
+      "id": "SEC-02",
+      "name": "Alimentos y agregado de valor",
+      "evidence": [
+        "TERR-002",
+        "TERR-023",
+        "TERR-031"
+      ],
+      "actors": [
+        "BUS-002",
+        "BUS-005"
+      ],
+      "research_line": "Turnos, trazabilidad, certificaciones, lotes, pedidos y logística."
+    },
+    {
+      "id": "SEC-03",
+      "name": "Textil e indumentaria laboral",
+      "evidence": [
+        "TERR-019",
+        "TERR-021",
+        "TERR-022"
+      ],
+      "actors": [
+        "BUS-001",
+        "BUS-006",
+        "BUS-007"
+      ],
+      "research_line": "Pedidos, cotizaciones, capacidad productiva, stock, entregas y coordinación de redes."
+    },
+    {
+      "id": "SEC-04",
+      "name": "Servicios a empresas y lavaderos",
+      "evidence": [
+        "TERR-020"
+      ],
+      "actors": [
+        "BUS-003"
+      ],
+      "research_line": "Gestión de órdenes, identificación de prendas, tiempos de entrega, cotización y facturación."
+    },
+    {
+      "id": "SEC-05",
+      "name": "Parques industriales y proveedores",
+      "evidence": [
+        "TERR-024",
+        "TERR-025",
+        "TERR-026",
+        "TERR-027"
+      ],
+      "actors": [],
+      "research_line": "Información a empresas, procesos de radicación, proveedores locales y servicios de última milla; auditar registros existentes."
+    },
+    {
+      "id": "SEC-06",
+      "name": "Turismo productivo y naturaleza",
+      "evidence": [
+        "TERR-014",
+        "TERR-023"
+      ],
+      "actors": [
+        "BUS-002"
+      ],
+      "research_line": "Información verificada de experiencias, consultas, reservas y venta de productos."
+    },
+    {
+      "id": "SEC-07",
+      "name": "Formación y capacidades locales",
+      "evidence": [
+        "TERR-018",
+        "TERR-021",
+        "TERR-032"
+      ],
+      "actors": [
+        "BUS-007",
+        "BUS-008"
+      ],
+      "research_line": "Oferta formativa, continuidad de talleres, acceso e inscripción."
+    }
+  ]
+}
