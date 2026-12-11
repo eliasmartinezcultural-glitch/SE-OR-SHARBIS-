@@ -62,7 +62,7 @@ function renderZones(data){
 function renderIndicators(data){
  const items=data.indicators||[];set("indicator-total",String(items.length).padStart(2,"0"));
  const holder=$("indicator-database");holder.replaceChildren();
- items.slice(0,9).forEach(item=>{
+ items.slice(-9).reverse().forEach(item=>{
   const row=element("div","indicator-row"),left=element("div"),right=element("div","indicator-value");
   left.append(element("strong","",item.name),element("small","",item.geography+" · "+(item.year||"sin año")));
   right.textContent=typeof item.value==="number"?new Intl.NumberFormat("es-AR").format(item.value):String(item.value);
@@ -170,7 +170,7 @@ async function refresh(){
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
- }finally{button.disabled=false;button.innerHTML="<span>↻</span> Actualizar";}
+ }finally{button.disabled=false;button.innerHTML="<span>↻</span> Actualizar panel";}
 }
 function clock(){set("clock",new Intl.DateTimeFormat("es-AR",{hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone:"UTC",hour12:false}).format(new Date())+" UTC");}
 $("refresh").addEventListener("click",refresh);
