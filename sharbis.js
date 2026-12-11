@@ -83,7 +83,8 @@ function renderProjects(data){
  });
 }
 function renderSources(data){
- const count=(data.feeds||[]).length+(data.fuentes_documentales||[]).length;set("source-count",String(count));
+ const feeds=data.feeds||[],docs=data.fuentes_documentales||[];
+ set("source-count",String(feeds.length));set("document-source-count",String(docs.length));
  const holder=$("source-cards");const ids=["municipio","economia_nqn","indec_censo","datos_nqn"];
  const selected=(data.fuentes_documentales||[]).filter(source=>ids.includes(source.id));
  if(!selected.length)return;
@@ -94,6 +95,22 @@ function renderSources(data){
   const wrap=element("span"),title=element("strong","",source.nombre),description=element("small","",(source.temas||[]).slice(0,3).join(" · "));
   wrap.append(title,description);link.append(symbol,wrap,element("b","","↗"));holder.append(link);
  });
+}
+function renderAnalytics(data){
+ const monthly=data.signals_by_month||[],topics=(data.signals_by_topic||[]).slice(0,7);
+ const timeline=$("timeline-chart");timeline.replaceChildren();
+ const width=520,height=190,pad=26,max=Math.max(1,...monthly.map(x=>x.count));
+ const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox",`0 0 ${width} ${height}`);svg.setAttribute("role","img");svg.setAttribute("aria-label","Cantidad de señales documentales registradas por mes");
+ for(let i=0;i<4;i++){const y=pad+(height-pad*2)*i/3,line=document.createElementNS(svg.namespaceURI,"line");line.setAttribute("x1",pad);line.setAttribute("x2",width-pad);line.setAttribute("y1",y);line.setAttribute("y2",y);line.setAttribute("class","chart-gridline");svg.append(line);}
+ const points=monthly.map((x,i)=>[pad+(width-pad*2)*(monthly.length<2?0:i/(monthly.length-1)),height-pad-(height-pad*2)*x.count/max]);
+ const poly=document.createElementNS(svg.namespaceURI,"polyline");poly.setAttribute("points",points.map(p=>p.join(",")).join(" "));poly.setAttribute("class","chart-line");svg.append(poly);
+ points.forEach((p,i)=>{const dot=document.createElementNS(svg.namespaceURI,"circle");dot.setAttribute("cx",p[0]);dot.setAttribute("cy",p[1]);dot.setAttribute("r","3.5");dot.setAttribute("class","chart-dot");svg.append(dot);if(i%2===0||i===points.length-1){const label=document.createElementNS(svg.namespaceURI,"text");label.setAttribute("x",p[0]);label.setAttribute("y",height-5);label.setAttribute("text-anchor","middle");label.setAttribute("class","chart-axis-label");label.textContent=(monthly[i].period||"").slice(2);svg.append(label);}});
+ timeline.append(svg);
+ const category=$("category-chart");category.replaceChildren();const topMax=Math.max(1,...topics.map(x=>x.count));
+ topics.forEach(item=>{const row=element("div","chart-bar-row"),label=element("span","chart-bar-label",item.topic.replaceAll("_"," ")),track=element("div","chart-bar-track"),bar=element("i","chart-bar-fill"),value=element("b","",String(item.count));bar.style.width=(item.count/topMax*100)+"%";track.append(bar);row.append(label,track,value);category.append(row);});
+ const inventory=$("inventory-chart");inventory.replaceChildren();
+ const labels=[["Canales RSS","rss_channels"],["Fuentes documentales","documentary_sources"],["Señales activas","active_signals"],["Pendientes de revisión","review_items"],["Oportunidades","opportunities"],["Proyectos","projects"],["Actores productivos","business_records"],["Indicadores","indicators"]];
+ labels.forEach(([label,key])=>{const card=element("div","inventory-tile");card.append(element("small","",label),element("strong","",String(data.inventory?.[key]??0)));inventory.append(card);});
 }
 function renderRun(run){
  const holder=$("activity-summary");holder.replaceChildren();
@@ -121,7 +138,8 @@ async function refresh(){
    getJSON(raw+"data/zonas.json"),
    getJSON(raw+"data/observaciones-por-verificar.json"),
    getJSON(raw+"data/empresas-emprendimientos.json"),
-   getJSON(api+"/actions/artifacts?per_page=1")
+   getJSON(api+"/actions/artifacts?per_page=1"),
+   getJSON(raw+"data/analitica.json")
   ]);
   let connected=false;
   if(results[0].status==="fulfilled"){
@@ -147,6 +165,7 @@ async function refresh(){
   if(results[9].status==="fulfilled")set("review-count",String(results[9].value.count??(results[9].value.items||[]).length));else set("review-count","—");
   if(results[10].status==="fulfilled")renderBusinesses(results[10].value);
   if(results[11].status==="fulfilled")set("report-count",String(results[11].value.total_count??0));else set("report-count","—");
+  if(results[12].status==="fulfilled")renderAnalytics(results[12].value);
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
