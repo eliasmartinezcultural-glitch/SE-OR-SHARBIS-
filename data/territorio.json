@@ -69,7 +69,7 @@
       "id": "TERR-006",
       "topic": "educacion_tecnica",
       "claim": "La obra del edificio de EPET 26 fue reportada con cerca del 70% de avance en septiembre de 2026.",
-      "source_id": "noticia_epet26_avance",
+      "source_id": "noticia_epet26",
       "source_date": "2026-09-26",
       "evidence_type": "provincial_official_news",
       "confidence": "high_for_reported_progress",
