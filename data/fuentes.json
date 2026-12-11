@@ -421,6 +421,17 @@
       ],
       "actualizacion": "2026-06-03",
       "nota": "Distingue gobierno local de localidad censal. Usar el cuadro definitivo más reciente."
+    },
+    {
+      "id": "noticia_escuela_364",
+      "nombre": "Inauguración del edificio de la Escuela Primaria 364",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/03/06/255471-se-inauguro-el-nuevo-edificio-de-la-escuela-n-364-de-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "educacion",
+        "infraestructura"
+      ],
+      "fecha_documento": "2026-03-06"
     }
   ],
   "reglas": {
