@@ -43,6 +43,17 @@ function renderTerritory(data){
   holder.append(card);
  });
 }
+function renderBusinesses(data){
+ const records=data.records||[];set("business-total",String(records.length).padStart(2,"0"));
+ const holder=$("business-database");holder.replaceChildren();
+ records.forEach(record=>{
+  const card=element("article","business-card");
+  card.append(element("strong","",record.name),element("small","",record.sector.replaceAll("_"," ")),element("small","",record.status.replaceAll("_"," ")));
+  if(record.website){const link=element("a","","Abrir sitio ↗");link.href=record.website;link.target="_blank";link.rel="noopener";card.append(link);}
+  else card.append(element("small","","Sin sitio público registrado en esta base."));
+  holder.append(card);
+ });
+}
 function renderZones(data){
  const zones=data.zones||[];set("zone-total",String(zones.length).padStart(2,"0"));
  const holder=$("zone-list");holder.replaceChildren();
@@ -109,6 +120,7 @@ async function refresh(){
    getJSON(raw+"data/proyectos.json"),
    getJSON(raw+"data/zonas.json"),
    getJSON(raw+"data/observaciones-por-verificar.json"),
+   getJSON(raw+"data/empresas-emprendimientos.json"),
    getJSON(api+"/actions/artifacts?per_page=1")
   ]);
   let connected=false;
@@ -133,7 +145,8 @@ async function refresh(){
   if(results[7].status==="fulfilled")renderProjects(results[7].value);
   if(results[8].status==="fulfilled")renderZones(results[8].value);
   if(results[9].status==="fulfilled")set("review-count",String(results[9].value.count??(results[9].value.items||[]).length));else set("review-count","—");
-  if(results[10].status==="fulfilled")set("report-count",String(results[10].value.total_count??0));else set("report-count","—");
+  if(results[10].status==="fulfilled")renderBusinesses(results[10].value);
+  if(results[11].status==="fulfilled")set("report-count",String(results[11].value.total_count??0));else set("report-count","—");
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
