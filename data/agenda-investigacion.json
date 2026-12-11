@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "priority": "alta",
+      "area": "estadistica",
+      "task": "Descargar y reconciliar población y viviendas 2022 por gobierno local desde el cuadro definitivo INDEC actualizado.",
+      "depends_on": [
+        "censo_gobiernos_locales",
+        "copade_vaca_muerta_2025",
+        "economia_ficha_2024"
+      ],
+      "output": "data/indicadores.json con versión definitiva y archivo fuente preservado",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-002",
+      "priority": "alta",
+      "area": "produccion",
+      "task": "Verificar estado de la sala de alimentos y mapear proceso de acceso, turnos y comercialización.",
+      "depends_on": [
+        "noticia_alimentos_avance"
+      ],
+      "output": "Ficha de proceso sin datos personales y decisión de brecha",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-003",
+      "priority": "alta",
+      "area": "instituciones",
+      "task": "Actualizar inventario de instituciones 2021 usando portales y canales oficiales actuales.",
+      "depends_on": [
+        "ambiente_inventario_2021"
+      ],
+      "output": "data/instituciones.json con fuentes y fecha de verificación",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-004",
+      "priority": "media",
+      "area": "digital",
+      "task": "Auditar alcance de SANPI y portal municipal para detectar brechas complementarias.",
+      "depends_on": [
+        "sanpi",
+        "municipio"
+      ],
+      "output": "Matriz de capacidades existentes y brechas no cubiertas",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-005",
+      "priority": "media",
+      "area": "infraestructura",
+      "task": "Actualizar hitos de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo.",
+      "depends_on": [
+        "noticia_energia_gas",
+        "noticia_cloacas_347",
+        "noticia_epet26_avance",
+        "noticia_centro_dia",
+        "noticia_centro_deportivo"
+      ],
+      "output": "data/proyectos.json con fechas y fuentes nuevas",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-006",
+      "priority": "media",
+      "area": "conectividad",
+      "task": "Buscar datos desagregados locales sobre internet, celular y dispositivos; no extrapolar promedios regionales.",
+      "depends_on": [
+        "copade_vaca_muerta_2025",
+        "estadistica_nqn"
+      ],
+      "output": "Indicadores locales comparables y límites metodológicos",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-007",
+      "priority": "media",
+      "area": "turismo",
+      "task": "Auditar vigencia de fichas municipales y canales de prestadores turísticos.",
+      "depends_on": [
+        "municipio_turismo"
+      ],
+      "output": "Matriz de fichas, fechas, canales y brechas verificadas",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-008",
+      "priority": "baja",
+      "area": "validacion",
+      "task": "Diseñar y realizar entrevistas voluntarias con productores, prestadores y usuarios de servicios digitales.",
+      "depends_on": [
+        "guia-validacion-territorial.md"
+      ],
+      "output": "Notas agregadas en data/validaciones.json, sin identificadores personales",
+      "status": "pendiente"
+    }
+  ]
+}
