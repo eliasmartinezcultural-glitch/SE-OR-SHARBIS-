@@ -646,6 +646,78 @@
         "lotes_industriales"
       ],
       "fecha_documento": "2023-07-20"
+    },
+    {
+      "id": "noticia_invernaderos_2026",
+      "nombre": "Neuquén Informa — proyecto de polo de invernaderos en San Patricio del Chañar",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/21/265984-vaca-muerta-once-operadoras-presentaron-22-proyectos-productivos-y-de-reuso-de-agua",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "produccion",
+        "invernaderos",
+        "agricultura",
+        "agua",
+        "empleo"
+      ],
+      "fecha_documento": "2026-10-21",
+      "nota": "La Provincia informa una iniciativa presentada para evaluación; las hectáreas, toneladas y empleos son estimaciones del proyecto, no resultados ejecutados."
+    },
+    {
+      "id": "noticia_cdc_adjudicacion_2026",
+      "nombre": "Neuquén Informa — adjudicación del Centro Deportivo Comunitario",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "infraestructura",
+        "deporte",
+        "cultura",
+        "comunidad"
+      ],
+      "fecha_documento": "2026-10-09",
+      "nota": "La noticia informa adjudicación y plazo contractual; no demuestra inicio ni finalización."
+    },
+    {
+      "id": "boletin_cordon_cuneta_2026",
+      "nombre": "Boletín Oficial de Neuquén — Decreto 1843/2026, cordón cuneta Barrio Jardín",
+      "url": "https://boficial.neuquen.gov.ar/LeyesDecretosDetalle?Id=426467",
+      "tipo": "decreto_oficial",
+      "temas": [
+        "infraestructura",
+        "barrios",
+        "cordon_cuneta",
+        "financiamiento"
+      ],
+      "fecha_documento": "2026-11-05",
+      "nota": "Aporte no reintegrable de hasta $484.380.661,23 para cordón cuneta en Barrio Jardín, manzanas VIII a XXX."
+    },
+    {
+      "id": "noticia_feria_turismo_2026",
+      "nombre": "Neuquén Informa — primera Feria Regional de Turismo Sabores y Amigos",
+      "url": "https://www.neuqueninforma.com.ar/noticias/2026/07/13/260458-san-patricio-del-chanar-celebro-su-primera-feria-regional-de-turismo",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "turismo",
+        "productores",
+        "gastronomia",
+        "bodegas",
+        "emprendimientos"
+      ],
+      "fecha_documento": "2026-07-13",
+      "nota": "Evento realizado en julio de 2026; fuente útil para identificar articulación regional, no para afirmar demanda permanente."
+    },
+    {
+      "id": "noticia_consejo_turismo_2026",
+      "nombre": "Neuquén Informa — primer Consejo Regional de Turismo Vaca Muerta y Comarca",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/04/22/256548-las-regiones-vaca-muerta-y-comarca-realizaron-su-primer-consejo-regional-de-turismo",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "turismo",
+        "coordinacion_regional",
+        "prestadores",
+        "planificacion"
+      ],
+      "fecha_documento": "2026-04-22",
+      "nota": "Reunión regional realizada en San Patricio del Chañar; verificar continuidad y actas de trabajo."
     }
   ],
   "reglas": {
