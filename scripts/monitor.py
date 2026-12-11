@@ -274,18 +274,27 @@ def main() -> None:
     review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {"items": []}
     archived_by_id = {}
     archive_items = archive.get("items", [])
+    archived_by_id = {}
     for item in archive_items:
-        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
-        if item["locality_match"] == "confirmada_en_texto" and item.get("id"):
+        text_blob = item.get("title", "") + " " + item.get("summary", "")
+        item["locality_match"] = locality_match(text_blob)
+        item["tags"] = classify(text_blob)
+        if not is_excluded_content(text_blob) and item["locality_match"] == "confirmada_en_texto" and item["tags"] and item.get("id"):
             archived_by_id[item["id"]] = item
     archive_cleaned = len(archived_by_id) != len(archive_items)
+
     active_old = []
     review_by_id = {}
     moved_to_archive = []
     moved_to_review = []
+    excluded_pruned = False
     for item in old.get("items", []):
-        item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
-        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
+        text_blob = item.get("title", "") + " " + item.get("summary", "")
+        item["tags"] = classify(text_blob)
+        item["locality_match"] = locality_match(text_blob)
+        if is_excluded_content(text_blob):
+            excluded_pruned = True
+            continue
         if is_recent_pubdate(item.get("published", "")):
             if item["locality_match"] == "confirmada_en_texto" and item["tags"]:
                 active_old.append(item)
@@ -295,11 +304,13 @@ def main() -> None:
         elif item["locality_match"] == "confirmada_en_texto" and item.get("tags") and item.get("id"):
             archived_by_id[item["id"]] = item
             moved_to_archive.append(item)
+
     review_pruned = False
     for item in review.get("items", []):
-        item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
-        item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
-        if not is_recent_pubdate(item.get("published", "")) or (item["locality_match"] == "confirmada_en_texto" and item.get("tags")):
+        text_blob = item.get("title", "") + " " + item.get("summary", "")
+        item["tags"] = classify(text_blob)
+        item["locality_match"] = locality_match(text_blob)
+        if is_excluded_content(text_blob) or not is_recent_pubdate(item.get("published", "")) or (item["locality_match"] == "confirmada_en_texto" and item.get("tags")):
             review_pruned = True
         elif item.get("id"):
             review_by_id[item["id"]] = item
