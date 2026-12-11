@@ -17,7 +17,7 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/fuentes.json`: registro de fuentes y consultas RSS.
 - `data/territorio.json`: hechos territoriales documentados, fecha, fuente, confianza y límites.
 - `data/instituciones.json`: inventario institucional semilla; requiere verificación actual.
-- `data/oportunidades.json`: seis líneas de investigación con evidencias, riesgos, preguntas y próximos pasos.
+- `data/oportunidades.json`: ocho líneas de investigación con evidencias, riesgos, preguntas y próximos pasos.
 - `data/observaciones.json`: señales locales con mención textual inequívoca y categoría útil.
 - `data/observaciones-por-verificar.json`: resultados con localidad ambigua o sin clasificación temática.
 - `data/observaciones-historicas.json`: archivo separado de señales locales antiguas.
@@ -26,7 +26,12 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/zonas.json`: referencias territoriales nombradas, sin pretender ser un mapa o catastro oficial.
 - `data/empresas-emprendimientos.json`: actores productivos locales documentados y preguntas de investigación.
 - `data/sectores-economicos.json`: mapa de sectores y líneas de investigación económica.
+- `data/areas-investigacion.json`: 16 dominios de investigación territorial.
+- `data/modelo-evaluacion.json`: matriz multidimensional de evidencia, problema, alternativas, usuarios, economía, tecnología e impacto.
+- `data/analitica.json`: métricas descriptivas y gráficos generados por el motor.
+- `data/series-historicas.json`: snapshots diarios de evolución del inventario.
 - `data/agenda-investigacion.json`: tareas priorizadas para profundizar la investigación.
+- `scripts/analizar.py`: motor de análisis descriptivo, series temporales e inventario.
 - `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
 
 ## Investigación y método
@@ -39,7 +44,7 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `docs/registro-de-proyectos-locales.md`: criterios para seguir obras sin confundir anuncio con finalización.
 
 ## Vigilancia automática
-GitHub Actions está programado cada 15 minutos. Consulta 11 canales RSS de descubrimiento, deduplica publicaciones, clasifica temas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. El historial persistente se actualiza solo cuando aparecen novedades.
+GitHub Actions está programado cada 15 minutos (minutos 7, 22, 37 y 52 UTC). Consulta 21 canales RSS de descubrimiento en paralelo, deduplica publicaciones, clasifica temas, calcula métricas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. Los datos persistentes se actualizan cuando cambian las señales o el snapshot diario.
 
 **Límite importante:** los RSS de Google News son canales de descubrimiento, no fuentes de confirmación. El monitor limita la búsqueda a publicaciones recientes (180 días), registra el enlace, publicador cuando está disponible, fecha, resumen y categoría. Separa las menciones locales inequívocas de resultados ambiguos y guarda estos últimos en una bandeja de revisión. El parte también informa cuántas fuentes respondieron y cuáles fallaron. Una ejecución sin novedades no equivale a ausencia de problemas.
 
