@@ -19,6 +19,9 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/instituciones.json`: inventario institucional semilla; requiere verificación actual.
 - `data/oportunidades.json`: seis líneas de investigación con evidencias, riesgos, preguntas y próximos pasos.
 - `data/observaciones.json`: historial persistente de señales detectadas.
+- `data/indicadores.json`: indicadores censales y regionales con alcance geográfico explícito.
+- `data/proyectos.json`: obras y proyectos locales con etapa, fecha y próximo control.
+- `data/agenda-investigacion.json`: tareas priorizadas para profundizar la investigación.
 - `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
 
 ## Investigación y método
@@ -27,6 +30,8 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `docs/inventario-institucional-historico-2021.md`: actores e instituciones citados en un documento técnico de 2021; no es un directorio vigente.
 - `docs/metodologia-y-modelo-de-datos.md`: jerarquía de fuentes, estados de evidencia y modelo de datos.
 - `docs/guia-validacion-territorial.md`: entrevistas y validación de problemas.
+- `docs/lectura-estadistica-y-alcance-geografico.md`: lectura de datos y diferencias entre gobierno local, región y departamento.
+- `docs/registro-de-proyectos-locales.md`: criterios para seguir obras sin confundir anuncio con finalización.
 
 ## Vigilancia automática
 GitHub Actions está programado cada 15 minutos. Consulta 11 canales RSS de descubrimiento, deduplica publicaciones, clasifica temas y genera un parte de ejecución. Cada parte se conserva como artifact durante 7 días. El historial persistente se actualiza solo cuando aparecen novedades.
