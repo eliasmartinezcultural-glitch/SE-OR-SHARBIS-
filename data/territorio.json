@@ -361,6 +361,61 @@
       "confidence": "medium_high_for_reported_offer",
       "validity": "current_courses_and_enrollment_to_recheck",
       "limits": "La entrevista no detalla oferta, calendario, cupos ni sistemas de inscripción."
+    },
+    {
+      "id": "TERR-033",
+      "topic": "produccion_rural_intensiva",
+      "claim": "En octubre de 2026 la Provincia informó la presentación para evaluación de un polo de 4,4 hectáreas bajo cubierta en San Patricio del Chañar, con estimación de 860 toneladas anuales de hortalizas y 65 puestos permanentes.",
+      "source_id": "noticia_invernaderos_2026",
+      "source_date": "2026-10-21",
+      "evidence_type": "provincial_official_project_proposal",
+      "confidence": "high_for_reported_proposal_low_for_future_outcomes",
+      "validity": "proposal_under_evaluation_not_built",
+      "limits": "Las hectáreas, toneladas y puestos son estimaciones de una iniciativa presentada para evaluación; no son capacidad instalada, producción lograda ni empleos creados."
+    },
+    {
+      "id": "TERR-034",
+      "topic": "infraestructura_deportiva_comunitaria",
+      "claim": "En octubre de 2026 la Provincia informó la adjudicación del Centro Deportivo Comunitario local, con 1.500 m2 cubiertos, un plazo de 365 días y una inversión adjudicada de $4.360.200.000.",
+      "source_id": "noticia_cdc_adjudicacion_2026",
+      "source_date": "2026-10-09",
+      "evidence_type": "provincial_official_award_announcement",
+      "confidence": "high_for_reported_award",
+      "validity": "start_and_execution_to_verify",
+      "limits": "La adjudicación no demuestra acta de inicio, avance físico ni recepción final."
+    },
+    {
+      "id": "TERR-035",
+      "topic": "infraestructura_barrial",
+      "claim": "El Boletín Oficial provincial publicó el Decreto 1843/2026, que otorga a la Municipalidad un aporte no reintegrable de hasta $484.380.661,23 para cordón cuneta en Barrio Jardín, manzanas VIII a XXX.",
+      "source_id": "boletin_cordon_cuneta_2026",
+      "source_date": "2026-11-05",
+      "evidence_type": "provincial_official_decree",
+      "confidence": "high_for_published_legal_act",
+      "validity": "transfer_procurement_and_execution_to_verify",
+      "limits": "El decreto acredita el acto administrativo y el destino del aporte, no la transferencia, contratación ni ejecución física."
+    },
+    {
+      "id": "TERR-036",
+      "topic": "turismo_cultura",
+      "claim": "En julio de 2026 se realizó en San Patricio del Chañar la primera Feria Regional de Turismo Sabores y Amigos, con participación reportada de productores, bodegas, emprendedores y prestadores turísticos.",
+      "source_id": "noticia_feria_turismo_2026",
+      "source_date": "2026-07-13",
+      "evidence_type": "provincial_official_event_report",
+      "confidence": "high_for_event_report",
+      "validity": "completed_event",
+      "limits": "La realización de una feria no prueba demanda sostenida, continuidad anual ni ingresos de los participantes."
+    },
+    {
+      "id": "TERR-037",
+      "topic": "turismo_cultura",
+      "claim": "En abril de 2026 se realizó en San Patricio del Chañar la primera reunión del Consejo Regional de Turismo de Vaca Muerta y Comarca, con municipios, organismos y actores del sector.",
+      "source_id": "noticia_consejo_turismo_2026",
+      "source_date": "2026-04-22",
+      "evidence_type": "provincial_official_meeting_report",
+      "confidence": "high_for_meeting_report",
+      "validity": "continuity_and_workplan_to_verify",
+      "limits": "La reunión inicial no demuestra continuidad operativa, presupuesto ni acciones implementadas."
     }
   ],
   "research_gaps": [
