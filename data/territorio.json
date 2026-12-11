@@ -207,6 +207,160 @@
       "confidence": "high_for_listing_low_for_current_status",
       "validity": "implementation_status_unknown",
       "limits": "No proponer una nueva aula, plataforma o programa de robótica antes de verificar si esta iniciativa se ejecutó y qué institución la gestiona."
+    },
+    {
+      "id": "TERR-019",
+      "topic": "industria_textil",
+      "claim": "Textil Nguilleu abrió en septiembre de 2025 y empleaba a ocho mujeres en mayo de 2026; confecciona mamelucos y ropa de trabajo para la industria regional.",
+      "source_id": "rionegro_textil_2026",
+      "source_date": "2026-05-21",
+      "evidence_type": "regional_journalism_with_local_reporting",
+      "confidence": "medium_high",
+      "validity": "employment_and_operations_to_recheck",
+      "limits": "La cifra de ocho trabajadoras corresponde a mayo de 2026; no es plantilla actual confirmada a diciembre."
+    },
+    {
+      "id": "TERR-020",
+      "topic": "microempresas_servicios",
+      "claim": "En diciembre de 2025 cinco mujeres de San Patricio del Chañar accedieron a créditos Neuquén Financia; la mayoría destinaría inversión a lavaderos de ropa para indumentaria de empresas de la zona.",
+      "source_id": "neuquen_creditos_lavaderos_2025",
+      "source_date": "2025-12-03",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_announced_credit_recipients",
+      "validity": "businesses_and_activity_to_recheck",
+      "limits": "No demuestra que todos los lavaderos hayan abierto ni que no utilicen sistemas de gestión."
+    },
+    {
+      "id": "TERR-021",
+      "topic": "formacion_textil",
+      "claim": "La Legislatura declaró de interés el taller municipal de corte y confección de San Patricio del Chañar, que nucleaba a más de 30 mujeres de la región, en octubre de 2025.",
+      "source_id": "legislatura_decl_costura_2025",
+      "source_date": "2025-10-01",
+      "evidence_type": "legislative_declaration",
+      "confidence": "high_for_declaration_and_reported_scale",
+      "validity": "current_participation_and_program_status_to_recheck",
+      "limits": "La declaración no confirma matrícula actual ni continuidad del taller."
+    },
+    {
+      "id": "TERR-022",
+      "topic": "economia_social_textil",
+      "claim": "En enero de 2025 se informó el fortalecimiento de la Red Neuquina de Mujeres Costureras, integrada por mujeres de San Patricio del Chañar, Pilo Lil y Villa Traful.",
+      "source_id": "neuquen_red_costureras_2025",
+      "source_date": "2025-01-22",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_network",
+      "validity": "current_activity_to_recheck",
+      "limits": "No asumir que la red mantiene la misma integración o volumen de actividad."
+    },
+    {
+      "id": "TERR-023",
+      "topic": "produccion_alimentos",
+      "claim": "Fungus Fresh, emprendimiento local dedicado al cultivo de gírgolas, fue visitado por la Subsecretaría de Turismo provincial en abril de 2025 como parte de la cadena de valor turística.",
+      "source_id": "neuquen_fungus_fresh_2025",
+      "source_date": "2025-04-07",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_visit_and_activity",
+      "validity": "current_operation_to_recheck",
+      "limits": "La visita institucional no informa volúmenes, ventas ni necesidades de software."
+    },
+    {
+      "id": "TERR-024",
+      "topic": "parque_industrial",
+      "claim": "En enero de 2026 se informó la firma de un convenio urbanístico para impulsar un Parque Industrial Verde de aproximadamente 400 hectáreas, con inversión privada y 10% de parcelas útiles para el municipio.",
+      "source_id": "noticia_parque_verde_2026",
+      "source_date": "2026-01-19",
+      "evidence_type": "regional_journalism",
+      "confidence": "medium_high_for_reported_agreement",
+      "validity": "approval_and_execution_not_confirmed",
+      "limits": "La nota indica que debía tratarlo el Concejo Deliberante; al 1 de diciembre de 2026 el proyecto seguía descrito como desarrollo. No afirmar que está aprobado o construido."
+    },
+    {
+      "id": "TERR-025",
+      "topic": "parque_industrial",
+      "claim": "En entrevista del 1 de diciembre de 2026, el intendente describió el Parque Industrial Verde de 400 hectáreas como un desarrollo privado, con participación municipal en un fideicomiso y orientado también a facilitar la radicación de pymes.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "interview_with_municipal_authority",
+      "confidence": "medium_high_for_reported_statement",
+      "validity": "administrative_documents_and_approval_to_verify",
+      "limits": "Es una entrevista periodística, no reemplaza ordenanza, convenio completo, mensura ni expediente."
+    },
+    {
+      "id": "TERR-026",
+      "topic": "parque_industrial",
+      "claim": "La Ordenanza 1369/23 modificó a uso residencial un lote previamente destinado a ZEIS 2, luego de más de diez llamados a licitación pública para inversores que habían quedado desiertos.",
+      "source_id": "boletin_zeis_2023",
+      "source_date": "2023-11-22",
+      "evidence_type": "municipal_ordinance_published_in_official_bulletin",
+      "confidence": "high",
+      "validity": "historical_legal_record",
+      "limits": "Este antecedente se refiere al lote ZEIS 2 y no debe confundirse con el Parque Industrial Verde privado anunciado en 2026 ni con ZEIS 1."
+    },
+    {
+      "id": "TERR-027",
+      "topic": "infraestructura_industrial",
+      "claim": "El Decreto provincial 347/2025 otorgó un aporte reintegrable a la Municipalidad para la obra Asfalto Sector Parque Industrial.",
+      "source_id": "decreto_asfalto_2025",
+      "source_date": "2025-04-01",
+      "evidence_type": "provincial_decree",
+      "confidence": "high_for_financing_act",
+      "validity": "execution_and_location_to_verify",
+      "limits": "El decreto acredita el aporte para la obra; no demuestra porcentaje de avance ni recepción."
+    },
+    {
+      "id": "TERR-028",
+      "topic": "infraestructura_urbana",
+      "claim": "En entrevista publicada el 1 de diciembre de 2026, el intendente informó que se habían ejecutado cerca de 27.000 m2 de asfalto en 26 cuadras.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "interview_with_municipal_authority",
+      "confidence": "medium",
+      "validity": "reported_execution_not_independently_measured",
+      "limits": "Cifra declarada en entrevista; no se incorporó medición técnica independiente."
+    },
+    {
+      "id": "TERR-029",
+      "topic": "infraestructura_urbana",
+      "claim": "Hay dos cifras públicas para la ampliación cloacal: una nota provincial refiere 347 lotes y la entrevista del 1 de diciembre de 2026 refiere 340 lotes.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "cross_source_discrepancy",
+      "confidence": "high_for_existence_of_discrepancy",
+      "validity": "pending_reconciliation",
+      "limits": "No elegir cifra sin revisar pliego y expediente de licitación."
+    },
+    {
+      "id": "TERR-030",
+      "topic": "educacion_tecnica",
+      "claim": "La capacidad proyectada del nuevo edificio de EPET 26 aparece como 800 estudiantes en una comunicación provincial de junio de 2026 y como 700 en una entrevista de diciembre de 2026.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "cross_source_discrepancy",
+      "confidence": "high_for_existence_of_discrepancy",
+      "validity": "pending_reconciliation",
+      "limits": "Puede tratarse de capacidad de diseño o una estimación distinta; verificar proyecto ejecutivo y declaraciones oficiales."
+    },
+    {
+      "id": "TERR-031",
+      "topic": "produccion_alimentos",
+      "claim": "En diciembre de 2026 el intendente describió la futura sala de elaboración como un espacio para productores y feriantes con certificaciones y trazabilidad para comercializar alimentos.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "interview_with_municipal_authority",
+      "confidence": "medium_high_for_stated_goal",
+      "validity": "operating_procedures_and_systems_to_verify",
+      "limits": "No prueba que exista o falte software de trazabilidad ni que la sala esté habilitada."
+    },
+    {
+      "id": "TERR-032",
+      "topic": "educacion_tecnica",
+      "claim": "En diciembre de 2026 se informó que el Campo Educativo Municipal dicta carreras universitarias, de oficio y terciarias, y que se busca ampliar acuerdos con empresas e instituciones.",
+      "source_id": "rionegro_parque_verde_2026",
+      "source_date": "2026-12-01",
+      "evidence_type": "interview_with_municipal_authority",
+      "confidence": "medium_high_for_reported_offer",
+      "validity": "current_courses_and_enrollment_to_recheck",
+      "limits": "La entrevista no detalla oferta, calendario, cupos ni sistemas de inscripción."
     }
   ],
   "research_gaps": [
