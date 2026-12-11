@@ -1,116 +1,42 @@
-# SEÑOR SHARBIS — Parte de vigilancia
+# SEÑOR SHARBIS — Informe base del observatorio
+**Corte documental:** 11 de diciembre de 2026  
+**Estado:** base ampliada; automatización con pruebas y ejecución real previa, pendiente de confirmar la última versión de filtros.
 
-- Ejecución UTC: 2026-12-11T22:12:10+00:00
-- Territorio prioritario: San Patricio del Chañar
-- Fuentes RSS consultadas: 11
-- Fuentes que respondieron: 11
-- Fuentes con errores: 0
-- Publicaciones recibidas: 0
-- Señales locales confirmadas en texto: 0
-- Resultados con localidad pendiente de confirmar: 0
-- Ventana de actualidad: últimos 180 días
-- Publicaciones antiguas omitidas: 0
+## Inventario del observatorio
+- 11 canales RSS de descubrimiento.
+- 35 fuentes documentales, estadísticas, normativas y empresariales.
+- 32 hechos territoriales documentados con fecha, fuente y límites.
+- 8 oportunidades de investigación.
+- 25 registros institucionales históricos por verificar.
+- 19 indicadores locales y regionales con ámbito geográfico.
+- 16 proyectos y procesos en seguimiento documental.
+- 8 empresas, emprendimientos, redes y espacios productivos.
+- 7 sectores económicos y 6 referencias territoriales.
+- 15 tareas de investigación priorizadas.
 
-> La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.
+## Hallazgos de mayor interés
+1. **Microempresas y proveedores locales:** hay evidencia de actividad textil, lavaderos, redes de costureras y emprendimientos productivos. La oportunidad B2B para cotizaciones, órdenes, stock, pedidos y entregas es una hipótesis de alta prioridad de investigación, no una necesidad validada.
+2. **Sala Comunitaria de Alimentos:** la obra tenía un avance reportado de 42,5% en octubre de 2026. En diciembre se mencionaron certificaciones y trazabilidad como objetivo; falta saber qué sistema usará la administración.
+3. **Parque Industrial Verde:** se informó un convenio urbanístico para un desarrollo privado de unas 400 hectáreas. Su aprobación y ejecución deben verificarse con documentos primarios.
+4. **Formación local:** COPADE registra un antecedente de Aula de Robótica 2023; una entrevista de diciembre de 2026 menciona el Campo Educativo Municipal. Ambos requieren relevamiento actual.
+5. **Servicios digitales:** SANPI ya existe; cualquier propuesta debe complementar y no duplicar.
 
-## Estado de fuentes
+## Discrepancias abiertas
+- Censo 2022: COPADE informa 10.891 habitantes en una ficha basada en resultados provisorios; la ficha económica provincial informa 10.888.
+- Obra cloacal: 340 lotes en entrevista de diciembre frente a 347 en comunicación provincial.
+- EPET 26: capacidad proyectada de 700 en entrevista de diciembre frente a 800 en comunicación provincial de junio.
 
-| Fuente | Estado | Elementos | Antiguos omitidos | Segundos |
-|---|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0.31 |
-| Producción y productores locales | ok | 0 | 0 | 0.28 |
-| Servicios, transporte y conectividad | ok | 0 | 0 | 0.28 |
-| Turismo y cultura local | ok | 0 | 0 | 0.33 |
-| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0.19 |
-| Obras e infraestructura local | ok | 0 | 0 | 0.28 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0.34 |
-| Producción, riego y alimentos | ok | 0 | 0 | 0.29 |
-| Movilidad y conectividad | ok | 0 | 0 | 0.3 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0.3 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0.31 |
+No se elige una cifra sin revisar tablas, pliegos o proyectos ejecutivos.
 
-## Sin nuevas señales locales confirmadas
+## Estado del monitor
+El monitor Python consulta 11 canales RSS, limita la búsqueda a 180 días, registra salud de fuentes, clasifica temas y separa señales locales confirmadas de resultados que requieren revisión. Genera lectura automática preliminar de oportunidades mediante coincidencias temáticas. No usa IA generativa ni mide demanda. Los informes por ejecución se guardan como artifacts durante 7 días; el historial de señales y los informes consolidados se guardan en el repositorio.
 
-Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar resultados pendientes y fuentes primarias.
+Una ejecución previa consultó 11 canales sin errores. La versión más reciente de filtros y categorías debe completar una nueva ejecución exitosa para considerarse verificada.
 
-## Evaluación automática preliminar de oportunidades
+## Decisión de trabajo
+Investigar primero tres procesos:
+1. órdenes y entregas en microempresas/proveedores locales;
+2. operación y trazabilidad de la sala de alimentos;
+3. estado administrativo y necesidades de pymes vinculadas al Parque Industrial Verde.
 
-> Esta lectura aplica coincidencias temáticas a las señales locales confirmadas. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.
-
-### OP-001 — Coordinación productiva y comercial para pequeños productores
-- Estado de investigación: validacion_pendiente
-- Prioridad de investigación: alta
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Realizar 5 a 8 entrevistas breves y mapear un proceso real de punta a punta. No recopilar datos privados de personas.
-
-### OP-002 — Tablero de seguimiento público de obras y servicios
-- Estado de investigación: validacion_pendiente
-- Prioridad de investigación: media
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Construir una línea de tiempo documental de 3 obras y auditar si el portal oficial ya resuelve la consulta.
-
-### OP-003 — Directorio territorial confiable de servicios e instituciones
-- Estado de investigación: validacion_pendiente
-- Prioridad de investigación: media
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Auditar el portal municipal y SANPI; actualizar una muestra de 15 fichas institucionales con canales públicos.
-
-### OP-004 — Información y agenda de experiencias turísticas y culturales
-- Estado de investigación: hipotesis
-- Prioridad de investigación: media
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Auditar 20 fichas/canales existentes y entrevistar a 5 prestadores.
-
-### OP-005 — Agenda y coordinación de espacios comunitarios
-- Estado de investigación: hipotesis
-- Prioridad de investigación: baja
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Esperar definición del modelo de gestión y mapear el proceso de asignación de espacios.
-
-### OP-006 — Complementos de accesibilidad e información alrededor de SANPI
-- Estado de investigación: validacion_pendiente
-- Prioridad de investigación: media
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Relevar capacidades públicas documentadas de SANPI y hacer pruebas de experiencia con usuarios voluntarios.
-
-### OP-007 — Tecnología educativa, robótica y formación digital local
-- Estado de investigación: validacion_pendiente
-- Prioridad de investigación: media
-- Novedades nuevas relacionadas por tema: 0
-- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
-- Próxima validación: Contactar canales institucionales públicos para confirmar el estado del Aula de Robótica y mapear oferta formativa vigente.
-
-## Proyectos locales bajo seguimiento documental
-
-- **Sala Comunitaria de Elaboración de Alimentos** — etapa registrada: avance_reportado; última referencia: 2026-10-02.
-  - Verificación pendiente: Verificar avance y fecha estimada de habilitación a diciembre de 2026; identificar administración, reglas de acceso, cupos y proceso de turnos.
-- **Red de gas para 347 lotes** — etapa registrada: financiada; última referencia: 2026-06-25.
-  - Verificación pendiente: Buscar licitación, adjudicación, acta de inicio, avance físico y conexiones efectivas.
-- **Red cloacal para 347 lotes** — etapa registrada: licitada; última referencia: 2026-11-14.
-  - Verificación pendiente: Verificar apertura de ofertas prevista para 2026-12-16 y posteriores actos de adjudicación e inicio.
-- **Nuevo edificio EPET 26** — etapa registrada: avance_reportado; última referencia: 2026-09-26.
-  - Verificación pendiente: Buscar actualización posterior, recepción de obra y fecha de traslado de la comunidad educativa.
-- **Centro de Día** — etapa registrada: en_obra; última referencia: 2026-07-20.
-  - Verificación pendiente: Verificar estado de obra, apertura y modelo de gestión.
-- **Centro Deportivo Comunitario** — etapa registrada: adjudicada; última referencia: 2026-10-09.
-  - Verificación pendiente: Verificar acta de inicio, cronograma y futuro responsable de gestión.
-- **Cuartel Bomberos Voluntarios Central 31** — etapa registrada: inaugurada; última referencia: 2026-11-12.
-  - Verificación pendiente: Verificar canales públicos de contacto y servicio; no relevar vulnerabilidades operativas.
-- **Edificio Escuela Primaria 364** — etapa registrada: inaugurada; última referencia: 2026-03-06.
-  - Verificación pendiente: Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.
-- **Aula de Robótica** — etapa registrada: listed_in_COPADE_instrument; última referencia: 2023.
-  - Verificación pendiente: Identificar organismo responsable, institución sede, si se ejecutó, equipamiento, continuidad y actividades actuales.
-
-## Próximo paso de investigación
-
-1. Abrir la publicación original y verificar quién la emitió.
-2. Registrar fecha del hecho y fecha de publicación por separado.
-3. Identificar el ámbito geográfico exacto.
-4. Contrastar con documento oficial, estadística o actor directo.
-5. Investigar qué proceso concreto podría mejorarse y qué soluciones ya existen.
+No construir software antes de identificar un proceso repetible, un usuario, un comprador, una brecha frente a herramientas existentes y un responsable de mantenimiento.
