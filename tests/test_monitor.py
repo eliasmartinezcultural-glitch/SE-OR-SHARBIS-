@@ -57,7 +57,7 @@ class MonitorTests(unittest.TestCase):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
             [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
-            [], [], 0, [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
+            [], [], [], 0, [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
             "2026-12-11T00:00:00+00:00",
             {"opportunities": []},
             {"projects": []}
