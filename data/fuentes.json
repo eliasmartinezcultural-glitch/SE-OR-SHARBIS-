@@ -365,6 +365,18 @@
         "demografia"
       ],
       "fecha_documento": "2026-06-27"
+    },
+    {
+      "id": "noticia_energia_gas",
+      "nombre": "Financiamiento de energía y gas para sectores y 347 lotes",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/04/28/256890-la-provincia-financiara-obras-de-energia-y-gas-en-san-patricio-del-chanar",
+      "tipo": "noticia_oficial_provincial",
+      "temas": [
+        "infraestructura",
+        "energia",
+        "gas"
+      ],
+      "fecha_documento": "2026-04-28"
     }
   ],
   "reglas": {
