@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "territory": {
+    "name": "San Patricio del Chañar",
+    "province": "Neuquén",
+    "country": "Argentina",
+    "priority": "primary",
+    "municipality_category": "Primera categoría",
+    "created_at": "2026-12-11",
+    "geographic_scope_notes": "Distinguir ejido municipal, localidad censal, Departamento Añelo y áreas rurales. No mezclar sus cifras."
+  },
+  "facts": [
+    {
+      "id": "TERR-001",
+      "topic": "produccion_rural",
+      "claim": "La Chacra Municipal Valles del Chañar se describe con 10 hectáreas, 40 familias productoras, 27 invernaderos, riego por canales con bombas y tinglado de acopio.",
+      "source_id": "SRC-MUNI-NUESTRA",
+      "source_date": "consulta 2026-12-11",
+      "evidence_type": "official_municipal_description",
+      "confidence": "high_for_what_the_source_states",
+      "validity": "current_web_content_needs_field_confirmation",
+      "limits": "No demuestra cantidad actual de productores activos, volumen producido, uso del acopio ni procesos digitales existentes."
+    },
+    {
+      "id": "TERR-002",
+      "topic": "agregado_valor",
+      "claim": "La sala comunitaria de elaboración de alimentos se inició en 2025; una comunicación provincial de octubre de 2026 informó 42,5% de avance y una primera etapa de 190 m2.",
+      "source_id": "SRC-ALIMENTOS-AVANCE",
+      "source_date": "2026-10-02",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_project_status",
+      "validity": "status_must_be_rechecked",
+      "limits": "No se conoce desde esta fuente su estado a diciembre de 2026, fecha de habilitación, administración, cupos ni sistema de turnos."
+    },
+    {
+      "id": "TERR-003",
+      "topic": "infraestructura_urbana",
+      "claim": "La Provincia informó financiamiento para energía en Costa Verde, Picada III, y red de gas para 347 lotes.",
+      "source_id": "SRC-ENERGIA-GAS-2026",
+      "source_date": "2026-04-28",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_announced_agreements",
+      "validity": "execution_status_to_verify",
+      "limits": "No informa en esta ficha avance físico por lote, conexiones efectivas ni calendario actualizado."
+    },
+    {
+      "id": "TERR-004",
+      "topic": "infraestructura_urbana",
+      "claim": "En noviembre de 2026 se publicó la licitación de la red cloacal para 347 lotes, con presupuesto oficial y plazo previsto.",
+      "source_id": "SRC-CLOACAS-347",
+      "source_date": "2026-11-14",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_tender_announcement",
+      "validity": "procurement_and_execution_status_to_verify",
+      "limits": "La publicación no demuestra adjudicación, inicio ni finalización."
+    },
+    {
+      "id": "TERR-005",
+      "topic": "educacion_tecnica",
+      "claim": "La EPET 26 tenía 262 estudiantes en junio de 2026; el nuevo edificio se proyectó para 800 estudiantes en tres turnos.",
+      "source_id": "SRC-EPET26-2026",
+      "source_date": "2026-06-27",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_enrollment_and_design_capacity",
+      "validity": "enrollment_and_building_status_to_recheck",
+      "limits": "No es una medición de matrícula actual ni una prueba de necesidad de software educativo."
+    },
+    {
+      "id": "TERR-006",
+      "topic": "educacion_tecnica",
+      "claim": "La obra del edificio de EPET 26 fue reportada con cerca del 70% de avance en septiembre de 2026.",
+      "source_id": "SRC-EPET26-AVANCE",
+      "source_date": "2026-09-26",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_progress",
+      "validity": "status_to_recheck",
+      "limits": "No equivale a recepción, habilitación o puesta en funcionamiento."
+    },
+    {
+      "id": "TERR-007",
+      "topic": "salud_comunitaria",
+      "claim": "En julio de 2026 se informó el inicio de obra de un Centro de Día de 75 m2 con espacios para actividades grupales y atención comunitaria.",
+      "source_id": "SRC-CENTRO-DIA",
+      "source_date": "2026-07-20",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_project",
+      "validity": "status_and_operating_model_to_recheck",
+      "limits": "No inferir necesidades clínicas ni almacenar datos personales de salud. Investigar solo logística pública, accesibilidad y orientación general."
+    },
+    {
+      "id": "TERR-008",
+      "topic": "deporte_cultura",
+      "claim": "En octubre de 2026 se informó la adjudicación de un Centro Deportivo Comunitario de 1.500 m2, con plazo de obra de 365 días.",
+      "source_id": "SRC-CENTRO-DEPORTIVO",
+      "source_date": "2026-10-09",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_reported_award",
+      "validity": "construction_and_future_management_to_recheck",
+      "limits": "No asumir quién gestionará turnos, espacios o agenda cuando abra."
+    },
+    {
+      "id": "TERR-009",
+      "topic": "emergencias",
+      "claim": "En noviembre de 2026 se inauguró un nuevo cuartel para Bomberos Voluntarios Central 31.",
+      "source_id": "SRC-BOMBEROS-2026",
+      "source_date": "2026-11-12",
+      "evidence_type": "provincial_official_news",
+      "confidence": "high_for_inauguration",
+      "validity": "current_service_details_to_verify",
+      "limits": "No publicar vulnerabilidades, datos operativos sensibles ni información de respuesta que pueda comprometer seguridad."
+    },
+    {
+      "id": "TERR-010",
+      "topic": "estadistica_demografica",
+      "claim": "La Dirección Provincial de Estadística y Censos dispone de cuadros del Censo 2022 por gobierno local y variables de población, vivienda, hogares, educación, salud, TIC y condiciones habitacionales.",
+      "source_id": "SRC-CENSO-NQN",
+      "source_date": "actualización indicada 2026-11-18",
+      "evidence_type": "official_statistical_portal",
+      "confidence": "high",
+      "validity": "official_census_2022",
+      "limits": "Extraer tablas y revisar definiciones geográficas antes de incorporar cifras. No sustituir gobierno local por localidad censal o departamento."
+    },
+    {
+      "id": "TERR-011",
+      "topic": "instituciones",
+      "claim": "Un estudio de impacto ambiental de la Dirección Provincial de Vialidad de 2021 contiene un inventario de instituciones y actores sociales locales: hospital, centro de salud Picada 19, escuelas, CPEM 31, Centro de Capacitación Agropecuaria, CEF 10, Bomberos, Consorcio de Riego y Drenaje, Cámara de Productores y Cámara de Comercio, entre otros.",
+      "source_id": "SRC-INVENTARIO-2021",
+      "source_date": "2021-04",
+      "evidence_type": "technical_document_historical_inventory",
+      "confidence": "high_as_historical_inventory",
+      "validity": "must_be_revalidated",
+      "limits": "No usar como directorio actual ni asumir vigencia, dirección, autoridades o servicios actuales."
+    },
+    {
+      "id": "TERR-012",
+      "topic": "territorio_rural",
+      "claim": "El estudio territorial de 2006 identificó históricamente barreras de acceso rural a salud, educación, seguridad, comunicación y transporte.",
+      "source_id": "SRC-PLAN-CFI-2006",
+      "source_date": "2006-10",
+      "evidence_type": "historical_planning_document",
+      "confidence": "high_as_historical_record",
+      "validity": "not_current_evidence",
+      "limits": "No usar para afirmar que esas barreras continúan hoy. Sirve para diseñar preguntas de validación actuales."
+    },
+    {
+      "id": "TERR-013",
+      "topic": "servicios_digitales",
+      "claim": "SANPI es un asistente municipal por WhatsApp para consultas y gestiones; fue anunciado públicamente en marzo de 2026.",
+      "source_id": "SRC-SANPI",
+      "source_date": "2026-03-25",
+      "evidence_type": "public_service_announcement",
+      "confidence": "high_for_announcement",
+      "validity": "coverage_and_actual_capabilities_to_audit",
+      "limits": "No proponer un chatbot municipal genérico duplicado. Verificar funcionalidades actuales antes de diseñar integraciones."
+    },
+    {
+      "id": "TERR-014",
+      "topic": "turismo_naturaleza",
+      "claim": "El portal municipal presenta bodegas, actividades de río, avistaje de aves y atractivos naturales; también describe el Dique Compensador como Área Natural Protegida Municipal.",
+      "source_id": "SRC-TURISMO-MUNI",
+      "source_date": "consulta 2026-12-11",
+      "evidence_type": "official_municipal_content",
+      "confidence": "high_for_published_content",
+      "validity": "offerings_and_access_conditions_to_recheck",
+      "limits": "La presencia en un portal no garantiza disponibilidad, horarios, permisos, accesibilidad ni actualización."
+    }
+  ],
+  "research_gaps": [
+    "Población y hogares 2022 con cifras exactas del gobierno local: extraer tabla oficial y conservar archivo fuente.",
+    "Mapa de barrios, loteos, parajes, picadas y límites administrativos con cartografía oficial vigente.",
+    "Inventario institucional actual: nombre, servicio público, ubicación pública, canal oficial y fecha de validación.",
+    "Conectividad móvil e internet por zona: fuentes oficiales más mediciones de campo, sin inferir cobertura desde mapas comerciales.",
+    "Transporte público y privado: recorridos, horarios, frecuencia, accesibilidad y fecha de verificación.",
+    "Estado real a diciembre de 2026 de sala de alimentos, red de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo.",
+    "Procesos y herramientas que usan productores, comercios, prestadores e instituciones; requieren entrevistas voluntarias.",
+    "Auditoría de SANPI y de los canales digitales municipales para delimitar brechas sin duplicación."
+  ]
+}
