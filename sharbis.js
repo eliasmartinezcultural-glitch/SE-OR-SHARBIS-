@@ -108,6 +108,7 @@ async function refresh(){
    getJSON(raw+"data/indicadores.json"),
    getJSON(raw+"data/proyectos.json"),
    getJSON(raw+"data/zonas.json"),
+   getJSON(raw+"data/observaciones-por-verificar.json"),
    getJSON(api+"/actions/artifacts?per_page=1")
   ]);
   let connected=false;
@@ -131,7 +132,8 @@ async function refresh(){
   if(results[6].status==="fulfilled")renderIndicators(results[6].value);
   if(results[7].status==="fulfilled")renderProjects(results[7].value);
   if(results[8].status==="fulfilled")renderZones(results[8].value);
-  if(results[9].status==="fulfilled")set("report-count",String(results[9].value.total_count??0));else set("report-count","—");
+  if(results[9].status==="fulfilled")set("review-count",String(results[9].value.count??(results[9].value.items||[]).length));else set("review-count","—");
+  if(results[10].status==="fulfilled")set("report-count",String(results[10].value.total_count??0));else set("report-count","—");
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
