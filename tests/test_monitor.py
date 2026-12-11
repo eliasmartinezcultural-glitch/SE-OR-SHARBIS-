@@ -23,6 +23,10 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("educacion_empleo", tags)
         self.assertIn("vivienda_territorio", tags)
 
+    def test_classify_detects_robotics(self):
+        tags = MONITOR.classify("Aula de Robótica y tecnología educativa")
+        self.assertIn("educacion_empleo", tags)
+
     def test_classify_ignores_accents(self):
         tags = MONITOR.classify("Inauguración de la sala de elaboración de alimentos")
         self.assertIn("produccion_rural", tags)
