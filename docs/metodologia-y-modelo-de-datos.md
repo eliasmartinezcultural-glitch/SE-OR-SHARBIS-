@@ -104,3 +104,6 @@ En microempresas, probar primero el flujo real de trabajo. No construir un porta
 
 ## Señales locales recientes
 Las fuentes documentan actividad textil, lavaderos, redes de costureras, producción de alimentos y un proyecto de Parque Industrial Verde. Estas señales permiten investigar herramientas para cotizaciones, órdenes de trabajo, stock, turnos, trazabilidad y entregas, pero no demuestran por sí mismas que los negocios necesiten software.
+
+## Contenidos fuera del radar de oportunidades
+El monitor excluye publicaciones centradas en delitos, narcotráfico, allanamientos, detenciones, violencia, armas y accidentes. Esos temas no alimentan el registro de oportunidades de software. El objetivo es concentrar recursos en procesos productivos, servicios, infraestructura, formación, conectividad, ambiente y economía local. Si una investigación pública requiere estudiar seguridad o emergencias, debe diseñarse como un trabajo separado, con criterios de seguridad y privacidad.
