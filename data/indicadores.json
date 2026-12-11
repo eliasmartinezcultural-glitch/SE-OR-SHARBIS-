@@ -234,6 +234,66 @@
       "status": "discrepancia_pendiente",
       "confidence": "alta_para_existencia_de_discrepancia",
       "note": "Entrevista de diciembre refiere 700; comunicación provincial de junio refiere 800. Revisar proyecto ejecutivo."
+    },
+    {
+      "id": "IND-020",
+      "name": "Superficie bajo cubierta proyectada para polo hortícola",
+      "value": 4.4,
+      "unit": "hectareas_proyectadas",
+      "year": 2026,
+      "geography": "Proyecto presentado en San Patricio del Chañar",
+      "source_id": "noticia_invernaderos_2026",
+      "status": "proposal_under_evaluation",
+      "confidence": "alta_para_estimacion_publicada",
+      "note": "No es superficie instalada ni aprobada."
+    },
+    {
+      "id": "IND-021",
+      "name": "Producción anual estimada del polo hortícola",
+      "value": 860,
+      "unit": "toneladas_anuales_proyectadas",
+      "year": 2026,
+      "geography": "Proyecto presentado en San Patricio del Chañar",
+      "source_id": "noticia_invernaderos_2026",
+      "status": "project_estimate_not_actual_output",
+      "confidence": "alta_para_estimacion_publicada",
+      "note": "No es producción lograda ni capacidad operativa comprobada."
+    },
+    {
+      "id": "IND-022",
+      "name": "Puestos permanentes estimados del polo hortícola",
+      "value": 65,
+      "unit": "puestos_proyectados",
+      "year": 2026,
+      "geography": "Proyecto presentado en San Patricio del Chañar",
+      "source_id": "noticia_invernaderos_2026",
+      "status": "project_estimate_not_created_jobs",
+      "confidence": "alta_para_estimacion_publicada",
+      "note": "No son empleos existentes ni contrataciones realizadas."
+    },
+    {
+      "id": "IND-023",
+      "name": "Superficie cubierta del Centro Deportivo Comunitario adjudicado",
+      "value": 1500,
+      "unit": "metros_cuadrados",
+      "year": 2026,
+      "geography": "San Patricio del Chañar",
+      "source_id": "noticia_cdc_adjudicacion_2026",
+      "status": "adjudicated_project_not_built",
+      "confidence": "alta_para_dato_publicado",
+      "note": "La fuente informa superficie proyectada, no edificio terminado."
+    },
+    {
+      "id": "IND-024",
+      "name": "Monto máximo del aporte para cordón cuneta Barrio Jardín",
+      "value": 484380661.23,
+      "unit": "ARS_nominales_2026",
+      "year": 2026,
+      "geography": "Barrio Jardín, San Patricio del Chañar",
+      "source_id": "boletin_cordon_cuneta_2026",
+      "status": "non_refundable_contribution_authorized",
+      "confidence": "alta_para_decreto_publicado",
+      "note": "Monto máximo autorizado en Decreto 1843/2026; no asumir transferencia o gasto ejecutado."
     }
   ]
 }
