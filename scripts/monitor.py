@@ -35,13 +35,14 @@ USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
     "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega", "emprendedor"],
-    "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "ruta", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo"],
+    "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "pavimentacion", "asfalto", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo", "riego"],
     "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
     "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva"],
     "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante", "robotica", "aula", "tecnologia educativa"],
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
     "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
-    "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"]
+    "gestion_digital": ["digital", "tramite", "sistema", "plataforma", "aplicacion", "software", "inteligencia artificial", "sanpi"],
+    "ambiente_riesgos": ["clima", "viento", "lluvia", "helada", "incendio", "sequia", "ambiente", "biodiversidad", "fauna", "flora", "residuos", "contaminacion"]
 }
 
 def now_iso() -> str:
@@ -147,7 +148,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
     finally:
         result["elapsed_seconds"] = round(time.monotonic() - started, 2)
 
-def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], review_items: list[dict], errors: list[dict], stamp: str, opportunities: dict, projects: dict) -> str:
+def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], review_items: list[dict], review_count: int, errors: list[dict], stamp: str, opportunities: dict, projects: dict) -> str:
     ok_count = sum(1 for item in feed_health if item["status"] == "ok")
     total = len(feed_health)
     lines = [
@@ -160,7 +161,8 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         f"- Fuentes con errores: {len(errors)}",
         f"- Publicaciones recibidas: {len(found)}",
         f"- Señales locales confirmadas en texto: {len(new_items)}",
-        f"- Resultados con localidad pendiente de confirmar: {len(review_items)}",
+        f"- Nuevos resultados pendientes de revisión: {len(review_items)}",
+        f"- Elementos actualmente en bandeja de revisión: {review_count}",
         f"- Ventana de actualidad: últimos {RECENCY_DAYS} días",
         f"- Publicaciones antiguas omitidas: {sum(item.get('filtered_old', 0) for item in feed_health)}",
         "",
@@ -191,11 +193,11 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
                 ""
             ]
     if review_items:
-        lines += ["## Resultados que requieren confirmar la localidad", "", "> El resultado apareció en una búsqueda relacionada, pero el texto recibido no menciona claramente San Patricio del Chañar. No se incorpora al registro de señales locales confirmadas.", ""]
+        lines += ["## Resultados pendientes de revisión", "", "> Incluye resultados sin mención textual inequívoca de la localidad o sin categoría temática útil. No se consideran señales locales confirmadas.", ""]
         for item in review_items[:20]:
             lines += [
                 f"- **{item['title']}** — {item.get('publisher') or 'Publicador no identificado'}",
-                f"  - Fecha: {item.get('published') or 'No informada'} · Categorías: {', '.join(item.get('tags', [])) or 'sin categoría'}",
+                f"  - Fecha: {item.get('published') or 'No informada'} · Localidad: {item.get('locality_match', 'sin verificar')} · Categorías: {', '.join(item.get('tags', [])) or 'sin categoría'}",
                 f"  - Enlace: {item['url']}",
                 ""
             ]
@@ -272,19 +274,19 @@ def main() -> None:
         item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
         item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
         if is_recent_pubdate(item.get("published", "")):
-            if item["locality_match"] == "confirmada_en_texto":
+            if item["locality_match"] == "confirmada_en_texto" and item["tags"]:
                 active_old.append(item)
             elif item.get("id"):
                 review_by_id[item["id"]] = item
                 moved_to_review.append(item)
-        elif item["locality_match"] == "confirmada_en_texto" and item.get("id"):
+        elif item["locality_match"] == "confirmada_en_texto" and item.get("tags") and item.get("id"):
             archived_by_id[item["id"]] = item
             moved_to_archive.append(item)
     review_pruned = False
     for item in review.get("items", []):
         item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
         item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
-        if not is_recent_pubdate(item.get("published", "")) or item["locality_match"] == "confirmada_en_texto":
+        if not is_recent_pubdate(item.get("published", "")) or (item["locality_match"] == "confirmada_en_texto" and item.get("tags")):
             review_pruned = True
         elif item.get("id"):
             review_by_id[item["id"]] = item
@@ -303,7 +305,7 @@ def main() -> None:
     for item in found:
         unique.setdefault(item["id"], item)
     found = list(unique.values())
-    new_items = [item for item in found if item["id"] not in known_local and item.get("locality_match") == "confirmada_en_texto"]
+    new_items = [item for item in found if item["id"] not in known_local and item.get("locality_match") == "confirmada_en_texto" and item.get("tags")]
     new_review_items = [item for item in found if item["id"] not in known_local and item["id"] not in known_review and item.get("locality_match") != "confirmada_en_texto"]
     combined_by_id = {item.get("id"): item for item in active_old if item.get("id")}
     for item in new_items:
@@ -318,7 +320,7 @@ def main() -> None:
     projects = json.loads(PROJECTS.read_text(encoding="utf-8")) if PROJECTS.exists() else {"projects": []}
 
     RUN_REPORT.parent.mkdir(parents=True, exist_ok=True)
-    report = build_report(config, feed_health, found, new_items, new_review_items, errors, stamp, opportunities, projects)
+    report = build_report(config, feed_health, found, new_items, new_review_items, len(review_by_id), errors, stamp, opportunities, projects)
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Keep active signals recent; move older records to a separate historical archive.
