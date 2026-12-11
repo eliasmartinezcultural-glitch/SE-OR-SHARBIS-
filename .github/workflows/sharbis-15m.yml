@@ -1,0 +1,49 @@
+name: SHARBIS - vigilancia cada 15 minutos
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sharbis-vigilancia
+  cancel-in-progress: true
+
+jobs:
+  vigilancia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar vigilancia
+        run: python scripts/monitor.py
+
+      - name: Guardar novedades detectadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/observaciones.json reports/ultimo-informe.md
+          if ! git diff --cached --quiet; then
+            git commit -m "SHARBIS: registrar nuevas señales detectadas"
+            git push
+          else
+            echo "No hay novedades nuevas para guardar."
+          fi
+
+      - name: Conservar parte de esta ejecución
+        uses: actions/upload-artifact@v4
+        with:
+          name: sharbis-parte-${{ github.run_number }}
+          path: reports/run-report.md
+          if-no-files-found: error
+          retention-days: 7
