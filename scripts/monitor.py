@@ -337,7 +337,7 @@ def main() -> None:
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Keep active signals recent; move older records to a separate historical archive.
-    if new_items or new_review_items or moved_to_archive or moved_to_review or archive_cleaned or review_pruned:
+    if new_items or new_review_items or moved_to_archive or moved_to_review or archive_cleaned or review_pruned or excluded_pruned:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
             "schema_version": 2,
