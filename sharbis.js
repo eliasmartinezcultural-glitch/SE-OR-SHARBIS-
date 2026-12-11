@@ -43,6 +43,29 @@ function renderTerritory(data){
   holder.append(card);
  });
 }
+function renderIndicators(data){
+ const items=data.indicators||[];set("indicator-total",String(items.length).padStart(2,"0"));
+ const holder=$("indicator-database");holder.replaceChildren();
+ items.slice(0,9).forEach(item=>{
+  const row=element("div","indicator-row"),left=element("div"),right=element("div","indicator-value");
+  left.append(element("strong","",item.name),element("small","",item.geography+" · "+(item.year||"sin año")));
+  right.textContent=typeof item.value==="number"?new Intl.NumberFormat("es-AR").format(item.value):String(item.value);
+  right.append(element("em","",item.unit.replaceAll("_"," ")));
+  row.append(left,right);holder.append(row);
+ });
+}
+function renderProjects(data){
+ const items=data.projects||[];set("project-total",String(items.length).padStart(2,"0"));
+ const holder=$("project-database");holder.replaceChildren();
+ items.forEach(item=>{
+  const row=element("article","project-row");
+  row.append(element("strong","",item.name));
+  const details=item.progress_date?"Última referencia: "+item.progress_date+". ":"";
+  row.append(element("small","",details+item.next_check));
+  row.append(element("span","project-stage",item.stage.replaceAll("_"," ").toUpperCase()));
+  holder.append(row);
+ });
+}
 function renderSources(data){
  const count=(data.feeds||[]).length+(data.fuentes_documentales||[]).length;set("source-count",String(count));
  const holder=$("source-cards");const ids=["municipio","economia_nqn","indec_censo","datos_nqn"];
@@ -77,6 +100,8 @@ async function refresh(){
    getJSON(raw+"data/territorio.json"),
    getJSON(raw+"data/oportunidades.json"),
    getJSON(raw+"data/instituciones.json"),
+   getJSON(raw+"data/indicadores.json"),
+   getJSON(raw+"data/proyectos.json"),
    getJSON(api+"/actions/artifacts?per_page=1")
   ]);
   let connected=false;
@@ -97,7 +122,9 @@ async function refresh(){
   if(results[3].status==="fulfilled")renderTerritory(results[3].value);
   if(results[4].status==="fulfilled")renderOpportunities(results[4].value);
   if(results[5].status==="fulfilled")renderInstitutions(results[5].value);
-  if(results[6].status==="fulfilled")set("report-count",String(results[6].value.total_count??0));else set("report-count","—");
+  if(results[6].status==="fulfilled")renderIndicators(results[6].value);
+  if(results[7].status==="fulfilled")renderProjects(results[7].value);
+  if(results[8].status==="fulfilled")set("report-count",String(results[8].value.total_count??0));else set("report-count","—");
   notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
