@@ -24,6 +24,8 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `data/indicadores.json`: indicadores censales y regionales con alcance geográfico explícito.
 - `data/proyectos.json`: obras y proyectos locales con etapa, fecha y próximo control.
 - `data/zonas.json`: referencias territoriales nombradas, sin pretender ser un mapa o catastro oficial.
+- `data/empresas-emprendimientos.json`: actores productivos locales documentados y preguntas de investigación.
+- `data/sectores-economicos.json`: mapa de sectores y líneas de investigación económica.
 - `data/agenda-investigacion.json`: tareas priorizadas para profundizar la investigación.
 - `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
 
