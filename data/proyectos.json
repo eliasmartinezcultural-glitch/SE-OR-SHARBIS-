@@ -183,6 +183,36 @@
       "source_id": "rionegro_parque_verde_2026",
       "next_check": "Relevar carreras y cursos vigentes, calendario, cupos, inscripciones, instituciones asociadas y sistemas existentes.",
       "note": "La entrevista del intendente refiere oferta universitaria, de oficios y terciaria; no incluye listado detallado."
+    },
+    {
+      "id": "PROJ-017",
+      "name": "Polo de invernaderos bajo cubierta — iniciativa presentada",
+      "domain": "produccion_horticola",
+      "stage": "presentado_para_evaluacion",
+      "progress_date": "2026-10-21",
+      "source_id": "noticia_invernaderos_2026",
+      "next_check": "Verificar evaluación provincial, predio, titularidad, disponibilidad de agua, permisos, financiamiento, operador y cronograma.",
+      "note": "La fuente estima 4,4 hectáreas, 860 toneladas anuales y 65 puestos permanentes. Son proyecciones de la iniciativa, no resultados ejecutados."
+    },
+    {
+      "id": "PROJ-018",
+      "name": "Centro Deportivo Comunitario",
+      "domain": "infraestructura_comunitaria",
+      "stage": "adjudicado_inicio_a_verificar",
+      "progress_date": "2026-10-09",
+      "source_id": "noticia_cdc_adjudicacion_2026",
+      "next_check": "Buscar contrato, acta de inicio, certificaciones de obra, inspecciones y responsable futuro de administración.",
+      "note": "Adjudicación informada por $4.360.200.000, superficie de 1.500 m2 y plazo de 365 días; no asumir que está operativo."
+    },
+    {
+      "id": "PROJ-019",
+      "name": "Cordón cuneta Barrio Jardín — manzanas VIII a XXX",
+      "domain": "infraestructura_barrial",
+      "stage": "aporte_no_reintegrable_otorgado",
+      "progress_date": "2026-11-05",
+      "source_id": "boletin_cordon_cuneta_2026",
+      "next_check": "Verificar transferencia, proyecto ejecutivo, contratación, inicio y certificados de avance.",
+      "note": "Decreto provincial 1843/2026: aporte no reintegrable de hasta $484.380.661,23."
     }
   ]
 }
