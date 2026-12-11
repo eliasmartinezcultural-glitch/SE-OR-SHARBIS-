@@ -88,3 +88,19 @@ Preferir pilotos pequeños, pagos por implementación y mantenimiento explícito
 - Las señales locales que superan 180 días pasan a `data/observaciones-historicas.json`.
 - Un resultado de Google News no se vuelve hecho solo porque haya aparecido en una consulta local.
 - Las categorías se recalculan con reglas transparentes. Las coincidencias son indicios de tema, no clasificación editorial definitiva.
+
+## Investigación de mercado local y modelo económico
+Para cada posible software, distinguir:
+- usuario operativo;
+- responsable de decisión;
+- comprador y fuente de presupuesto;
+- frecuencia de uso;
+- costo del proceso actual;
+- herramientas que ya utiliza;
+- integración con clientes/proveedores;
+- responsable de soporte y actualización.
+
+En microempresas, probar primero el flujo real de trabajo. No construir un portal o marketplace genérico si ya existen catálogos, webs o canales de pedidos. Un piloto B2B pago y pequeño puede ser una validación más fuerte que cientos de visitas a una página gratuita.
+
+## Señales locales recientes
+Las fuentes documentan actividad textil, lavaderos, redes de costureras, producción de alimentos y un proyecto de Parque Industrial Verde. Estas señales permiten investigar herramientas para cotizaciones, órdenes de trabajo, stock, turnos, trazabilidad y entregas, pero no demuestran por sí mismas que los negocios necesiten software.
