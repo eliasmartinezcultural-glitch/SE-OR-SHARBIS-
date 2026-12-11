@@ -9,11 +9,12 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import email.utils
 import time
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -21,18 +22,21 @@ from urllib.parse import urlsplit, urlunsplit
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "data" / "fuentes.json"
 STATE = ROOT / "data" / "observaciones.json"
+ARCHIVE = ROOT / "data" / "observaciones-historicas.json"
 LATEST = ROOT / "reports" / "ultimo-informe.md"
 RUN_REPORT = ROOT / "reports" / "run-report.md"
 OPPORTUNITIES = ROOT / "data" / "oportunidades.json"
 PROJECTS = ROOT / "data" / "proyectos.json"
 MAX_HISTORY = 1500
+MAX_ARCHIVE = 10000
+RECENCY_DAYS = 180
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
 KEYWORDS = {
     "produccion_rural": ["productor", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "sala de elaboracion", "bodega", "emprendedor"],
     "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "ruta", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo"],
     "vivienda_territorio": ["vivienda", "lote", "barrio", "urbanizacion", "obra", "infraestructura", "crecimiento", "servicio publico"],
-    "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "rio", "aves", "dique", "recreacion"],
+    "turismo_cultura": ["turismo", "cultura", "festival", "circuito", "visitante", "patrimonio", "aves", "dique", "recreacion", "avistaje", "kayak", "pesca deportiva"],
     "educacion_empleo": ["escuela", "epet", "cpem", "educacion", "formacion", "capacitacion", "empleo", "trabajo", "estudiante", "robotica", "aula", "tecnologia educativa"],
     "salud_comunidad": ["hospital", "salud", "centro de dia", "centro de salud", "salud mental", "discapacidad", "accesibilidad"],
     "deporte_organizacion": ["deporte", "club", "cef", "gimnasio", "centro deportivo", "bomberos", "institucion", "cooperativa", "camara"],
@@ -54,6 +58,22 @@ def normalize_url(value: str) -> str:
     except Exception:
         return value.strip()
 
+def parse_pubdate(value: str):
+    try:
+        parsed = email.utils.parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+def is_recent_pubdate(value: str, now=None) -> bool:
+    parsed = parse_pubdate(value)
+    if parsed is None:
+        return True
+    reference = now or datetime.now(timezone.utc)
+    return parsed >= reference - timedelta(days=RECENCY_DAYS)
+
 def classify(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
@@ -66,6 +86,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
         "name": feed.get("nombre", "Fuente sin nombre"),
         "status": "error",
         "items": 0,
+        "filtered_old": 0,
         "elapsed_seconds": 0,
         "error": None
     }
@@ -80,6 +101,9 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
             link = clean_text(item.findtext("link", ""))
             description = clean_text(item.findtext("description", ""))
             pub_date = clean_text(item.findtext("pubDate", ""))
+            if not is_recent_pubdate(pub_date):
+                result["filtered_old"] += 1
+                continue
             source_node = item.find("source")
             publisher = clean_text(source_node.text if source_node is not None else "")
             publisher_home = source_node.attrib.get("url", "") if source_node is not None else ""
@@ -125,6 +149,8 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         f"- Fuentes con errores: {len(errors)}",
         f"- Publicaciones recibidas: {len(found)}",
         f"- Novedades nuevas: {len(new_items)}",
+        f"- Ventana de actualidad: últimos {RECENCY_DAYS} días",
+        f"- Publicaciones antiguas omitidas: {sum(item.get('filtered_old', 0) for item in feed_health)}",
         "",
         "> La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.",
         ""
@@ -134,9 +160,9 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
         for item in errors:
             lines.append(f"- **{item['name']}** ({item['feed_id']}): {item['error']}")
         lines.append("")
-    lines += ["## Estado de fuentes", "", "| Fuente | Estado | Elementos | Segundos |", "|---|---:|---:|---:|"]
+    lines += ["## Estado de fuentes", "", "| Fuente | Estado | Elementos | Antiguos omitidos | Segundos |", "|---|---:|---:|---:|---:|"]
     for item in feed_health:
-        lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item['elapsed_seconds']} |")
+        lines.append(f"| {item['name']} | {item['status']} | {item['items']} | {item.get('filtered_old', 0)} | {item['elapsed_seconds']} |")
     lines.append("")
     if new_items:
         lines += ["## Novedades detectadas", ""]
@@ -209,7 +235,18 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
 def main() -> None:
     config = json.loads(SOURCES.read_text(encoding="utf-8"))
     old = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"items": []}
-    known = {item.get("id") for item in old.get("items", [])}
+    archive = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"items": []}
+    archived_by_id = {item.get("id"): item for item in archive.get("items", []) if item.get("id")}
+    active_old = []
+    moved_to_archive = []
+    for item in old.get("items", []):
+        if is_recent_pubdate(item.get("published", "")):
+            active_old.append(item)
+        elif item.get("id"):
+            archived_by_id[item["id"]] = item
+            moved_to_archive.append(item)
+    known = {item.get("id") for item in active_old}
+    known.update(archived_by_id.keys())
     found: list[dict] = []
     feed_health: list[dict] = []
     for feed in config.get("feeds", []):
@@ -223,7 +260,7 @@ def main() -> None:
         unique.setdefault(item["id"], item)
     found = list(unique.values())
     new_items = [item for item in found if item["id"] not in known]
-    combined_by_id = {item.get("id"): item for item in old.get("items", []) if item.get("id")}
+    combined_by_id = {item.get("id"): item for item in active_old if item.get("id")}
     for item in new_items:
         combined_by_id[item["id"]] = item
     combined = sorted(combined_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
@@ -236,8 +273,8 @@ def main() -> None:
     report = build_report(config, feed_health, found, new_items, errors, stamp, opportunities, projects)
     RUN_REPORT.write_text(report, encoding="utf-8")
 
-    # Persistent commits only when new observations arrive; each run report is uploaded as an artifact.
-    if new_items:
+    # Keep active signals recent; move older records to a separate historical archive.
+    if new_items or moved_to_archive:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
             "schema_version": 2,
@@ -245,6 +282,14 @@ def main() -> None:
             "count": len(combined),
             "items": combined
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if moved_to_archive:
+            archived = sorted(archived_by_id.values(), key=lambda x: x.get("published", ""), reverse=True)[:MAX_ARCHIVE]
+            ARCHIVE.write_text(json.dumps({
+                "schema_version": 1,
+                "updated_at": stamp,
+                "count": len(archived),
+                "items": archived
+            }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         LATEST.write_text(report, encoding="utf-8")
 
     print(f"SHARBIS: {len(new_items)} nuevas señales; {len(errors)}/{len(feed_health)} fuentes con error.")
