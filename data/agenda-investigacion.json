@@ -108,6 +108,82 @@
       ],
       "output": "Ficha de estado, institución responsable, continuidad y oferta formativa existente",
       "status": "pendiente"
+    },
+    {
+      "id": "TASK-010",
+      "priority": "alta",
+      "area": "microempresas",
+      "task": "Entrevistar negocios locales sobre pedidos, cotizaciones, órdenes, stock y entregas para validar oportunidad B2B.",
+      "depends_on": [
+        "rionegro_textil_2026",
+        "neuquen_creditos_lavaderos_2025"
+      ],
+      "output": "Mapa de proceso de 3 a 5 negocios y brechas reales",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-011",
+      "priority": "alta",
+      "area": "parque_industrial",
+      "task": "Obtener convenio y estado administrativo del Parque Industrial Verde; separar ZEIS 1, ZEIS 2 y sector de asfalto industrial.",
+      "depends_on": [
+        "rionegro_parque_verde_2026",
+        "noticia_parque_verde_2026",
+        "boletin_zeis_2023",
+        "decreto_asfalto_2025"
+      ],
+      "output": "Cronología jurídica y territorial con documentos primarios",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-012",
+      "priority": "alta",
+      "area": "produccion_alimentos",
+      "task": "Relevar el proceso y requisitos de certificación y trazabilidad que tendrá la sala comunitaria de alimentos.",
+      "depends_on": [
+        "noticia_alimentos_avance",
+        "rionegro_parque_verde_2026"
+      ],
+      "output": "Mapa del proceso desde turno hasta lote comercializado y sistemas previstos",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-013",
+      "priority": "media",
+      "area": "formacion",
+      "task": "Verificar oferta, inscripción y continuidad del Campo Educativo Municipal y del Aula de Robótica.",
+      "depends_on": [
+        "rionegro_parque_verde_2026",
+        "copade_vaca_muerta_2025"
+      ],
+      "output": "Directorio vigente de formación y herramientas digitales existentes",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-014",
+      "priority": "media",
+      "area": "estadistica",
+      "task": "Reconciliar cifras públicas de 340/347 lotes cloacales y 700/800 estudiantes de capacidad EPET 26.",
+      "depends_on": [
+        "rionegro_parque_verde_2026",
+        "noticia_cloacas_347",
+        "noticia_epet26_matricula"
+      ],
+      "output": "Cifras verificadas desde pliegos y proyectos ejecutivos",
+      "status": "pendiente"
+    },
+    {
+      "id": "TASK-015",
+      "priority": "media",
+      "area": "textil_economia_social",
+      "task": "Actualizar actividad de Textil Nguilleu, Red Neuquina de Mujeres Costureras y taller municipal de corte y confección.",
+      "depends_on": [
+        "rionegro_textil_2026",
+        "neuquen_red_costureras_2025",
+        "legislatura_decl_costura_2025"
+      ],
+      "output": "Mapa de actores productivos y necesidades agregadas sin datos personales",
+      "status": "pendiente"
     }
   ]
 }
