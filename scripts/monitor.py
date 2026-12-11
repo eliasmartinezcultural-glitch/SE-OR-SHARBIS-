@@ -280,14 +280,17 @@ def main() -> None:
         elif item["locality_match"] == "confirmada_en_texto" and item.get("id"):
             archived_by_id[item["id"]] = item
             moved_to_archive.append(item)
+    review_pruned = False
     for item in review.get("items", []):
         item["tags"] = classify(item.get("title", "") + " " + item.get("summary", ""))
         item["locality_match"] = locality_match(item.get("title", "") + " " + item.get("summary", ""))
-        if is_recent_pubdate(item.get("published", "")) and item.get("id"):
+        if not is_recent_pubdate(item.get("published", "")) or item["locality_match"] == "confirmada_en_texto":
+            review_pruned = True
+        elif item.get("id"):
             review_by_id[item["id"]] = item
-    known = {item.get("id") for item in active_old}
-    known.update(archived_by_id.keys())
-    known.update(review_by_id.keys())
+    known_local = {item.get("id") for item in active_old}
+    known_local.update(archived_by_id.keys())
+    known_review = set(review_by_id.keys())
     found: list[dict] = []
     feed_health: list[dict] = []
     for feed in config.get("feeds", []):
@@ -300,11 +303,12 @@ def main() -> None:
     for item in found:
         unique.setdefault(item["id"], item)
     found = list(unique.values())
-    new_items = [item for item in found if item["id"] not in known and item.get("locality_match") == "confirmada_en_texto"]
-    new_review_items = [item for item in found if item["id"] not in known and item.get("locality_match") != "confirmada_en_texto"]
+    new_items = [item for item in found if item["id"] not in known_local and item.get("locality_match") == "confirmada_en_texto"]
+    new_review_items = [item for item in found if item["id"] not in known_local and item["id"] not in known_review and item.get("locality_match") != "confirmada_en_texto"]
     combined_by_id = {item.get("id"): item for item in active_old if item.get("id")}
     for item in new_items:
         combined_by_id[item["id"]] = item
+        review_by_id.pop(item["id"], None)
     for item in new_review_items:
         review_by_id[item["id"]] = item
     combined = sorted(combined_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
@@ -318,7 +322,7 @@ def main() -> None:
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Keep active signals recent; move older records to a separate historical archive.
-    if new_items or new_review_items or moved_to_archive or moved_to_review or archive_cleaned:
+    if new_items or new_review_items or moved_to_archive or moved_to_review or archive_cleaned or review_pruned:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps({
             "schema_version": 2,
@@ -334,7 +338,7 @@ def main() -> None:
                 "count": len(archived),
                 "items": archived
             }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        if new_review_items or moved_to_review:
+        if new_review_items or moved_to_review or review_pruned or new_items:
             review_items_sorted = sorted(review_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
             REVIEW.write_text(json.dumps({
                 "schema_version": 1,
