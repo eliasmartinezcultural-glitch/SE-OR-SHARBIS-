@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "scope_note": "Registro inicial de empresas, emprendimientos, redes y espacios productivos mencionados en fuentes públicas. No es un padrón completo ni certifica actividad actual.",
+  "records": [
+    {
+      "id": "BUS-001",
+      "name": "Textil Nguilleu",
+      "type": "empresa_local",
+      "sector": "textil_indumentaria_laboral",
+      "status": "operating_reported_may_2026",
+      "website": "https://www.textilnguilleu.com.ar/",
+      "source_ids": [
+        "textil_nguilleu_web",
+        "rionegro_textil_2026"
+      ],
+      "facts": [
+        "TERR-019"
+      ],
+      "research_questions": [
+        "¿Cómo gestiona cotizaciones, pedidos por talle y volumen, producción, stock y entregas?",
+        "¿Qué herramientas digitales utiliza ya?",
+        "¿Qué tareas se repiten o generan errores?",
+        "¿Hay una brecha que pueda resolverse sin duplicar el catálogo web actual?"
+      ],
+      "privacy_note": "No almacenar datos de trabajadoras ni información comercial confidencial."
+    },
+    {
+      "id": "BUS-002",
+      "name": "Fungus Fresh",
+      "type": "emprendimiento_productivo",
+      "sector": "alimentos_y_turismo",
+      "status": "operating_reported_april_2025",
+      "website": null,
+      "source_ids": [
+        "neuquen_fungus_fresh_2025"
+      ],
+      "facts": [
+        "TERR-023"
+      ],
+      "research_questions": [
+        "¿Sigue operando y con qué canales vende?",
+        "¿Cómo coordina pedidos, producción y entregas?",
+        "¿Qué herramientas ya utiliza?"
+      ],
+      "privacy_note": "No publicar datos personales del titular."
+    },
+    {
+      "id": "BUS-003",
+      "name": "Lavaderos de indumentaria laboral — grupo de emprendimientos",
+      "type": "grupo_de_microempresas_sin_nombres",
+      "sector": "servicios_a_empresas",
+      "status": "creditos_reportados_december_2025",
+      "website": null,
+      "source_ids": [
+        "neuquen_creditos_lavaderos_2025"
+      ],
+      "facts": [
+        "TERR-020"
+      ],
+      "research_questions": [
+        "¿Cuántos lavaderos efectivamente abrieron?",
+        "¿Cómo reciben, identifican, procesan y entregan prendas?",
+        "¿Cómo cotizan y coordinan con empresas?",
+        "¿Hay demanda recurrente y disposición a pagar por gestión de pedidos?"
+      ],
+      "privacy_note": "No identificar ni listar emprendedoras individuales."
+    },
+    {
+      "id": "BUS-004",
+      "name": "Chacra Municipal Valles del Chañar",
+      "type": "espacio_productivo_municipal",
+      "sector": "horticultura_y_produccion_primaria",
+      "status": "described_by_municipality",
+      "website": "https://sanpatricio.gob.ar/nuestra",
+      "source_ids": [
+        "municipio_nuestra"
+      ],
+      "facts": [
+        "TERR-001"
+      ],
+      "research_questions": [
+        "¿Qué productores y procesos están activos hoy?",
+        "¿Cómo se organizan pedidos, disponibilidad, acopio y entregas?",
+        "¿Qué herramientas ya utilizan?"
+      ],
+      "privacy_note": "No cargar padrones de productores ni volúmenes confidenciales."
+    },
+    {
+      "id": "BUS-005",
+      "name": "Sala Comunitaria de Elaboración de Alimentos",
+      "type": "infraestructura_productiva_compartida",
+      "sector": "alimentos_y_agregado_de_valor",
+      "status": "construction_progress_reported_october_2026",
+      "website": null,
+      "source_ids": [
+        "noticia_alimentos_avance",
+        "rionegro_parque_verde_2026"
+      ],
+      "facts": [
+        "TERR-002",
+        "TERR-031"
+      ],
+      "research_questions": [
+        "¿Quién administra turnos y cupos?",
+        "¿Qué registros de lotes, limpieza, certificaciones y trazabilidad se requieren?",
+        "¿Qué sistema ya utiliza o contratará la administración?",
+        "¿Qué proceso puede digitalizarse sin interferir con controles sanitarios?"
+      ],
+      "privacy_note": "Datos de trazabilidad de alimentos y operaciones; no recopilar información personal innecesaria."
+    },
+    {
+      "id": "BUS-006",
+      "name": "Red Neuquina de Mujeres Costureras",
+      "type": "red_productiva",
+      "sector": "textil_economia_social",
+      "status": "reported_january_2025",
+      "website": null,
+      "source_ids": [
+        "neuquen_red_costureras_2025"
+      ],
+      "facts": [
+        "TERR-022"
+      ],
+      "research_questions": [
+        "¿Sigue activa y cómo se coordinan encargos y distribución?",
+        "¿Qué herramientas comparten?",
+        "¿Existe necesidad de organizar pedidos colectivos o capacidad productiva?"
+      ],
+      "privacy_note": "No registrar datos individuales de participantes."
+    },
+    {
+      "id": "BUS-007",
+      "name": "Taller Municipal de Corte y Confección",
+      "type": "programa_formativo_productivo",
+      "sector": "formacion_textil",
+      "status": "legislative_declaration_october_2025",
+      "website": null,
+      "source_ids": [
+        "legislatura_decl_costura_2025"
+      ],
+      "facts": [
+        "TERR-021"
+      ],
+      "research_questions": [
+        "¿Continúa activo?",
+        "¿Qué cursos y cupos tiene?",
+        "¿Qué articulación mantiene con empresas y la red de costureras?"
+      ],
+      "privacy_note": "No recopilar datos de participantes."
+    },
+    {
+      "id": "BUS-008",
+      "name": "Campo Educativo Municipal",
+      "type": "espacio_formativo_municipal",
+      "sector": "formacion_y_capacitacion",
+      "status": "reported_december_2026",
+      "website": null,
+      "source_ids": [
+        "rionegro_parque_verde_2026"
+      ],
+      "facts": [
+        "TERR-032"
+      ],
+      "research_questions": [
+        "¿Qué carreras y cursos se dictan actualmente?",
+        "¿Cómo se informa la oferta y se realizan inscripciones?",
+        "¿Qué herramientas ya existen?"
+      ],
+      "privacy_note": "No recopilar datos personales de estudiantes."
+    }
+  ]
+}
