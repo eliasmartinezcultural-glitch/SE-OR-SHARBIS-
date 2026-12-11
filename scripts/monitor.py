@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 import time
+import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -22,6 +23,8 @@ SOURCES = ROOT / "data" / "fuentes.json"
 STATE = ROOT / "data" / "observaciones.json"
 LATEST = ROOT / "reports" / "ultimo-informe.md"
 RUN_REPORT = ROOT / "reports" / "run-report.md"
+OPPORTUNITIES = ROOT / "data" / "oportunidades.json"
+PROJECTS = ROOT / "data" / "proyectos.json"
 MAX_HISTORY = 1500
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
@@ -52,7 +55,8 @@ def normalize_url(value: str) -> str:
         return value.strip()
 
 def classify(text: str) -> list[str]:
-    normalized = clean_text(text).lower()
+    normalized = unicodedata.normalize("NFKD", clean_text(text))
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
     return [tag for tag, words in KEYWORDS.items() if any(word in normalized for word in words)]
 
 def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
@@ -108,7 +112,7 @@ def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
     finally:
         result["elapsed_seconds"] = round(time.monotonic() - started, 2)
 
-def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], errors: list[dict], stamp: str) -> str:
+def build_report(config: dict, feed_health: list[dict], found: list[dict], new_items: list[dict], errors: list[dict], stamp: str, opportunities: dict, projects: dict) -> str:
     ok_count = sum(1 for item in feed_health if item["status"] == "ok")
     total = len(feed_health)
     lines = [
@@ -154,6 +158,42 @@ def build_report(config: dict, feed_health: list[dict], found: list[dict], new_i
     else:
         lines += ["## Vigilancia incompleta", "", "Ninguna fuente RSS respondió correctamente. No interpretar este resultado como ausencia de novedades.", ""]
     lines += [
+        "## Evaluación automática preliminar de oportunidades",
+        "",
+        "> Esta lectura aplica coincidencias temáticas a las novedades. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.",
+        ""
+    ]
+    tag_map = {
+        "produccion_rural": ["produccion_rural"],
+        "servicios_territoriales": ["servicios_movilidad"],
+        "infraestructura": ["vivienda_territorio", "servicios_movilidad"],
+        "turismo_cultura": ["turismo_cultura"],
+        "deporte_cultura": ["deporte_organizacion", "turismo_cultura"],
+        "servicios_digitales": ["gestion_digital"]
+    }
+    opportunity_items = opportunities.get("opportunities", [])
+    for opportunity in opportunity_items:
+        tags = tag_map.get(opportunity.get("domain"), [])
+        matches = [item for item in new_items if any(tag in item.get("tags", []) for tag in tags)]
+        lines.append(f"### {opportunity.get('id')} — {opportunity.get('title')}")
+        lines.append(f"- Estado de investigación: {opportunity.get('state', 'sin estado')}")
+        lines.append(f"- Prioridad de investigación: {opportunity.get('priority_for_research', 'sin definir')}")
+        lines.append(f"- Novedades nuevas relacionadas por tema: {len(matches)}")
+        if matches:
+            for match in matches[:5]:
+                lines.append(f"  - {match['title']} ({match['url']})")
+        else:
+            lines.append("- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.")
+        lines.append(f"- Próxima validación: {opportunity.get('next_step', 'Definir próximo paso')}")
+        lines.append("")
+    project_items = projects.get("projects", [])
+    if project_items:
+        lines += ["## Proyectos locales bajo seguimiento documental", ""]
+        for project in project_items:
+            lines.append(f"- **{project.get('name')}** — etapa registrada: {project.get('stage')}; última referencia: {project.get('progress_date', 'sin fecha')}.")
+            lines.append(f"  - Verificación pendiente: {project.get('next_check', 'Revisar fuente original')}")
+        lines.append("")
+    lines += [
         "## Próximo paso de investigación",
         "",
         "1. Abrir la publicación original y verificar quién la emitió.",
@@ -188,9 +228,11 @@ def main() -> None:
     combined = sorted(combined_by_id.values(), key=lambda x: x.get("detected_at", ""), reverse=True)[:MAX_HISTORY]
     stamp = now_iso()
     errors = [item for item in feed_health if item["status"] != "ok"]
+    opportunities = json.loads(OPPORTUNITIES.read_text(encoding="utf-8")) if OPPORTUNITIES.exists() else {"opportunities": []}
+    projects = json.loads(PROJECTS.read_text(encoding="utf-8")) if PROJECTS.exists() else {"projects": []}
 
     RUN_REPORT.parent.mkdir(parents=True, exist_ok=True)
-    report = build_report(config, feed_health, found, new_items, errors, stamp)
+    report = build_report(config, feed_health, found, new_items, errors, stamp, opportunities, projects)
     RUN_REPORT.write_text(report, encoding="utf-8")
 
     # Persistent commits only when new observations arrive; each run report is uploaded as an artifact.
