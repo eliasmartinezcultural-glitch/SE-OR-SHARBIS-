@@ -11,7 +11,7 @@
     {
       "id": "news_local",
       "nombre": "Noticias sobre San Patricio del Chañar",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "general",
@@ -25,7 +25,7 @@
     {
       "id": "news_productores",
       "nombre": "Producción y productores locales",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+productores+OR+chacras+OR+agricultura&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+productores+OR+chacras+OR+agricultura&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "produccion",
@@ -37,7 +37,7 @@
     {
       "id": "news_servicios",
       "nombre": "Servicios, transporte y conectividad",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+servicios+OR+transporte+OR+conectividad&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+servicios+OR+transporte+OR+conectividad&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "servicios",
@@ -50,7 +50,7 @@
     {
       "id": "news_turismo",
       "nombre": "Turismo y cultura local",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Chañar%22+turismo+OR+cultura+OR+produccion&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+turismo+OR+cultura+OR+produccion&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "turismo",
