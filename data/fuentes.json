@@ -11,7 +11,7 @@
     {
       "id": "news_local",
       "nombre": "Noticias sobre San Patricio del Chañar",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "general",
@@ -25,7 +25,7 @@
     {
       "id": "news_productores",
       "nombre": "Producción y productores locales",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+productores+OR+chacras+OR+agricultura&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+productores+OR+chacras+OR+agricultura+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "produccion",
@@ -37,7 +37,7 @@
     {
       "id": "news_servicios",
       "nombre": "Servicios, transporte y conectividad",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+servicios+OR+transporte+OR+conectividad&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+servicios+OR+transporte+OR+conectividad+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "servicios",
@@ -50,7 +50,7 @@
     {
       "id": "news_turismo",
       "nombre": "Turismo y cultura local",
-      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+turismo+OR+cultura+OR+produccion&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+turismo+OR+cultura+OR+produccion+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "turismo",
@@ -63,7 +63,7 @@
     {
       "id": "news_official",
       "nombre": "Noticias oficiales provinciales sobre Chañar",
-      "url": "https://news.google.com/rss/search?q=site%3Aneuqueninforma.gob.ar%20%22San%20Patricio%20del%20Cha%C3%B1ar%22&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=site%3Aneuqueninforma.gob.ar%20%22San%20Patricio%20del%20Cha%C3%B1ar%22+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "institucional"
@@ -74,7 +74,7 @@
     {
       "id": "news_works",
       "nombre": "Obras e infraestructura local",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(obra%20OR%20licitaci%C3%B3n%20OR%20gas%20OR%20cloacas%20OR%20energ%C3%ADa%20OR%20agua)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(obra%20OR%20licitaci%C3%B3n%20OR%20gas%20OR%20cloacas%20OR%20energ%C3%ADa%20OR%20agua)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "infraestructura"
@@ -85,7 +85,7 @@
     {
       "id": "news_education_health",
       "nombre": "Educación y salud comunitaria",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(escuela%20OR%20EPET%20OR%20hospital%20OR%20salud%20OR%20centro%20de%20d%C3%ADa)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(escuela%20OR%20EPET%20OR%20hospital%20OR%20salud%20OR%20centro%20de%20d%C3%ADa)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "educacion_salud"
@@ -96,7 +96,7 @@
     {
       "id": "news_rural_food",
       "nombre": "Producción, riego y alimentos",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(productores%20OR%20chacra%20OR%20riego%20OR%20alimentos%20OR%20cosecha)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(productores%20OR%20chacra%20OR%20riego%20OR%20alimentos%20OR%20cosecha)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "produccion_rural"
@@ -107,7 +107,7 @@
     {
       "id": "news_transport_connectivity",
       "nombre": "Movilidad y conectividad",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(transporte%20OR%20colectivo%20OR%20conectividad%20OR%20internet%20OR%20caminos)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(transporte%20OR%20colectivo%20OR%20conectividad%20OR%20internet%20OR%20caminos)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "movilidad_conectividad"
@@ -118,7 +118,7 @@
     {
       "id": "news_tourism_culture",
       "nombre": "Turismo, cultura y naturaleza",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(turismo%20OR%20cultura%20OR%20aves%20OR%20r%C3%ADo%20OR%20bodega)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(turismo%20OR%20cultura%20OR%20aves%20OR%20r%C3%ADo%20OR%20bodega)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "turismo_cultura"
@@ -129,7 +129,7 @@
     {
       "id": "news_commerce_jobs",
       "nombre": "Comercio, empleo y capacitación",
-      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(comercio%20OR%20empleo%20OR%20capacitaci%C3%B3n%20OR%20emprendedores)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(comercio%20OR%20empleo%20OR%20capacitaci%C3%B3n%20OR%20emprendedores)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "temas": [
         "economia_local"
