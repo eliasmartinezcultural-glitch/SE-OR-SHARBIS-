@@ -97,6 +97,17 @@
       ],
       "output": "Notas agregadas en data/validaciones.json, sin identificadores personales",
       "status": "pendiente"
+    },
+    {
+      "id": "TASK-009",
+      "priority": "media",
+      "area": "educacion_tecnica",
+      "task": "Verificar el antecedente COPADE de Aula de Robótica 2023 y su estado actual antes de proponer iniciativas educativas nuevas.",
+      "depends_on": [
+        "copade_vaca_muerta_2025"
+      ],
+      "output": "Ficha de estado, institución responsable, continuidad y oferta formativa existente",
+      "status": "pendiente"
     }
   ]
 }
