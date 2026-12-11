@@ -39,6 +39,11 @@ class MonitorTests(unittest.TestCase):
         for feed in feeds:
             feed["url"].encode("ascii")
 
+    def test_police_and_accident_content_is_excluded(self):
+        self.assertTrue(MONITOR.is_excluded_content("Allanamiento por venta de drogas y detenidos"))
+        self.assertTrue(MONITOR.is_excluded_content("Choque fatal en Ruta 7"))
+        self.assertFalse(MONITOR.is_excluded_content("Inauguran sala comunitaria de alimentos"))
+
     def test_local_business_services_are_classified(self):
         self.assertIn("economia_microempresas", MONITOR.classify("Lavadero textil local recibe pedidos y entrega de indumentaria"))
 
