@@ -39,6 +39,10 @@ class MonitorTests(unittest.TestCase):
         for feed in feeds:
             feed["url"].encode("ascii")
 
+    def test_climate_is_classified_without_river_false_positive(self):
+        self.assertIn("ambiente_riesgos", MONITOR.classify("Alerta por viento y heladas en la región"))
+        self.assertNotIn("turismo_cultura", MONITOR.classify("Operativo en Río Negro por una banda delictiva"))
+
     def test_locality_match_requires_full_local_name(self):
         self.assertEqual(MONITOR.locality_match("San Patricio del Chañar"), "confirmada_en_texto")
         self.assertEqual(MONITOR.locality_match("Bodega El Chañar"), "posible_referencia")
@@ -53,7 +57,7 @@ class MonitorTests(unittest.TestCase):
         report = MONITOR.build_report(
             {"localidad_prioritaria": "San Patricio del Chañar"},
             [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
-            [], [], [], [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
+            [], [], 0, [{"feed_id": "demo", "name": "Demo", "status": "error", "items": 0, "elapsed_seconds": 0.1, "error": "timeout"}],
             "2026-12-11T00:00:00+00:00",
             {"opportunities": []},
             {"projects": []}
