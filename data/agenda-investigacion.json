@@ -57,7 +57,7 @@
       "depends_on": [
         "noticia_energia_gas",
         "noticia_cloacas_347",
-        "noticia_epet26_avance",
+        "noticia_epet26",
         "noticia_centro_dia",
         "noticia_centro_deportivo"
       ],
