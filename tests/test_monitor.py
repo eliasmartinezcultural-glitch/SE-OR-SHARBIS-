@@ -42,6 +42,8 @@ class MonitorTests(unittest.TestCase):
         import json
         feeds_path = Path(__file__).resolve().parents[1] / "data" / "fuentes.json"
         feeds = json.loads(feeds_path.read_text(encoding="utf-8"))["feeds"]
+        self.assertGreaterEqual(len(feeds), 20)
+        self.assertEqual(len({feed["id"] for feed in feeds}), len(feeds))
         for feed in feeds:
             feed["url"].encode("ascii")
 
