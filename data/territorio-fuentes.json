@@ -1,0 +1,537 @@
+{
+  "territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "scope_rule": "Solo se consideran datos cuya observación, cobertura, geometría o unidad estadística pueda vincularse de forma demostrable con San Patricio del Chañar. Fuentes regionales sin dato local quedan fuera de los indicadores locales.",
+  "updated_at": "2026-12-11",
+  "records": [
+    {
+      "id": "SPC-001",
+      "category": "AGUA",
+      "variable": "Altura del río/embalse en Compensador El Chañar",
+      "source": "AIC · estación local",
+      "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
+      "coverage": "Estación local",
+      "status": "Automatizada",
+      "caveat": "Lectura publicada de estación; no equivale a nivel de inundación en barrios."
+    },
+    {
+      "id": "SPC-002",
+      "category": "AGUA",
+      "variable": "Caudal medio diario",
+      "source": "AIC · estación local",
+      "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
+      "coverage": "Estación local",
+      "status": "Automatizada",
+      "caveat": "Promedio diario; no es caudal instantáneo."
+    },
+    {
+      "id": "SPC-003",
+      "category": "AGUA",
+      "variable": "Precipitación observada",
+      "source": "SMN · estaciones y servicios",
+      "url": "https://ws.smn.gob.ar/map_items/weather",
+      "coverage": "Estación cercana / radio configurable",
+      "status": "Intermitente",
+      "caveat": "La estación más cercana puede estar fuera del ejido; conservar distancia y hora."
+    },
+    {
+      "id": "SPC-004",
+      "category": "AGUA",
+      "variable": "Pronóstico de precipitación",
+      "source": "SMN · pronóstico público",
+      "url": "https://ws.smn.gob.ar/map_items/forecast/1",
+      "coverage": "Localidad / grilla del servicio",
+      "status": "Intermitente",
+      "caveat": "Pronóstico, no medición. Verificar disponibilidad."
+    },
+    {
+      "id": "SPC-005",
+      "category": "AGUA",
+      "variable": "Alertas meteorológicas",
+      "source": "SMN · alertas",
+      "url": "https://www.smn.gob.ar/alertas",
+      "coverage": "Área de alerta publicada",
+      "status": "Consulta oficial",
+      "caveat": "Una alerta regional no implica afectación uniforme."
+    },
+    {
+      "id": "SPC-006",
+      "category": "AGUA",
+      "variable": "Red de canales de riego",
+      "source": "Municipio / Consorcio de riego / cartografía",
+      "url": "https://sanpatricio.gob.ar/nuestra",
+      "coverage": "Infraestructura local documentada",
+      "status": "Pendiente de capa geográfica",
+      "caveat": "Hay referencias municipales a riego por canales; falta inventario georreferenciado completo."
+    },
+    {
+      "id": "SPC-007",
+      "category": "AGUA",
+      "variable": "Tomas, captaciones y bombeos",
+      "source": "Subsecretaría de Recursos Hídricos / Boletín Oficial",
+      "url": "https://boficial.neuquen.gov.ar/BoletinDetalle?Id=1799",
+      "coverage": "Proyecto documentado en San Patricio del Chañar",
+      "status": "Documental",
+      "caveat": "El expediente menciona control de caudales y calidad; no se dispone aquí de telemetría abierta."
+    },
+    {
+      "id": "SPC-008",
+      "category": "AGUA",
+      "variable": "Calidad de agua potable",
+      "source": "EPAS / Municipio / Salud Pública",
+      "url": "https://www.epen.gov.ar/",
+      "coverage": "Servicio local a confirmar",
+      "status": "Pendiente de publicación local",
+      "caveat": "No inventar parámetros: solicitar análisis, fechas y puntos de muestreo."
+    },
+    {
+      "id": "SPC-009",
+      "category": "AGUA",
+      "variable": "Agua de red dentro de vivienda",
+      "source": "INDEC Censo 2022 / DPEyC",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal si está publicado",
+      "status": "Censo / descarga geográfica",
+      "caveat": "Indicador estructural; no describe cortes actuales."
+    },
+    {
+      "id": "SPC-010",
+      "category": "AGUA",
+      "variable": "Fuente de agua para beber",
+      "source": "INDEC Censo 2022 / DPEyC",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal si está publicado",
+      "status": "Censo / descarga geográfica",
+      "caveat": "Diferenciar red pública, perforación y otras fuentes."
+    },
+    {
+      "id": "SPC-011",
+      "category": "AGUA",
+      "variable": "Desagüe cloacal y saneamiento",
+      "source": "INDEC Censo 2022 / DPEyC",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal si está publicado",
+      "status": "Censo / descarga geográfica",
+      "caveat": "Cobertura censal, no funcionamiento en tiempo real."
+    },
+    {
+      "id": "SPC-012",
+      "category": "AGUA",
+      "variable": "Riesgo de crecidas e inundación",
+      "source": "AIC + IGN + cartografía provincial",
+      "url": "https://www.aic.gob.ar/",
+      "coverage": "Cuenca y zonas bajas locales",
+      "status": "Pendiente de modelación",
+      "caveat": "No publicar polígonos de amenaza sin modelo/estudio y cotas verificadas."
+    },
+    {
+      "id": "SPC-013",
+      "category": "TELECOM",
+      "variable": "Antenas y radiobases móviles",
+      "source": "IDECOM / ENACOM",
+      "url": "https://www.argentina.gob.ar/telecomunicaciones-y-conectividad/infraestructura-de-datos-espaciales-de-comunicaciones",
+      "coverage": "Puntos georreferenciados filtrables por Chañar",
+      "status": "Capa geográfica oficial",
+      "caveat": "Incluye nodos 2G/3G/4G; validar vigencia y operador."
+    },
+    {
+      "id": "SPC-014",
+      "category": "TELECOM",
+      "variable": "Cobertura móvil por tecnología",
+      "source": "ENACOM · mapa de conectividad",
+      "url": "https://indicadores.enacom.gob.ar/Mapas/conectividad",
+      "coverage": "Localidad / cobertura declarada",
+      "status": "Declaración de prestadores",
+      "caveat": "Cobertura informada no garantiza señal efectiva dentro de cada vivienda."
+    },
+    {
+      "id": "SPC-015",
+      "category": "TELECOM",
+      "variable": "Fibra óptica y nodos",
+      "source": "IDECOM",
+      "url": "https://www.argentina.gob.ar/telecomunicaciones-y-conectividad/infraestructura-de-datos-espaciales-de-comunicaciones",
+      "coverage": "Trazas y nodos filtrables",
+      "status": "Capa geográfica oficial",
+      "caveat": "Distinguir fibra troncal, última milla y disponibilidad comercial."
+    },
+    {
+      "id": "SPC-016",
+      "category": "TELECOM",
+      "variable": "Internet fijo: accesos y tecnología",
+      "source": "ENACOM · indicadores",
+      "url": "https://indicadores.enacom.gob.ar/",
+      "coverage": "Localidad / jurisdicción según serie",
+      "status": "Estadística administrativa",
+      "caveat": "Comprobar nivel de desagregación antes de comparar."
+    },
+    {
+      "id": "SPC-017",
+      "category": "TELECOM",
+      "variable": "Internet satelital",
+      "source": "ENACOM · indicadores / IDECOM",
+      "url": "https://indicadores.enacom.gob.ar/",
+      "coverage": "Localidad o prestador cuando exista",
+      "status": "Estadística / capa",
+      "caveat": "No inferir cobertura efectiva a partir de disponibilidad nacional."
+    },
+    {
+      "id": "SPC-018",
+      "category": "TELECOM",
+      "variable": "Wi-Fi público y puntos comunitarios",
+      "source": "ENACOM + inventario municipal",
+      "url": "https://indicadores.enacom.gob.ar/Mapas/conectividad",
+      "coverage": "Puntos declarados / inventario local",
+      "status": "Parcial",
+      "caveat": "Los puntos publicados pueden ser incompletos o declarativos."
+    },
+    {
+      "id": "SPC-019",
+      "category": "TELECOM",
+      "variable": "Cortes y calidad de servicio",
+      "source": "Prestadores + reclamos ENACOM + registro vecinal",
+      "url": "https://www.enacom.gob.ar/",
+      "coverage": "Incidentes localizados",
+      "status": "Sin feed local abierto identificado",
+      "caveat": "Crear registro con hora, barrio, operador y evidencia; separar reporte de confirmación."
+    },
+    {
+      "id": "SPC-020",
+      "category": "RUTAS",
+      "variable": "Trazado y jerarquía vial",
+      "source": "IGN + OpenStreetMap",
+      "url": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC",
+      "coverage": "Red local",
+      "status": "Cartografía",
+      "caveat": "OSM es comunitario; IGN es referencia cartográfica."
+    },
+    {
+      "id": "SPC-021",
+      "category": "RUTAS",
+      "variable": "Estado de calzada y mantenimiento",
+      "source": "Dirección Provincial de Vialidad",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Tramos RP7/RP8 y accesos locales",
+      "status": "Comunicados / obras",
+      "caveat": "Los comunicados no constituyen estado vial en tiempo real."
+    },
+    {
+      "id": "SPC-022",
+      "category": "RUTAS",
+      "variable": "Obras y proyectos viales",
+      "source": "Vialidad Provincial Neuquén",
+      "url": "https://www.dpvneuquen.gov.ar/audiencia-publica-por-obra-vial-en-san-patricio-del-chanar/",
+      "coverage": "Conexiones RP7/RP8 y área de influencia",
+      "status": "Documental",
+      "caveat": "Registrar etapa, fecha y tramo exacto; no confundir proyecto con obra terminada."
+    },
+    {
+      "id": "SPC-023",
+      "category": "RUTAS",
+      "variable": "Cortes, desvíos y transitabilidad",
+      "source": "Vialidad + Policía + Municipio",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Tramo local reportado",
+      "status": "Sin API local confirmada",
+      "caveat": "Requiere monitoreo de avisos y verificación humana."
+    },
+    {
+      "id": "SPC-024",
+      "category": "RUTAS",
+      "variable": "Puentes, alcantarillas y pasos críticos",
+      "source": "Vialidad + inventario municipal",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Infraestructura local",
+      "status": "Pendiente de inventario",
+      "caveat": "Georreferenciar estructura, capacidad, estado y rutas alternativas."
+    },
+    {
+      "id": "SPC-025",
+      "category": "RUTAS",
+      "variable": "Tránsito pesado y seguridad vial",
+      "source": "Vialidad + Municipio + datos de tránsito",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Accesos y rutas locales",
+      "status": "Parcial / estudios",
+      "caveat": "No extrapolar conteos de otros tramos."
+    },
+    {
+      "id": "SPC-026",
+      "category": "AEREA",
+      "variable": "Líneas eléctricas aéreas y estaciones",
+      "source": "Secretaría de Energía + documentación ambiental provincial",
+      "url": "https://ambiente.neuquen.gov.ar/wp-content/uploads/2023/07/11619-E2-AM-IN-001-0_DGP-Infraestructura-y-Loteos.pdf",
+      "coverage": "Área de estudio de Chañar y entorno",
+      "status": "Antecedente cartográfico",
+      "caveat": "El documento identifica SET El Chañar y líneas de distintas tensiones; requiere actualización y vectorización."
+    },
+    {
+      "id": "SPC-027",
+      "category": "AEREA",
+      "variable": "Distribución eléctrica local y usuarios",
+      "source": "EPEN / Secretaría de Energía",
+      "url": "https://www.epen.gov.ar/",
+      "coverage": "Ejido local documentado",
+      "status": "Dato documental / contacto institucional",
+      "caveat": "Confirmar trazas, alimentadores, subestaciones y usuarios actuales."
+    },
+    {
+      "id": "SPC-028",
+      "category": "AEREA",
+      "variable": "Interrupciones eléctricas",
+      "source": "EPEN + registro de incidentes",
+      "url": "https://www.epen.gov.ar/",
+      "coverage": "Localidad / alimentador",
+      "status": "Sin feed público local confirmado",
+      "caveat": "Registrar duración, zona, causa y servicios críticos afectados."
+    },
+    {
+      "id": "SPC-029",
+      "category": "AEREA",
+      "variable": "Aeródromos, helipuntos y operaciones aéreas",
+      "source": "ANAC · información aeronáutica",
+      "url": "https://www.anac.gob.ar/",
+      "coverage": "Instalaciones y operaciones dentro del área",
+      "status": "A verificar",
+      "caveat": "No asumir que existen vuelos comerciales regulares o infraestructura habilitada en la localidad."
+    },
+    {
+      "id": "SPC-030",
+      "category": "AEREA",
+      "variable": "Restricciones y avisos aeronáuticos",
+      "source": "ANAC / NOTAM",
+      "url": "https://www.anac.gob.ar/",
+      "coverage": "Área operacional aplicable",
+      "status": "Consulta oficial",
+      "caveat": "Útil para emergencias y operaciones autorizadas; no es seguimiento de vuelos locales."
+    },
+    {
+      "id": "SPC-031",
+      "category": "ENERGIA",
+      "variable": "Gasoductos y poliductos",
+      "source": "Documentación ambiental provincial / Secretaría de Energía",
+      "url": "https://ambiente.neuquen.gov.ar/wp-content/uploads/2023/07/11619-E2-AM-IN-001-0_DGP-Infraestructura-y-Loteos.pdf",
+      "coverage": "Área de influencia de Chañar",
+      "status": "Antecedente documental",
+      "caveat": "Documento ambiental describe infraestructura del área; verificar trazas vigentes con operador."
+    },
+    {
+      "id": "SPC-032",
+      "category": "ENERGIA",
+      "variable": "Oleoductos y ductos de hidrocarburos",
+      "source": "Documentación ambiental provincial / operadores",
+      "url": "https://ambiente.neuquen.gov.ar/wp-content/uploads/2023/07/11619-E2-AM-IN-001-0_DGP-Infraestructura-y-Loteos.pdf",
+      "coverage": "Área de influencia de Chañar",
+      "status": "Antecedente documental",
+      "caveat": "No usar trazas aproximadas para decisiones operativas."
+    },
+    {
+      "id": "SPC-033",
+      "category": "ENERGIA",
+      "variable": "Estaciones transformadoras",
+      "source": "Secretaría de Energía / EPEN",
+      "url": "https://sig.se.gob.ar/visor/visorsig.php?t=2",
+      "coverage": "SET El Chañar identificada en antecedente",
+      "status": "Pendiente de capa actual",
+      "caveat": "Confirmar coordenadas, potencia y área servida."
+    },
+    {
+      "id": "SPC-034",
+      "category": "TERRITORIO",
+      "variable": "Límite de gobierno local / ejido",
+      "source": "DPEyC Neuquén · Geovisor",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Gobierno local San Patricio del Chañar",
+      "status": "Capa oficial disponible",
+      "caveat": "Descargar geometría y validar cuál corresponde al ejido operativo."
+    },
+    {
+      "id": "SPC-035",
+      "category": "TERRITORIO",
+      "variable": "Barrios y parajes",
+      "source": "DPEyC Neuquén · Geovisor",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Capas provinciales filtrables",
+      "status": "Capa oficial disponible",
+      "caveat": "Revisar nombres y geometrías contra cartografía municipal."
+    },
+    {
+      "id": "SPC-036",
+      "category": "TERRITORIO",
+      "variable": "Radios censales 2022",
+      "source": "DPEyC / INDEC",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Unidades censales locales",
+      "status": "Capa oficial disponible",
+      "caveat": "Base para población, hogares y vulnerabilidad; no confundir radio con barrio."
+    },
+    {
+      "id": "SPC-037",
+      "category": "POBLACION",
+      "variable": "Población por radio censal",
+      "source": "DPEyC / INDEC Censo 2022",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal local",
+      "status": "Censo 2022",
+      "caveat": "Descargar tabla y cruzar con polígonos del área."
+    },
+    {
+      "id": "SPC-038",
+      "category": "POBLACION",
+      "variable": "Viviendas y hogares",
+      "source": "DPEyC / INDEC Censo 2022",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal local",
+      "status": "Censo 2022",
+      "caveat": "Indicadores estructurales, no ocupación actual."
+    },
+    {
+      "id": "SPC-039",
+      "category": "POBLACION",
+      "variable": "Mayores, niñez y dependencia",
+      "source": "DPEyC / INDEC Censo 2022",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal / gobierno local",
+      "status": "Censo 2022",
+      "caveat": "Variables útiles para priorizar asistencia; publicar agregadas."
+    },
+    {
+      "id": "SPC-040",
+      "category": "POBLACION",
+      "variable": "Necesidades básicas y condiciones habitacionales",
+      "source": "DPEyC / INDEC Censo 2022",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Radio censal local",
+      "status": "Censo 2022",
+      "caveat": "No inferir vulnerabilidad individual."
+    },
+    {
+      "id": "SPC-041",
+      "category": "PRODUCCION",
+      "variable": "Chacras, parcelas y usos productivos",
+      "source": "Municipio + Catastro provincial + imágenes satelitales",
+      "url": "https://sanpatricio.gob.ar/nuestra",
+      "coverage": "Área rural local",
+      "status": "Parcial / pendiente de geometrías",
+      "caveat": "Identificar parcelas y riego sin publicar datos personales."
+    },
+    {
+      "id": "SPC-042",
+      "category": "PRODUCCION",
+      "variable": "Superficie bajo riego y canales",
+      "source": "Municipio / consorcios / Recursos Hídricos",
+      "url": "https://sanpatricio.gob.ar/nuestra",
+      "coverage": "Picadas y chacras locales",
+      "status": "Documental / pendiente",
+      "caveat": "La chacra municipal documenta riego por canales y bombeo; no representa toda la producción."
+    },
+    {
+      "id": "SPC-043",
+      "category": "PRODUCCION",
+      "variable": "Cosecha, cultivos y calendario agrícola",
+      "source": "INTA + Municipio + productores",
+      "url": "https://www.argentina.gob.ar/inta",
+      "coverage": "Chañar: relevamiento local necesario",
+      "status": "Sin serie local abierta identificada",
+      "caveat": "Usar datos de productores locales con fecha, cultivo y unidad; no regionalizar sin etiqueta."
+    },
+    {
+      "id": "SPC-044",
+      "category": "AMBIENTE",
+      "variable": "Focos de calor y anomalías térmicas",
+      "source": "CONAE · VIIRS / MODIS",
+      "url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+      "coverage": "Cobertura satelital sobre Chañar",
+      "status": "Capa satelital",
+      "caveat": "Detección térmica no confirma incendio; revisar confianza y hora."
+    },
+    {
+      "id": "SPC-045",
+      "category": "AMBIENTE",
+      "variable": "Cobertura vegetal y cambios de uso",
+      "source": "CONAE / Sentinel-2 / Landsat",
+      "url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+      "coverage": "Píxeles dentro del polígono local",
+      "status": "Análisis satelital",
+      "caveat": "Requiere procesamiento y fechas comparables."
+    },
+    {
+      "id": "SPC-046",
+      "category": "AMBIENTE",
+      "variable": "Viento, temperatura extrema y sequía",
+      "source": "SMN + datos satelitales",
+      "url": "https://www.smn.gob.ar/",
+      "coverage": "Estaciones cercanas / grilla",
+      "status": "Intermitente",
+      "caveat": "Separar medición, pronóstico y estimación satelital."
+    },
+    {
+      "id": "SPC-047",
+      "category": "SERVICIOS",
+      "variable": "Escuelas, salud, bomberos y seguridad",
+      "source": "Municipio + organismos + OSM como pista",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Inventario de establecimientos locales",
+      "status": "Pendiente de validación",
+      "caveat": "OSM sirve para descubrir, no para certificar inventario."
+    },
+    {
+      "id": "SPC-048",
+      "category": "SERVICIOS",
+      "variable": "Centros de salud y capacidad operativa",
+      "source": "Ministerio de Salud Neuquén",
+      "url": "https://www.saludneuquen.gob.ar/",
+      "coverage": "Establecimientos del área local",
+      "status": "Directorio / confirmar datos",
+      "caveat": "Agregar guardias, camas, personal y derivaciones solo con fuente autorizada."
+    },
+    {
+      "id": "SPC-049",
+      "category": "SERVICIOS",
+      "variable": "Educación y establecimientos",
+      "source": "Consejo Provincial de Educación",
+      "url": "https://www.neuquen.edu.ar/",
+      "coverage": "Escuelas locales",
+      "status": "Directorio / confirmar datos",
+      "caveat": "Registrar matrícula y turnos solo con datos agregados y publicados."
+    },
+    {
+      "id": "SPC-050",
+      "category": "SERVICIOS",
+      "variable": "Recolección, residuos y saneamiento",
+      "source": "Municipio",
+      "url": "https://sanpatricio.gob.ar/",
+      "coverage": "Barrios y sectores locales",
+      "status": "Pendiente de registro",
+      "caveat": "Crear frecuencia, cobertura, puntos críticos y reclamos geolocalizados."
+    },
+    {
+      "id": "SPC-051",
+      "category": "RIESGOS",
+      "variable": "Incendios rurales y de interfaz",
+      "source": "Bomberos + Protección Civil + CONAE",
+      "url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+      "coverage": "Chañar y área rural",
+      "status": "Fuentes combinadas",
+      "caveat": "Distinguir detección satelital, aviso, incidente confirmado y perímetro."
+    },
+    {
+      "id": "SPC-052",
+      "category": "RIESGOS",
+      "variable": "Vulnerabilidad de servicios esenciales",
+      "source": "Cruce SHARBIS de agua, energía, telecom y rutas",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Polígonos locales validados",
+      "status": "Cálculo pendiente",
+      "caveat": "No calcular población o activos expuestos hasta validar geometrías."
+    },
+    {
+      "id": "SPC-053",
+      "category": "RIESGOS",
+      "variable": "Rutas alternativas y aislamiento",
+      "source": "Vialidad + red vial geográfica",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Red local",
+      "status": "Cálculo pendiente",
+      "caveat": "Requiere conectividad topológica y estado vial vigente."
+    }
+  ]
+}
