@@ -203,6 +203,7 @@ async function loadOSM() {
   }
 }
 async function refresh() {
+  if (!map || !weatherLayer || !hydroLayer) return;
   const button = $("geo-refresh");
   if (button) { button.disabled = true; button.textContent = "Consultando…"; }
   try {
