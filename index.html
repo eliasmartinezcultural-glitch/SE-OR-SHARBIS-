@@ -25,7 +25,7 @@
       <nav class="navigation">
         <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama</a>
         <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
-        <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>
+        <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>\n        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Emergencias</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="local-card">
@@ -69,6 +69,14 @@
         <div class="status-item"><small>FRECUENCIA PROGRAMADA</small><strong>15 <span>MIN</span></strong></div>
         <div class="status-item"><small>ÚLTIMA EJECUCIÓN</small><strong id="last-run">Sin verificar</strong></div>
         <div class="status-item"><small>RESULTADO</small><strong id="last-result">—</strong></div>
+      </section>
+
+      <section class="section-block emergency-section" id="emergencias">
+        <div class="section-heading"><div><div class="section-kicker">VIGILANCIA ADAPTATIVA</div><h2>Eventos emergentes</h2></div><span class="section-note" id="emergency-updated">Consultando señales</span></div>
+        <div class="emergency-intro"><strong>Un evento nuevo no debe quedar afuera por no estar previsto.</strong><span>El sistema busca señales inusuales, las clasifica provisionalmente y las deja trazables para revisión humana. No emite alertas oficiales ni dirige respuestas.</span></div>
+        <div class="emergency-summary"><div><small>SEÑALES DETECTADAS</small><strong id="emergency-count">—</strong></div><div><small>REVISIÓN PRIORITARIA</small><strong id="emergency-priority">—</strong></div><div><small>ESTADO DE VERIFICACIÓN</small><strong>Humana / pendiente</strong></div></div>
+        <div id="emergency-list" class="emergency-list"><p class="database-loading">Cargando registro de eventos…</p></div>
+        <div class="emergency-footer"><span>Si hay peligro inmediato, seguí las instrucciones de las autoridades y utilizá los canales oficiales de emergencia.</span><a href="https://www.argentina.gob.ar/seguridad/emergencias" target="_blank" rel="noopener">Autoridades nacionales ↗</a></div>
       </section>
 
       <section class="section-block" id="actividad">
@@ -168,6 +176,8 @@
           <div id="business-database" class="business-database"><p class="database-loading">Cargando actores productivos…</p></div>
         </div>
         <div class="research-links">
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/planes-emergentes.json" target="_blank" rel="noopener"><span>!</span><strong>Protocolos de análisis por evento</strong><small>Incendios, inundaciones, salud, servicios y situaciones desconocidas</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/casos-exito.json" target="_blank" rel="noopener"><span>◇</span><strong>Casos de referencia</strong><small>Experiencias documentadas de Argentina, Chile y organismos internacionales</small><b>↗</b></a>
           <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/reports/investigacion-base-2026-12-11.md" target="_blank" rel="noopener"><span>▤</span><strong>Investigación territorial base</strong><small>Informe ampliado y fuentes principales</small><b>↗</b></a>
           <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/metodologia-y-modelo-de-datos.md" target="_blank" rel="noopener"><span>⌘</span><strong>Metodología y base de datos</strong><small>Cómo se registra, verifica y decide</small><b>↗</b></a>
           <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/guia-validacion-territorial.md" target="_blank" rel="noopener"><span>◎</span><strong>Validación en territorio</strong><small>Guías de entrevistas y observación</small><b>↗</b></a>
