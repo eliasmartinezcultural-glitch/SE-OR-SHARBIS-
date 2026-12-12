@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T02:20:58+00:00",
+  "generated_at": "2026-12-12T18:03:06+00:00",
   "locality": {
     "name": "San Patricio del Chañar",
     "lat": -38.625782,
@@ -9,7 +9,7 @@
   },
   "method": "Monitoreo horario de observaciones medidas. Solo se consideran estaciones cercanas con marca temporal verificable; pronósticos y datos de frecuencia diaria quedan fuera de las lecturas operativas.",
   "hourly_rule": {
-    "max_age_minutes": 90,
+    "max_age_minutes": 75,
     "future_tolerance_minutes": 5,
     "territory_radius_km": 150
   },
