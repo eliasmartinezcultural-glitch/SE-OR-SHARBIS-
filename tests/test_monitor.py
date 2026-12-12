@@ -68,6 +68,8 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("incendios", MONITOR.classify_emergency("Bomberos controlan incendio rural"))
         self.assertIn("inundaciones", MONITOR.classify_emergency("Crecida e inundación"))
         self.assertIn("servicios_criticos", MONITOR.classify_emergency("Corte de energía y agua"))
+        self.assertIn("incidentes_viales", MONITOR.classify_emergency("Accidente en ruta con corte de tránsito"))
+        self.assertIn("riesgo_geologico", MONITOR.classify_emergency("Sismo registrado en la región"))
 
     def test_unknown_local_event_is_not_discarded(self):
         import importlib.util
