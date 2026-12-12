@@ -9,9 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="sharbis.css">
   <link rel="stylesheet" href="sharbis-overrides.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="sharbis.js" defer></script>
+  <script src="geointeligencia.js" defer></script>
 </head>
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
@@ -25,7 +28,8 @@
       <nav class="navigation">
         <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama</a>
         <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
-        <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>\n        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Emergencias</a>
+        <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>
+        <a class="nav-link" href="#mapa-territorial"><b class="nav-icon">⌖</b> Mapa territorial</a>\n        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Emergencias</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="local-card">
@@ -69,6 +73,40 @@
         <div class="status-item"><small>FRECUENCIA PROGRAMADA</small><strong>15 <span>MIN</span></strong></div>
         <div class="status-item"><small>ÚLTIMA EJECUCIÓN</small><strong id="last-run">Sin verificar</strong></div>
         <div class="status-item"><small>RESULTADO</small><strong id="last-result">—</strong></div>
+      </section>
+
+      <section class="section-block geo-section" id="mapa-territorial">
+        <div class="section-heading"><div><div class="section-kicker">INTELIGENCIA GEOGRÁFICA · 01</div><h2>Territorio, señales y exposición</h2></div><span class="section-note" id="geo-updated">Preparando conexiones…</span></div>
+        <div class="geo-intro"><strong>Un mapa para relacionar lo que ocurre con el territorio.</strong><span>Capas meteorológicas, hidrológicas, satelitales y viales. La exposición se calcula únicamente cuando existen ubicaciones y límites confiables.</span></div>
+        <div class="geo-dashboard">
+          <div class="geo-map-panel">
+            <div class="geo-map-toolbar">
+              <span>CAPAS DE INFORMACIÓN</span>
+              <button type="button" id="geo-refresh">↻ Actualizar datos</button>
+            </div>
+            <div class="geo-layer-controls">
+              <label><input type="checkbox" id="layer-weather" checked> <span class="geo-dot weather"></span> Meteorología</label>
+              <label><input type="checkbox" id="layer-hydro" checked> <span class="geo-dot hydro"></span> Hidrología</label>
+              <label><input type="checkbox" id="layer-satellite"> <span class="geo-dot satellite"></span> Focos satelitales</label>
+              <label><input type="checkbox" id="layer-roads"> <span class="geo-dot roads"></span> Red vial OSM</label>
+            </div>
+            <div id="geo-map" role="application" aria-label="Mapa geográfico de San Patricio del Chañar y alrededores"><div class="geo-map-loading">Cargando cartografía territorial…</div></div>
+            <div class="geo-map-foot"><span>Cartografía base: IGN / Argenmap · Red vial: OpenStreetMap</span><span id="geo-map-status">Esperando datos</span></div>
+          </div>
+          <aside class="geo-side-panel">
+            <div class="geo-side-heading"><span>LECTURA DEL TERRITORIO</span><strong>San Patricio del Chañar</strong></div>
+            <article class="geo-reading"><small>HIDROLOGÍA · AIC</small><strong id="geo-aic-level">—</strong><span id="geo-aic-flow">Consultando estación Compensador El Chañar</span><a href="https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&amp;z=1840266588" target="_blank" rel="noopener">Abrir estación oficial ↗</a><em id="geo-aic-date">Sin lectura sincronizada</em></article>
+            <article class="geo-reading"><small>METEOROLOGÍA · SMN</small><strong id="geo-weather-count">—</strong><span id="geo-weather-detail">Estaciones cercanas disponibles</span><a href="https://ws.smn.gob.ar/map_items/weather" target="_blank" rel="noopener">Consultar servicio SMN ↗</a><em id="geo-weather-date">Sin lectura sincronizada</em></article>
+            <article class="geo-reading"><small>EXPOSICIÓN TERRITORIAL</small><strong id="geo-exposure-count">—</strong><span id="geo-exposure-detail">Referencias documentales pendientes de georreferenciación</span><em id="geo-exposure-note">No se calculan personas o bienes expuestos sin geometrías validadas.</em></article>
+            <div class="geo-method-note"><strong>Cómo leer este mapa</strong><p>Un foco satelital es una detección térmica, no una confirmación de incendio. Una estación no representa todo el territorio. La red vial de OSM no informa cortes ni transitabilidad en tiempo real.</p></div>
+          </aside>
+        </div>
+        <div class="geo-source-strip">
+          <a href="https://www.aic.gob.ar/sitio/estaciones" target="_blank" rel="noopener">AIC · estaciones y caudales ↗</a>
+          <a href="https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html" target="_blank" rel="noopener">CONAE · geoservicios satelitales ↗</a>
+          <a href="https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC" target="_blank" rel="noopener">IGN · cartografía oficial ↗</a>
+          <a href="https://www.estadisticaneuquen.gob.ar/apps/visor/" target="_blank" rel="noopener">Neuquén · geovisor provincial ↗</a>
+        </div>
       </section>
 
       <section class="section-block emergency-section" id="emergencias">
