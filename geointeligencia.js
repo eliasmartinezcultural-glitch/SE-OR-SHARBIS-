@@ -96,7 +96,10 @@ function renderWeather(payload) {
         : "No hay estaciones cercanas con una observación fechada dentro de los últimos 90 minutos.";
   $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
 }
-function renderHydrology(payload) {\n  // Hidrología AIC se conserva como referencia no horaria, fuera del mapa operativo.\n  if (hydroLayer) hydroLayer.clearLayers();\n}
+function renderHydrology(payload) {
+  // Hidrología AIC se conserva como referencia no horaria, fuera del mapa operativo.
+  if (hydroLayer) hydroLayer.clearLayers();
+}
 function renderExposure(payload) {
   const exposure = payload && payload.exposure || {};
   const zones = Number(exposure.reference_zones_pending_georeference || 0);
