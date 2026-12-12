@@ -117,10 +117,25 @@ function renderEmergencyData(data){
 }
 function renderSpecialSources(data){
  const holder=$("special-source-cards");if(!holder)return;holder.replaceChildren();
+ set("source-directory-count",String((data.sources||[]).length));
  (data.sources||[]).forEach(source=>{
   const a=element("a","special-source-card");a.href=source.url;a.target="_blank";a.rel="noopener";
   a.append(element("strong","",source.name),element("small","",source.use),element("span","",source.domain.replaceAll("_"," ")));
   holder.append(a);
+ });
+}
+function renderCaseStudies(data){
+ const items=data.cases||[];set("case-count",String(items.length));
+ const holder=$("case-cards");if(!holder)return;holder.replaceChildren();
+ items.forEach(item=>{
+  const card=element("article","case-card");
+  const top=element("div","case-card-top");
+  top.append(element("strong","",item.name),element("span","",String(item.year||"")));
+  card.append(top,element("small","",item.place+" · "+item.publisher),element("p","",item.reported_result));
+  const lessons=element("ul","");(item.transferable_lessons||[]).slice(0,3).forEach(x=>lessons.append(element("li","",x)));
+  card.append(lessons);
+  const a=element("a","","Leer fuente original ↗");a.href=item.url;a.target="_blank";a.rel="noopener";card.append(a);
+  holder.append(card);
  });
 }
 function renderAnalytics(data){
@@ -169,7 +184,7 @@ async function refresh(){
    getJSON(api+"/contents/reports?ref=main"),
    getJSON(raw+"data/analitica.json"),
    getJSON(raw+"data/eventos-emergentes.json"),
-   getJSON(raw+"data/fuentes-especializadas.json")
+   getJSON(raw+"data/fuentes-especializadas.json"),\n   getJSON(raw+"data/casos-exito.json")
   ]);
   let connected=false;
   if(results[0].status==="fulfilled"){
@@ -197,7 +212,7 @@ async function refresh(){
   if(results[11].status==="fulfilled")set("report-count",String(Array.isArray(results[11].value)?results[11].value.length:0).padStart(2,"0"));else set("report-count","03");
   if(results[12].status==="fulfilled")renderAnalytics(results[12].value);
   if(results[13].status==="fulfilled")renderEmergencyData(results[13].value);else set("emergency-updated","Registro no disponible");
-  if(results[14].status==="fulfilled")renderSpecialSources(results[14].value);
+  if(results[14].status==="fulfilled")renderSpecialSources(results[14].value);\n  if(results[15].status==="fulfilled")renderCaseStudies(results[15].value);
   notify(connected?"Datos actualizados · monitor verificado.":"Base de conocimiento actualizada; monitor sin verificación.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
