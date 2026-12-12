@@ -23,6 +23,9 @@ def build(items=None, now=None):
         title = clean_text(item.get("title", ""))
         summary = clean_text(item.get("summary", ""))
         tags = classify_emergency(title + " " + summary)
+        locality = item.get("locality_match", "sin_verificar")
+        if not tags and locality in {"confirmada_en_texto", "posible_referencia"}:
+            tags = ["evento_no_clasificado"]
         if not tags:
             continue
         key = item.get("id") or item.get("url") or title
@@ -31,9 +34,9 @@ def build(items=None, now=None):
             "title": title or "Evento sin título",
             "summary": summary[:1000],
             "event_types": tags,
-            "review_priority": "prioritaria" if set(tags) & URGENT_REVIEW else "normal",
+            "review_priority": "prioritaria" if set(tags) & URGENT_REVIEW else ("exploratoria" if "evento_no_clasificado" in tags else "normal"),
             "verification": "pendiente_de_revision_humana",
-            "locality_match": item.get("locality_match", "sin_verificar"),
+            "locality_match": locality,
             "source_name": item.get("publisher") or item.get("feed_name") or "Fuente no identificada",
             "source_url": item.get("url", ""),
             "published": item.get("published", ""),
