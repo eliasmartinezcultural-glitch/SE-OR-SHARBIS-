@@ -39,11 +39,11 @@ EMERGENCY_KEYWORDS = {
     "incendios": ["incendio", "incendios", "humo", "foco de calor", "fuego forestal", "fuego rural", "bomberos"],
     "inundaciones": ["inundacion", "inundaciones", "crecida", "desborde", "anegamiento", "inundado"],
     "meteorologia_severa": ["alerta meteorologica", "temporal", "tormenta", "granizo", "rafaga", "viento extremo", "ola de calor", "ola de frio", "helada", "nevadas", "lluvia intensa"],
-    "servicios_criticos": ["corte de luz", "corte de agua", "corte de gas", "sin energia", "sin agua", "sin conectividad", "caida de telecomunicaciones", "corte de ruta", "ruta intransitable"],
+    "servicios_criticos": ["corte de luz", "corte de agua", "corte de gas", "corte de energia", "corte electrico", "apagon", "sin energia", "sin suministro", "sin agua", "sin conectividad", "caida de telecomunicaciones", "corte de ruta", "ruta intransitable"],
     "incidentes_industriales": ["derrame", "fuga de gas", "explosion", "incidente industrial", "sustancia peligrosa", "contaminacion del agua"],
-    "salud_publica": ["brote", "epidemia", "alerta sanitaria", "intoxicacion masiva", "mortandad animal", "emergencia sanitaria"],
-    "incidentes_viales": ["accidente multiple", "choque multiple", "ruta cortada", "vuelco de camion", "derrumbe", "colapso estructural"],
-    "riesgo_agroambiental": ["sequia", "deficit hidrico", "plaga", "helada tardia", "perdida de cosecha"]
+    "salud_publica": ["brote", "epidemia", "alerta sanitaria", "alerta epidemiologica", "intoxicacion masiva", "mortandad animal", "emergencia sanitaria"],
+    "incidentes_viales": ["accidente", "choque", "colision", "vuelco", "ruta cortada", "corte de ruta", "derrumbe", "colapso estructural"],
+    "riesgo_agroambiental": ["sequia", "deficit hidrico", "plaga", "helada tardia", "perdida de cosecha"],\n    "riesgo_geologico": ["sismo", "terremoto", "deslizamiento"],\n    "ciberincidentes": ["ciberataque", "ransomware", "filtracion de datos", "caida de sistema", "indisponibilidad de plataforma"]
 }
 
 def classify_emergency(text: str) -> list[str]:
