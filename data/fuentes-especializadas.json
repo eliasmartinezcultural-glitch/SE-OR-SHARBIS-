@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_at": "2026-12-12",
   "purpose": "Catálogo de fuentes para investigación y vigilancia multi amenaza. La inclusión de un portal no implica que todos sus datos sean en tiempo real ni que cubran San Patricio del Chañar.",
-  "source_count": 27,
+  "source_count": 29,
   "sources": [
     {
       "id": "portal_datos_nqn",
@@ -246,6 +246,24 @@
       "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional.",
       "source_level": "institucional_o_tecnico",
       "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "epen",
+      "name": "EPEN · Ente Provincial de Energía del Neuquén",
+      "url": "https://www.epen.gov.ar/",
+      "domain": "servicios_criticos",
+      "use": "Información institucional, avisos de cortes programados, mantenimiento, generación y electrificación rural.",
+      "source_level": "institucional",
+      "verification": "Confirmar localidad, zona y hora del aviso; una publicación general no prueba afectación local."
+    },
+    {
+      "id": "epas",
+      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
+      "url": "https://www.epas.gov.ar/",
+      "domain": "servicios_criticos",
+      "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad.",
+      "source_level": "institucional",
+      "verification": "Comprobar si el sistema de San Patricio del Chañar depende del EPAS o de gestión municipal antes de atribuirle un corte."
     }
   ]
 }
