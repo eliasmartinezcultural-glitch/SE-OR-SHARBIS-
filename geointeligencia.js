@@ -3,8 +3,8 @@
 const $ = id => document.getElementById(id);
 const CITY = [-38.625782, -68.298646];
 const AIC = [-38.599587, -68.389558];
-let map, weatherLayer, hydroLayer, satelliteLayer, roadLayer, fallbackLayer;
-let dataCache = null, roadsLoaded = false;
+let map, weatherLayer, hydroLayer, satelliteLayer, roadLayer, assetsLayer, fallbackLayer;
+let dataCache = null, osmLoaded = false;
 
 function safePopup(title, lines) {
   const box = document.createElement("div");
@@ -63,6 +63,7 @@ function initMap() {
     version: "1.1.1", opacity: 0.72, attribution: "CONAE · focos de calor VIIRS"
   });
   roadLayer = L.layerGroup();
+  assetsLayer = L.layerGroup();
   map.on("load", function () {});
   setTimeout(function () { map.invalidateSize(); }, 250);
   return true;
@@ -136,6 +137,7 @@ function renderExposure(payload) {
   $("geo-exposure-count").textContent = "0 activos georreferenciados";
   $("geo-exposure-detail").textContent = zones + " referencias territoriales y " + institutions + " registros institucionales pendientes de ubicación validada.";
   $("geo-exposure-note").textContent = "Sin polígonos oficiales no se estiman habitantes, edificios, chacras ni servicios expuestos.";
+  $("geo-osm-assets").textContent = "Equipamientos comunitarios OSM: " + (assetsLayer ? assetsLayer.getLayers().length : 0) + " · no verificados como inventario oficial.";
 }
 function renderStatus(payload) {
   const statuses = [];
@@ -148,34 +150,56 @@ function renderStatus(payload) {
     ? "Sincronizado " + new Intl.DateTimeFormat("es-AR", { dateStyle: "short", timeStyle: "short", timeZone: "America/Argentina/Buenos_Aires" }).format(new Date(payload.generated_at))
     : "Sin sincronización";
 }
-async function loadRoads() {
-  if (roadsLoaded) return;
-  roadsLoaded = true;
-  $("geo-map-status").textContent = "Consultando red vial comunitaria…";
-  const query = '[out:json][timeout:25];way["highway"](-38.76,-68.50,-38.50,-68.12);out geom;';
+async function loadOSM() {
+  if (osmLoaded) return;
+  osmLoaded = true;
+  $("geo-map-status").textContent = "Consultando caminos y equipamientos OpenStreetMap…";
+  const bbox = "(-38.76,-68.50,-38.50,-68.12)";
+  const query = '[out:json][timeout:35];way["highway"]' + bbox + ';out geom;node["amenity"~"school|hospital|clinic|fire_station|police|community_centre|social_facility|kindergarten"]' + bbox + ';out;way["amenity"~"school|hospital|clinic|fire_station|police|community_centre|social_facility|kindergarten"]' + bbox + ';out center;';
   try {
     const response = await fetch("https://overpass-api.de/api/interpreter?data=" + encodeURIComponent(query));
     if (!response.ok) throw new Error("HTTP " + response.status);
     const payload = await response.json();
-    (payload.elements || []).forEach(way => {
-      const coords = (way.geometry || []).map(p => [p.lat, p.lon]);
-      if (coords.length < 2) return;
-      const highway = String(way.tags && way.tags.highway || "");
-      const major = ["motorway", "trunk", "primary", "secondary", "tertiary"].includes(highway);
-      const line = L.polyline(coords, {
-        color: major ? "#c28a39" : "#8c9d9b", weight: major ? 3 : 1.4,
-        opacity: major ? 0.9 : 0.65
-      });
-      line.bindPopup(safePopup(way.tags && (way.tags.name || way.tags.ref) || "Tramo vial OpenStreetMap", [
-        "Clase cartográfica: " + (highway || "sin clasificar"),
-        "La cartografía no confirma estado, cortes ni transitabilidad."
-      ]));
-      roadLayer.addLayer(line);
+    let roads = 0, assets = 0;
+    (payload.elements || []).forEach(item => {
+      const tags = item.tags || {};
+      if (tags.highway && Array.isArray(item.geometry)) {
+        const coords = item.geometry.map(point => [point.lat, point.lon]);
+        if (coords.length >= 2) {
+          const major = ["motorway", "trunk", "primary", "secondary", "tertiary"].includes(String(tags.highway));
+          const line = L.polyline(coords, {
+            color: major ? "#c28a39" : "#8c9d9b", weight: major ? 3 : 1.4,
+            opacity: major ? 0.9 : 0.65
+          });
+          line.bindPopup(safePopup(tags.name || tags.ref || "Tramo vial OpenStreetMap", [
+            "Clase cartográfica: " + String(tags.highway),
+            "Cartografía comunitaria: no confirma estado, cortes ni transitabilidad."
+          ]));
+          roadLayer.addLayer(line);
+          roads++;
+        }
+      }
+      if (tags.amenity) {
+        const point = item.type === "node" ? { lat: item.lat, lon: item.lon } : item.center;
+        if (point && Number.isFinite(Number(point.lat)) && Number.isFinite(Number(point.lon))) {
+          const marker = L.circleMarker([Number(point.lat), Number(point.lon)], {
+            radius: 6, color: "#6a4d22", weight: 2, fillColor: "#f3c477", fillOpacity: 0.95
+          });
+          marker.bindPopup(safePopup(tags.name || "Equipamiento sin nombre en OSM", [
+            "Tipo mapeado: " + String(tags.amenity),
+            "Referencia OpenStreetMap; verificar existencia, función y ubicación con fuente oficial."
+          ]));
+          assetsLayer.addLayer(marker);
+          assets++;
+        }
+      }
     });
-    $("geo-map-status").textContent = "Red vial OSM: " + (payload.elements || []).length + " tramos cartográficos";
+    $("geo-osm-assets").textContent = "Equipamientos comunitarios OSM: " + assets + " · no verificados como inventario oficial.";
+    $("geo-map-status").textContent = "OpenStreetMap: " + roads + " tramos viales · " + assets + " equipamientos mapeados";
   } catch (error) {
-    $("geo-map-status").textContent = "Red vial externa no disponible; calles visibles en el mapa base.";
-    roadsLoaded = false;
+    $("geo-map-status").textContent = "OpenStreetMap no respondió; se conserva la cartografía base.";
+    $("geo-osm-assets").textContent = "Consulta OSM no disponible. No interpretar como ausencia de equipamientos.";
+    osmLoaded = false;
   }
 }
 async function refresh() {
@@ -202,9 +226,15 @@ function bindControls() {
   $("layer-satellite").addEventListener("change", e => e.target.checked ? map.addLayer(satelliteLayer) : map.removeLayer(satelliteLayer));
   $("layer-roads").addEventListener("change", async e => {
     if (e.target.checked) {
-      await loadRoads();
+      await loadOSM();
       if (roadLayer.getLayers().length) map.addLayer(roadLayer);
     } else map.removeLayer(roadLayer);
+  });
+  $("layer-assets").addEventListener("change", async e => {
+    if (e.target.checked) {
+      await loadOSM();
+      if (assetsLayer.getLayers().length) map.addLayer(assetsLayer);
+    } else map.removeLayer(assetsLayer);
   });
   $("geo-refresh").addEventListener("click", refresh);
 }
