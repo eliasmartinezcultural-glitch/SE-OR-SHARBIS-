@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "localidad_prioritaria": "San Patricio del Chañar",
   "region_comparativa": [
     "Neuquén",
@@ -206,6 +206,58 @@
       "url": "https://news.google.com/rss/search?q=%22San%20Patricio%20del%20Cha%C3%B1ar%22%20(caminos%20rurales%20OR%20transporte%20rural%20OR%20colectivo%20OR%20internet%20rural%20OR%20conectividad)%20when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
       "tipo": "agregador_rss",
       "confiabilidad_inicial": "media; agregador de descubrimiento, verificar publicador original"
+    },
+    {
+      "id": "news_emergency_local",
+      "nombre": "Emergencias y eventos críticos en San Patricio del Chañar",
+      "url": "https://news.google.com/rss/search?q=%22San+Patricio+del+Cha%C3%B1ar%22+(incendio+OR+humo+OR+bomberos+OR+emergencia+OR+evacuaci%C3%B3n+OR+inundaci%C3%B3n+OR+tormenta+OR+corte+OR+derrame)+when%3A6m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "emergencias",
+        "incendios",
+        "eventos_criticos"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Canal de descubrimiento, no fuente de alerta oficial. Toda señal requiere confirmación de la autoridad competente."
+    },
+    {
+      "id": "news_emergency_neuquen",
+      "nombre": "Emergencias y protección civil en Neuquén",
+      "url": "https://news.google.com/rss/search?q=Neuqu%C3%A9n+(incendio+OR+inundaci%C3%B3n+OR+temporal+OR+evacuaci%C3%B3n+OR+derrame+OR+emergencia+OR+alerta)+when%3A3m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "emergencias",
+        "proteccion_civil",
+        "amenazas_regionales"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Vigilancia regional para detectar eventos que puedan tener efectos indirectos en Chañar. No prueba afectación local."
+    },
+    {
+      "id": "news_fire_risk_patagonia",
+      "nombre": "Incendios rurales y forestales en Patagonia",
+      "url": "https://news.google.com/rss/search?q=Patagonia+(incendio+forestal+OR+incendio+rural+OR+foco+de+calor+OR+riesgo+de+incendio)+when%3A3m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "incendios",
+        "ambiente",
+        "riesgo_regional"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Contexto regional. Un evento en Patagonia no implica riesgo inmediato para San Patricio del Chañar."
+    },
+    {
+      "id": "news_weather_hazards",
+      "nombre": "Alertas y fenómenos meteorológicos en Neuquén",
+      "url": "https://news.google.com/rss/search?q=Neuqu%C3%A9n+(alerta+meteorol%C3%B3gica+OR+viento+OR+granizo+OR+lluvia+OR+nevadas+OR+ola+de+calor+OR+helada)+when%3A3m&hl=es-419&gl=AR&ceid=AR:es-419",
+      "tipo": "agregador_rss",
+      "temas": [
+        "meteorologia",
+        "amenazas",
+        "clima"
+      ],
+      "confiabilidad_inicial": "baja_para_confirmar_hechos",
+      "nota": "Para descubrir publicaciones; las alertas vigentes se consultan directamente en SMN y AIC."
     }
   ],
   "fuentes_documentales": [
@@ -725,6 +777,9 @@
     "no_publicar_datos_personales": true,
     "requerir_verificacion_de_fuente_original": true,
     "no_afirmar_inexistencia_de_software_sin_auditoria": true,
-    "separar_hecho_indicio_hipotesis": true
-  }
+    "separar_hecho_indicio_hipotesis": true,
+    "vigilancia_multiamenaza": true,
+    "eventos_emergentes": "La detección automática genera señales para revisión; nunca declara emergencias ni reemplaza alertas oficiales."
+  },
+  "updated_at": "2026-12-12"
 }
