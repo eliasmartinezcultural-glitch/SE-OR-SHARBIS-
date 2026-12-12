@@ -70,7 +70,7 @@ function initMap() {
 }
 function renderWeather(payload) {
   weatherLayer.clearLayers();
-  const items = payload && payload.weather && payload.weather.items || [];
+  const items = (payload && payload.weather && payload.weather.items || []).filter(item => item.fresh === true);
   items.forEach(item => {
     const marker = L.circleMarker([item.lat, item.lon], {
       radius: 6, color: "#164c70", weight: 2, fillColor: "#68b9e8", fillOpacity: 0.9
@@ -88,21 +88,7 @@ function renderWeather(payload) {
     ].filter(Boolean)));
     weatherLayer.addLayer(marker);
   });
-  const forecasts = payload && payload.forecast && payload.forecast.items || [];
-  forecasts.forEach(item => {
-    const lat = Number(item.lat), lon = Number(item.lon);
-    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return;
-    const w = item.weather || {};
-    const lines = [];
-    if (w.morning_temp != null) lines.push("Mañana: " + number(w.morning_temp, 0) + " °C · " + (w.morning_desc || ""));
-    if (w.afternoon_temp != null) lines.push("Tarde: " + number(w.afternoon_temp, 0) + " °C · " + (w.afternoon_desc || ""));
-    const forecastMarker = L.circleMarker([lat, lon], {
-      radius: 7, color: "#7b5720", weight: 2, fillColor: "#f3b65f", fillOpacity: 0.9
-    });
-    forecastMarker.bindPopup(safePopup("Pronóstico SMN · " + (item.name || "localidad"), lines.length ? lines : ["Pronóstico sin detalle legible."]));
-    weatherLayer.addLayer(forecastMarker);
-  });
-  $("geo-weather-count").textContent = String(items.length) + " estaciones cercanas" + (forecasts.length ? " · pronóstico local disponible" : "");
+  $("geo-weather-count").textContent = String(items.length) + " muestras horarias vigentes";
   const weatherStatus = payload && payload.weather && payload.weather.status;
   $("geo-weather-detail").textContent = items.length
     ? "La más próxima: " + items[0].name + " · " + number(items[0].distance_km, 1) + " km. No equivale a medición dentro de la localidad."
@@ -110,14 +96,14 @@ function renderWeather(payload) {
       ? "El servicio SMN no respondió en la última sincronización. No interpretar esto como ausencia de fenómenos."
       : weatherStatus === "stale"
         ? "Se conserva una lectura anterior; verificar su antigüedad antes de usarla."
-        : "El servicio no devolvió estaciones próximas en el radio consultado.";
+        : "No hay estaciones cercanas con una observación fechada dentro de los últimos 90 minutos.";
   $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
 }
 function renderHydrology(payload) {
   hydroLayer.clearLayers();
   const reading = payload && payload.hydrology && payload.hydrology.reading;
   const marker = L.circleMarker(AIC, { radius: 8, color: "#075b55", weight: 2, fillColor: "#5ed5c2", fillOpacity: 0.95 });
-  const lines = ["Estación AIC · ubicación publicada."];
+  const lines = ["Dato complementario AIC · frecuencia no horaria acreditada. No integra las muestras operativas."];
   if (reading && reading.level_m != null) lines.push("Altura: " + number(reading.level_m, 2) + " m");
   if (reading && reading.mean_daily_flow_m3s != null) lines.push("Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s");
   if (reading && reading.source_updated) lines.push("Última actualización publicada: " + reading.source_updated);
@@ -128,7 +114,7 @@ function renderHydrology(payload) {
   $("geo-aic-flow").textContent = reading && reading.mean_daily_flow_m3s != null
     ? "Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s"
     : "No hay lectura sincronizada disponible.";
-  $("geo-aic-date").textContent = reading && reading.source_updated ? "Actualización de la fuente: " + reading.source_updated : "Consultar el registro oficial antes de interpretar.";
+  $("geo-aic-date").textContent = reading && reading.source_updated ? "Dato complementario · última fecha publicada: " + reading.source_updated : "Sin fecha publicada; consultar el registro oficial.";
 }
 function renderExposure(payload) {
   const exposure = payload && payload.exposure || {};
@@ -143,7 +129,7 @@ function renderStatus(payload) {
   const statuses = [];
   ["weather", "hydrology"].forEach(key => {
     const item = payload && payload[key];
-    statuses.push(key === "weather" ? "SMN: " + (item && item.status || "s/d") : "AIC: " + (item && item.status || "s/d"));
+    statuses.push(key === "weather" ? "SMN horario: " + (item && item.status || "s/d") : "AIC complementario (no horario)");
   });
   $("geo-map-status").textContent = statuses.join(" · ");
   $("geo-updated").textContent = payload && payload.generated_at
