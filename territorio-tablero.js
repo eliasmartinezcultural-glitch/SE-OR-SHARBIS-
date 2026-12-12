@@ -73,7 +73,7 @@ function render(data,geo){
    "SMN · estación",item.observed_at,w.source_url||"https://ws.smn.gob.ar/map_items/weather");
  });
  if(!cards.length)cards.push(featuredCard("Observaciones meteorológicas","Sin muestra horaria vigente",w.status==="stale"?"ATRASADO":"SIN DATO","missing",
-  w.error?"El servicio SMN no respondió: "+w.error:"No hay estaciones cercanas con una marca temporal verificable de hasta 90 minutos. No se interpreta como ausencia de fenómenos.",
+  w.error?"El servicio SMN no respondió: "+w.error:"No hay estaciones cercanas con una marca temporal verificable de hasta 75 minutos. No se interpreta como ausencia de fenómenos.",
   "SMN · estaciones",fmtDate(w.retrieved_at),w.source_url||"https://ws.smn.gob.ar/map_items/weather"));
  $("live-featured").innerHTML=cards.join("");
 }
