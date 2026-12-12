@@ -97,7 +97,7 @@ def parse_observation_time(value):
         return None
 
 
-def age_weather_items(items, now=None, max_age_minutes=90):
+def age_weather_items(items, now=None, max_age_minutes=75):
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
         now = now.replace(tzinfo=timezone.utc)
@@ -113,7 +113,7 @@ def age_weather_items(items, now=None, max_age_minutes=90):
     return result
 
 
-def parse_weather(payload, city=CITY, radius_km=150, now=None, max_age_minutes=90):
+def parse_weather(payload, city=CITY, radius_km=150, now=None, max_age_minutes=75):
     if not isinstance(payload, list):
         raise ValueError("La respuesta meteorológica no es una lista.")
     result = []
@@ -198,7 +198,7 @@ def main():
         "generated_at": now,
         "locality": CITY,
         "method": "Monitoreo horario de observaciones medidas. Solo se consideran estaciones cercanas con marca temporal verificable; pronósticos y datos de frecuencia diaria quedan fuera de las lecturas operativas.",
-        "hourly_rule": {"max_age_minutes": 90, "future_tolerance_minutes": 5, "territory_radius_km": 150},
+        "hourly_rule": {"max_age_minutes": 75, "future_tolerance_minutes": 5, "territory_radius_km": 150},
         "weather": {"status": "unavailable", "items": [], "fresh_count": 0, "stale_count": 0,
                     "source_url": SMN_URL, "retrieved_at": None, "error": None},
         "forecast": {"status": "excluded_non_observation", "items": [],
