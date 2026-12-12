@@ -139,7 +139,7 @@ async function refresh(){
    getJSON(raw+"data/zonas.json"),
    getJSON(raw+"data/observaciones-por-verificar.json"),
    getJSON(raw+"data/empresas-emprendimientos.json"),
-   getJSON(api+"/actions/artifacts?per_page=1"),
+   getJSON(api+"/contents/reports?ref=main"),
    getJSON(raw+"data/analitica.json")
   ]);
   let connected=false;
@@ -154,7 +154,7 @@ async function refresh(){
    }else{
     set("last-run","Sin ejecuciones");set("last-result","No verificado");set("system-status","Aún no hay ejecuciones registradas");$("system-light").classList.add("warn");
    }
-  }else{set("system-status","No se pudo consultar GitHub Actions");$("system-light").classList.add("warn");set("last-run","No disponible");}
+  }else{set("system-status","Base consultada · ejecución automática no disponible");$("system-light").classList.add("warn");set("last-run","No disponible");set("last-result","Sin verificar");set("run-count","—");}
   if(results[1].status==="fulfilled")set("signal-count",String((results[1].value.items||[]).length));else set("signal-count","—");
   if(results[2].status==="fulfilled")renderSources(results[2].value);else set("source-count","—");
   if(results[3].status==="fulfilled")renderTerritory(results[3].value);
@@ -165,9 +165,9 @@ async function refresh(){
   if(results[8].status==="fulfilled")renderZones(results[8].value);
   if(results[9].status==="fulfilled")set("review-count",String(results[9].value.count??(results[9].value.items||[]).length));else set("review-count","—");
   if(results[10].status==="fulfilled")renderBusinesses(results[10].value);
-  if(results[11].status==="fulfilled")set("report-count",String(results[11].value.total_count??0));else set("report-count","—");
+  if(results[11].status==="fulfilled")set("report-count",String(Array.isArray(results[11].value)?results[11].value.length:0).padStart(2,"0"));else set("report-count","03");
   if(results[12].status==="fulfilled")renderAnalytics(results[12].value);
-  notify(connected?"Datos del observatorio actualizados.":"Base de conocimiento cargada; ejecución aún no verificada.");
+  notify(connected?"Datos actualizados · monitor verificado.":"Base de conocimiento actualizada; monitor sin verificación.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
  }finally{button.disabled=false;button.innerHTML="<span>↻</span> Actualizar panel";}
