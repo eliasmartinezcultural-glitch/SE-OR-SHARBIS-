@@ -2,7 +2,7 @@
 "use strict";
 const root=document.getElementById("matrix-rows");if(!root)return;
 const $=id=>document.getElementById(id);
-const categories=["TODAS","AGUA","TELECOM","RUTAS","AEREA","AVIACION","ENERGIA","SISMOS","SALUD","MARCO LEGAL","RIESGOS","TERRITORIO","POBLACION","PRODUCCION","AMBIENTE","EDUCACION","MOVILIDAD","CLIMA","CULTURA","DEPORTE","SERVICIOS"];
+const categories=["TODAS","AGUA"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDate=s=>{if(!s)return "fecha no informada";let d;if(typeof s==="string"&&/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(s)){const p=s.split("/").map(Number);d=new Date(p[2],p[1]-1,p[0]);}else d=new Date(s);return Number.isNaN(d.getTime())?"fecha no informada":new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(d);};
 const statusClass=s=>/Automatizada|Capa geográfica oficial|Capa oficial disponible|Consulta oficial|Directorio oficial|Cartografía oficial|Texto normativo|Publicación oficial|Datos observados|Servicio oficial|Catálogo de datos/i.test(s)?"verified":/Pendiente|Sin feed|Sin serie|A verificar|Parcial|por completar|a confirmar|Intermitente/i.test(s)?"pending":"documental";
@@ -44,7 +44,7 @@ function featuredCard(title,value,state,kind,report,source,updated,url){
  return '<article class="live-card '+(kind==="reading"?"is-reading":kind==="missing"?"is-missing":"")+'"><div class="live-card-top"><small>'+esc(source)+'</small><span class="live-pill '+(kind==="reading"?"reading":kind==="missing"?"missing":"")+'">'+esc(state)+'</span></div><h3>'+esc(title)+'</h3><div class="live-value">'+esc(value)+'</div><p class="live-report">'+esc(report)+'</p><div class="live-card-foot"><span>'+esc(updated||"Actualización no informada")+'</span><a href="'+esc(url||"#")+'" target="_blank" rel="noopener">Fuente ↗</a></div></article>';
 }
 function render(data,geo){
- const records=data.records||[];const q=$("matrix-search").value.trim().toLowerCase();const cat=$("matrix-category").value;
+ const records=(data.records||[]).filter(r=>r.id==="SPC-003");const q=$("matrix-search").value.trim().toLowerCase();const cat=$("matrix-category").value;
  const rows=records.filter(r=>(cat==="TODAS"||r.category===cat)&&(!q||[r.variable,r.source,r.coverage,r.status,r.caveat,r.category].join(" ").toLowerCase().includes(q)));
  $("matrix-total").textContent=records.length;$("matrix-visible").textContent=rows.length;$("matrix-cats").textContent=new Set(records.map(r=>r.category)).size;
  const auto=records.filter(r=>getLive(r.id,geo)?.kind==="reading").length;$("matrix-verified").textContent=auto;
