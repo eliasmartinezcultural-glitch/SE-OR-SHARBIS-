@@ -28,6 +28,7 @@
       <div class="side-label">CENTRO DE MANDO</div>
       <nav class="navigation">
         <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama</a>
+        <a class="nav-link" href="#situacion-actual"><b class="nav-icon">◉</b> Situación actual</a>
         <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
         <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>
         <a class="nav-link" href="#mapa-territorial"><b class="nav-icon">⌖</b> Mapa territorial</a>
@@ -78,7 +79,20 @@
         <div class="status-item"><small>RESULTADO</small><strong id="last-result">—</strong></div>
       </section>
 
-      <section class="section-block geo-section" id="mapa-territorial">
+      <section class="section-block live-overview" id="situacion-actual">
+  <div class="section-heading"><div><div class="section-kicker">PANTALLAZO TERRITORIAL · DATOS VERIFICABLES</div><h2>Situación de San Patricio del Chañar</h2></div><span class="section-note" id="live-updated">Leyendo datos locales…</span></div>
+  <p class="live-lead">Una lectura rápida de lo que las fuentes permiten afirmar ahora. Si una fuente no responde, se muestra como dato no disponible: nunca como ausencia de riesgo.</p>
+  <div class="live-kpis" id="live-kpis">
+    <article><small>VARIABLES CATALOGADAS</small><strong id="live-total">—</strong><span>Base territorial</span></article>
+    <article><small>LECTURAS AUTOMÁTICAS</small><strong id="live-readings">—</strong><span>Mediciones recibidas</span></article>
+    <article><small>FUENTES SIN RESPUESTA</small><strong id="live-unavailable">—</strong><span>Conexiones no disponibles</span></article>
+    <article><small>ÁMBITO DE ANÁLISIS</small><strong class="live-place">1 LOCALIDAD</strong><span>San Patricio del Chañar</span></article>
+  </div>
+  <div class="live-featured-head"><div><strong>Lecturas prioritarias</strong><span>Valores publicados por las fuentes, sin umbrales inventados.</span></div><span class="live-legend">ESTADO + VALOR + MICROREPORTE</span></div>
+  <div class="live-featured" id="live-featured"><div class="matrix-loading">Preparando lecturas…</div></div>
+</section>
+
+<section class="section-block geo-section" id="mapa-territorial">
         <div class="section-heading"><div><div class="section-kicker">INTELIGENCIA GEOGRÁFICA · 01</div><h2>Territorio, señales y exposición</h2></div><span class="section-note" id="geo-updated">Preparando conexiones…</span></div>
         <div class="geo-intro"><strong>Un mapa para relacionar lo que ocurre con el territorio.</strong><span>Capas meteorológicas, hidrológicas, satelitales y viales. La exposición se calcula únicamente cuando existen ubicaciones y límites confiables.</span></div>
         <div class="geo-dashboard">
@@ -118,7 +132,7 @@
       <section class="section-block" id="matriz-territorial">
         <div class="section-heading"><div><div class="section-kicker">OBSERVATORIO LOCAL · CATÁLOGO MAESTRO</div><h2>Información de San Patricio del Chañar</h2></div><span class="section-note" id="matrix-updated">Cargando fuentes…</span></div>
         <div class="matrix-intro"><strong>Todo en fichas pequeñas. Una fuente, una variable, una lectura.</strong><span>Buscá una palabra o elegí un área. Cada ficha te muestra qué dato interesa, quién lo publica, si está disponible y qué falta verificar. El territorio de trabajo es exclusivamente San Patricio del Chañar.</span></div>
-        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES Y FUENTES</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>FUENTES OPERATIVAS / OFICIALES</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>FICHAS EN PANTALLA</small><strong id="matrix-visible">—</strong></div></div>
+        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES Y FUENTES</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>FICHAS CON LECTURA AUTOMÁTICA</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>FICHAS EN PANTALLA</small><strong id="matrix-visible">—</strong></div></div>
         <div class="matrix-tools"><input id="matrix-search" type="search" placeholder="Buscar agua, sismos, hospital, carta orgánica, fibra…"><select id="matrix-category" aria-label="Filtrar por área temática"><option value="TODAS">Todas las áreas</option></select></div>
         <div class="matrix-grid" id="matrix-rows" aria-live="polite"><div class="matrix-loading">Preparando fichas territoriales…</div></div>
         <div class="matrix-footnote" id="matrix-count-label">Cada ficha diferencia dato operativo, fuente oficial, antecedente documental y dato pendiente. Las fuentes de escala provincial o nacional solo se usan cuando permiten identificar información válida para San Patricio del Chañar.</div>
