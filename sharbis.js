@@ -216,6 +216,7 @@ async function refresh(){
   if(results[13].status==="fulfilled")renderEmergencyData(results[13].value);else set("emergency-updated","Registro no disponible");
   if(results[14].status==="fulfilled")renderSpecialSources(results[14].value);
   if(results[15].status==="fulfilled")renderCaseStudies(results[15].value);
+  if(window.SharbisGeo && typeof window.SharbisGeo.refresh==="function")await window.SharbisGeo.refresh();
   notify(connected?"Datos actualizados · monitor verificado.":"Base de conocimiento actualizada; monitor sin verificación.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
