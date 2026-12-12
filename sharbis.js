@@ -106,8 +106,9 @@ function renderEmergencyData(data){
  items.slice(0,8).forEach(item=>{
   const card=element("article","emergency-item");
   const head=element("div","emergency-item-head");
-  head.append(element("strong","",item.title),element("span",item.review_priority==="prioritaria"?"emergency-priority":"emergency-normal",item.review_priority==="prioritaria"?"REVISIÓN PRIORITARIA":"REVISIÓN"));
-  const meta=element("small","",((item.event_types||[]).join(" · ").replaceAll("_"," "))+" · "+(item.source_name||"Fuente no identificada")+" · "+(item.published||"fecha no informada"));
+  const label=item.review_priority==="prioritaria"?"ATENCIÓN PRIORITARIA":item.record_type==="oportunidad"?"OPORTUNIDAD":item.review_priority==="exploratoria"?"SEÑAL NUEVA":"REVISIÓN";
+  head.append(element("strong","",item.title),element("span",item.review_priority==="prioritaria"?"emergency-priority":"emergency-normal",label));
+  const meta=element("small","",((item.event_types||[]).concat(item.opportunity_signals||[]).join(" · ").replaceAll("_"," "))+" · "+(item.source_name||"Fuente no identificada")+" · "+(item.published||"fecha no informada"));
   const note=element("p","",item.summary||"Sin extracto disponible.");
   const foot=element("div","emergency-item-foot");
   foot.append(element("span","",item.locality_match==="confirmada_en_texto"?"Localidad mencionada en el texto":"Alcance local pendiente"),element("span","","No verificado"));
