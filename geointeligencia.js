@@ -96,23 +96,7 @@ function renderWeather(payload) {
         : "No hay estaciones cercanas con una observación fechada dentro de los últimos 90 minutos.";
   $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
 }
-function renderHydrology(payload) {
-  hydroLayer.clearLayers();
-  const reading = payload && payload.hydrology && payload.hydrology.reading;
-  const marker = L.circleMarker(AIC, { radius: 8, color: "#075b55", weight: 2, fillColor: "#5ed5c2", fillOpacity: 0.95 });
-  const lines = ["Dato complementario AIC · frecuencia no horaria acreditada. No integra las muestras operativas."];
-  if (reading && reading.level_m != null) lines.push("Altura: " + number(reading.level_m, 2) + " m");
-  if (reading && reading.mean_daily_flow_m3s != null) lines.push("Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s");
-  if (reading && reading.source_updated) lines.push("Última actualización publicada: " + reading.source_updated);
-  if (!reading) lines.push("Lectura no sincronizada; abrir fuente oficial.");
-  marker.bindPopup(safePopup("Compensador El Chañar", lines));
-  hydroLayer.addLayer(marker);
-  $("geo-aic-level").textContent = reading && reading.level_m != null ? number(reading.level_m, 2) + " m" : "Sin lectura";
-  $("geo-aic-flow").textContent = reading && reading.mean_daily_flow_m3s != null
-    ? "Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s"
-    : "No hay lectura sincronizada disponible.";
-  $("geo-aic-date").textContent = reading && reading.source_updated ? "Dato complementario · última fecha publicada: " + reading.source_updated : "Sin fecha publicada; consultar el registro oficial.";
-}
+function renderHydrology(payload) {\n  // Hidrología AIC se conserva como referencia no horaria, fuera del mapa operativo.\n  if (hydroLayer) hydroLayer.clearLayers();\n}
 function renderExposure(payload) {
   const exposure = payload && payload.exposure || {};
   const zones = Number(exposure.reference_zones_pending_georeference || 0);
@@ -123,12 +107,8 @@ function renderExposure(payload) {
   $("geo-osm-assets").textContent = "Equipamientos comunitarios OSM: " + (assetsLayer ? assetsLayer.getLayers().length : 0) + " · no verificados como inventario oficial.";
 }
 function renderStatus(payload) {
-  const statuses = [];
-  ["weather", "hydrology"].forEach(key => {
-    const item = payload && payload[key];
-    statuses.push(key === "weather" ? "SMN horario: " + (item && item.status || "s/d") : "AIC complementario (no horario)");
-  });
-  $("geo-map-status").textContent = statuses.join(" · ");
+  const item = payload && payload.weather;
+  $("geo-map-status").textContent = "SMN horario: " + (item && item.status || "s/d");
   $("geo-updated").textContent = payload && payload.generated_at
     ? "Sincronizado " + new Intl.DateTimeFormat("es-AR", { dateStyle: "short", timeStyle: "short", timeZone: "America/Argentina/Buenos_Aires" }).format(new Date(payload.generated_at))
     : "Sin sincronización";
@@ -205,22 +185,10 @@ async function refresh() {
   }
 }
 function bindControls() {
-  $("layer-weather").addEventListener("change", e => e.target.checked ? map.addLayer(weatherLayer) : map.removeLayer(weatherLayer));
-  $("layer-hydro").addEventListener("change", e => e.target.checked ? map.addLayer(hydroLayer) : map.removeLayer(hydroLayer));
-  $("layer-satellite").addEventListener("change", e => e.target.checked ? map.addLayer(satelliteLayer) : map.removeLayer(satelliteLayer));
-  $("layer-roads").addEventListener("change", async e => {
-    if (e.target.checked) {
-      await loadOSM();
-      if (roadLayer.getLayers().length) map.addLayer(roadLayer);
-    } else map.removeLayer(roadLayer);
-  });
-  $("layer-assets").addEventListener("change", async e => {
-    if (e.target.checked) {
-      await loadOSM();
-      if (assetsLayer.getLayers().length) map.addLayer(assetsLayer);
-    } else map.removeLayer(assetsLayer);
-  });
-  $("geo-refresh").addEventListener("click", refresh);
+  const weatherControl = $("layer-weather");
+  if (weatherControl) weatherControl.addEventListener("change", e => e.target.checked ? map.addLayer(weatherLayer) : map.removeLayer(weatherLayer));
+  const refreshButton = $("geo-refresh");
+  if (refreshButton) refreshButton.addEventListener("click", refresh);
 }
 if (initMap()) {
   bindControls();
