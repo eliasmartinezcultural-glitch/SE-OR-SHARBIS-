@@ -74,14 +74,34 @@ function renderWeather(payload) {
     const marker = L.circleMarker([item.lat, item.lon], {
       radius: 6, color: "#164c70", weight: 2, fillColor: "#68b9e8", fillOpacity: 0.9
     });
+    let observed = "Hora de observación no informada por el registro.";
+    if (item.updated != null) {
+      const stamp = Number(item.updated);
+      observed = "Actualización del servicio: " + (Number.isFinite(stamp) && stamp > 1000000000
+        ? new Date(stamp * 1000).toLocaleString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" })
+        : String(item.updated));
+    }
     marker.bindPopup(safePopup(item.name || "Estación SMN", [
       item.distance_km != null ? "Distancia aproximada: " + number(item.distance_km, 1) + " km" : "",
-      weatherText(item.weather),
-      item.updated ? "Marca temporal del servicio: " + item.updated : "Hora de observación no informada por el registro."
+      weatherText(item.weather), observed
     ].filter(Boolean)));
     weatherLayer.addLayer(marker);
   });
-  $("geo-weather-count").textContent = String(items.length) + " estaciones cercanas";
+  const forecasts = payload && payload.forecast && payload.forecast.items || [];
+  forecasts.forEach(item => {
+    const lat = Number(item.lat), lon = Number(item.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return;
+    const w = item.weather || {};
+    const lines = [];
+    if (w.morning_temp != null) lines.push("Mañana: " + number(w.morning_temp, 0) + " °C · " + (w.morning_desc || ""));
+    if (w.afternoon_temp != null) lines.push("Tarde: " + number(w.afternoon_temp, 0) + " °C · " + (w.afternoon_desc || ""));
+    const forecastMarker = L.circleMarker([lat, lon], {
+      radius: 7, color: "#7b5720", weight: 2, fillColor: "#f3b65f", fillOpacity: 0.9
+    });
+    forecastMarker.bindPopup(safePopup("Pronóstico SMN · " + (item.name || "localidad"), lines.length ? lines : ["Pronóstico sin detalle legible."]));
+    weatherLayer.addLayer(forecastMarker);
+  });
+  $("geo-weather-count").textContent = String(items.length) + " estaciones cercanas" + (forecasts.length ? " · pronóstico local disponible" : "");
   $("geo-weather-detail").textContent = items.length
     ? "La más próxima: " + items[0].name + " · " + number(items[0].distance_km, 1) + " km. No equivale a medición dentro de la localidad."
     : "El servicio no devolvió estaciones próximas en el radio consultado.";
