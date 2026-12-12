@@ -92,8 +92,8 @@ function renderWeather(payload) {
     : weatherStatus === "unavailable"
       ? "El servicio SMN no respondió en la última sincronización. No interpretar esto como ausencia de fenómenos."
       : weatherStatus === "stale"
-        ? "Se conserva una lectura anterior; verificar su antigüedad antes de usarla."
-        : "No hay estaciones cercanas con una observación fechada dentro de los últimos 90 minutos.";
+        ? "La última muestra superó la ventana de 75 minutos y no se presenta como vigente."
+        : "No hay estaciones cercanas con una observación fechada dentro de los últimos 75 minutos.";
   $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
 }
 function renderHydrology(payload) {
