@@ -15,6 +15,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="sharbis.js" defer></script>
   <script src="geointeligencia.js" defer></script>
+  <script src="territorio-tablero.js" defer></script>
 </head>
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
@@ -110,6 +111,16 @@
           <a href="https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC" target="_blank" rel="noopener">IGN · cartografía oficial ↗</a>
           <a href="https://www.estadisticaneuquen.gob.ar/apps/visor/" target="_blank" rel="noopener">Neuquén · geovisor provincial ↗</a>
         </div>
+      </section>
+
+
+      <section class="section-block" id="matriz-territorial">
+        <div class="section-heading"><div><div class="section-kicker">OBSERVATORIO LOCAL · MATRIZ MAESTRA</div><h2>Todo el territorio, en una sola vista</h2></div><span class="section-note" id="matrix-updated">Cargando catálogo…</span></div>
+        <div class="matrix-intro"><strong>Una matriz para encontrar información sin recorrer todo SHARBIS.</strong><span>Variables de agua, telecomunicaciones, rutas, líneas eléctricas, energía, población, producción, ambiente y servicios. Cada fila identifica su fuente, cobertura real, estado de disponibilidad y limitaciones. El foco es exclusivamente San Patricio del Chañar.</span></div>
+        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES CATALOGADAS</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>FUENTES / CAPAS OPERATIVAS O DESCARGABLES</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>RESULTADOS DEL FILTRO</small><strong id="matrix-visible">—</strong></div></div>
+        <div class="matrix-tools"><input id="matrix-search" type="search" placeholder="Buscar: canales, antenas, fibra, rutas, población…"><select id="matrix-category" aria-label="Filtrar por área temática"><option>Todas las áreas</option></select></div>
+        <div class="matrix-table-wrap"><table class="matrix-table"><thead><tr><th>ÁREA</th><th>VARIABLE A OBSERVAR</th><th>FUENTE Y COBERTURA</th><th>ESTADO Y LÍMITE DEL DATO</th><th>ACCESO</th></tr></thead><tbody id="matrix-rows"><tr><td colspan="5">Cargando catálogo de variables…</td></tr></tbody></table></div>
+        <div class="matrix-footnote" id="matrix-count-label">El catálogo diferencia mediciones locales, capas geográficas, estadísticas censales y antecedentes documentales. “Pendiente” significa que todavía falta obtener, validar o georreferenciar el dato; no significa que el fenómeno no exista.</div>
       </section>
 
       <section class="section-block emergency-section" id="emergencias">
