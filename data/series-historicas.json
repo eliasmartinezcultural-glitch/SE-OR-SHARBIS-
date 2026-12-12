@@ -5,7 +5,7 @@
     {
       "date": "2026-12-11",
       "active_signals": 39,
-      "review_items": 120,
+      "review_items": 114,
       "archived_signals": 76,
       "topics": [
         {
@@ -43,6 +43,10 @@
         {
           "topic": "gestion_digital",
           "count": 5
+        },
+        {
+          "topic": "emergencias",
+          "count": 1
         },
         {
           "topic": "economia_microempresas",

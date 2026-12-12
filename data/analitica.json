@@ -3,10 +3,10 @@
   "generated_on": "2026-12-11",
   "method": "Conteos descriptivos sobre registros documentados; no son estimaciones de demanda ni de población afectada.",
   "inventory": {
-    "rss_channels": 21,
+    "rss_channels": 25,
     "documentary_sources": 40,
     "active_signals": 39,
-    "review_items": 120,
+    "review_items": 114,
     "archived_signals": 76,
     "opportunities": 8,
     "projects": 19,
@@ -51,6 +51,10 @@
     {
       "topic": "gestion_digital",
       "count": 5
+    },
+    {
+      "topic": "emergencias",
+      "count": 1
     },
     {
       "topic": "economia_microempresas",

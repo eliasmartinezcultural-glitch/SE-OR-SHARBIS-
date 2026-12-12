@@ -1,54 +1,159 @@
-# SEÑOR SHARBIS — Estado del observatorio y base territorial
-**Corte documental:** 11 de diciembre de 2026  
-**Última ejecución verificada antes de esta ampliación:** GitHub Actions #55, exitosa, con 11/11 canales anteriores respondiendo.  
-**Estado de la nueva arquitectura:** cambios cargados en main; pendiente la primera ejecución programada de los 21 canales y del nuevo validador/analizador.
+# SEÑOR SHARBIS — Parte de vigilancia
 
-## Inventario estructurado
-- 21 canales RSS temáticos de descubrimiento (Google News; no son 21 medios independientes).
-- 40 fuentes documentales registradas: municipio, Provincia, INDEC, COPADE, boletines, medios y entidades.
-- 37 hechos territoriales con fuente, fecha, tipo de evidencia, confianza y límites.
-- 8 oportunidades de investigación con alternativas existentes, usuarios, riesgos y próximos pasos.
-- 25 registros institucionales históricos o semilla, sujetos a verificación actual.
-- 24 indicadores con unidad, año, geografía y estado.
-- 19 proyectos y obras con etapa y próximo control.
-- 8 actores productivos, emprendimientos y espacios.
-- 7 sectores económicos, 6 referencias territoriales y 16 dominios de investigación.
-- 19 tareas priorizadas de investigación.
-- 7 dimensiones de evaluación: evidencia, problema, alternativas, usuarios, economía, tecnología e impacto territorial.
+- Ejecución UTC: 2026-12-12T01:37:38+00:00
+- Territorio prioritario: San Patricio del Chañar
+- Fuentes RSS consultadas: 25
+- Fuentes que respondieron: 25
+- Fuentes con errores: 0
+- Publicaciones recibidas: 0
+- Señales locales confirmadas en texto: 0
+- Nuevos resultados pendientes de revisión: 0
+- Elementos actualmente en bandeja de revisión: 114
+- Ventana de actualidad: últimos 180 días
+- Publicaciones antiguas omitidas: 0
+- Publicaciones policiales/accidentes excluidas: 0
 
-## Cambios técnicos incorporados
-1. Los 21 canales RSS se consultan en paralelo para reducir la duración del ciclo.
-2. GitHub Actions mantiene la programación de 15 minutos en los minutos 7, 22, 37 y 52 UTC, evitando el minuto exacto de inicio de hora.
-3. Se desactivó la cancelación automática de una ejecución activa por otra del mismo grupo.
-4. El workflow ejecuta pruebas unitarias, valida relaciones entre fuentes/hechos/proyectos/indicadores/oportunidades/tareas, ejecuta vigilancia y calcula métricas.
-5. El nuevo analizador genera conteos temáticos, series de 12 meses, actividad de 30 días, principales publicadores e inventario.
-6. Se agregan snapshots diarios de hasta 365 días; el sistema no debe crear un commit cada 15 minutos si no cambian los datos.
-7. La portada se simplifica a cuatro accesos y la base avanzada queda plegada para que la complejidad no abrume a quien consulta.
+> La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.
 
-## Nuevas señales territoriales incorporadas
-- **Polo hortícola bajo cubierta:** la Provincia informó en octubre de 2026 una iniciativa presentada para evaluación de 4,4 hectáreas, con estimaciones de 860 toneladas anuales y 65 puestos permanentes. Son proyecciones del proyecto, no superficie construida, producción real ni empleos creados.
-- **Centro Deportivo Comunitario:** adjudicación informada en octubre de 2026; 1.500 m² y plazo contractual de 365 días. Inicio y ejecución física pendientes de verificar.
-- **Cordón cuneta Barrio Jardín:** Decreto provincial 1843/2026, aporte no reintegrable de hasta $484.380.661,23. Transferencia, contratación y avance físico pendientes.
-- **Turismo regional:** primera Feria Regional Sabores y Amigos y primer Consejo Regional de Turismo Vaca Muerta y Comarca documentados en 2026. Su continuidad y resultados deben investigarse.
+## Estado de fuentes
 
-## Prioridades de investigación
-1. Microempresas y proveedores: mapear un pedido real desde cotización hasta cobro y verificar si hay un problema repetible por el que alguien pagaría.
-2. Chacra, sala de alimentos y nuevos proyectos hortícolas: comprobar operación, agua, turnos, certificaciones, trazabilidad y sistemas ya elegidos.
-3. Parque Industrial Verde y servicios a pymes: obtener convenio, expediente, aprobación, mensura, servicios y etapas.
-4. Turismo y cultura: verificar si la coordinación regional se sostiene y qué información falta a prestadores y visitantes.
-5. SANPI y servicios públicos: auditar brechas complementarias sin construir un chatbot paralelo.
+| Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |
+|---|---:|---:|---:|---:|---:|
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.29 |
+| Producción y productores locales | ok | 0 | 0 | 0 | 0.3 |
+| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.3 |
+| Turismo y cultura local | ok | 0 | 0 | 0 | 0.3 |
+| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.24 |
+| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.3 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.33 |
+| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.35 |
+| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.27 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.27 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.25 |
+| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.25 |
+| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.26 |
+| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.25 |
+| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.28 |
+| Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.25 |
+| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.27 |
+| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.24 |
+| Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.24 |
+| Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.27 |
+| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.33 |
+| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.26 |
+| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.26 |
+| Incendios rurales y forestales en Patagonia | ok | 0 | 0 | 0 | 0.52 |
+| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.26 |
 
-## Límites y garantías metodológicas
-- Un RSS detecta una publicación, no confirma la verdad del contenido.
-- Un proyecto presentado no equivale a una obra aprobada o terminada.
-- Las proyecciones no se contabilizan como producción ni empleos realizados.
-- La cantidad de noticias no mide gravedad, prevalencia ni demanda.
-- No se declara que una solución no existe sin auditoría específica.
-- No se generan puntajes de demanda cuando faltan datos.
-- No se recopilan datos personales, historias clínicas, padrones ni información comercial confidencial.
-- El motor actual utiliza reglas Python y análisis descriptivo; no utiliza IA generativa ni una API paga.
+## Sin nuevas señales locales confirmadas
 
-## Infraestructura y frecuencia
-GitHub Pages publica la interfaz estática. GitHub Actions ejecuta el motor en máquinas temporales; no se contrató ni configuró un servidor permanente. La frecuencia de 15 minutos es una programación, no una garantía de inicio exacto: GitHub puede demorar o perder ejecuciones por carga. Cada parte de ejecución se conserva como artifact durante siete días; las métricas históricas se consolidan diariamente.
+Esto no significa que no existan problemas ni que el territorio esté sin cambios. Revisar resultados pendientes y fuentes primarias.
 
-**Decisión:** consolidar primero la confiabilidad de la vigilancia y la calidad de los datos. No desarrollar software comercial hasta comprobar problema, usuario, comprador, alternativas existentes, disposición a pagar y mantenimiento.
+## Evaluación automática preliminar de oportunidades
+
+> Esta lectura aplica coincidencias temáticas a las señales locales confirmadas. No mide demanda, no valida problemas y no reemplaza entrevistas ni auditoría de soluciones existentes.
+
+### OP-001 — Coordinación productiva y comercial para pequeños productores
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: alta
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Entrevistar a productores y al equipo responsable de la sala; mapear el proceso desde la solicitud de turno hasta la comercialización.
+
+### OP-002 — Tablero de seguimiento público de obras y servicios
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: media
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Armar una cronología documental separando ZEIS 1, ZEIS 2, asfalto del sector industrial y Parque Industrial Verde de 2026; verificar actos administrativos y estado actual.
+
+### OP-003 — Directorio territorial confiable de servicios e instituciones
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: media
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Auditar el portal municipal y SANPI; actualizar una muestra de 15 fichas institucionales con canales públicos.
+
+### OP-004 — Información y agenda de experiencias turísticas y culturales
+- Estado de investigación: hipotesis
+- Prioridad de investigación: media
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Auditar 20 fichas/canales existentes y entrevistar a 5 prestadores.
+
+### OP-005 — Agenda y coordinación de espacios comunitarios
+- Estado de investigación: hipotesis
+- Prioridad de investigación: baja
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Esperar definición del modelo de gestión y mapear el proceso de asignación de espacios.
+
+### OP-006 — Complementos de accesibilidad e información alrededor de SANPI
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: media
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Relevar capacidades públicas documentadas de SANPI y hacer pruebas de experiencia con usuarios voluntarios.
+
+### OP-007 — Tecnología educativa, robótica y formación digital local
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: media
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Verificar el antecedente de Aula de Robótica, relevar la oferta del Campo Educativo Municipal y mapear programas formativos existentes antes de proponer software.
+
+### OP-008 — Gestión operativa para microempresas y proveedores locales
+- Estado de investigación: validacion_pendiente
+- Prioridad de investigación: alta
+- Novedades nuevas relacionadas por tema: 0
+- No se detectaron novedades nuevas relacionadas en esta ejecución; esto no descarta la oportunidad.
+- Próxima validación: Entrevistar a 3–5 negocios de distintos rubros y dibujar un flujo real de pedido a cobro; medir frecuencia y costo de errores sin recopilar información personal.
+
+## Proyectos locales bajo seguimiento documental
+
+- **Sala Comunitaria de Elaboración de Alimentos** — etapa registrada: avance_reportado; última referencia: 2026-10-02.
+  - Verificación pendiente: Verificar avance y habilitación; identificar administración, turnos, cupos, certificaciones, trazabilidad y sistema operativo.
+- **Red de gas para 347 lotes** — etapa registrada: financiada; última referencia: 2026-06-25.
+  - Verificación pendiente: Buscar licitación, adjudicación, acta de inicio, avance físico y conexiones efectivas.
+- **Red cloacal para 347 lotes** — etapa registrada: licitada; última referencia: 2026-11-14.
+  - Verificación pendiente: Verificar apertura de ofertas prevista para 2026-12-16 y posteriores actos de adjudicación e inicio.
+- **Nuevo edificio EPET 26** — etapa registrada: avance_reportado; última referencia: 2026-09-26.
+  - Verificación pendiente: Buscar actualización posterior, recepción de obra y fecha de traslado de la comunidad educativa.
+- **Centro de Día** — etapa registrada: en_obra; última referencia: 2026-07-20.
+  - Verificación pendiente: Verificar estado de obra, apertura y modelo de gestión.
+- **Centro Deportivo Comunitario** — etapa registrada: adjudicada; última referencia: 2026-10-09.
+  - Verificación pendiente: Verificar acta de inicio, cronograma y futuro responsable de gestión.
+- **Cuartel Bomberos Voluntarios Central 31** — etapa registrada: inaugurada; última referencia: 2026-11-12.
+  - Verificación pendiente: Verificar canales públicos de contacto y servicio; no relevar vulnerabilidades operativas.
+- **Edificio Escuela Primaria 364** — etapa registrada: inaugurada; última referencia: 2026-03-06.
+  - Verificación pendiente: Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.
+- **Aula de Robótica** — etapa registrada: listed_in_COPADE_instrument; última referencia: 2023.
+  - Verificación pendiente: Identificar organismo responsable, institución sede, si se ejecutó, equipamiento, continuidad y actividades actuales.
+- **Parque Industrial Verde — convenio urbanístico privado** — etapa registrada: convenio_firmado_aprobacion_pendiente_de_confirmar; última referencia: 2026-12-01.
+  - Verificación pendiente: Obtener convenio completo, expediente, aprobación del Concejo Deliberante, mensura, fideicomiso, infraestructura y etapas de ejecución.
+- **ZEIS 2 — antecedente del Parque Industrial Municipal** — etapa registrada: uso_de_suelo_modificado_por_ordenanza_1369_23; última referencia: 2023-11-22.
+  - Verificación pendiente: Leer texto completo de Ordenanza 1293/22 y 1369/23, identificar el lote y distinguirlo de ZEIS 1 y del Parque Industrial Verde de 2026.
+- **Asfalto Sector Parque Industrial** — etapa registrada: aporte_reintegrable_otorgado; última referencia: 2025-04-01.
+  - Verificación pendiente: Revisar anexos, monto, tramo, licitación, avance físico y recepción de obra.
+- **Textil Nguilleu** — etapa registrada: operating_reported_may_2026; última referencia: 2026-05-21.
+  - Verificación pendiente: Verificar actividad y plantilla actual; auditar catálogo, canal de pedidos y procesos internos sin asumir brechas.
+- **Red Neuquina de Mujeres Costureras** — etapa registrada: red_productiva_reportada; última referencia: 2025-01-22.
+  - Verificación pendiente: Confirmar integrantes, continuidad, encargos, canales de coordinación y necesidades compartidas.
+- **Fungus Fresh — cultivo de gírgolas** — etapa registrada: operating_reported_april_2025; última referencia: 2025-04-07.
+  - Verificación pendiente: Verificar operación, canales de venta, clientes y logística actual.
+- **Campo Educativo Municipal** — etapa registrada: reported_december_2026; última referencia: 2026-12-01.
+  - Verificación pendiente: Relevar carreras y cursos vigentes, calendario, cupos, inscripciones, instituciones asociadas y sistemas existentes.
+- **Polo de invernaderos bajo cubierta — iniciativa presentada** — etapa registrada: presentado_para_evaluacion; última referencia: 2026-10-21.
+  - Verificación pendiente: Verificar evaluación provincial, predio, titularidad, disponibilidad de agua, permisos, financiamiento, operador y cronograma.
+- **Centro Deportivo Comunitario** — etapa registrada: adjudicado_inicio_a_verificar; última referencia: 2026-10-09.
+  - Verificación pendiente: Buscar contrato, acta de inicio, certificaciones de obra, inspecciones y responsable futuro de administración.
+- **Cordón cuneta Barrio Jardín — manzanas VIII a XXX** — etapa registrada: aporte_no_reintegrable_otorgado; última referencia: 2026-11-05.
+  - Verificación pendiente: Verificar transferencia, proyecto ejecutivo, contratación, inicio y certificados de avance.
+
+## Próximo paso de investigación
+
+1. Abrir la publicación original y verificar quién la emitió.
+2. Registrar fecha del hecho y fecha de publicación por separado.
+3. Identificar el ámbito geográfico exacto.
+4. Contrastar con documento oficial, estadística o actor directo.
+5. Investigar qué proceso concreto podría mejorarse y qué soluciones ya existen.

@@ -1,37 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": null,
+  "generated_at": "2026-12-12T01:37:38+00:00",
   "locality": {
     "name": "San Patricio del Chañar",
-    "province": "Neuquén",
-    "country": "Argentina",
     "lat": -38.625782,
     "lon": -68.298646,
     "coordinate_source": "Gobiernos Locales · Obras Públicas de la Nación"
   },
-  "method": "Archivo inicial. El flujo programado consulta SMN y AIC; si una fuente falla conserva la última lectura válida y la marca como desactualizada.",
+  "method": "Consultas automáticas a servicios públicos. Se conservan las últimas lecturas válidas si una fuente falla y se marcan como desactualizadas.",
   "weather": {
-    "status": "pending_first_sync",
+    "status": "unavailable",
     "items": [],
     "source_url": "https://ws.smn.gob.ar/map_items/weather",
-    "retrieved_at": null
+    "retrieved_at": null,
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "forecast": {
-    "status": "pending_first_sync",
+    "status": "unavailable",
     "items": [],
     "source_url": "https://ws.smn.gob.ar/map_items/forecast/1",
-    "retrieved_at": null
+    "retrieved_at": null,
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "hydrology": {
-    "status": "pending_first_sync",
+    "status": "ok",
     "station": {
       "name": "Compensador El Chañar",
       "lat": -38.599587,
       "lon": -68.389558,
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
-    "reading": null,
-    "retrieved_at": null
+    "reading": {
+      "level_m": 1.99,
+      "mean_daily_flow_m3s": 422.0,
+      "source_updated": "11/12/2026",
+      "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
+      "station": "Compensador El Chañar"
+    },
+    "retrieved_at": "2026-12-12T01:37:38+00:00",
+    "error": null
   },
   "satellite": {
     "status": "external_wms",
@@ -49,8 +56,8 @@
   "exposure": {
     "status": "geometries_pending",
     "geocoded_assets": 0,
+    "note": "No se calculan personas o bienes expuestos hasta incorporar geometrías y ubicaciones verificadas.",
     "reference_zones_pending_georeference": 6,
-    "institution_records_pending_georeference": 25,
-    "note": "No se calculan personas o bienes expuestos hasta incorporar geometrías y ubicaciones verificadas."
+    "institution_records_pending_georeference": 25
   }
 }
