@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "locality": {
+    "name": "San Patricio del Chañar",
+    "province": "Neuquén",
+    "country": "Argentina",
+    "lat": -38.625782,
+    "lon": -68.298646,
+    "coordinate_source": "Gobiernos Locales · Obras Públicas de la Nación"
+  },
+  "method": "Archivo inicial. El flujo programado consulta SMN y AIC; si una fuente falla conserva la última lectura válida y la marca como desactualizada.",
+  "weather": {
+    "status": "pending_first_sync",
+    "items": [],
+    "source_url": "https://ws.smn.gob.ar/map_items/weather",
+    "retrieved_at": null
+  },
+  "forecast": {
+    "status": "pending_first_sync",
+    "items": [],
+    "source_url": "https://ws.smn.gob.ar/map_items/forecast/1",
+    "retrieved_at": null
+  },
+  "hydrology": {
+    "status": "pending_first_sync",
+    "station": {
+      "name": "Compensador El Chañar",
+      "lat": -38.599587,
+      "lon": -68.389558,
+      "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
+    },
+    "reading": null,
+    "retrieved_at": null
+  },
+  "satellite": {
+    "status": "external_wms",
+    "provider": "CONAE",
+    "product": "Focos de calor VIIRS · últimas 24 horas",
+    "service": "https://geoservicios.conae.gov.ar/geoserver/GeoServiciosCONAE/wms",
+    "layer": "GeoServiciosCONAE:FocosDeCalorVIIRS",
+    "catalog_url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html"
+  },
+  "roads": {
+    "status": "on_demand_osm",
+    "provider": "OpenStreetMap",
+    "note": "Red cartográfica comunitaria; no informa cortes ni transitabilidad en tiempo real."
+  },
+  "exposure": {
+    "status": "geometries_pending",
+    "geocoded_assets": 0,
+    "reference_zones_pending_georeference": 6,
+    "institution_records_pending_georeference": 25,
+    "note": "No se calculan personas o bienes expuestos hasta incorporar geometrías y ubicaciones verificadas."
+  }
+}
