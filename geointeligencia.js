@@ -76,11 +76,8 @@ function renderWeather(payload) {
       radius: 6, color: "#164c70", weight: 2, fillColor: "#68b9e8", fillOpacity: 0.9
     });
     let observed = "Hora de observación no informada por el registro.";
-    if (item.updated != null) {
-      const stamp = Number(item.updated);
-      observed = "Actualización del servicio: " + (Number.isFinite(stamp) && stamp > 1000000000
-        ? new Date(stamp * 1000).toLocaleString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" })
-        : String(item.updated));
+    if (item.observed_at) {
+      observed = "Hora de observación: " + new Date(item.observed_at).toLocaleString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" });
     }
     marker.bindPopup(safePopup(item.name || "Estación SMN", [
       item.distance_km != null ? "Distancia aproximada: " + number(item.distance_km, 1) + " km" : "",
