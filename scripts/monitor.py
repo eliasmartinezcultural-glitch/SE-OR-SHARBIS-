@@ -49,7 +49,7 @@ EMERGENCY_KEYWORDS = {
 def classify_emergency(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
-    return [tag for tag, words in EMERGENCY_KEYWORDS.items() if any(re.search(r"\\b" + re.escape(word) + r"\\b", normalized) for word in words)]
+    return [tag for tag, words in EMERGENCY_KEYWORDS.items() if any(re.search(r"\b" + re.escape(word) + r"\\b", normalized) for word in words)]
 
 def is_emergency_content(text: str) -> bool:
     return bool(classify_emergency(text))
@@ -115,7 +115,10 @@ def locality_match(text: str) -> str:
 def classify(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
-    return [tag for tag, words in KEYWORDS.items() if any(re.search(r"\b" + re.escape(word) + r"\b", normalized) for word in words)]
+    tags = [tag for tag, words in KEYWORDS.items() if any(re.search(r"\b" + re.escape(word) + r"\b", normalized) for word in words)]
+    if is_emergency_content(normalized):
+        tags.append("emergencias")
+    return tags
 
 def fetch_feed(feed: dict) -> tuple[list[dict], dict]:
     started = time.monotonic()
