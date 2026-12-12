@@ -96,6 +96,33 @@ function renderSources(data){
   wrap.append(title,description);link.append(symbol,wrap,element("b","","↗"));holder.append(link);
  });
 }
+function renderEmergencyData(data){
+ const items=data.items||[];
+ set("emergency-count",String(items.length).padStart(2,"0"));
+ set("emergency-priority",String(items.filter(x=>x.review_priority==="prioritaria").length).padStart(2,"0"));
+ set("emergency-updated",data.generated_at?"Actualizado "+fmt(data.generated_at):"Sin fecha de actualización");
+ const holder=$("emergency-list");holder.replaceChildren();
+ if(!items.length){holder.append(element("p","database-loading","No hay señales emergentes clasificadas en el último registro. Esto no significa que no existan eventos."));return;}
+ items.slice(0,8).forEach(item=>{
+  const card=element("article","emergency-item");
+  const head=element("div","emergency-item-head");
+  head.append(element("strong","",item.title),element("span",item.review_priority==="prioritaria"?"emergency-priority":"emergency-normal",item.review_priority==="prioritaria"?"REVISIÓN PRIORITARIA":"REVISIÓN"));
+  const meta=element("small","",((item.event_types||[]).join(" · ").replaceAll("_"," "))+" · "+(item.source_name||"Fuente no identificada")+" · "+(item.published||"fecha no informada"));
+  const note=element("p","",item.summary||"Sin extracto disponible.");
+  const foot=element("div","emergency-item-foot");
+  foot.append(element("span","",item.locality_match==="confirmada_en_texto"?"Localidad mencionada en el texto":"Alcance local pendiente"),element("span","","No verificado"));
+  if(item.source_url){const a=element("a","","Ver fuente ↗");a.href=item.source_url;a.target="_blank";a.rel="noopener";foot.append(a);}
+  card.append(head,meta,note,foot);holder.append(card);
+ });
+}
+function renderSpecialSources(data){
+ const holder=$("special-source-cards");if(!holder)return;holder.replaceChildren();
+ (data.sources||[]).forEach(source=>{
+  const a=element("a","special-source-card");a.href=source.url;a.target="_blank";a.rel="noopener";
+  a.append(element("strong","",source.name),element("small","",source.use),element("span","",source.domain.replaceAll("_"," ")));
+  holder.append(a);
+ });
+}
 function renderAnalytics(data){
  const monthly=data.signals_by_month||[],topics=(data.signals_by_topic||[]).slice(0,7);
  const timeline=$("timeline-chart");timeline.replaceChildren();
@@ -140,7 +167,7 @@ async function refresh(){
    getJSON(raw+"data/observaciones-por-verificar.json"),
    getJSON(raw+"data/empresas-emprendimientos.json"),
    getJSON(api+"/contents/reports?ref=main"),
-   getJSON(raw+"data/analitica.json")
+   getJSON(raw+"data/analitica.json"),\n   getJSON(raw+"data/eventos-emergentes.json"),\n   getJSON(raw+"data/fuentes-especializadas.json")
   ]);
   let connected=false;
   if(results[0].status==="fulfilled"){
@@ -166,7 +193,7 @@ async function refresh(){
   if(results[9].status==="fulfilled")set("review-count",String(results[9].value.count??(results[9].value.items||[]).length));else set("review-count","—");
   if(results[10].status==="fulfilled")renderBusinesses(results[10].value);
   if(results[11].status==="fulfilled")set("report-count",String(Array.isArray(results[11].value)?results[11].value.length:0).padStart(2,"0"));else set("report-count","03");
-  if(results[12].status==="fulfilled")renderAnalytics(results[12].value);
+  if(results[12].status==="fulfilled")renderAnalytics(results[12].value);\n  if(results[13].status==="fulfilled")renderEmergencyData(results[13].value);else set("emergency-updated","Registro no disponible");\n  if(results[14].status==="fulfilled")renderSpecialSources(results[14].value);
   notify(connected?"Datos actualizados · monitor verificado.":"Base de conocimiento actualizada; monitor sin verificación.");
  }catch(error){
   set("system-status","No se pudo completar la consulta");$("system-light").classList.add("warn");notify("No fue posible actualizar el panel.");
