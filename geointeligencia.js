@@ -178,7 +178,6 @@ async function refresh() {
     dataCache = await response.json();
     renderWeather(dataCache);
     renderHydrology(dataCache);
-    renderExposure(dataCache);
     renderStatus(dataCache);
   } catch (error) {
     $("geo-map-status").textContent = "No se pudo leer la sincronización de datos.";
