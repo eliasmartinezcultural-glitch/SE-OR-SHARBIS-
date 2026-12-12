@@ -37,6 +37,9 @@ jobs:
       - name: Calcular indicadores y series históricas
         run: python scripts/analizar.py
 
+      - name: Sincronizar meteorología e hidrología territorial
+        run: python scripts/geointeligencia.py
+
       - name: Guardar novedades detectadas
         run: |
           git config user.name "github-actions[bot]"
