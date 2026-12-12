@@ -1,0 +1,14 @@
+(function(){
+"use strict";
+const root=document.getElementById("territory-matrix");if(!root)return;
+const categories=["TODAS","AGUA","TELECOM","RUTAS","AEREA","ENERGIA","TERRITORIO","POBLACION","PRODUCCION","AMBIENTE","SERVICIOS","RIESGOS"];
+const statusClass=s=>/Automatizada|Capa geográfica oficial|Capa oficial disponible|Consulta oficial|Censo 2022|Cartografía/i.test(s)?"verified":/Pendiente|Sin feed|Sin serie|A verificar|Parcial/i.test(s)?"pending":"documental";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function render(data){const records=data.records||[];const q=document.getElementById("matrix-search").value.trim().toLowerCase();const cat=document.getElementById("matrix-category").value;const rows=records.filter(r=>(cat==="TODAS"||r.category===cat)&&(!q||[r.variable,r.source,r.coverage,r.status,r.caveat].join(" ").toLowerCase().includes(q)));
+document.getElementById("matrix-total").textContent=records.length;document.getElementById("matrix-visible").textContent=rows.length;document.getElementById("matrix-cats").textContent=new Set(records.map(r=>r.category)).size;
+document.getElementById("matrix-verified").textContent=records.filter(r=>statusClass(r.status)==="verified").length;
+document.getElementById("matrix-rows").innerHTML=rows.map(r=>'<tr><td><span class="matrix-cat">'+esc(r.category)+'</span></td><td><strong>'+esc(r.variable)+'</strong><small>'+esc(r.id)+'</small></td><td>'+esc(r.source)+'<small>'+esc(r.coverage)+'</small></td><td><span class="matrix-status '+statusClass(r.status)+'">'+esc(r.status)+'</span><small>'+esc(r.caveat)+'</small></td><td><a href="'+esc(r.url)+'" target="_blank" rel="noopener">Fuente ↗</a></td></tr>').join("")||'<tr><td colspan="5">No hay variables que coincidan con el filtro.</td></tr>';
+document.getElementById("matrix-count-label").textContent=rows.length+" variables visibles de "+records.length+" registradas.";
+}
+fetch("data/territorio-fuentes.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{document.getElementById("matrix-updated").textContent="Catálogo revisado: "+data.updated_at;const select=document.getElementById("matrix-category");select.innerHTML=categories.map(c=>'<option value="'+c+'">'+(c==="TODAS"?"Todas las áreas":c)+'</option>').join("");document.getElementById("matrix-search").addEventListener("input",()=>render(data));select.addEventListener("change",()=>render(data));render(data)}).catch(()=>{document.getElementById("matrix-rows").innerHTML='<tr><td colspan="5">No se pudo cargar el catálogo. Consultá el repositorio.</td></tr>'});
+})();
