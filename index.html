@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101a25">
+  <meta name="theme-color" content="#12353a">
   <meta name="description" content="SEÑOR SHARBIS — observatorio de inteligencia territorial y oportunidades tecnológicas para San Patricio del Chañar.">
   <title>SEÑOR SHARBIS · Inteligencia territorial</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="sharbis.css">
   <link rel="stylesheet" href="sharbis-overrides.css">
@@ -25,15 +25,15 @@
         <span class="brand-mark"><span></span><span></span><span></span><i></i></span>
         <span><strong>SEÑOR<br>SHARBIS</strong><small>OCARINA INTELLIGENCE</small></span>
       </a>
-      <div class="side-label">CENTRO DE MANDO</div>
+      <div class="side-label">OBSERVATORIO TERRITORIAL</div>
       <nav class="navigation">
         <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama</a>
-        <a class="nav-link" href="#situacion-actual"><b class="nav-icon">◉</b> Situación actual</a>
+        <a class="nav-link" href="#situacion-actual"><b class="nav-icon">◉</b> Situación</a>
         <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
         <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>
         <a class="nav-link" href="#mapa-territorial"><b class="nav-icon">⌖</b> Mapa territorial</a>
-        <a class="nav-link" href="#matriz-territorial"><b class="nav-icon">▦</b> Matriz de datos</a>
-        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Emergencias</a>
+        <a class="nav-link" href="#matriz-territorial"><b class="nav-icon">▦</b> Variables</a>
+        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Eventos</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="local-card">
@@ -55,22 +55,22 @@
 
       <section class="hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> INTELIGENCIA TERRITORIAL · v1.0</div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> OBSERVATORIO TERRITORIAL · SAN PATRICIO DEL CHAÑAR</div>
           <h1>Mirar mejor.<br><em>Anticiparse.</em></h1>
-          <p>Un observatorio digital que rastrea señales, estudia necesidades y busca oportunidades para crear tecnología útil en nuestra comunidad.</p>
-          <div class="hero-meta"><span class="meta-mark">⌖</span> SAN PATRICIO DEL CHAÑAR <i>·</i> NEUQUÉN, ARGENTINA</div>
+          <p>Datos públicos, fuentes verificables y análisis para comprender qué sucede en el territorio, detectar cambios y orientar mejores decisiones.</p>
+          <div class="hero-meta"><span class="meta-mark">⌖</span> SAN PATRICIO DEL CHAÑAR <i>·</i> NEUQUÉN · PATAGONIA</div>
         </div>
         <div class="hero-visual" aria-label="Visualización abstracta de radar territorial">
           <div class="radar-grid"></div><div class="radar-ring ring-one"></div><div class="radar-ring ring-two"></div><div class="radar-ring ring-three"></div>
           <div class="radar-sweep"></div><div class="radar-center"><span>SH</span></div>
           <i class="radar-point point-one"></i><i class="radar-point point-two"></i><i class="radar-point point-three"></i>
-          <div class="radar-tag tag-top">SCAN / LOCAL</div><div class="radar-tag tag-bottom">37°23′ S · 68°17′ O</div>
+          <div class="radar-tag tag-top">SCAN / LOCAL</div><div class="radar-tag tag-bottom">OBSERVATORIO LOCAL · SPC</div>
           <div class="radar-cross cross-a"></div><div class="radar-cross cross-b"></div>
         </div>
       </section>
 
 
-      <div class="hero-actions"><a class="primary-action" href="#oportunidades">Explorar oportunidades <span>↗</span></a><a class="secondary-action" href="#investigacion">Ver investigación y fuentes</a></div>
+      <div class="hero-actions"><a class="primary-action" href="#situacion-actual">Ver situación territorial <span>↘</span></a><a class="secondary-action" href="#mapa-territorial">Abrir mapa</a><a class="secondary-action" href="#matriz-territorial">Consultar variables</a></div>
 
       <section class="status-strip">
         <div class="status-main"><span class="status-light" id="system-light"></span><div><small>ESTADO DEL MONITOR</small><strong id="system-status">Consultando actividad…</strong></div></div>
@@ -81,7 +81,7 @@
 
       <section class="section-block live-overview" id="situacion-actual">
   <div class="section-heading"><div><div class="section-kicker">PANTALLAZO TERRITORIAL · DATOS VERIFICABLES</div><h2>Situación de San Patricio del Chañar</h2></div><span class="section-note" id="live-updated">Leyendo datos locales…</span></div>
-  <p class="live-lead">Una lectura rápida de lo que las fuentes permiten afirmar ahora. Si una fuente no responde, se muestra como dato no disponible: nunca como ausencia de riesgo.</p>
+  <p class="live-lead">Una lectura rápida de lo que las fuentes permiten afirmar ahora. La falta de datos se muestra como falta de datos; nunca como normalidad ni ausencia de riesgo.</p><div class="live-state-key"><span><i class="key-dot observed"></i>Medición disponible</span><span><i class="key-dot delayed"></i>Sin dato / atrasado</span><span><i class="key-dot archive"></i>Referencia documental</span></div>
   <div class="live-kpis" id="live-kpis">
     <article><small>VARIABLES CATALOGADAS</small><strong id="live-total">—</strong><span>Base territorial</span></article>
     <article><small>LECTURAS AUTOMÁTICAS</small><strong id="live-readings">—</strong><span>Mediciones recibidas</span></article>
@@ -132,7 +132,7 @@
       <section class="section-block" id="matriz-territorial">
         <div class="section-heading"><div><div class="section-kicker">OBSERVATORIO LOCAL · CATÁLOGO MAESTRO</div><h2>Información de San Patricio del Chañar</h2></div><span class="section-note" id="matrix-updated">Cargando fuentes…</span></div>
         <div class="matrix-intro"><strong>Todo en fichas pequeñas. Una fuente, una variable, una lectura.</strong><span>Buscá una palabra o elegí un área. Cada ficha te muestra qué dato interesa, quién lo publica, si está disponible y qué falta verificar. El territorio de trabajo es exclusivamente San Patricio del Chañar.</span></div>
-        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES Y FUENTES</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>FICHAS CON LECTURA AUTOMÁTICA</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>FICHAS EN PANTALLA</small><strong id="matrix-visible">—</strong></div></div>
+        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES CATALOGADAS</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>VARIABLES CON MOTOR DE LECTURA</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>FICHAS EN PANTALLA</small><strong id="matrix-visible">—</strong></div></div>
         <div class="matrix-tools"><input id="matrix-search" type="search" placeholder="Buscar agua, sismos, hospital, carta orgánica, fibra…"><select id="matrix-category" aria-label="Filtrar por área temática"><option value="TODAS">Todas las áreas</option></select></div>
         <div class="matrix-grid" id="matrix-rows" aria-live="polite"><div class="matrix-loading">Preparando fichas territoriales…</div></div>
         <div class="matrix-footnote" id="matrix-count-label">Cada ficha diferencia dato operativo, fuente oficial, antecedente documental y dato pendiente. Las fuentes de escala provincial o nacional solo se usan cuando permiten identificar información válida para San Patricio del Chañar.</div>
@@ -147,8 +147,8 @@
       </section>
 
       <section class="section-block" id="actividad">
-        <div class="section-heading"><div><div class="section-kicker">LECTURA RÁPIDA</div><h2>La base de conocimiento</h2></div><span class="section-note">Registros documentales · no son mediciones de demanda</span></div>
-        <div class="section-heading"><div><div class="section-kicker">01 / SISTEMA EN OBSERVACIÓN</div><h2>Qué sabemos hasta ahora</h2></div><span class="section-note">Datos consultados desde el repositorio público</span></div>
+        <div class="section-heading"><div><div class="section-kicker">CAPACIDAD DEL SISTEMA</div><h2>Actividad y cobertura de investigación</h2></div><span class="section-note">Conteos de registros · no son mediciones de demanda</span></div>
+        
         <div class="metrics-grid">
           <article class="metric-card metric-featured"><div class="metric-top"><span>SEÑALES REGISTRADAS</span><span class="metric-icon">⌁</span></div><div class="metric-number" id="signal-count">39</div><div class="metric-foot"><span class="metric-bullet"></span> Señales locales confirmadas · <span id="review-count">120</span> por revisar</div><div class="metric-decoration"></div></article>
           <article class="metric-card"><div class="metric-top"><span>CANALES RSS DE VIGILANCIA</span><span class="metric-icon">◎</span></div><div class="metric-number" id="source-count">21</div><div class="metric-foot">Canales RSS · <span id="document-source-count">40</span> fuentes documentales</div></article>
