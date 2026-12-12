@@ -1,6 +1,12 @@
 name: SHARBIS - vigilancia cada 15 minutos
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/geointeligencia.py'
+      - 'tests/test_geointeligencia.py'
+      - '.github/workflows/sharbis-15m.yml'
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
