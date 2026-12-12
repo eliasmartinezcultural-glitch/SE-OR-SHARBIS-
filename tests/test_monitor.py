@@ -59,6 +59,16 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("ambiente_riesgos", MONITOR.classify("Alerta por viento y heladas en la región"))
         self.assertNotIn("turismo_cultura", MONITOR.classify("Operativo en Río Negro por una banda delictiva"))
 
+    def test_emergency_terms_bypass_editorial_exclusion(self):
+        text = "Incendio rural y evacuación preventiva en San Patricio del Chañar"
+        self.assertTrue(MONITOR.is_emergency_content(text))
+        self.assertIn("emergencias", MONITOR.classify(text))
+
+    def test_emergency_signal_categories(self):
+        self.assertIn("incendios", MONITOR.classify_emergency("Bomberos controlan incendio rural"))
+        self.assertIn("inundaciones", MONITOR.classify_emergency("Crecida e inundación"))
+        self.assertIn("servicios_criticos", MONITOR.classify_emergency("Corte de energía y agua"))
+
     def test_locality_match_requires_full_local_name(self):
         self.assertEqual(MONITOR.locality_match("San Patricio del Chañar"), "confirmada_en_texto")
         self.assertEqual(MONITOR.locality_match("Bodega El Chañar"), "posible_referencia")
