@@ -9,7 +9,9 @@ import html
 import json
 import math
 import re
+import time
 import urllib.request
+from urllib.error import HTTPError, URLError
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -44,8 +46,21 @@ def page_text(source: str) -> str:
 
 def fetch(url: str, timeout: int = 18) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json,text/html,*/*"})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        return response.read()
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read()
+        except HTTPError as exc:
+            last_error = exc
+            if exc.code not in {429, 500, 502, 503, 504} or attempt == 2:
+                raise
+        except (URLError, TimeoutError) as exc:
+            last_error = exc
+            if attempt == 2:
+                raise
+        time.sleep(2 * (attempt + 1))
+    raise RuntimeError(str(last_error))
 
 
 def fetch_json(url: str):
