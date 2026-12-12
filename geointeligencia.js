@@ -45,7 +45,7 @@ function initMap() {
   holder.replaceChildren();
   map = L.map(holder, { scrollWheelZoom: false, preferCanvas: true }).setView(CITY, 10);
   const ign = L.tileLayer("https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/capabaseargenmap@EPSG%3A3857@png/{z}/{x}/{-y}.png", {
-    minZoom: 4, maxZoom: 18, tms: true, attribution: "Cartografía © IGN Argentina"
+    minZoom: 4, maxZoom: 18, attribution: "Cartografía © IGN Argentina"
   });
   fallbackLayer = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, attribution: "© OpenStreetMap contributors"
