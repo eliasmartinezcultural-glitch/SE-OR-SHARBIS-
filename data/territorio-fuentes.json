@@ -10,8 +10,8 @@
       "source": "AIC · estación local",
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "coverage": "Estación local",
-      "status": "Automatizada",
-      "caveat": "Lectura publicada de estación; no equivale a nivel de inundación en barrios."
+      "status": "Complementaria · no horaria",
+      "caveat": "Lectura de estación AIC conservada como contexto. La página consultada no acredita una frecuencia de actualización horaria; no integra el tablero operativo."
     },
     {
       "id": "SPC-002",
@@ -20,8 +20,8 @@
       "source": "AIC · estación local",
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "coverage": "Estación local",
-      "status": "Automatizada",
-      "caveat": "Promedio diario; no es caudal instantáneo."
+      "status": "Complementaria · diaria",
+      "caveat": "Promedio diario; no es una observación instantánea ni una muestra horaria. Se conserva como referencia complementaria."
     },
     {
       "id": "SPC-003",
@@ -40,8 +40,8 @@
       "source": "SMN · pronóstico público",
       "url": "https://ws.smn.gob.ar/map_items/forecast/1",
       "coverage": "Localidad / grilla del servicio",
-      "status": "Intermitente",
-      "caveat": "Pronóstico, no medición. Verificar disponibilidad."
+      "status": "Pronóstico · no es observación",
+      "caveat": "Es una previsión, no una medición observada. Queda fuera del tablero de muestras horarias."
     },
     {
       "id": "SPC-005",
