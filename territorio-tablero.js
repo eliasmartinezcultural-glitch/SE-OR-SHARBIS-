@@ -4,7 +4,7 @@ const root=document.getElementById("matrix-rows");if(!root)return;
 const $=id=>document.getElementById(id);
 const categories=["TODAS","AGUA","TELECOM","RUTAS","AEREA","AVIACION","ENERGIA","SISMOS","SALUD","MARCO LEGAL","RIESGOS","TERRITORIO","POBLACION","PRODUCCION","AMBIENTE","EDUCACION","MOVILIDAD","CLIMA","CULTURA","DEPORTE","SERVICIOS"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmtDate=s=>{if(!s)return "fecha no informada";const d=new Date(s);return Number.isNaN(d.getTime())?"fecha no informada":new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(d);};
+const fmtDate=s=>{if(!s)return "fecha no informada";let d;if(typeof s==="string"&&/^\\d{1,2}\\/\\d{1,2}\\/\\d{4}$/.test(s)){const p=s.split("/").map(Number);d=new Date(p[2],p[1]-1,p[0]);}else d=new Date(s);return Number.isNaN(d.getTime())?"fecha no informada":new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(d);};
 const statusClass=s=>/Automatizada|Capa geográfica oficial|Capa oficial disponible|Consulta oficial|Directorio oficial|Cartografía oficial|Texto normativo|Publicación oficial|Datos observados|Servicio oficial|Catálogo de datos/i.test(s)?"verified":/Pendiente|Sin feed|Sin serie|A verificar|Parcial|por completar|a confirmar/i.test(s)?"pending":"documental";
 function liveState(status){if(status==="ok")return ["LECTURA","reading"];if(status==="stale")return ["ATRASADO","missing"];return ["SIN DATO","missing"];}
 function getLive(id,geo){
@@ -62,12 +62,20 @@ function render(data,geo){
   featuredCard("Pronóstico local",f.items?.length?String(f.items.length)+" pronósticos":"Sin pronóstico",f.status==="ok"?"PRONÓSTICO":f.status==="stale"?"ATRASADO":"SIN DATO",f.status==="ok"?"reading":"missing",f.status==="ok"?"Previsión para el área identificada; no es una medición observada.":"No hay pronóstico local utilizable; no se sustituyó con datos de otra localidad.","SMN · pronóstico",fmtDate(f.retrieved_at),f.source_url||"https://ws.smn.gob.ar/map_items/forecast/1")
  ].join("");
 }
-Promise.all([
- fetch("data/territorio-fuentes.json").then(r=>{if(!r.ok)throw Error("catálogo "+r.status);return r.json()}),
- fetch("data/geointeligencia.json").then(r=>{if(!r.ok)throw Error("geointeligencia "+r.status);return r.json()}).catch(()=>null)
-]).then(([data,geo])=>{
+let catalogue=null,searchBound=false;
+async function loadTerritoryData(){
+ const stamp=Date.now();
+ const [data,geo]=await Promise.all([
+  fetch("data/territorio-fuentes.json?ts="+stamp,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("catálogo "+r.status);return r.json()}),
+  fetch("data/geointeligencia.json?ts="+stamp,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("geointeligencia "+r.status);return r.json()}).catch(()=>null)
+ ]);
+ catalogue=data;
  $("matrix-updated").textContent="Catálogo: "+(data.updated_at||"sin fecha");
- const select=$("matrix-category");select.innerHTML=categories.map(c=>'<option value="'+c+'">'+(c==="TODAS"?"Todas las áreas":c)+'</option>').join("");
- $("matrix-search").addEventListener("input",()=>render(data,geo));select.addEventListener("change",()=>render(data,geo));render(data,geo);
-}).catch(()=>{root.innerHTML='<div class="matrix-loading">No se pudo cargar el catálogo. Consultá el repositorio.</div>';});
+ const select=$("matrix-category");
+ if(!searchBound){select.innerHTML=categories.map(c=>'<option value="'+c+'">'+(c==="TODAS"?"Todas las áreas":c)+'</option>').join("");$("matrix-search").addEventListener("input",()=>render(catalogue,window.__sharbisGeo||null));select.addEventListener("change",()=>render(catalogue,window.__sharbisGeo||null));searchBound=true;}
+ window.__sharbisGeo=geo;render(data,geo);
+}
+loadTerritoryData().catch(()=>{root.innerHTML='<div class="matrix-loading">No se pudo cargar el catálogo. Consultá el repositorio.</div>';});
+window.setInterval(()=>loadTerritoryData().catch(()=>{}),5*60*1000);
+window.addEventListener("focus",()=>loadTerritoryData().catch(()=>{}));
 })();
