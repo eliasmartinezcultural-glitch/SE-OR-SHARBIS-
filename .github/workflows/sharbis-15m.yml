@@ -55,6 +55,6 @@ jobs:
           name: sharbis-parte-${{ github.run_number }}
           path: |
             reports/run-report.md
-            data/analitica.json
+            data/analitica.json\n            data/eventos-emergentes.json\n            reports/eventos-emergentes.md
           if-no-files-found: error
           retention-days: 7
