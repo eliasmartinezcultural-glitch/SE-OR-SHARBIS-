@@ -76,7 +76,44 @@ def distance_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 2 * radius * math.asin(min(1.0, math.sqrt(a)))
 
 
-def parse_weather(payload, city=CITY, radius_km=150):
+def parse_observation_time(value):
+    """Convierte la marca de observación del SMN a UTC; no inventa horas."""
+    if value is None:
+        return None
+    try:
+        raw = str(value).strip()
+        if re.fullmatch(r"-?\d+(?:\.\d+)?", raw):
+            stamp = float(raw)
+            if stamp > 1_000_000_000_000:
+                stamp /= 1000.0
+            if stamp < 1_000_000_000:
+                return None
+            return datetime.fromtimestamp(stamp, tz=timezone.utc)
+        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except (ValueError, TypeError, OverflowError, OSError):
+        return None
+
+
+def age_weather_items(items, now=None, max_age_minutes=90):
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    result = []
+    for item in items if isinstance(items, list) else []:
+        row = dict(item)
+        observed = parse_observation_time(row.get("updated") or row.get("observed_at"))
+        age = (now - observed).total_seconds() / 60 if observed else None
+        row["observed_at"] = observed.isoformat(timespec="seconds") if observed else None
+        row["age_minutes"] = round(age, 1) if age is not None else None
+        row["fresh"] = bool(age is not None and -5 <= age <= max_age_minutes)
+        result.append(row)
+    return result
+
+
+def parse_weather(payload, city=CITY, radius_km=150, now=None, max_age_minutes=90):
     if not isinstance(payload, list):
         raise ValueError("La respuesta meteorológica no es una lista.")
     result = []
@@ -102,7 +139,7 @@ def parse_weather(payload, city=CITY, radius_km=150):
             "source_url": SMN_URL
         })
     result.sort(key=lambda x: x["distance_km"])
-    return result[:20]
+    return age_weather_items(result[:20], now=now, max_age_minutes=max_age_minutes)
 
 
 def parse_forecast(payload, city=CITY):
@@ -150,63 +187,69 @@ def read_previous():
 
 def main():
     previous = read_previous()
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    result = {
-        "schema_version": 1, "generated_at": now, "locality": CITY,
-        "method": "Consultas automáticas a servicios públicos. Se conservan las últimas lecturas válidas si una fuente falla y se marcan como desactualizadas.",
-        "weather": {"status": "unavailable", "items": [], "source_url": SMN_URL, "retrieved_at": None, "error": None},
-        "forecast": {"status": "unavailable", "items": [], "source_url": SMN_FORECAST_URL, "retrieved_at": None, "error": None},
-        "hydrology": {"status": "unavailable", "station": AIC, "reading": None, "retrieved_at": None, "error": None},
-        "satellite": {"status": "external_wms", "provider": "CONAE", "product": "Focos de calor VIIRS · últimas 24 horas",
-                      "service": "https://geoservicios.conae.gov.ar/geoserver/GeoServiciosCONAE/wms",
-                      "layer": "GeoServiciosCONAE:FocosDeCalorVIIRS",
-                      "catalog_url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html"},
-        "roads": {"status": "on_demand_osm", "provider": "OpenStreetMap", "note": "Red cartográfica comunitaria; no informa cortes ni transitabilidad en tiempo real."},
-        "exposure": {"status": "geometries_pending", "geocoded_assets": 0, "note": "No se calculan personas o bienes expuestos hasta incorporar geometrías y ubicaciones verificadas."}
-    }
+    now_dt = datetime.now(timezone.utc)
+    now = now_dt.isoformat(timespec="seconds")
     old = previous if isinstance(previous, dict) else {}
 
+    # Único flujo observado admitido en el tablero horario: estaciones SMN
+    # con marca de observación verificable y antigüedad máxima de 90 minutos.
+    result = {
+        "schema_version": 2,
+        "generated_at": now,
+        "locality": CITY,
+        "method": "Monitoreo horario de observaciones medidas. Solo se consideran estaciones cercanas con marca temporal verificable; pronósticos y datos de frecuencia diaria quedan fuera de las lecturas operativas.",
+        "hourly_rule": {"max_age_minutes": 90, "future_tolerance_minutes": 5, "territory_radius_km": 150},
+        "weather": {"status": "unavailable", "items": [], "fresh_count": 0, "stale_count": 0,
+                    "source_url": SMN_URL, "retrieved_at": None, "error": None},
+        "forecast": {"status": "excluded_non_observation", "items": [],
+                     "note": "Los pronósticos no son muestras observadas y no integran el tablero horario."},
+        "hydrology": {"status": "complementary_not_hourly", "station": AIC,
+                      "reading": old.get("hydrology", {}).get("reading"),
+                      "retrieved_at": old.get("hydrology", {}).get("retrieved_at"),
+                      "source_url": AIC_URL,
+                      "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas."},
+        "satellite": {"status": "excluded_from_hourly", "provider": "CONAE",
+                      "product": "Focos de calor VIIRS · últimas 24 horas",
+                      "service": "https://geoservicios.conae.gov.ar/geoserver/GeoServiciosCONAE/wms",
+                      "layer": "GeoServiciosCONAE:FocosDeCalorVIIRS",
+                      "catalog_url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+                      "note": "Producto de ventana temporal; no se presenta como muestra horaria local."},
+        "roads": {"status": "excluded_from_hourly", "provider": "OpenStreetMap",
+                  "note": "Cartografía comunitaria; no informa cortes ni transitabilidad en tiempo real."},
+        "exposure": {"status": "geometries_pending", "geocoded_assets": 0,
+                     "note": "No se calculan personas o bienes expuestos hasta incorporar geometrías y ubicaciones verificadas."}
+    }
+
     try:
-        weather = parse_weather(fetch_json(SMN_URL))
-        result["weather"].update({"status": "ok" if weather else "no_nearby_stations",
-                                  "items": weather, "retrieved_at": now})
+        weather = parse_weather(fetch_json(SMN_URL), now=now_dt)
+        fresh_count = sum(1 for item in weather if item.get("fresh"))
+        stale_count = len(weather) - fresh_count
+        status = "ok" if fresh_count else ("stale" if weather else "unavailable")
+        result["weather"].update({
+            "status": status, "items": weather, "fresh_count": fresh_count,
+            "stale_count": stale_count, "retrieved_at": now
+        })
     except Exception as exc:
         old_weather = old.get("weather", {})
-        result["weather"].update({"status": "stale" if old_weather.get("items") else "unavailable",
-                                  "items": old_weather.get("items", []),
-                                  "retrieved_at": old_weather.get("retrieved_at"),
-                                  "error": str(exc)[:240]})
-
-    try:
-        forecast = parse_forecast(fetch_json(SMN_FORECAST_URL))
-        result["forecast"].update({"status": "ok" if forecast else "no_local_forecast",
-                                   "items": forecast, "retrieved_at": now})
-    except Exception as exc:
-        old_forecast = old.get("forecast", {})
-        result["forecast"].update({"status": "stale" if old_forecast.get("items") else "unavailable",
-                                   "items": old_forecast.get("items", []),
-                                   "retrieved_at": old_forecast.get("retrieved_at"),
-                                   "error": str(exc)[:240]})
-
-    try:
-        reading = parse_aic(fetch(AIC_URL).decode("utf-8", errors="replace"))
-        if reading["level_m"] is None and reading["mean_daily_flow_m3s"] is None:
-            raise ValueError("La página respondió, pero no se pudo interpretar la lectura.")
-        result["hydrology"].update({"status": "ok", "reading": reading, "retrieved_at": now})
-    except Exception as exc:
-        old_hydro = old.get("hydrology", {})
-        result["hydrology"].update({"status": "stale" if old_hydro.get("reading") else "unavailable",
-                                    "reading": old_hydro.get("reading"),
-                                    "retrieved_at": old_hydro.get("retrieved_at"),
-                                    "error": str(exc)[:240]})
+        old_items = age_weather_items(old_weather.get("items", []), now=now_dt)
+        # Una consulta fallida nunca conserva una muestra como vigente.
+        for item in old_items:
+            item["fresh"] = False
+        result["weather"].update({
+            "status": "stale" if old_items else "unavailable",
+            "items": old_items, "fresh_count": 0, "stale_count": len(old_items),
+            "retrieved_at": old_weather.get("retrieved_at"),
+            "error": str(exc)[:240]
+        })
 
     zones = json.loads((ROOT / "data" / "zonas.json").read_text(encoding="utf-8"))
     institutions = json.loads((ROOT / "data" / "instituciones.json").read_text(encoding="utf-8"))
     result["exposure"]["reference_zones_pending_georeference"] = len(zones.get("zones", []))
     result["exposure"]["institution_records_pending_georeference"] = len(institutions.get("records", []))
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("SHARBIS geointeligencia:", result["weather"]["status"], result["hydrology"]["status"],
-          "estaciones SMN:", len(result["weather"]["items"]), "AIC:", result["hydrology"]["status"])
+    print("SHARBIS horario:", result["weather"]["status"],
+          "muestras vigentes:", result["weather"]["fresh_count"],
+          "muestras atrasadas:", result["weather"]["stale_count"])
 
 
 if __name__ == "__main__":
