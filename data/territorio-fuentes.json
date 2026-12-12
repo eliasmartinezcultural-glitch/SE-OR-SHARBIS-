@@ -532,6 +532,507 @@
       "coverage": "Red local",
       "status": "Cálculo pendiente",
       "caveat": "Requiere conectividad topológica y estado vial vigente."
+    },
+    {
+      "id": "SPC-054",
+      "category": "SISMOS",
+      "variable": "Historial de sismos por coordenadas y fecha",
+      "source": "INPRES · buscador oficial",
+      "url": "https://www.inpres.gob.ar/buscar_sismo",
+      "coverage": "Cuadrante geográfico que incluya San Patricio del Chañar",
+      "status": "Consulta oficial",
+      "caveat": "Filtrar por coordenadas del territorio; distinguir eventos preliminares de revisados."
+    },
+    {
+      "id": "SPC-055",
+      "category": "SISMOS",
+      "variable": "Sismicidad instrumental y eventos recientes",
+      "source": "INPRES · catálogo nacional",
+      "url": "https://www.inpres.gob.ar/",
+      "coverage": "Registros dentro del radio territorial definido",
+      "status": "Consulta oficial",
+      "caveat": "No asumir que ausencia de eventos publicados equivale a ausencia de microsismicidad."
+    },
+    {
+      "id": "SPC-056",
+      "category": "SISMOS",
+      "variable": "Zonificación sísmica y peligrosidad",
+      "source": "INPRES · mapa nacional",
+      "url": "https://www.inpres.gob.ar/",
+      "coverage": "Zona normativa que contiene al ejido",
+      "status": "Cartografía oficial",
+      "caveat": "La zonificación no predice fecha ni magnitud de un sismo."
+    },
+    {
+      "id": "SPC-057",
+      "category": "SISMOS",
+      "variable": "Capas GIS de sismos y zonificación",
+      "source": "IGN · capas SIG con fuente INPRES",
+      "url": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "coverage": "Polígonos y puntos que intersecten Chañar",
+      "status": "Descarga geoespacial",
+      "caveat": "Recortar por ejido; verificar metadatos y escala."
+    },
+    {
+      "id": "SPC-058",
+      "category": "SISMOS",
+      "variable": "Estaciones sismológicas y acelerógrafos",
+      "source": "INPRES · redes instrumentales",
+      "url": "https://www.inpres.gob.ar/",
+      "coverage": "Estaciones operativas y distancia al ejido",
+      "status": "Directorio/capa por verificar",
+      "caveat": "No confundir estación provincial con estación instalada dentro de Chañar."
+    },
+    {
+      "id": "SPC-059",
+      "category": "SISMOS",
+      "variable": "Normativa de construcción sismorresistente",
+      "source": "INPRES-CIRSOC",
+      "url": "https://www.inpres.gob.ar/",
+      "coverage": "Aplicación normativa en Neuquén",
+      "status": "Normativa oficial",
+      "caveat": "Consultar reglamentos vigentes y exigencias municipales/provinciales."
+    },
+    {
+      "id": "SPC-060",
+      "category": "SISMOS",
+      "variable": "Eventos percibidos por población",
+      "source": "INPRES · reporte ciudadano",
+      "url": "https://www.inpres.gob.ar/desktop/no_publicado.html",
+      "coverage": "Reportes con ubicación en Chañar",
+      "status": "Formulario oficial",
+      "caveat": "Los reportes ciudadanos son indicios; no reemplazan la revisión sismológica."
+    },
+    {
+      "id": "SPC-061",
+      "category": "SALUD",
+      "variable": "Hospital local y datos de contacto",
+      "source": "Ministerio de Salud Neuquén",
+      "url": "https://salud.neuquen.gob.ar/hospitales-y-centros/",
+      "coverage": "Hospital San Patricio del Chañar Dra. Alicia Cruz",
+      "status": "Directorio oficial",
+      "caveat": "Confirmar horarios, servicios y teléfonos antes de usar como dato operativo."
+    },
+    {
+      "id": "SPC-062",
+      "category": "SALUD",
+      "variable": "Centros de salud y dispositivos locales",
+      "source": "Ministerio de Salud Neuquén",
+      "url": "https://salud.neuquen.gob.ar/hospitales-y-centros/",
+      "coverage": "Establecimientos con domicilio en Chañar",
+      "status": "Directorio oficial",
+      "caveat": "Registrar solo establecimientos cuya dirección esté dentro del territorio."
+    },
+    {
+      "id": "SPC-063",
+      "category": "SALUD",
+      "variable": "Salud mental comunitaria y Centro de Día",
+      "source": "Ministerio de Salud Neuquén",
+      "url": "https://salud.neuquen.gob.ar/comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar/",
+      "coverage": "Obra/dispositivo documentado en Chañar",
+      "status": "Antecedente oficial",
+      "caveat": "La noticia informa inicio de obra; verificar finalización y puesta en funcionamiento."
+    },
+    {
+      "id": "SPC-064",
+      "category": "SALUD",
+      "variable": "Vigilancia epidemiológica y alertas",
+      "source": "Ministerio de Salud Nación",
+      "url": "https://www.argentina.gob.ar/salud/epidemiologia",
+      "coverage": "Eventos con desagregación local disponible",
+      "status": "Boletines y alertas",
+      "caveat": "Los boletines nacionales/provinciales no siempre publican datos municipales."
+    },
+    {
+      "id": "SPC-065",
+      "category": "SALUD",
+      "variable": "Datos abiertos de salud pública",
+      "source": "Ministerio de Salud Nación",
+      "url": "https://www.argentina.gob.ar/salud/transparencia/datosabiertos",
+      "coverage": "Filtrar datasets por unidad geográfica disponible",
+      "status": "Catálogo de datos",
+      "caveat": "No trasladar tasas provinciales a Chañar."
+    },
+    {
+      "id": "SPC-066",
+      "category": "SALUD",
+      "variable": "Estadísticas vitales y servicios de salud",
+      "source": "DEIS · Ministerio de Salud Nación",
+      "url": "https://www.argentina.gob.ar/salud/deis/datos",
+      "coverage": "Series con desagregación publicada",
+      "status": "Bases estadísticas",
+      "caveat": "La mayoría de las series puede estar agregada; respetar nivel de publicación."
+    },
+    {
+      "id": "SPC-067",
+      "category": "SALUD",
+      "variable": "Vacunación y coberturas",
+      "source": "Ministerio de Salud / datos abiertos",
+      "url": "https://www.argentina.gob.ar/salud/transparencia/datosabiertos",
+      "coverage": "Chañar solo si existe corte municipal",
+      "status": "Datos administrativos",
+      "caveat": "No inferir coberturas locales desde promedios provinciales."
+    },
+    {
+      "id": "SPC-068",
+      "category": "SALUD",
+      "variable": "Capacidad de atención y derivaciones",
+      "source": "Hospital local / Salud Neuquén",
+      "url": "https://salud.neuquen.gob.ar/hospitales-y-centros/",
+      "coverage": "Hospital local y red de referencia",
+      "status": "Pendiente de datos operativos",
+      "caveat": "Solicitar datos agregados: guardias, camas, especialidades, derivaciones y disponibilidad."
+    },
+    {
+      "id": "SPC-069",
+      "category": "SALUD",
+      "variable": "Agua segura, saneamiento y enfermedades relacionadas",
+      "source": "Salud Pública + EPAS + Municipio",
+      "url": "https://www.argentina.gob.ar/salud/epidemiologia",
+      "coverage": "Puntos de muestreo y casos agregados locales",
+      "status": "Cruce de fuentes",
+      "caveat": "No publicar datos personales ni inferir causalidad."
+    },
+    {
+      "id": "SPC-070",
+      "category": "MARCO LEGAL",
+      "variable": "Carta Orgánica Municipal completa",
+      "source": "Municipalidad / publicación provincial",
+      "url": "https://www.economianqn.gob.ar/contenido/file/2755",
+      "coverage": "Norma aplicable al ejido de San Patricio del Chañar",
+      "status": "Texto normativo publicado",
+      "caveat": "Incorporar artículos, competencias, autonomía, ambiente, servicios, participación y emergencias con referencia al artículo."
+    },
+    {
+      "id": "SPC-071",
+      "category": "MARCO LEGAL",
+      "variable": "Boletín Oficial municipal y provincial",
+      "source": "Boletín Oficial de Neuquén",
+      "url": "https://boficial.neuquen.gov.ar/",
+      "coverage": "Normas y actos que mencionen San Patricio del Chañar",
+      "status": "Publicación oficial",
+      "caveat": "Buscar ordenanzas, decretos, convenios, obras, adjudicaciones y declaraciones."
+    },
+    {
+      "id": "SPC-072",
+      "category": "MARCO LEGAL",
+      "variable": "Ordenanzas y decretos municipales",
+      "source": "Municipio / Concejo Deliberante",
+      "url": "https://sanpatricio.gob.ar/",
+      "coverage": "Normativa emitida por el gobierno local",
+      "status": "Repositorio por completar",
+      "caveat": "Construir índice cronológico y temático; verificar vigencia y modificaciones."
+    },
+    {
+      "id": "SPC-073",
+      "category": "MARCO LEGAL",
+      "variable": "Competencias municipales y ejido",
+      "source": "Carta Orgánica Municipal",
+      "url": "https://www.economianqn.gob.ar/contenido/file/2755",
+      "coverage": "Ejido local, superficie, subsuelo y espacio aéreo según norma",
+      "status": "Texto normativo",
+      "caveat": "La norma define el alcance territorial de la competencia municipal; no sustituye mensura catastral."
+    },
+    {
+      "id": "SPC-074",
+      "category": "MARCO LEGAL",
+      "variable": "Transparencia y acceso a información pública",
+      "source": "Agencia de Acceso a la Información Pública",
+      "url": "https://www.argentina.gob.ar/aaip",
+      "coverage": "Solicitudes sobre organismos con competencia en Chañar",
+      "status": "Marco legal nacional",
+      "caveat": "Usar solicitudes para obtener datasets locales no publicados."
+    },
+    {
+      "id": "SPC-075",
+      "category": "RIESGOS",
+      "variable": "Gestión integral del riesgo y emergencias",
+      "source": "SINAGIR",
+      "url": "https://www.argentina.gob.ar/sinagir",
+      "coverage": "Capas/planes que intersecten San Patricio del Chañar",
+      "status": "Sistema oficial",
+      "caveat": "Filtrar eventos y capas por ubicación; separar marco nacional de registro local."
+    },
+    {
+      "id": "SPC-076",
+      "category": "RIESGOS",
+      "variable": "Mapa de riesgo y exposición multiamenaza",
+      "source": "UNDRR · GRAR Metrics Map",
+      "url": "https://www.undrr.org/m/risk-and-resilience-maps/",
+      "coverage": "Capa global recortada al territorio local",
+      "status": "Contexto global / capa",
+      "caveat": "Usar para comparación metodológica, nunca como reemplazo de datos locales."
+    },
+    {
+      "id": "SPC-077",
+      "category": "RIESGOS",
+      "variable": "Registro de pérdidas y daños por eventos",
+      "source": "UNDRR · DesInventar / DELTA",
+      "url": "https://www.undrr.org/building-risk-knowledge/data",
+      "coverage": "Eventos con georreferencia en Chañar si existen",
+      "status": "Catálogo internacional",
+      "caveat": "No atribuir a Chañar registros que correspondan a otra jurisdicción."
+    },
+    {
+      "id": "SPC-078",
+      "category": "AMBIENTE",
+      "variable": "Geología, fallas y peligros geológicos",
+      "source": "SEGEMAR",
+      "url": "https://www.segemar.gov.ar/",
+      "coverage": "Cartografía geológica que cubra el ejido",
+      "status": "Cartografía técnica",
+      "caveat": "Validar escala y fecha; no inferir fallas activas sin respaldo técnico."
+    },
+    {
+      "id": "SPC-079",
+      "category": "AMBIENTE",
+      "variable": "Movimientos en masa y remoción",
+      "source": "IGN / SEGEMAR",
+      "url": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG",
+      "coverage": "Puntos/polígonos próximos al territorio",
+      "status": "Capa geoespacial",
+      "caveat": "La cercanía no implica amenaza directa para el ejido."
+    },
+    {
+      "id": "SPC-080",
+      "category": "AMBIENTE",
+      "variable": "Incendios forestales y rurales",
+      "source": "CONAE / SNMF",
+      "url": "https://www.argentina.gob.ar/ambiente/bosques/manejo-del-fuego",
+      "coverage": "Detecciones y reportes dentro del área local",
+      "status": "Fuentes combinadas",
+      "caveat": "Separar alerta satelital, aviso y perímetro confirmado."
+    },
+    {
+      "id": "SPC-081",
+      "category": "AMBIENTE",
+      "variable": "Focos térmicos y cicatrices de incendio",
+      "source": "CONAE · servicios geoespaciales",
+      "url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+      "coverage": "Píxeles sobre Chañar",
+      "status": "Capa satelital",
+      "caveat": "Validar hora, sensor, confianza y falsos positivos."
+    },
+    {
+      "id": "SPC-082",
+      "category": "AMBIENTE",
+      "variable": "Calidad del aire y emisiones",
+      "source": "Autoridad ambiental Neuquén",
+      "url": "https://ambiente.neuquen.gov.ar/",
+      "coverage": "Estaciones o campañas dentro del territorio",
+      "status": "Disponibilidad a verificar",
+      "caveat": "No mostrar índices sin estación, método, fecha y ubicación."
+    },
+    {
+      "id": "SPC-083",
+      "category": "AMBIENTE",
+      "variable": "Residuos, basurales y puntos críticos",
+      "source": "Municipio + Ambiente Neuquén",
+      "url": "https://ambiente.neuquen.gov.ar/",
+      "coverage": "Sitios georreferenciados en Chañar",
+      "status": "Inventario local pendiente",
+      "caveat": "Registrar ubicación, tipo, estado y evidencia; no publicar denuncias sin verificar."
+    },
+    {
+      "id": "SPC-084",
+      "category": "AMBIENTE",
+      "variable": "Uso del suelo y ordenamiento territorial",
+      "source": "DPEyC / Municipio / IGN",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "coverage": "Polígonos dentro del ejido",
+      "status": "Cartografía por integrar",
+      "caveat": "Diferenciar uso actual, zonificación normativa y proyecto."
+    },
+    {
+      "id": "SPC-085",
+      "category": "EDUCACION",
+      "variable": "Escuelas y establecimientos educativos",
+      "source": "Consejo Provincial de Educación",
+      "url": "https://www.neuquen.edu.ar/",
+      "coverage": "Instituciones con domicilio en Chañar",
+      "status": "Directorio oficial",
+      "caveat": "Validar nivel, turnos y estado operativo."
+    },
+    {
+      "id": "SPC-086",
+      "category": "EDUCACION",
+      "variable": "Matrícula y trayectorias educativas",
+      "source": "CPE / Relevamiento Anual",
+      "url": "https://www.neuquen.edu.ar/",
+      "coverage": "Datos de establecimientos locales publicados",
+      "status": "Estadística administrativa",
+      "caveat": "Usar datos agregados y respetar secreto estadístico."
+    },
+    {
+      "id": "SPC-087",
+      "category": "MOVILIDAD",
+      "variable": "Transporte público y conectividad interurbana",
+      "source": "Municipio / Provincia / operadores",
+      "url": "https://sanpatricio.gob.ar/",
+      "coverage": "Servicios que conecten Chañar",
+      "status": "Información local pendiente",
+      "caveat": "Horarios y frecuencias requieren fecha de vigencia."
+    },
+    {
+      "id": "SPC-088",
+      "category": "MOVILIDAD",
+      "variable": "Tránsito y siniestralidad vial",
+      "source": "Agencia Nacional de Seguridad Vial",
+      "url": "https://www.argentina.gob.ar/seguridadvial/observatoriovialnacional",
+      "coverage": "Registros con ubicación local",
+      "status": "Datos nacionales / desagregación a verificar",
+      "caveat": "No asumir que un total provincial representa al municipio."
+    },
+    {
+      "id": "SPC-089",
+      "category": "PRODUCCION",
+      "variable": "Sanidad animal y establecimientos rurales",
+      "source": "SENASA",
+      "url": "https://www.argentina.gob.ar/senasa",
+      "coverage": "Establecimientos y alertas con localización autorizada",
+      "status": "Registros oficiales",
+      "caveat": "Respetar datos protegidos y no exponer ubicaciones sensibles."
+    },
+    {
+      "id": "SPC-090",
+      "category": "PRODUCCION",
+      "variable": "Información agropecuaria y tecnología rural",
+      "source": "INTA",
+      "url": "https://www.argentina.gob.ar/inta",
+      "coverage": "Ensayos, estaciones y publicaciones aplicables a Chañar",
+      "status": "Investigación técnica",
+      "caveat": "Incluir solo resultados con pertinencia territorial explícita."
+    },
+    {
+      "id": "SPC-091",
+      "category": "ENERGIA",
+      "variable": "Infraestructura y datos energéticos",
+      "source": "Secretaría de Energía Nación",
+      "url": "https://sig.se.gob.ar/visor/visorsig.php?t=2",
+      "coverage": "Instalaciones y trazas que intersecten el ejido",
+      "status": "Geovisor oficial",
+      "caveat": "Confirmar fecha, operador y exactitud posicional."
+    },
+    {
+      "id": "SPC-092",
+      "category": "ENERGIA",
+      "variable": "Distribución eléctrica y cortes",
+      "source": "EPEN",
+      "url": "https://www.epen.gov.ar/",
+      "coverage": "Red y usuarios de San Patricio del Chañar",
+      "status": "Fuente institucional",
+      "caveat": "No hay que inferir interrupciones locales desde reportes provinciales."
+    },
+    {
+      "id": "SPC-093",
+      "category": "AGUA",
+      "variable": "Recursos hídricos y permisos",
+      "source": "Subsecretaría de Recursos Hídricos Neuquén",
+      "url": "https://www.neuquen.gov.ar/",
+      "coverage": "Permisos, captaciones y obras en Chañar",
+      "status": "Información institucional",
+      "caveat": "Cruzar expediente, coordenadas, titularidad pública y vigencia."
+    },
+    {
+      "id": "SPC-094",
+      "category": "AGUA",
+      "variable": "Infraestructura de agua potable y cloacas",
+      "source": "EPAS",
+      "url": "https://www.epas.gov.ar/",
+      "coverage": "Redes y plantas que sirven a Chañar",
+      "status": "Información institucional",
+      "caveat": "Distinguir red proyectada, construida y en servicio."
+    },
+    {
+      "id": "SPC-095",
+      "category": "RUTAS",
+      "variable": "Red vial provincial y obras",
+      "source": "Dirección Provincial de Vialidad",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "coverage": "Tramos que atraviesan o conectan Chañar",
+      "status": "Fuente oficial",
+      "caveat": "Confirmar tramo, fecha, estado y restricciones."
+    },
+    {
+      "id": "SPC-096",
+      "category": "TELECOM",
+      "variable": "Infraestructura geoespacial de comunicaciones",
+      "source": "IDECOM",
+      "url": "https://www.argentina.gob.ar/telecomunicaciones-y-conectividad/infraestructura-de-datos-espaciales-de-comunicaciones",
+      "coverage": "Antenas, fibra y conectividad rural sobre el territorio",
+      "status": "Capa geoespacial oficial",
+      "caveat": "Filtrar geográficamente; validar fecha de actualización y operador."
+    },
+    {
+      "id": "SPC-097",
+      "category": "TERRITORIO",
+      "variable": "Catastro parcelario y límites",
+      "source": "Catastro provincial / Municipio",
+      "url": "https://www.neuquen.gov.ar/",
+      "coverage": "Parcelas dentro del ejido",
+      "status": "Acceso y descarga a confirmar",
+      "caveat": "No publicar datos personales ni usar geometrías aproximadas como catastro oficial."
+    },
+    {
+      "id": "SPC-098",
+      "category": "CLIMA",
+      "variable": "Sequía, temperatura y precipitación histórica",
+      "source": "SMN / datos climáticos",
+      "url": "https://www.smn.gob.ar/descarga-de-datos",
+      "coverage": "Estaciones y grillas aplicables a Chañar",
+      "status": "Datos observados / grilla",
+      "caveat": "Guardar distancia de estación y período de cobertura."
+    },
+    {
+      "id": "SPC-099",
+      "category": "CLIMA",
+      "variable": "Alertas meteorológicas oficiales",
+      "source": "SMN",
+      "url": "https://www.smn.gob.ar/alertas",
+      "coverage": "Polígono de alerta que incluya Chañar",
+      "status": "Consulta oficial",
+      "caveat": "Una alerta por región no implica impacto homogéneo."
+    },
+    {
+      "id": "SPC-100",
+      "category": "AVIACION",
+      "variable": "Aeródromos y datos aeronáuticos",
+      "source": "ANAC",
+      "url": "https://www.anac.gob.ar/",
+      "coverage": "Instalaciones habilitadas próximas y dentro del área",
+      "status": "Directorio oficial",
+      "caveat": "No suponer existencia de vuelos regulares locales."
+    },
+    {
+      "id": "SPC-101",
+      "category": "AVIACION",
+      "variable": "Información aeronáutica y NOTAM",
+      "source": "ANAC / AIS Argentina",
+      "url": "https://www.anac.gob.ar/",
+      "coverage": "Avisos que afecten operaciones en el área",
+      "status": "Servicio aeronáutico",
+      "caveat": "Solo para análisis de operaciones autorizadas; no rastrea vuelos locales."
+    },
+    {
+      "id": "SPC-102",
+      "category": "CULTURA",
+      "variable": "Patrimonio, archivos y bienes culturales",
+      "source": "Municipio / Cultura Neuquén",
+      "url": "https://www.culturaneuquen.gob.ar/",
+      "coverage": "Bienes y actividades identificados en Chañar",
+      "status": "Inventario local pendiente",
+      "caveat": "Registrar ubicación, titularidad pública y fuente documental."
+    },
+    {
+      "id": "SPC-103",
+      "category": "DEPORTE",
+      "variable": "Clubes, espacios y actividad deportiva",
+      "source": "Municipio / Deportes Neuquén",
+      "url": "https://www.neuquen.gov.ar/",
+      "coverage": "Instituciones y espacios locales",
+      "status": "Inventario local pendiente",
+      "caveat": "Validar existencia, accesibilidad y funcionamiento."
     }
-  ]
+  ],
+  "methodology": "El ámbito operativo de SHARBIS es exclusivamente San Patricio del Chañar. Fuentes globales/nacionales/provinciales solo se admiten si permiten recortar, consultar o verificar una observación, geometría o dato aplicable al territorio. Los datos agregados de otras localidades no se trasladan."
 }
