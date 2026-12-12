@@ -33,7 +33,7 @@ function summaryFor(r){
 function cardStatus(r,live){
  if(live)return [live.state,live.kind];
  const s=(r.status||"").toLowerCase();
- if(/pendiente|sin feed|sin serie|a verificar|parcial|no disponible/.test(s))return ["PENDIENTE","pending"];
+ if(/pendiente|sin feed|sin serie|a verificar|parcial|no disponible|intermitente/.test(s))return ["PENDIENTE","pending"];
  if(/censo|2022/.test(s))return ["HISTÓRICO","documental"];
  if(/automatizada|observad/.test(s))return ["AUTOMÁTICA","verified"];
  if(/oficial|normativo|cartografía/.test(s))return ["FUENTE","verified"];
