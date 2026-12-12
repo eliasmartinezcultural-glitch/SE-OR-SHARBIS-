@@ -1,0 +1,191 @@
+(function () {
+"use strict";
+const $ = id => document.getElementById(id);
+const CITY = [-38.625782, -68.298646];
+const AIC = [-38.599587, -68.389558];
+let map, weatherLayer, hydroLayer, satelliteLayer, roadLayer, fallbackLayer;
+let dataCache = null, roadsLoaded = false;
+
+function safePopup(title, lines) {
+  const box = document.createElement("div");
+  const strong = document.createElement("strong");
+  strong.textContent = title;
+  box.appendChild(strong);
+  (lines || []).forEach(line => {
+    const p = document.createElement("div");
+    p.textContent = line;
+    box.appendChild(p);
+  });
+  return box;
+}
+function number(value, digits) {
+  const n = Number(value);
+  return Number.isFinite(n) ? n.toFixed(digits == null ? 1 : digits).replace(".", ",") : "s/d";
+}
+function weatherText(weather) {
+  if (!weather || typeof weather !== "object") return "Observación sin detalle meteorológico.";
+  const parts = [];
+  const temp = weather.temp ?? weather.temperature;
+  const humidity = weather.humidity ?? weather.hum;
+  const wind = weather.wind_speed ?? weather.windSpeed ?? weather.windspeed;
+  const description = weather.description ?? weather.weather_desc ?? weather.desc;
+  if (temp != null) parts.push("Temperatura: " + number(temp, 1) + " °C");
+  if (humidity != null) parts.push("Humedad: " + number(humidity, 0) + " %");
+  if (wind != null) parts.push("Viento: " + number(wind, 1) + " km/h");
+  if (description) parts.push(String(description));
+  return parts.length ? parts.join(" · ") : "La estación informa una observación sin campos interpretables.";
+}
+function initMap() {
+  const holder = $("geo-map");
+  if (!holder || !window.L) {
+    if (holder) holder.textContent = "No se pudo cargar la biblioteca cartográfica. Consultá las fuentes oficiales debajo del mapa.";
+    $("geo-map-status").textContent = "Cartografía no disponible";
+    return false;
+  }
+  holder.replaceChildren();
+  map = L.map(holder, { scrollWheelZoom: false, preferCanvas: true }).setView(CITY, 10);
+  const ign = L.tileLayer("https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/capabaseargenmap@EPSG%3A3857@png/{z}/{x}/{-y}.png", {
+    minZoom: 4, maxZoom: 18, tms: true, attribution: "Cartografía © IGN Argentina"
+  });
+  fallbackLayer = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19, attribution: "© OpenStreetMap contributors"
+  });
+  ign.addTo(map);
+  ign.on("tileerror", function () {
+    if (!map.hasLayer(fallbackLayer)) fallbackLayer.addTo(map);
+  });
+  L.circleMarker(CITY, { radius: 8, color: "#173f35", weight: 2, fillColor: "#b9e4d2", fillOpacity: 1 })
+    .addTo(map).bindPopup(safePopup("San Patricio del Chañar", ["Referencia municipal · coordenada de gobierno local.", "No representa el límite del ejido municipal."]));
+  weatherLayer = L.layerGroup().addTo(map);
+  hydroLayer = L.layerGroup().addTo(map);
+  satelliteLayer = L.tileLayer.wms("https://geoservicios.conae.gov.ar/geoserver/GeoServiciosCONAE/wms", {
+    layers: "GeoServiciosCONAE:FocosDeCalorVIIRS", format: "image/png", transparent: true,
+    version: "1.1.1", opacity: 0.72, attribution: "CONAE · focos de calor VIIRS"
+  });
+  roadLayer = L.layerGroup();
+  map.on("load", function () {});
+  setTimeout(function () { map.invalidateSize(); }, 250);
+  return true;
+}
+function renderWeather(payload) {
+  weatherLayer.clearLayers();
+  const items = payload && payload.weather && payload.weather.items || [];
+  items.forEach(item => {
+    const marker = L.circleMarker([item.lat, item.lon], {
+      radius: 6, color: "#164c70", weight: 2, fillColor: "#68b9e8", fillOpacity: 0.9
+    });
+    marker.bindPopup(safePopup(item.name || "Estación SMN", [
+      item.distance_km != null ? "Distancia aproximada: " + number(item.distance_km, 1) + " km" : "",
+      weatherText(item.weather),
+      item.updated ? "Marca temporal del servicio: " + item.updated : "Hora de observación no informada por el registro."
+    ].filter(Boolean)));
+    weatherLayer.addLayer(marker);
+  });
+  $("geo-weather-count").textContent = String(items.length) + " estaciones cercanas";
+  $("geo-weather-detail").textContent = items.length
+    ? "La más próxima: " + items[0].name + " · " + number(items[0].distance_km, 1) + " km. No equivale a medición dentro de la localidad."
+    : "El servicio no devolvió estaciones próximas en el radio consultado.";
+  $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
+}
+function renderHydrology(payload) {
+  hydroLayer.clearLayers();
+  const reading = payload && payload.hydrology && payload.hydrology.reading;
+  const marker = L.circleMarker(AIC, { radius: 8, color: "#075b55", weight: 2, fillColor: "#5ed5c2", fillOpacity: 0.95 });
+  const lines = ["Estación AIC · ubicación publicada."];
+  if (reading && reading.level_m != null) lines.push("Altura: " + number(reading.level_m, 2) + " m");
+  if (reading && reading.mean_daily_flow_m3s != null) lines.push("Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s");
+  if (reading && reading.source_updated) lines.push("Última actualización publicada: " + reading.source_updated);
+  if (!reading) lines.push("Lectura no sincronizada; abrir fuente oficial.");
+  marker.bindPopup(safePopup("Compensador El Chañar", lines));
+  hydroLayer.addLayer(marker);
+  $("geo-aic-level").textContent = reading && reading.level_m != null ? number(reading.level_m, 2) + " m" : "Sin lectura";
+  $("geo-aic-flow").textContent = reading && reading.mean_daily_flow_m3s != null
+    ? "Caudal medio diario: " + number(reading.mean_daily_flow_m3s, 1) + " m³/s"
+    : "No hay lectura sincronizada disponible.";
+  $("geo-aic-date").textContent = reading && reading.source_updated ? "Actualización de la fuente: " + reading.source_updated : "Consultar el registro oficial antes de interpretar.";
+}
+function renderExposure(payload) {
+  const exposure = payload && payload.exposure || {};
+  const zones = Number(exposure.reference_zones_pending_georeference || 0);
+  const institutions = Number(exposure.institution_records_pending_georeference || 0);
+  $("geo-exposure-count").textContent = "0 activos georreferenciados";
+  $("geo-exposure-detail").textContent = zones + " referencias territoriales y " + institutions + " registros institucionales pendientes de ubicación validada.";
+  $("geo-exposure-note").textContent = "Sin polígonos oficiales no se estiman habitantes, edificios, chacras ni servicios expuestos.";
+}
+function renderStatus(payload) {
+  const statuses = [];
+  ["weather", "hydrology"].forEach(key => {
+    const item = payload && payload[key];
+    statuses.push(key === "weather" ? "SMN: " + (item && item.status || "s/d") : "AIC: " + (item && item.status || "s/d"));
+  });
+  $("geo-map-status").textContent = statuses.join(" · ");
+  $("geo-updated").textContent = payload && payload.generated_at
+    ? "Sincronizado " + new Intl.DateTimeFormat("es-AR", { dateStyle: "short", timeStyle: "short", timeZone: "America/Argentina/Buenos_Aires" }).format(new Date(payload.generated_at))
+    : "Sin sincronización";
+}
+async function loadRoads() {
+  if (roadsLoaded) return;
+  roadsLoaded = true;
+  $("geo-map-status").textContent = "Consultando red vial comunitaria…";
+  const query = '[out:json][timeout:25];way["highway"](-38.76,-68.50,-38.50,-68.12);out geom;';
+  try {
+    const response = await fetch("https://overpass-api.de/api/interpreter?data=" + encodeURIComponent(query));
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const payload = await response.json();
+    (payload.elements || []).forEach(way => {
+      const coords = (way.geometry || []).map(p => [p.lat, p.lon]);
+      if (coords.length < 2) return;
+      const highway = String(way.tags && way.tags.highway || "");
+      const major = ["motorway", "trunk", "primary", "secondary", "tertiary"].includes(highway);
+      const line = L.polyline(coords, {
+        color: major ? "#c28a39" : "#8c9d9b", weight: major ? 3 : 1.4,
+        opacity: major ? 0.9 : 0.65
+      });
+      line.bindPopup(safePopup(way.tags && (way.tags.name || way.tags.ref) || "Tramo vial OpenStreetMap", [
+        "Clase cartográfica: " + (highway || "sin clasificar"),
+        "La cartografía no confirma estado, cortes ni transitabilidad."
+      ]));
+      roadLayer.addLayer(line);
+    });
+    $("geo-map-status").textContent = "Red vial OSM: " + (payload.elements || []).length + " tramos cartográficos";
+  } catch (error) {
+    $("geo-map-status").textContent = "Red vial externa no disponible; calles visibles en el mapa base.";
+    roadsLoaded = false;
+  }
+}
+async function refresh() {
+  const button = $("geo-refresh");
+  if (button) { button.disabled = true; button.textContent = "Consultando…"; }
+  try {
+    const response = await fetch("data/geointeligencia.json?ts=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    dataCache = await response.json();
+    renderWeather(dataCache);
+    renderHydrology(dataCache);
+    renderExposure(dataCache);
+    renderStatus(dataCache);
+  } catch (error) {
+    $("geo-map-status").textContent = "No se pudo leer la sincronización de datos.";
+    $("geo-updated").textContent = "Datos no disponibles";
+  } finally {
+    if (button) { button.disabled = false; button.textContent = "↻ Actualizar datos"; }
+  }
+}
+function bindControls() {
+  $("layer-weather").addEventListener("change", e => e.target.checked ? map.addLayer(weatherLayer) : map.removeLayer(weatherLayer));
+  $("layer-hydro").addEventListener("change", e => e.target.checked ? map.addLayer(hydroLayer) : map.removeLayer(hydroLayer));
+  $("layer-satellite").addEventListener("change", e => e.target.checked ? map.addLayer(satelliteLayer) : map.removeLayer(satelliteLayer));
+  $("layer-roads").addEventListener("change", async e => {
+    if (e.target.checked) {
+      await loadRoads();
+      if (roadLayer.getLayers().length) map.addLayer(roadLayer);
+    } else map.removeLayer(roadLayer);
+  });
+  $("geo-refresh").addEventListener("click", refresh);
+}
+if (initMap()) {
+  bindControls();
+  refresh();
+}
+window.SharbisGeo = { refresh: refresh };
+})();
