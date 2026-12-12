@@ -25,7 +25,8 @@ function getLive(id,geo){
 function summaryFor(r){
  const s=(r.status||"").toLowerCase();
  if(/censo|2022/.test(s))return "Dato estructural de referencia; no describe la situación en tiempo real.";
- if(/pendiente|sin feed|sin serie|a verificar|parcial|no disponible/.test(s))return "No hay una medición local validada incorporada. Se conserva como tarea de investigación.";\n if(/complementaria|no horaria|pronóstico/.test(s))return "Referencia útil, pero no es una muestra observada con actualización horaria; queda fuera del tablero operativo.";
+ if(/pendiente|sin feed|sin serie|a verificar|parcial|no disponible/.test(s))return "No hay una medición local validada incorporada. Se conserva como tarea de investigación.";
+ if(/complementaria|no horaria|pronóstico/.test(s))return "Referencia útil, pero no es una muestra observada con actualización horaria; queda fuera del tablero operativo.";
  if(/automatizada|observad/.test(s))return "La ficha está vinculada a una fuente automatizada; consultá el estado y la fecha de la lectura.";
  if(/texto normativo|publicación oficial/.test(s))return "Referencia documental. Para interpretarla hay que revisar el texto original y su vigencia.";
  return "Fuente identificada; falta incorporar una serie local verificable para emitir un estado cuantitativo.";
