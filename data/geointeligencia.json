@@ -1,29 +1,34 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-12T02:18:12+00:00",
+  "schema_version": 2,
+  "generated_at": "2026-12-12T02:19:13+00:00",
   "locality": {
     "name": "San Patricio del Chañar",
     "lat": -38.625782,
     "lon": -68.298646,
     "coordinate_source": "Gobiernos Locales · Obras Públicas de la Nación"
   },
-  "method": "Consultas automáticas a servicios públicos. Se conservan las últimas lecturas válidas si una fuente falla y se marcan como desactualizadas.",
+  "method": "Monitoreo horario de observaciones medidas. Solo se consideran estaciones cercanas con marca temporal verificable; pronósticos y datos de frecuencia diaria quedan fuera de las lecturas operativas.",
+  "hourly_rule": {
+    "max_age_minutes": 90,
+    "future_tolerance_minutes": 5,
+    "territory_radius_km": 150
+  },
   "weather": {
     "status": "unavailable",
     "items": [],
+    "fresh_count": 0,
+    "stale_count": 0,
     "source_url": "https://ws.smn.gob.ar/map_items/weather",
     "retrieved_at": null,
     "error": "HTTP Error 503: Service Unavailable"
   },
   "forecast": {
-    "status": "unavailable",
+    "status": "excluded_non_observation",
     "items": [],
-    "source_url": "https://ws.smn.gob.ar/map_items/forecast/1",
-    "retrieved_at": null,
-    "error": "HTTP Error 503: Service Unavailable"
+    "note": "Los pronósticos no son muestras observadas y no integran el tablero horario."
   },
   "hydrology": {
-    "status": "ok",
+    "status": "complementary_not_hourly",
     "station": {
       "name": "Compensador El Chañar",
       "lat": -38.599587,
@@ -38,20 +43,22 @@
       "station": "Compensador El Chañar"
     },
     "retrieved_at": "2026-12-12T02:18:12+00:00",
-    "error": null
+    "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
+    "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas."
   },
   "satellite": {
-    "status": "external_wms",
+    "status": "excluded_from_hourly",
     "provider": "CONAE",
     "product": "Focos de calor VIIRS · últimas 24 horas",
     "service": "https://geoservicios.conae.gov.ar/geoserver/GeoServiciosCONAE/wms",
     "layer": "GeoServiciosCONAE:FocosDeCalorVIIRS",
-    "catalog_url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html"
+    "catalog_url": "https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html",
+    "note": "Producto de ventana temporal; no se presenta como muestra horaria local."
   },
   "roads": {
-    "status": "on_demand_osm",
+    "status": "excluded_from_hourly",
     "provider": "OpenStreetMap",
-    "note": "Red cartográfica comunitaria; no informa cortes ni transitabilidad en tiempo real."
+    "note": "Cartografía comunitaria; no informa cortes ni transitabilidad en tiempo real."
   },
   "exposure": {
     "status": "geometries_pending",
