@@ -27,7 +27,7 @@ def classify_opportunity(text: str) -> list[str]:
     import unicodedata
     normalized = unicodedata.normalize("NFKD", clean_text(text))
     normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
-    return [tag for tag, words in OPPORTUNITY_KEYWORDS.items() if any(re.search(r"\\b" + re.escape(word) + r"\\b", normalized) for word in words)]
+    return [tag for tag, words in OPPORTUNITY_KEYWORDS.items() if any(re.search(r"\b" + re.escape(word) + r"\b", normalized) for word in words)]
 
 def build(items=None, now=None):
     stamp = (now or datetime.now(timezone.utc)).isoformat(timespec="seconds")
