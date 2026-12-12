@@ -83,6 +83,9 @@ class MonitorTests(unittest.TestCase):
         result = module.build([{"id":"x","title":"Novedad inesperada en San Patricio del Chañar","locality_match":"confirmada_en_texto"}])
         self.assertEqual(result["count"], 1)
         self.assertIn("evento_no_clasificado", result["items"][0]["event_types"])
+        opportunity = module.classify_opportunity("Abren convocatoria de financiamiento para emprendedores locales")
+        self.assertIn("financiamiento", opportunity)
+        self.assertIn("desarrollo_productivo", opportunity)
 
     def test_locality_match_requires_full_local_name(self):
         self.assertEqual(MONITOR.locality_match("San Patricio del Chañar"), "confirmada_en_texto")
