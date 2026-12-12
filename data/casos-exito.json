@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12",
+  "cases": [
+    {
+      "id": "CASE-AR-RN-01",
+      "name": "Alerthor · alerta automática multiamenaza de Río Negro",
+      "country": "Argentina",
+      "place": "Río Negro",
+      "year": 2023,
+      "kind": "sistema provincial de alerta",
+      "publisher": "Gobierno de Río Negro",
+      "url": "https://rionegro.gov.ar/articulo/47330/rio-negro-cuenta-con-el-primer-sistema-de-alerta-automatica-de-incendios",
+      "reported_result": "La provincia informó integración de focos de calor satelitales, geolocalización y avisos automáticos a municipios y cuarteles para incendios rurales, forestales y de interfase, dentro de un sistema que ya emitía alertas meteorológicas.",
+      "transferable_lessons": [
+        "definir polígonos de interés por jurisdicción",
+        "enviar señales directamente a responsables identificados",
+        "integrar incendios con alertas meteorológicas",
+        "preparar el sistema antes de la temporada de mayor riesgo"
+      ],
+      "limits": "La nota oficial describe el sistema y sus objetivos; no publica evaluación independiente de tiempos, falsas alarmas o reducción de daños."
+    },
+    {
+      "id": "CASE-CL-VM-01",
+      "name": "Detección temprana municipal de incendios · Viña del Mar",
+      "country": "Chile",
+      "place": "Viña del Mar, Región de Valparaíso",
+      "year": 2026,
+      "kind": "detección de humo con cámaras e IA",
+      "publisher": "Municipalidad de Viña del Mar",
+      "url": "https://www.munivina.cl/noticias/sistema-de-deteccion-temprana-automatica-de-incendios-forestales-en-vina-del-mar-demuestra-su-eficacia/",
+      "reported_result": "El municipio informó una primera alerta efectiva: detección por cámaras con IA, verificación visual desde central, coordinación con Bomberos y CONAF y despacho de recursos. Reportó 22 sensores/cámaras, detección en menos de 3 minutos según el proveedor y contención de un foco que terminó cerca de 2.000 m².",
+      "transferable_lessons": [
+        "la IA detecta pero una persona verifica",
+        "compartir visualización con organismos operativos",
+        "integrar monitoreo, protocolo y despacho institucional",
+        "medir tiempo desde detección a verificación y respuesta"
+      ],
+      "limits": "Caso comunicado por el propio municipio; cifras de desempeño y atribución de resultados deben leerse como reporte institucional, no evaluación independiente."
+    },
+    {
+      "id": "CASE-CL-PENUELAS-01",
+      "name": "Red integrada de sensores y cámaras · Reserva Lago Peñuelas",
+      "country": "Chile",
+      "place": "Reserva Nacional Lago Peñuelas",
+      "year": 2024,
+      "kind": "sensores ambientales, cámaras térmicas y satélite",
+      "publisher": "CONAF",
+      "url": "https://www.conaf.cl/implementan-nueva-tecnologia-para-detectar-incendios-en-reserva-nacional-lago-penuelas/",
+      "reported_result": "Piloto con sensores ambientales, cámara panorámica e infrarroja y transmisión satelital; CONAF informó cobertura perimetral de 35 km y 6.189 hectáreas, con mapas de riesgo y alertas al personal.",
+      "transferable_lessons": [
+        "combinar variables ambientales con imagen y satélite",
+        "diseñar redundancia de comunicaciones para áreas remotas",
+        "entregar alertas a operadores y no directamente como órdenes públicas"
+      ],
+      "limits": "Piloto descrito por CONAF; no trasladar cobertura, costos ni rendimiento sin estudio local."
+    },
+    {
+      "id": "CASE-UNDRR-AA-01",
+      "name": "Acción anticipatoria liderada por comunidades",
+      "country": "Filipinas, Bangladesh y Ecuador",
+      "place": "Regiones expuestas a tifones, desplazamiento y amenazas múltiples",
+      "year": 2025,
+      "kind": "alerta temprana multiamenaza y acción anticipatoria",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/resource/case-study/community-led-approaches-anticipatory-action",
+      "reported_result": "Casos documentados de alertas localizadas, cartografía participativa, seguimiento manual en áreas con baja señal y activación de medidas acordadas antes del impacto.",
+      "transferable_lessons": [
+        "incluir conocimiento comunitario y zonas sin conectividad",
+        "acordar de antemano quién valida y qué acción corresponde",
+        "no depender de una sola red digital",
+        "convertir alerta en preparación concreta"
+      ],
+      "limits": "Los casos son contextuales; los umbrales y medidas no son transferibles sin validación local."
+    },
+    {
+      "id": "CASE-WHO-EIOS-01",
+      "name": "EIOS · inteligencia de fuentes abiertas para eventos emergentes",
+      "country": "Global",
+      "place": "Red internacional de salud pública",
+      "year": 2026,
+      "kind": "vigilancia de fuentes abiertas y anomalías",
+      "publisher": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/initiatives/eios/eios-collaboration",
+      "reported_result": "La OMS describe un sistema que procesa grandes volúmenes de fuentes abiertas, agrupa artículos sobre un mismo evento, detecta anomalías y mantiene trazabilidad entre hallazgos y fuentes originales.",
+      "transferable_lessons": [
+        "agrupar artículos duplicados en un evento, no contarlos como hechos independientes",
+        "detectar cambios de volumen y aparición de lugares/entidades",
+        "separar resumen de IA y evidencia documental",
+        "mantener cada afirmación trazable al original"
+      ],
+      "limits": "EIOS es una iniciativa global con recursos y gobernanza propios; SHARBIS puede adoptar principios, no afirmar equivalencia funcional."
+    },
+    {
+      "id": "CASE-FEMA-EOC-01",
+      "name": "Centros de Operaciones de Emergencia · guía all-hazards",
+      "country": "Estados Unidos",
+      "place": "Gobiernos estatales y locales",
+      "year": 2022,
+      "kind": "marco operativo y coordinación",
+      "publisher": "FEMA",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf",
+      "reported_result": "Guía práctica para evaluación de amenazas/capacidades, coordinación interinstitucional, comunicaciones, geodatos, recursos, continuidad y escalabilidad de centros de operaciones.",
+      "transferable_lessons": [
+        "unificar situación compartida sin quitar autoridad a cada organismo",
+        "mantener planes alternativos y continuidad",
+        "definir roles y ritmo de actualización antes de la crisis",
+        "preparar operación virtual y presencial"
+      ],
+      "limits": "Marco de referencia estadounidense; adaptar competencias, normativa y estructura a Neuquén y Argentina."
+    }
+  ]
+}
