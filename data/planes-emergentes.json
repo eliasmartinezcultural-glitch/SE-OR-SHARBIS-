@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12",
+  "operating_rule": "SHARBIS detecta, organiza y analiza información. No dirige incidentes, no despacha recursos, no ordena evacuaciones, no sustituye a Defensa Civil, Bomberos, Salud, Policía, AIC, SMN ni otras autoridades competentes.",
+  "workflow": [
+    "capturar señal con URL y hora",
+    "identificar evento, ubicación explícita y fuente original",
+    "separar observación, declaración, inferencia e hipótesis",
+    "buscar corroboración independiente y fuentes oficiales",
+    "estimar exposición territorial y posibles efectos en cadena",
+    "listar vacíos críticos de información",
+    "preparar ficha de situación con nivel de confianza",
+    "actualizar cronología y registrar cambios",
+    "derivar a autoridad competente por canales oficiales, sin publicar instrucciones no autorizadas",
+    "cerrar, documentar daños/recuperación y lecciones"
+  ],
+  "severity_policy": {
+    "unverified": "No asignar severidad como hecho; usar prioridad de revisión.",
+    "official_alert": "Reproducir literalmente nivel, vigencia, área y emisor de la alerta oficial.",
+    "life_safety": "Toda decisión de protección de personas corresponde a autoridades competentes; ante peligro inmediato, usar los servicios de emergencia oficiales."
+  },
+  "playbooks": [
+    {
+      "id": "PB-00",
+      "name": "Evento nuevo o desconocido",
+      "triggers": [
+        "evento sin categoría previa",
+        "señales contradictorias",
+        "evento emergente no contemplado"
+      ],
+      "collect": [
+        "qué ocurrió según cada fuente",
+        "cuándo fue observado y cuándo publicado",
+        "ubicación exacta o nivel de precisión",
+        "personas, servicios o activos potencialmente expuestos si hay evidencia",
+        "fuente primaria y testigos institucionales",
+        "qué se desconoce"
+      ],
+      "analysis": [
+        "crear categoría provisional sin forzar encaje",
+        "agrupar reportes del mismo evento sin contarlos como confirmaciones independientes",
+        "comparar con línea de base y eventos análogos",
+        "identificar consecuencias en cadena",
+        "mantener hipótesis alternativas",
+        "solicitar revisión humana"
+      ],
+      "outputs": [
+        "ficha de evento emergente",
+        "cronología",
+        "mapa de evidencia y vacíos",
+        "lista de organismos por competencia"
+      ],
+      "never": [
+        "inventar ubicación o víctimas",
+        "inferir causalidad",
+        "emitir alerta pública propia",
+        "recomendar tácticas operativas"
+      ]
+    },
+    {
+      "id": "PB-01",
+      "name": "Incendio rural, forestal o de interfase",
+      "triggers": [
+        "incendio",
+        "humo",
+        "foco de calor",
+        "fuego",
+        "bomberos"
+      ],
+      "collect": [
+        "confirmación oficial y hora",
+        "ubicación y perímetro si la autoridad lo publica",
+        "viento, ráfagas y humedad de fuentes oficiales",
+        "vegetación, pendiente e interfaz expuesta",
+        "rutas, accesos y cortes oficiales",
+        "servicios o instalaciones potencialmente afectados"
+      ],
+      "sources": [
+        "SMN",
+        "SNMF",
+        "CONAE",
+        "NASA FIRMS",
+        "AIC",
+        "Defensa Civil y Bomberos"
+      ],
+      "analysis": [
+        "distinguir foco satelital de incendio confirmado",
+        "comprobar persistencia y corroboración visual/institucional",
+        "mostrar hora de adquisición y latencia de cada sensor",
+        "cruzar con viento y elementos expuestos solo con capas confiables",
+        "seguir cambios de perímetro publicados por autoridad"
+      ],
+      "never": [
+        "indicar cómo combatir el fuego",
+        "sugerir rutas de ingreso a zona activa",
+        "ordenar evacuaciones",
+        "publicar coordenadas sensibles no difundidas oficialmente"
+      ]
+    },
+    {
+      "id": "PB-02",
+      "name": "Inundación, crecida o anegamiento",
+      "triggers": [
+        "crecida",
+        "inundación",
+        "desborde",
+        "anegamiento",
+        "lluvia intensa"
+      ],
+      "collect": [
+        "alerta SMN/AIC/INA",
+        "estación, nivel, tendencia y hora",
+        "precipitación observada y pronosticada",
+        "caminos y pasos afectados",
+        "barrios/servicios mencionados oficialmente"
+      ],
+      "sources": [
+        "AIC",
+        "INA SIyAH",
+        "SMN",
+        "Defensa Civil",
+        "DPV"
+      ],
+      "analysis": [
+        "comparar tendencia, no solo valor puntual",
+        "no trasladar umbrales de otra estación o cuenca",
+        "separar pronóstico, medición y alerta",
+        "identificar dependencias de infraestructura"
+      ],
+      "never": [
+        "crear umbrales locales propios",
+        "predecir evacuación sin autoridad",
+        "dar por afectado un barrio sin evidencia"
+      ]
+    },
+    {
+      "id": "PB-03",
+      "name": "Temporal, viento, tormenta, granizo, calor o helada",
+      "triggers": [
+        "alerta meteorológica",
+        "viento",
+        "ráfaga",
+        "granizo",
+        "tormenta",
+        "ola de calor",
+        "helada"
+      ],
+      "collect": [
+        "alerta oficial y vigencia",
+        "área geográfica",
+        "estación y hora de observación",
+        "ráfagas, precipitación y temperatura",
+        "impacto reportado en caminos, energía, producción y salud"
+      ],
+      "sources": [
+        "SMN",
+        "AIC",
+        "INTA",
+        "DPV",
+        "EPEN"
+      ],
+      "analysis": [
+        "separar pronóstico de observación",
+        "comparar estaciones cercanas y cobertura",
+        "estimar impactos por sector como hipótesis",
+        "actualizar al vencer la alerta"
+      ],
+      "never": [
+        "convertir pronóstico en hecho",
+        "dar instrucciones médicas o técnicas peligrosas"
+      ]
+    },
+    {
+      "id": "PB-04",
+      "name": "Corte o falla de agua, energía, telecomunicaciones o ruta",
+      "triggers": [
+        "corte de luz",
+        "corte de agua",
+        "falla de servicio",
+        "ruta cortada",
+        "intransitable",
+        "sin señal"
+      ],
+      "collect": [
+        "prestador/organismo emisor",
+        "zona y servicio afectado",
+        "inicio y hora de actualización",
+        "duración estimada solo si fue publicada",
+        "alternativas o puntos de asistencia oficiales"
+      ],
+      "sources": [
+        "EPEN",
+        "EPAS",
+        "DPV",
+        "municipio",
+        "prestadores de telecomunicaciones"
+      ],
+      "analysis": [
+        "mapear servicios dependientes: salud, agua, comunicaciones, escuelas y producción",
+        "marcar datos no confirmados por vecinos como reportes ciudadanos",
+        "registrar restablecimiento por separado"
+      ],
+      "never": [
+        "inventar tiempos de restitución",
+        "publicar datos personales o vulnerabilidades de infraestructura"
+      ]
+    },
+    {
+      "id": "PB-05",
+      "name": "Salud pública, brote, contaminación alimentaria o sanidad animal",
+      "triggers": [
+        "brote",
+        "epidemia",
+        "intoxicación",
+        "alerta sanitaria",
+        "mortandad animal",
+        "plaga"
+      ],
+      "collect": [
+        "boletín de autoridad sanitaria",
+        "fecha de inicio y publicación",
+        "área y población/actividad afectada según autoridad",
+        "definiciones de caso y denominadores",
+        "medidas oficiales publicadas"
+      ],
+      "sources": [
+        "Ministerio de Salud",
+        "OPS/OMS",
+        "SENASA",
+        "INTA"
+      ],
+      "analysis": [
+        "no diagnosticar",
+        "separar rumor de notificación oficial",
+        "vigilar cambios de definición y series",
+        "proteger datos personales y de pacientes"
+      ],
+      "never": [
+        "dar diagnóstico individual",
+        "publicar identidad de afectados",
+        "amplificar rumor no corroborado"
+      ]
+    },
+    {
+      "id": "PB-06",
+      "name": "Derrame, fuga, explosión o incidente industrial",
+      "triggers": [
+        "derrame",
+        "fuga",
+        "explosión",
+        "sustancia peligrosa",
+        "incidente industrial"
+      ],
+      "collect": [
+        "comunicado de autoridad competente",
+        "tipo de incidente solo si fue confirmado",
+        "ubicación y área oficial de restricción",
+        "agua/aire/suelo y monitoreo publicado",
+        "servicios y rutas oficialmente afectados"
+      ],
+      "sources": [
+        "Defensa Civil",
+        "Bomberos",
+        "autoridad ambiental provincial",
+        "Salud",
+        "AFE"
+      ],
+      "analysis": [
+        "registrar incertidumbre sobre sustancia y alcance",
+        "buscar partes oficiales sucesivos",
+        "documentar efectos en cadena y restricciones publicadas"
+      ],
+      "never": [
+        "identificar sustancias por conjetura",
+        "recomendar manipulación, limpieza o acercamiento",
+        "publicar perímetros no autorizados"
+      ]
+    },
+    {
+      "id": "PB-07",
+      "name": "Sequía, helada, plaga o crisis productiva",
+      "triggers": [
+        "sequía",
+        "déficit hídrico",
+        "helada",
+        "granizo",
+        "plaga",
+        "pérdida de cosecha"
+      ],
+      "collect": [
+        "alerta técnica y periodo",
+        "cultivo/actividad y etapa",
+        "estaciones y datos de suelo/agua disponibles",
+        "informes INTA/SENASA",
+        "declaraciones de productores con consentimiento"
+      ],
+      "sources": [
+        "INTA",
+        "SENASA",
+        "SMN",
+        "AIC",
+        "Ministerio de Producción"
+      ],
+      "analysis": [
+        "diferenciar riesgo agrometeorológico de daño comprobado",
+        "estimar alcance solo con superficies y muestreo válidos",
+        "identificar necesidades logísticas/financieras como preguntas"
+      ],
+      "never": [
+        "calcular pérdidas sin metodología",
+        "recomendar agroquímicos o tratamientos"
+      ]
+    },
+    {
+      "id": "PB-08",
+      "name": "Ciberincidente o caída de servicios digitales",
+      "triggers": [
+        "ciberataque",
+        "ransomware",
+        "filtración",
+        "caída de plataforma",
+        "indisponibilidad"
+      ],
+      "collect": [
+        "comunicado del operador",
+        "servicio afectado",
+        "hora y alcance confirmados",
+        "impacto en trámites o comunicaciones",
+        "canales alternativos oficiales"
+      ],
+      "sources": [
+        "organismo afectado",
+        "CERT/CSIRT competente",
+        "AAIP cuando corresponda"
+      ],
+      "analysis": [
+        "preservar evidencias públicas",
+        "distinguir caída técnica de ataque confirmado",
+        "mapear servicios críticos dependientes"
+      ],
+      "never": [
+        "intentar intrusión",
+        "publicar vulnerabilidades explotables",
+        "difundir datos filtrados"
+      ]
+    }
+  ],
+  "continuity": {
+    "offline": "Exportar último parte validado, directorio de autoridades oficiales, mapas descargados y ficha de situación en PDF/impresión. Mostrar claramente la hora de corte.",
+    "degraded_mode": "Si falla una fuente, mantener último dato con etiqueta VENCIDO; no sustituir por inferencia.",
+    "human_validation": "Toda situación con riesgo para personas o infraestructura requiere validación humana y autoridad competente."
+  }
+}
