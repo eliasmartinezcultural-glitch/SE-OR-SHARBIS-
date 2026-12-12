@@ -103,17 +103,12 @@
             </div>
             <div class="geo-layer-controls">
               <label><input type="checkbox" id="layer-weather" checked> <span class="geo-dot weather"></span> Meteorología</label>
-              <label><input type="checkbox" id="layer-hydro" checked> <span class="geo-dot hydro"></span> Hidrología</label>
-              <label><input type="checkbox" id="layer-satellite"> <span class="geo-dot satellite"></span> Focos satelitales</label>
-              <label><input type="checkbox" id="layer-roads"> <span class="geo-dot roads"></span> Red vial OSM</label>
-              <label><input type="checkbox" id="layer-assets"> <span class="geo-dot assets"></span> Equipamientos OSM</label>
             </div>
             <div id="geo-map" role="application" aria-label="Mapa geográfico de San Patricio del Chañar y alrededores"><div class="geo-map-loading">Cargando cartografía territorial…</div></div>
             <div class="geo-map-foot"><span>Cartografía base: IGN / Argenmap · Red vial: OpenStreetMap</span><span id="geo-map-status">Esperando datos</span></div>
           </div>
           <aside class="geo-side-panel">
             <div class="geo-side-heading"><span>LECTURA DEL TERRITORIO</span><strong>San Patricio del Chañar</strong></div>
-            <article class="geo-reading"><small>HIDROLOGÍA · AIC</small><strong id="geo-aic-level">—</strong><span id="geo-aic-flow">Consultando estación Compensador El Chañar</span><a href="https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&amp;z=1840266588" target="_blank" rel="noopener">Abrir estación oficial ↗</a><em id="geo-aic-date">Sin lectura sincronizada</em></article>
             <article class="geo-reading"><small>METEOROLOGÍA · SMN</small><strong id="geo-weather-count">—</strong><span id="geo-weather-detail">Estaciones cercanas disponibles</span><a href="https://ws.smn.gob.ar/map_items/weather" target="_blank" rel="noopener">Consultar servicio SMN ↗</a><em id="geo-weather-date">Sin lectura sincronizada</em></article>
             <article class="geo-reading"><small>EXPOSICIÓN TERRITORIAL</small><strong id="geo-exposure-count">—</strong><span id="geo-exposure-detail">Referencias documentales pendientes de georreferenciación</span><em id="geo-exposure-note">No se calculan personas o bienes expuestos sin geometrías validadas.</em><em id="geo-osm-assets">Equipamientos comunitarios aún no consultados.</em></article>
             <div class="geo-method-note"><strong>Cómo leer este mapa</strong><p>Un foco satelital es una detección térmica, no una confirmación de incendio. Una estación no representa todo el territorio. La red vial de OSM no informa cortes ni transitabilidad en tiempo real.</p></div>
