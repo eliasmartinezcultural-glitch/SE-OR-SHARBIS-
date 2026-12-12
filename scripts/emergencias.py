@@ -60,7 +60,9 @@ def build(items=None, now=None):
             "detected_at": item.get("detected_at", ""),
             "feed_id": item.get("feed_id", "")
         })
-    ordered = sorted(by_id.values(), key=lambda x: (x["review_priority"] != "prioritaria", x.get("published", ""), x.get("detected_at", "")), reverse=False)
+    priority_rank = {"prioritaria": 0, "oportunidad": 1, "exploratoria": 2, "normal": 3}
+    ordered = sorted(by_id.values(), key=lambda x: x.get("published") or x.get("detected_at") or "", reverse=True)
+    ordered.sort(key=lambda x: priority_rank.get(x["review_priority"], 3))
     return {
         "schema_version": 1,
         "generated_at": stamp,
