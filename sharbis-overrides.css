@@ -156,3 +156,5 @@
 .geo-marker-label{font-weight:800}
 @media(max-width:900px){.geo-dashboard{grid-template-columns:1fr}#geo-map{height:430px}}
 @media(max-width:560px){#geo-map{height:360px}.geo-map-foot{flex-direction:column}.geo-layer-controls{gap:10px}.geo-source-strip{flex-direction:column;gap:9px}}
+
+.geo-dot.assets{background:#f3c477}
