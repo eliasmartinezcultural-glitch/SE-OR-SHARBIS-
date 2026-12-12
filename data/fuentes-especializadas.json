@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12",
+  "purpose": "Catálogo de fuentes para investigación y vigilancia multi amenaza. La inclusión de un portal no implica que todos sus datos sean en tiempo real ni que cubran San Patricio del Chañar.",
+  "source_count": 27,
+  "sources": [
+    {
+      "id": "portal_datos_nqn",
+      "name": "Portal de Datos Abiertos de Neuquén",
+      "url": "https://portaldatosabiertos.neuquen.gov.ar/dataset",
+      "domain": "datos_abiertos",
+      "use": "Datos sociales, obras, residuos, efluentes, espacios deportivos y culturales, población, instrumentos territoriales.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "optic_sigges",
+      "name": "SiGGeS · geovisualización provincial OPTIC",
+      "url": "https://optic.neuquen.gov.ar/sigges/",
+      "domain": "geoespacial",
+      "use": "Capas WMS/WFS de infraestructura, límites, usos del suelo, recursos y servicios. Interoperabilidad provincial.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "aic_hidromet",
+      "name": "Autoridad Interjurisdiccional de Cuencas · AIC",
+      "url": "https://www.aic.gob.ar/",
+      "domain": "hidrometeorologia",
+      "use": "Pronósticos, estaciones hidrometeorológicas, variables de viento, precipitación y niveles de ríos. Verificar estación y distancia al territorio.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "smn_alertas",
+      "name": "Servicio Meteorológico Nacional · alertas",
+      "url": "https://www.smn.gob.ar/alertas",
+      "domain": "meteorologia",
+      "use": "Alertas y avisos oficiales. Consultar vigencia, área, nivel y hora de actualización.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "smn_api",
+      "name": "SMN · servicio de datos meteorológicos",
+      "url": "https://ws.smn.gob.ar/",
+      "domain": "meteorologia_api",
+      "use": "Endpoint público de datos meteorológicos; validar esquema, estaciones cercanas, términos y disponibilidad antes de automatizar.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "siname",
+      "name": "SINAME · Sistema Nacional de Alerta y Monitoreo de Emergencias",
+      "url": "https://www.argentina.gob.ar/sinagir/siname",
+      "domain": "emergencias",
+      "use": "Descripción oficial del monitoreo multi amenaza. El acceso operativo puede estar reservado a organismos; no asumir que el tablero es público.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "afe_sinagir",
+      "name": "Agencia Federal de Emergencias / SINAGIR",
+      "url": "https://www.argentina.gob.ar/seguridad/emergencias",
+      "domain": "emergencias",
+      "use": "Coordinación nacional, prevención, respuesta, recuperación y articulación federal.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "snmf",
+      "name": "Servicio Nacional de Manejo del Fuego",
+      "url": "https://www.argentina.gob.ar/servicio-nacional-de-manejo-del-fuego",
+      "domain": "incendios",
+      "use": "Reportes, pronósticos, alertas, coordinación federal y capacitación.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "snmf_peligro",
+      "name": "Mapa y evaluación de peligro de incendios",
+      "url": "https://www.argentina.gob.ar/seguridad/servicio-nacional-de-manejo-del-fuego/evaluacion-de-peligro-y-alerta-temprana",
+      "domain": "incendios",
+      "use": "Peligro meteorológico y factores de combustible/topografía. No es confirmación de incendio activo.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "conae_focos",
+      "name": "CONAE · consultas de focos de calor",
+      "url": "https://catalogos5.conae.gov.ar/catalogofocos/",
+      "domain": "incendios_satellite",
+      "use": "Consulta de focos y áreas quemadas, con filtros geográficos y descarga. Foco de calor no equivale automáticamente a incendio.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "conae_geo",
+      "name": "CONAE · Geoportal y visores de emergencias",
+      "url": "https://geoportal.conae.gov.ar/mapstore/",
+      "domain": "satelital",
+      "use": "Visores de focos de calor, activaciones de emergencias e imágenes satelitales.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "nasa_firms",
+      "name": "NASA FIRMS · Fire Information for Resource Management System",
+      "url": "https://firms.modaps.eosdis.nasa.gov/",
+      "domain": "incendios_satellite",
+      "use": "Detecciones satelitales globales. Considerar resolución, latencia, confianza y falsas detecciones; requiere análisis contextual.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "dpv_estado_rutas",
+      "name": "Dirección Provincial de Vialidad · estado de rutas",
+      "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+      "domain": "transporte",
+      "use": "Parte diario con descargas PDF/XML/CSV y API REST. Verificar hora del último parte y tramo concreto.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "ina_hidrologia",
+      "name": "Instituto Nacional del Agua · SIyAH",
+      "url": "https://alerta.ina.gob.ar/",
+      "domain": "hidrologia",
+      "use": "Catálogo y visor de información hidrológica. Los umbrales de alerta/evacuación los determinan autoridades locales.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "indec_local",
+      "name": "INDEC · gobiernos locales y Censo 2022",
+      "url": "https://censo.gob.ar/index.php/gobiernos-locales/",
+      "domain": "demografia",
+      "use": "Población, hogares y viviendas. Usar denominadores correctos y desagregación territorial disponible.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "estadistica_nqn",
+      "name": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "url": "https://www.estadisticaneuquen.gob.ar/",
+      "domain": "estadistica",
+      "use": "Estadísticas provinciales y tableros; comprobar año, universo y metodología.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "copade",
+      "name": "COPADE · planificación territorial",
+      "url": "https://www.copade.gob.ar/",
+      "domain": "planificacion",
+      "use": "Instrumentos de planificación, perfiles regionales, cartografía y estudios territoriales.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "inta",
+      "name": "INTA · investigación y extensión agropecuaria",
+      "url": "https://www.inta.gob.ar/",
+      "domain": "produccion_rural",
+      "use": "Agricultura, suelos, agua, heladas, sanidad vegetal, ganadería y asistencia técnica.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "senasa",
+      "name": "SENASA · datos abiertos agropecuarios",
+      "url": "https://www.argentina.gob.ar/senasa/transparencia/datosabiertos",
+      "domain": "sanidad_agroalimentaria",
+      "use": "Datos estadísticos y geográficos de cadenas animal y vegetal, sanidad y vigilancia.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "ops",
+      "name": "OPS/OMS · datos y estadísticas de salud",
+      "url": "https://www.paho.org/es/argentina/datos-estadisticas",
+      "domain": "salud_publica",
+      "use": "Indicadores sanitarios nacionales y regionales; no sustituye vigilancia epidemiológica jurisdiccional.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "municipio",
+      "name": "Municipalidad de San Patricio del Chañar",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "domain": "local",
+      "use": "Servicios, obras, instituciones y comunicaciones locales. Confirmar fecha y carácter oficial de cada publicación.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "boletin_nqn",
+      "name": "Boletín Oficial de Neuquén",
+      "url": "https://boletinoficial.neuquen.gov.ar/",
+      "domain": "normativa",
+      "use": "Actos administrativos, decretos, licitaciones, adjudicaciones y normativa.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "undrr",
+      "name": "UNDRR · reducción del riesgo de desastres",
+      "url": "https://www.undrr.org/",
+      "domain": "marco_riesgo",
+      "use": "Marco de Sendai, alertas tempranas multiamenaza y acción anticipatoria.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "fema_eoc",
+      "name": "FEMA · guía de centros de operaciones de emergencia",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf",
+      "domain": "operaciones",
+      "use": "Guía all-hazards para coordinación, información, recursos, comunicaciones, continuidad y escalabilidad.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "who_eios",
+      "name": "OMS · Epidemic Intelligence from Open Sources (EIOS)",
+      "url": "https://www.who.int/initiatives/eios/eios-collaboration",
+      "domain": "inteligencia_emergente",
+      "use": "Ejemplo de vigilancia de fuentes abiertas, agrupamiento de noticias, anomalías y trazabilidad de evidencia.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "pnnl_treads",
+      "name": "PNNL · TREADS",
+      "url": "https://www.pnnl.gov/projects/treads",
+      "domain": "inteligencia_emergente",
+      "use": "Arquitectura adaptable para detección de amenazas nuevas con datos heterogéneos y coordinación intersectorial.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    },
+    {
+      "id": "gdacs",
+      "name": "GDACS · Global Disaster Alert and Coordination System",
+      "url": "https://www.gdacs.org/",
+      "domain": "desastres_globales",
+      "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional.",
+      "source_level": "institucional_o_tecnico",
+      "verification": "Revisar vigencia, fecha, cobertura geográfica y condiciones de uso antes de incorporar datos."
+    }
+  ]
+}
