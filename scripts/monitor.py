@@ -35,6 +35,25 @@ RECENCY_DAYS = 180
 EXCLUDED_TERMS = ["condenado", "condenados", "narco", "microtrafico", "droga", "drogas", "cocaina", "estupefaciente", "allanamiento", "detenido", "demorado", "policial", "policiales", "policia", "robo", "homicidio", "crimen", "delito", "delitos", "imputado", "imputada", "choque", "accidente", "fatal", "muerte", "fallecio", "arma", "amenazas", "disparo", "herido", "violencia"]
 USER_AGENT = "SenorSharbis/0.2 (public-interest territorial research)"
 
+EMERGENCY_KEYWORDS = {
+    "incendios": ["incendio", "incendios", "humo", "foco de calor", "fuego forestal", "fuego rural", "bomberos"],
+    "inundaciones": ["inundacion", "inundaciones", "crecida", "desborde", "anegamiento", "inundado"],
+    "meteorologia_severa": ["alerta meteorologica", "temporal", "tormenta", "granizo", "rafaga", "viento extremo", "ola de calor", "ola de frio", "helada", "nevadas", "lluvia intensa"],
+    "servicios_criticos": ["corte de luz", "corte de agua", "corte de gas", "sin energia", "sin agua", "sin conectividad", "caida de telecomunicaciones", "corte de ruta", "ruta intransitable"],
+    "incidentes_industriales": ["derrame", "fuga de gas", "explosion", "incidente industrial", "sustancia peligrosa", "contaminacion del agua"],
+    "salud_publica": ["brote", "epidemia", "alerta sanitaria", "intoxicacion masiva", "mortandad animal", "emergencia sanitaria"],
+    "incidentes_viales": ["accidente multiple", "choque multiple", "ruta cortada", "vuelco de camion", "derrumbe", "colapso estructural"],
+    "riesgo_agroambiental": ["sequia", "deficit hidrico", "plaga", "helada tardia", "perdida de cosecha"]
+}
+
+def classify_emergency(text: str) -> list[str]:
+    normalized = unicodedata.normalize("NFKD", clean_text(text))
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
+    return [tag for tag, words in EMERGENCY_KEYWORDS.items() if any(re.search(r"\\b" + re.escape(word) + r"\\b", normalized) for word in words)]
+
+def is_emergency_content(text: str) -> bool:
+    return bool(classify_emergency(text))
+
 KEYWORDS = {
     "produccion_rural": ["productor", "productores", "chacra", "agricultura", "riego", "cosecha", "hortaliza", "fruticultura", "manzana", "pera", "pelon", "alimento", "alimentos", "sala de elaboracion", "bodega", "bodegas"],
     "servicios_movilidad": ["transporte", "colectivo", "movilidad", "camino", "pavimentacion", "asfalto", "conectividad", "internet", "agua", "gas", "energia", "electricidad", "cloaca", "residuo", "riego"],
@@ -280,7 +299,7 @@ def main() -> None:
         text_blob = item.get("title", "") + " " + item.get("summary", "")
         item["locality_match"] = locality_match(text_blob)
         item["tags"] = classify(text_blob)
-        if not is_excluded_content(text_blob) and item["locality_match"] == "confirmada_en_texto" and item["tags"] and item.get("id"):
+        if (not is_excluded_content(text_blob) or is_emergency_content(text_blob)) and item["locality_match"] == "confirmada_en_texto" and item["tags"] and item.get("id"):
             archived_by_id[item["id"]] = item
     archive_cleaned = len(archived_by_id) != len(archive_items)
 
@@ -293,7 +312,7 @@ def main() -> None:
         text_blob = item.get("title", "") + " " + item.get("summary", "")
         item["tags"] = classify(text_blob)
         item["locality_match"] = locality_match(text_blob)
-        if is_excluded_content(text_blob):
+        if is_excluded_content(text_blob) and not is_emergency_content(text_blob):
             excluded_pruned = True
             continue
         if is_recent_pubdate(item.get("published", "")):
@@ -311,7 +330,7 @@ def main() -> None:
         text_blob = item.get("title", "") + " " + item.get("summary", "")
         item["tags"] = classify(text_blob)
         item["locality_match"] = locality_match(text_blob)
-        if is_excluded_content(text_blob) or not is_recent_pubdate(item.get("published", "")) or (item["locality_match"] == "confirmada_en_texto" and item.get("tags")):
+        if (is_excluded_content(text_blob) and not is_emergency_content(text_blob)) or not is_recent_pubdate(item.get("published", "")) or (item["locality_match"] == "confirmada_en_texto" and item.get("tags")):
             review_pruned = True
         elif item.get("id"):
             review_by_id[item["id"]] = item
