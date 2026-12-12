@@ -43,7 +43,7 @@ jobs:
       - name: Calcular indicadores y series históricas
         run: python scripts/analizar.py
 
-      - name: Sincronizar meteorología e hidrología territorial
+      - name: Sincronizar observaciones meteorológicas horarias
         run: python scripts/geointeligencia.py
 
       - name: Guardar novedades detectadas
