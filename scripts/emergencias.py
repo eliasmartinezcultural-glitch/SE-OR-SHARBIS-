@@ -15,6 +15,19 @@ OUTPUT = ROOT / "data" / "eventos-emergentes.json"
 REPORT = ROOT / "reports" / "eventos-emergentes.md"
 
 URGENT_REVIEW = {"incendios", "inundaciones", "meteorologia_severa", "incidentes_industriales", "salud_publica", "incidentes_viales"}
+OPPORTUNITY_KEYWORDS = {
+    "financiamiento": ["convocatoria", "financiamiento", "subsidio", "fondo concursable", "credito productivo", "aporte no reintegrable"],
+    "inversion": ["inversion", "inversiones", "inversor", "inversores", "parque industrial", "nuevo establecimiento"],
+    "proyecto_nuevo": ["nuevo proyecto", "proyecto presentado", "licitacion", "adjudicacion", "obra anunciada", "nuevo servicio"],
+    "desarrollo_productivo": ["emprendimiento", "emprendedores", "exportacion", "agregado de valor", "polo productivo", "cooperativa"]
+}
+
+def classify_opportunity(text: str) -> list[str]:
+    import re
+    import unicodedata
+    normalized = unicodedata.normalize("NFKD", clean_text(text))
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char)).lower()
+    return [tag for tag, words in OPPORTUNITY_KEYWORDS.items() if any(re.search(r"\\b" + re.escape(word) + r"\\b", normalized) for word in words)]
 
 def build(items=None, now=None):
     stamp = (now or datetime.now(timezone.utc)).isoformat(timespec="seconds")
@@ -22,19 +35,23 @@ def build(items=None, now=None):
     for item in items or []:
         title = clean_text(item.get("title", ""))
         summary = clean_text(item.get("summary", ""))
-        tags = classify_emergency(title + " " + summary)
+        text_blob = title + " " + summary
+        tags = classify_emergency(text_blob)
+        opportunity_tags = classify_opportunity(text_blob)
         locality = item.get("locality_match", "sin_verificar")
-        if not tags and locality in {"confirmada_en_texto", "posible_referencia"}:
+        if not tags and not opportunity_tags and locality in {"confirmada_en_texto", "posible_referencia"}:
             tags = ["evento_no_clasificado"]
-        if not tags:
+        if not tags and not opportunity_tags:
             continue
         key = item.get("id") or item.get("url") or title
         by_id.setdefault(key, {
             "id": key,
             "title": title or "Evento sin título",
             "summary": summary[:1000],
-            "event_types": tags,
-            "review_priority": "prioritaria" if set(tags) & URGENT_REVIEW else ("exploratoria" if "evento_no_clasificado" in tags else "normal"),
+            "event_types": tags or (["oportunidad_emergente"] if opportunity_tags else []),
+            "opportunity_signals": opportunity_tags,
+            "record_type": "emergencia" if tags and "evento_no_clasificado" not in tags else ("oportunidad" if opportunity_tags else "señal_nueva"),
+            "review_priority": "prioritaria" if set(tags) & URGENT_REVIEW else ("oportunidad" if opportunity_tags else ("exploratoria" if "evento_no_clasificado" in tags else "normal")),
             "verification": "pendiente_de_revision_humana",
             "locality_match": locality,
             "source_name": item.get("publisher") or item.get("feed_name") or "Fuente no identificada",
