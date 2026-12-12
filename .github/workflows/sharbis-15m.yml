@@ -6,6 +6,10 @@ on:
     paths:
       - 'scripts/geointeligencia.py'
       - 'tests/test_geointeligencia.py'
+      - 'territorio-tablero.js'
+      - 'geointeligencia.js'
+      - 'index.html'
+      - 'data/territorio-fuentes.json'
       - '.github/workflows/sharbis-15m.yml'
   schedule:
     - cron: "17 * * * *"
