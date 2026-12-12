@@ -22,6 +22,29 @@ class GeoIntelligenceTests(unittest.TestCase):
         self.assertEqual([x["name"] for x in result], ["Cercana"])
         self.assertEqual(result[0]["weather"]["temp"], 25)
 
+
+    def test_weather_marks_only_recent_timestamp_as_fresh(self):
+        now = GEO.datetime(2026, 12, 12, 12, 0, tzinfo=GEO.timezone.utc)
+        payload = [
+            {"name": "Horaria", "province": "Neuquén", "lat": -38.7, "lon": -68.4,
+             "updated": "2026-12-12T11:30:00Z", "weather": {"temp": 21}},
+            {"name": "Atrasada", "province": "Neuquén", "lat": -38.71, "lon": -68.41,
+             "updated": "2026-12-12T09:00:00Z", "weather": {"temp": 18}},
+            {"name": "Sin hora", "province": "Neuquén", "lat": -38.72, "lon": -68.42,
+             "weather": {"temp": 19}}
+        ]
+        rows = GEO.parse_weather(payload, now=now)
+        by_name = {row["name"]: row for row in rows}
+        self.assertTrue(by_name["Horaria"]["fresh"])
+        self.assertFalse(by_name["Atrasada"]["fresh"])
+        self.assertFalse(by_name["Sin hora"]["fresh"])
+        self.assertEqual(by_name["Horaria"]["age_minutes"], 30.0)
+
+    def test_weather_accepts_epoch_milliseconds(self):
+        stamp = int(GEO.datetime(2026, 12, 12, 11, 15, tzinfo=GEO.timezone.utc).timestamp() * 1000)
+        parsed = GEO.parse_observation_time(stamp)
+        self.assertEqual(parsed.isoformat(), "2026-12-12T11:15:00+00:00")
+
     def test_aic_parser_reads_published_values_and_date(self):
         page = "<html><body>Altura Río/Lago 1.92 m Caudal Medio Diario 446 m3/s (última actualización: 11/12/2026)</body></html>"
         result = GEO.parse_aic(page)
