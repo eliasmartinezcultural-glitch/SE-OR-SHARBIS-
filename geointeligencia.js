@@ -102,9 +102,14 @@ function renderWeather(payload) {
     weatherLayer.addLayer(forecastMarker);
   });
   $("geo-weather-count").textContent = String(items.length) + " estaciones cercanas" + (forecasts.length ? " · pronóstico local disponible" : "");
+  const weatherStatus = payload && payload.weather && payload.weather.status;
   $("geo-weather-detail").textContent = items.length
     ? "La más próxima: " + items[0].name + " · " + number(items[0].distance_km, 1) + " km. No equivale a medición dentro de la localidad."
-    : "El servicio no devolvió estaciones próximas en el radio consultado.";
+    : weatherStatus === "unavailable"
+      ? "El servicio SMN no respondió en la última sincronización. No interpretar esto como ausencia de fenómenos."
+      : weatherStatus === "stale"
+        ? "Se conserva una lectura anterior; verificar su antigüedad antes de usarla."
+        : "El servicio no devolvió estaciones próximas en el radio consultado.";
   $("geo-weather-date").textContent = "Consulta: " + (payload.weather.retrieved_at || "sin fecha");
 }
 function renderHydrology(payload) {
