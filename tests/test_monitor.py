@@ -69,6 +69,19 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("inundaciones", MONITOR.classify_emergency("Crecida e inundación"))
         self.assertIn("servicios_criticos", MONITOR.classify_emergency("Corte de energía y agua"))
 
+    def test_unknown_local_event_is_not_discarded(self):
+        import importlib.util
+        import sys
+        scripts_dir = str(Path(__file__).resolve().parents[1] / "scripts")
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        spec = importlib.util.spec_from_file_location("sharbis_emergencias", Path(scripts_dir) / "emergencias.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        result = module.build([{"id":"x","title":"Novedad inesperada en San Patricio del Chañar","locality_match":"confirmada_en_texto"}])
+        self.assertEqual(result["count"], 1)
+        self.assertIn("evento_no_clasificado", result["items"][0]["event_types"])
+
     def test_locality_match_requires_full_local_name(self):
         self.assertEqual(MONITOR.locality_match("San Patricio del Chañar"), "confirmada_en_texto")
         self.assertEqual(MONITOR.locality_match("Bodega El Chañar"), "posible_referencia")
