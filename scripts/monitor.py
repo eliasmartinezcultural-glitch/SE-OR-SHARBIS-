@@ -43,7 +43,8 @@ EMERGENCY_KEYWORDS = {
     "incidentes_industriales": ["derrame", "fuga de gas", "explosion", "incidente industrial", "sustancia peligrosa", "contaminacion del agua"],
     "salud_publica": ["brote", "epidemia", "alerta sanitaria", "alerta epidemiologica", "intoxicacion masiva", "mortandad animal", "emergencia sanitaria"],
     "incidentes_viales": ["accidente", "choque", "colision", "vuelco", "ruta cortada", "corte de ruta", "derrumbe", "colapso estructural"],
-    "riesgo_agroambiental": ["sequia", "deficit hidrico", "plaga", "helada tardia", "perdida de cosecha"],\n    "riesgo_geologico": ["sismo", "terremoto", "deslizamiento"],\n    "ciberincidentes": ["ciberataque", "ransomware", "filtracion de datos", "caida de sistema", "indisponibilidad de plataforma"]
+    "riesgo_agroambiental": ["sequia", "deficit hidrico", "plaga", "helada tardia", "perdida de cosecha"],
+    "riesgo_geologico": ["sismo", "terremoto", "deslizamiento"],\n    "ciberincidentes": ["ciberataque", "ransomware", "filtracion de datos", "caida de sistema", "indisponibilidad de plataforma"]
 }
 
 def classify_emergency(text: str) -> list[str]:
