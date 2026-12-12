@@ -51,7 +51,7 @@ def build(items=None, now=None):
     }
 
 def write(result):
-    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lines = [
         "# SHARBIS · Señales de eventos emergentes", "",
         f"- Generado: {result['generated_at']}",
@@ -72,7 +72,7 @@ def write(result):
             f"- Extracto: {item['summary'] or 'sin extracto'}", ""
         ]
     REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text("\\n".join(lines), encoding="utf-8")
+    REPORT.write_text("\n".join(lines), encoding="utf-8")
 
 def main():
     items = []
