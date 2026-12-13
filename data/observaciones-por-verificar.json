@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T01:37:38+00:00",
-  "count": 114,
+  "updated_at": "2026-12-13T07:32:38+00:00",
+  "count": 113,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -1718,25 +1718,6 @@
       "published": "Tue, 24 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "0ab1298a96ef2e25bf180d0db9c1f6f7a855fe5a1c76bda8f301c4bebc06529a",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Comenzaron trabajos para la mejora del CEF 10 - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzdwQ0lLMmk3dHpXN1pjT2JoYUtVZTdZVXRBYXNfazVqRVFrTE5paGF4LU5hUmtqSGVMY0FhYThlWWE3dGlEak03ZnQ3b2lnTnJhb1dwZUpFYjVMWnFNSUF3bWhSZVYyMXZQZ2F4UVpyUmVhSF8tOTl6M05TX0tsZDBWZXgtU0dmM1VwQ0dzRTc5Zk9tT1RHZ3dwbkpwMUtyamRTeFdfdVNfZ9IBrwFBVV95cUxQc3BZekJGU3J2V2VGcFBhWFU5ZC0xRlhWT0pwb0JucDc1dlp3d0Z3S2t3YVc3ekE5UmMtR0FlUU5wckd6anBKNGh1bTd1SDlKSjBOTW9DQ0ZDUDdpX3ZtbHBTc3V5ZGpSN2FfbUpyNDlfRmo0TUtuamFSU2tHb2UzQVlUUDFfUU9WVlRHTUdaNjh2UGFnd1ZTbzYySzhTU3BHMWVRcVA0aGlPMFh5QUZz?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Comenzaron trabajos para la mejora del CEF 10 Neuquen Informa",
-      "published": "Tue, 16 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "deporte_organizacion"
-      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",

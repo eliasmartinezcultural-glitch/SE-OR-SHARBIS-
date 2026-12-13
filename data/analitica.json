@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-12",
+  "generated_on": "2026-12-13",
   "method": "Conteos descriptivos sobre registros documentados; no son estimaciones de demanda ni de población afectada.",
   "inventory": {
     "rss_channels": 25,
     "documentary_sources": 40,
     "active_signals": 39,
-    "review_items": 114,
+    "review_items": 113,
     "archived_signals": 76,
     "opportunities": 8,
     "projects": 19,
@@ -112,10 +112,6 @@
     }
   ],
   "signals_last_30_days": [
-    {
-      "date": "2026-11-13",
-      "count": 1
-    },
     {
       "date": "2026-11-14",
       "count": 1
@@ -230,6 +226,10 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
       "count": 0
     }
   ],
