@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:32:38+00:00",
-  "count": 113,
+  "updated_at": "2026-12-16T05:54:43+00:00",
+  "count": 111,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -1914,26 +1914,6 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
-      "id": "5b33d4cbe88b9afd28fac62037a7afa9fadc033dc81aaa72b49c883b3825b008",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Fundación Huésped y Pampa Energía fortalecen equipos de salud de municipios de Neuquén - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcURhVnFuYVlQcDlHZkFzWk1KWXhJZHk4eloxN19jRVZWZkZxMHRVbEZ4Ukg5cVdlbVVub0dhUTV0clB0V0pQVlRLMFhIdGlvcEQtWTFYcnI2a25mV1JUM1VhbkRvNFo0OGMxd3VsZGxXVHNJdV85cG9jNXlvWHlNbl93TUw4SG1NVFRpY1MtaUY4TkVSeUJ2dUI2ZXFSZTh2Z3VTR3JsbEJic3lvYzA0NXFhZWVrUFlrYlJYWk9SONIBxAFBVV95cUxNandqQVlBdVBfYjZ6WFpIcE1nNDNpVXNDbXRfVFdac1Bac0lLbTRHMk1pcWExRHlwQklvU1MwOE1Famhoc3h0eERScERCVHByUjh3a2REVTVoNUNzdDM0T1ZNUDc0c2FMXy1lNm8zTi1RaEJIcHVnQU8yRUNyUTY0S29SSUVWUS1wSWxneTVFNkctTzltYUdLdW0yU2M1OEQ3YnY3cmtueUJ4VUdfQ0ZBNXZ4UmFTenBSTXpLTl9maDltZXdt?oc=5",
-      "publisher": "Lmneuquen.com",
-      "publisher_home": "https://mase.lmneuquen.com",
-      "summary": "Fundación Huésped y Pampa Energía fortalecen equipos de salud de municipios de Neuquén Lmneuquen.com",
-      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "salud_comunidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
       "id": "4e84354662c25a9abca5354a5c7400e86e53e4ad4b83e2aee9c159aad25971e0",
       "feed_id": "news_works",
       "feed_name": "Obras e infraestructura local",
@@ -1945,26 +1925,6 @@
       "published": "Mon, 09 Nov 2026 08:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "bb965f7f5ae8b0c32e95aa0ac06d6a7e6ec3344afab2a077e0fb95d7eef02448",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Fundación Huésped y Pampa Energía unen esfuerzos para responder a una demanda creciente: la atención de la salud sexual - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTzdzcWlaNy00SHFxNTFPVnVuc1p5T0VzSFFXM0tRNEljVkNUX1FnaXlyNklrXzh3dU9hdW5qRFpQeUtuczdkZ2IxRDBJcktjTHBrVk96bEpmLU1qVzg0SU9EUFQ2d0tZbVlqY01oV1lrVU4tOWxPbkhVMGlULU94WXd0RDhXTjZ3Znd3S2JZWGo1amo1dVFrVnZUV2pQOXRrZXVBaTlzYjJGRktoSGgwbDUzTEFXTm9VU1ZsQ054MFpmRGRPVjVuZFRUMi1rSGk2ZGhzYmNhUVBPZzRkZVF4dGcxV2FCeTJTYmZlZ3ViMjFMdHVOeDhfSnpFYjZmQ1BfT3Frd3dTWDI1dEd0emc?oc=5",
-      "publisher": "Perfil",
-      "publisher_home": "https://www.perfil.com",
-      "summary": "Fundación Huésped y Pampa Energía unen esfuerzos para responder a una demanda creciente: la atención de la salud sexual Perfil",
-      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "salud_comunidad"
-      ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
