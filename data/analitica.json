@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-18",
+  "generated_on": "2026-12-19",
   "method": "Conteos descriptivos sobre registros documentados; no son estimaciones de demanda ni de población afectada.",
   "inventory": {
     "rss_channels": 25,
@@ -112,10 +112,6 @@
     }
   ],
   "signals_last_30_days": [
-    {
-      "date": "2026-11-19",
-      "count": 1
-    },
     {
       "date": "2026-11-20",
       "count": 0
@@ -230,6 +226,10 @@
     },
     {
       "date": "2026-12-18",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
       "count": 0
     }
   ],
