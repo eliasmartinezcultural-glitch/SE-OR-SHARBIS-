@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T05:54:43+00:00",
-  "count": 111,
+  "updated_at": "2026-12-20T08:03:10+00:00",
+  "count": 110,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -941,25 +941,6 @@
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
         "turismo_cultura"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "387d112fe78518b27eb3078a9dddba3de829453a90593ca08347fe04ec8e6f52",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Alumnos del nivel inicial renovaron su compromiso con el cuidado del ambiente - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHoyNGpfcHFDQnBRaXJ0ZUFjZkRTSUZ5VXFqbnk1NGh1d3UwejZMM1luZGJfejNUNS15dE5DLVBCRFZlemR4MXRFajVMU2RqWTdwVVZrblZRc3hqVDJjekxjcjRYN2Y3R243TlZKdTZHSDlFVHFrdklydzA5X0RQcmU0OG1BNnZRcXZjbF9FYTF4dW0yazZrMmlWaHpYZ3VNNVZoNHd0OUcwV0kzdm9TSXBPdUxOUGtGNGVudVVSbVpiTVBlY2JkUElFdnRwU2tHdVBQU9IB2gFBVV95cUxOQ09ORVlWajdJcmoyR05sLUZMdDl3TFdVaVpWeGljX3R3WlEyNFV4bEtSY0Z3MHNoSDIzSmoydHFBbDlQbERGVXA5bnR0SHluaS0xVi1VZXBlMkNKRjhYcDhlVzBOa28xeDg5cVFTOWlkbUNEVFlhcV8yZ1ZDQXU4M1duQUROYVR0dHZxUko4bFV5Y1VrSGZmNHN1VDlBNGlSRzRkcXNMZHYtemoxdDlVc0NGaWcwSE82bThJcnc2SDdTdTQ2REcwQXNHMzdHS21qWmc3Zlpkb2JPZw?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Alumnos del nivel inicial renovaron su compromiso con el cuidado del ambiente Neuquen Informa",
-      "published": "Tue, 23 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "ambiente_riesgos"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",

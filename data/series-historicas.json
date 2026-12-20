@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "snapshots": [
     {
       "date": "2026-12-11",
@@ -370,6 +370,58 @@
       "date": "2026-12-19",
       "active_signals": 39,
       "review_items": 111,
+      "archived_signals": 76,
+      "topics": [
+        {
+          "topic": "vivienda_territorio",
+          "count": 31
+        },
+        {
+          "topic": "educacion_empleo",
+          "count": 28
+        },
+        {
+          "topic": "produccion_rural",
+          "count": 25
+        },
+        {
+          "topic": "servicios_movilidad",
+          "count": 17
+        },
+        {
+          "topic": "turismo_cultura",
+          "count": 15
+        },
+        {
+          "topic": "deporte_organizacion",
+          "count": 8
+        },
+        {
+          "topic": "salud_comunidad",
+          "count": 7
+        },
+        {
+          "topic": "ambiente_riesgos",
+          "count": 5
+        },
+        {
+          "topic": "gestion_digital",
+          "count": 5
+        },
+        {
+          "topic": "emergencias",
+          "count": 1
+        },
+        {
+          "topic": "economia_microempresas",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "active_signals": 39,
+      "review_items": 110,
       "archived_signals": 76,
       "topics": [
         {

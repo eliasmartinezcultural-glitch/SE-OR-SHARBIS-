@@ -1,6 +1,6 @@
 # SEÑOR SHARBIS — Parte de vigilancia
 
-- Ejecución UTC: 2026-12-16T05:54:43+00:00
+- Ejecución UTC: 2026-12-20T08:03:10+00:00
 - Territorio prioritario: San Patricio del Chañar
 - Fuentes RSS consultadas: 25
 - Fuentes que respondieron: 25
@@ -8,9 +8,9 @@
 - Publicaciones recibidas: 0
 - Señales locales confirmadas en texto: 0
 - Nuevos resultados pendientes de revisión: 0
-- Elementos actualmente en bandeja de revisión: 111
+- Elementos actualmente en bandeja de revisión: 110
 - Ventana de actualidad: últimos 180 días
-- Publicaciones antiguas omitidas: 0
+- Publicaciones antiguas omitidas: 1
 - Publicaciones policiales/accidentes excluidas: 0
 
 > La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.
@@ -19,31 +19,31 @@
 
 | Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |
 |---|---:|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.26 |
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.28 |
 | Producción y productores locales | ok | 0 | 0 | 0 | 0.29 |
-| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.33 |
-| Turismo y cultura local | ok | 0 | 0 | 0 | 0.27 |
-| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.23 |
-| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.3 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.33 |
+| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.31 |
+| Turismo y cultura local | ok | 0 | 0 | 0 | 0.31 |
+| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.25 |
+| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.28 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.31 |
 | Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.3 |
 | Movilidad y conectividad | ok | 0 | 0 | 0 | 0.25 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.27 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.29 |
-| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.27 |
-| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.24 |
-| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.24 |
-| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.28 |
-| Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.26 |
-| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.26 |
-| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.24 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.25 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.35 |
+| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.28 |
+| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.26 |
+| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.26 |
+| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.26 |
+| Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.24 |
+| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.27 |
+| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.25 |
 | Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.24 |
-| Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.28 |
-| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.3 |
-| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.26 |
-| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.27 |
-| Incendios rurales y forestales en Patagonia | ok | 0 | 0 | 0 | 0.49 |
-| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.27 |
+| Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.26 |
+| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.28 |
+| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.34 |
+| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.26 |
+| Incendios rurales y forestales en Patagonia | ok | 0 | 1 | 0 | 0.49 |
+| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.26 |
 
 ## Sin nuevas señales locales confirmadas
 
