@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T08:03:10+00:00",
-  "count": 39,
+  "updated_at": "2026-12-22T11:30:17+00:00",
+  "count": 38,
   "items": [
     {
       "id": "9db311a323a4ddccfab25707276c37a7c40eddb638a4d8992f5d8060d88446bd",
@@ -399,26 +399,6 @@
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [
         "deporte_organizacion"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "2cdfdbf9495a4e427d37092df7566e0f917e1fee718409104714626ef4fdf4c1",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUs5OFRmZWtMQnN4eU1LVzJobHhISVZRU0VuOEtvZzZlTzhkMV9BRTRXekFoeWE4RW5iNWZvdmpscFJWbDF0QTlrdnB4eE9zbzJEdkVvY3p3NTBpbU45TzYzNnJlRE5MZE96UG5fczJqcnFodkR0LWk3bmdPcklIaVZobjdMQnRfd3BVX19zYWlhdzVhVVJrZWJBd2FXZW10blAzTlBQNmExSFRzNExfbWdIbzVsNGlDSFZ6eWN3RTRjWmY5bTlfck50eVdYVzZwQ1U5dDdIVdIB3AFBVV95cUxQRkkwUlo2dmduVFFTeHRyX2stT1hRUWZjVjhtaWdraHlVTGN5QTlibmp3aVRJdl9UQTAxZTJVZVFDeDNCWU5yYTZ0bzRRd0dhb3lKNU05SGx5X3l6X3VLQkxTTXlHTzdJMDVlYmhLd1FpSE5WLXJaQUhNWlZHcFQxV0FmMUFSTGlNaXY2YXFqaVVzOFZFTV80SWRNdDNINGRFWDRtckpMbTByVFZ2amprd1VfamI3ZnowUWQtY3dkNTZqSGhlaVlFaDJadVYwV0t2TmNCOWdKakpFdVVh?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar Neuquen Informa",
-      "published": "Thu, 25 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "servicios_movilidad",
-        "vivienda_territorio"
       ],
       "status": "senal_requiere_verificacion",
       "source_type": "agregador_rss",

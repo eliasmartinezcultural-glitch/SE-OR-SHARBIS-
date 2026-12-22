@@ -1,6 +1,6 @@
 # SEÑOR SHARBIS — Parte de vigilancia
 
-- Ejecución UTC: 2026-12-20T08:03:10+00:00
+- Ejecución UTC: 2026-12-22T11:30:17+00:00
 - Territorio prioritario: San Patricio del Chañar
 - Fuentes RSS consultadas: 25
 - Fuentes que respondieron: 25
@@ -8,9 +8,9 @@
 - Publicaciones recibidas: 0
 - Señales locales confirmadas en texto: 0
 - Nuevos resultados pendientes de revisión: 0
-- Elementos actualmente en bandeja de revisión: 110
+- Elementos actualmente en bandeja de revisión: 108
 - Ventana de actualidad: últimos 180 días
-- Publicaciones antiguas omitidas: 1
+- Publicaciones antiguas omitidas: 0
 - Publicaciones policiales/accidentes excluidas: 0
 
 > La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.
@@ -19,31 +19,31 @@
 
 | Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |
 |---|---:|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.28 |
-| Producción y productores locales | ok | 0 | 0 | 0 | 0.29 |
-| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.31 |
-| Turismo y cultura local | ok | 0 | 0 | 0 | 0.31 |
-| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.25 |
-| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.28 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.31 |
-| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.3 |
-| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.25 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.25 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.35 |
-| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.28 |
-| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.26 |
-| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.26 |
-| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.26 |
-| Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.24 |
-| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.27 |
-| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.25 |
-| Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.24 |
-| Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.26 |
-| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.28 |
-| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.34 |
-| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.26 |
-| Incendios rurales y forestales en Patagonia | ok | 0 | 1 | 0 | 0.49 |
-| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.26 |
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.25 |
+| Producción y productores locales | ok | 0 | 0 | 0 | 0.22 |
+| Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.24 |
+| Turismo y cultura local | ok | 0 | 0 | 0 | 0.22 |
+| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.15 |
+| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.22 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.26 |
+| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.21 |
+| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.21 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.24 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.3 |
+| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.24 |
+| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.21 |
+| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.23 |
+| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.22 |
+| Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.22 |
+| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.22 |
+| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.21 |
+| Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.21 |
+| Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.24 |
+| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.26 |
+| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.22 |
+| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.22 |
+| Incendios rurales y forestales en Patagonia | ok | 0 | 0 | 0 | 0.47 |
+| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.22 |
 
 ## Sin nuevas señales locales confirmadas
 

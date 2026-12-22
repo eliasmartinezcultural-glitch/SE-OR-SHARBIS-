@@ -524,9 +524,9 @@
     },
     {
       "date": "2026-12-22",
-      "active_signals": 39,
-      "review_items": 110,
-      "archived_signals": 76,
+      "active_signals": 38,
+      "review_items": 108,
+      "archived_signals": 77,
       "topics": [
         {
           "topic": "vivienda_territorio",
@@ -557,16 +557,16 @@
           "count": 7
         },
         {
+          "topic": "emergencias",
+          "count": 6
+        },
+        {
           "topic": "ambiente_riesgos",
           "count": 5
         },
         {
           "topic": "gestion_digital",
           "count": 5
-        },
-        {
-          "topic": "emergencias",
-          "count": 1
         },
         {
           "topic": "economia_microempresas",
