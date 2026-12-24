@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:30:17+00:00",
-  "count": 108,
+  "updated_at": "2026-12-24T07:23:45+00:00",
+  "count": 106,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -1671,26 +1671,6 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
-      "id": "ad2df9ed2c81a22a96ce884dd46a9c56536a3d9d732d2c0943353a167c1364b6",
-      "feed_id": "news_official",
-      "feed_name": "Noticias oficiales provinciales sobre Chañar",
-      "title": "Figueroa visitó junto a los estudiantes de la EPET N° 26 la obra del nuevo edificio escolar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZXRoVC1aVndEZ1dlcWhDdjNsMGNIaVhqX0VzRFI1bUdRdTRadTdQT2w3emhXeXQ4UUEzQ19UVGhTbGNmQjc4LTF0UkVvb0oxcHhsSnY4eVVUNkpNSk16cjlidElabm44aVRCQmZSZ2tsdS12S1IxcUdwX1lMcnQzMVduSzc2NmxOQmlOYkVHV3BjR1MteWVZZm9uOG1ha3E5OExXZUtLUDMwZzRDTTM0YzAzdmVfWlFtVUZUTEplVVNNa1p4Qjl2SDhxQnRpVmtJbjAyNnJBOXNnamlCNXR1UWV0RFFWQdIB6wFBVV95cUxPck9WMnV4Zmc2ZnFjYk8ycjhyd25sMnZ0ZVlvQ05GWU9aRGNlT3pJTUdHQUR1WkRPMTJnYm9DQmg3RVlSMldzVjR5bG1PbVlHTFQ0NFNUQ0JYRTZEWjRfNWdnSS1ESVZaZ051YU1WQVpOQUZkSFJ6X3d2dlZDYXNTbG9MT1A2UUxpVkRnajVHRVdOZzFoV1NOUHpFOEpKdnlZeG85bHZmYW1ES0lvS0hJZ0pBM0V4NWM2ZG0tcXRQdm5QQ0JiTjVnZ0V6QTE2SlNHYmt4VFM1Y2FYX0cwZFFfN3c3MUoxVDlmSDBr?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Figueroa visitó junto a los estudiantes de la EPET N° 26 la obra del nuevo edificio escolar Neuquen Informa",
-      "published": "Sat, 27 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
       "id": "64eaed39d59e56a666c3d96dd8c5794024bc6101096512b92170b97c3ea52fbc",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -1761,26 +1741,6 @@
       "source_type": "agregador_rss",
       "source_reliability_initial": "baja_para_confirmar_hechos",
       "locality_match": "posible_referencia"
-    },
-    {
-      "id": "a3a28c92bba91c04e8410e2a0c3fdb819eaa6db7589e0f4563f79e29a04bc047",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Junto a los estudiantes que la estrenarán: Rolando Figueroa recorrió la obra de la EPET N° 26 en San Patricio - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnNrWF9OMllvcDI3elBhclhpbGlLMEtJZkhkUFU3NEdwRDhfSG5Xc294dGZvZlFJaW5hQlp2QnlhU3piSHNjYlZ4aUEyTkoydXlDRVZkb3VkaDBOQWxTSzFHdWQzTDFEaUVCdGFkOXJBSnNPWHh1U1VZSUZ3OUI0SFJhRUJkWUl4OGt2R1EwWTRzQWtneEZzOHJsUGpWV0tsam1tVnZQdXU2VVZVenB1ZjNQVElBdkVCR0VRSmdTOFB1U1pwRXA3a2VjU191RmxlTmVibUg2dF9XUdIB2gFBVV95cUxPYnNrWF9OMllvcDI3elBhclhpbGlLMEtJZkhkUFU3NEdwRDhfSG5Xc294dGZvZlFJaW5hQlp2QnlhU3piSHNjYlZ4aUEyTkoydXlDRVZkb3VkaDBOQWxTSzFHdWQzTDFEaUVCdGFkOXJBSnNPWHh1U1VZSUZ3OUI0SFJhRUJkWUl4OGt2R1EwWTRzQWtneEZzOHJsUGpWV0tsam1tVnZQdXU2VVZVenB1ZjNQVElBdkVCR0VRSmdTOFB1U1pwRXA3a2VjU191RmxlTmVibUg2dF9XUQ?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Junto a los estudiantes que la estrenarán: Rolando Figueroa recorrió la obra de la EPET N° 26 en San Patricio MejorInformado.com",
-      "published": "Sat, 27 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [
-        "vivienda_territorio",
-        "educacion_empleo"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
     },
     {
       "id": "72aae7c3d46bc45e8c87c855a3e3dc4e73a75e631f7f2925a3632d445db3a9e9",
