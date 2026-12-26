@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_at": "2026-12-26",
   "purpose": "Catálogo de fuentes para investigación y vigilancia multi amenaza. La inclusión de un portal no implica que todos sus datos sean en tiempo real ni que cubran San Patricio del Chañar.",
-  "source_count": 41,
+  "source_count": 42,
   "sources": [
     {
       "id": "portal_datos_nqn",
@@ -372,6 +372,15 @@
       "source_level": "official_statistics",
       "use": "Indicadores sociales, económicos, demográficos y territoriales provinciales.",
       "verification": "Registrar período, unidad geográfica, universo y metodología; no bajar indicadores provinciales a escala municipal sin fuente."
+    },
+    {
+      "id": "neuquen_historia_local",
+      "name": "Neuquén Informa · historia de San Patricio del Chañar",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2016/05/20/81371-san-patricio-del-chanar-festeja-manana-sus-43-anos",
+      "domain": "historia_local_efemerides",
+      "source_level": "official_historical_publication",
+      "use": "Referencia oficial provincial sobre la fecha de fundación y reseña histórica de San Patricio del Chañar.",
+      "verification": "Usar como publicación institucional secundaria; para precisión jurídica o documental, localizar el decreto o ley original."
     }
   ],
   "methodology_note": "El catálogo contiene fuentes institucionales, técnicas, estadísticas, periodísticas y modelos secundarios. La inclusión no implica disponibilidad en tiempo real ni cobertura municipal. Cada consulta debe verificar vigencia, escala geográfica y autoridad competente."
