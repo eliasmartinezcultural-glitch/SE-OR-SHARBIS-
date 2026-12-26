@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-26",
   "purpose": "Catálogo de fuentes para investigación y vigilancia multi amenaza. La inclusión de un portal no implica que todos sus datos sean en tiempo real ni que cubran San Patricio del Chañar.",
-  "source_count": 29,
+  "source_count": 41,
   "sources": [
     {
       "id": "portal_datos_nqn",
@@ -264,6 +264,115 @@
       "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad.",
       "source_level": "institucional",
       "verification": "Comprobar si el sistema de San Patricio del Chañar depende del EPAS o de gestión municipal antes de atribuirle un corte."
+    },
+    {
+      "id": "vialidad_nqn_estado",
+      "name": "Vialidad Provincial Neuquén · Estado de rutas",
+      "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+      "domain": "rutas",
+      "source_level": "official_operational",
+      "use": "Parte de estado vial provincial. Comprobar fecha/hora, ruta, progresiva y tramo; si el recurso no responde, informar que no pudo verificarse.",
+      "verification": "No convertir el estado de una ruta o región en afirmación sobre otro tramo. Corroborar avisos recientes y hora de publicación."
+    },
+    {
+      "id": "vialidad_nqn_portal",
+      "name": "Dirección Provincial de Vialidad de Neuquén",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "domain": "rutas_obras",
+      "source_level": "official_institutional",
+      "use": "Comunicados, obras, mantenimiento, permisos y acceso al parte de rutas.",
+      "verification": "Distinguir anuncio de obra, ejecución, finalización y transitabilidad actual."
+    },
+    {
+      "id": "vialidad_nacional_rutas",
+      "name": "Vialidad Nacional · estado de rutas",
+      "url": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
+      "domain": "rutas_nacionales",
+      "source_level": "official_institutional",
+      "use": "Información nacional de rutas y red vial; usar cuando la consulta incluya corredores nacionales.",
+      "verification": "Identificar ruta nacional y tramo. No sustituye DPV para rutas provinciales."
+    },
+    {
+      "id": "epas_servicios",
+      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
+      "url": "https://www.epas.gov.ar/",
+      "domain": "agua_saneamiento",
+      "source_level": "official_institutional",
+      "use": "Información institucional, trámites y canales de atención de agua y saneamiento.",
+      "verification": "No confirmar cortes, presión, potabilidad ni restablecimiento sin comunicado o respuesta oficial con alcance local y fecha."
+    },
+    {
+      "id": "epen_servicios",
+      "name": "EPEN · Ente Provincial de Energía del Neuquén",
+      "url": "https://www.epen.gov.ar/",
+      "domain": "energia",
+      "source_level": "official_institutional",
+      "use": "Guardias, interrupciones, avisos, oficina virtual y canales de atención eléctrica.",
+      "verification": "No inferir un corte local a partir de un aviso provincial. Identificar localidad, zona y horario."
+    },
+    {
+      "id": "neuquen_informa",
+      "name": "Neuquén Informa · noticias oficiales provinciales",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "domain": "noticias_oficiales",
+      "source_level": "official_press",
+      "use": "Comunicados y noticias del Gobierno provincial, obras, servicios, salud, producción, cultura y turismo.",
+      "verification": "Es comunicación gubernamental. Separar anuncio oficial de verificación independiente del resultado."
+    },
+    {
+      "id": "smn_alertas_direct",
+      "name": "SMN · Sistema de Alerta Temprana",
+      "url": "https://www.smn.gob.ar/alertas",
+      "domain": "meteorologia_alertas",
+      "source_level": "official_operational",
+      "use": "Alertas, advertencias y avisos a corto plazo emitidos por el Servicio Meteorológico Nacional.",
+      "verification": "Leer área geográfica exacta, nivel, fenómeno, vigencia y hora de actualización. No extrapolar el área."
+    },
+    {
+      "id": "open_meteo_backup",
+      "name": "Open-Meteo · modelo meteorológico complementario",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
+      "domain": "meteorologia_modelada",
+      "source_level": "secondary_model",
+      "use": "Pronóstico modelado y condiciones actuales modeladas para las coordenadas de referencia de la localidad. Alternativa cuando el servicio de estaciones SMN no responde.",
+      "verification": "No es observación de estación ni alerta oficial. Etiquetar siempre como modelo/pronóstico, con hora de generación y coordenada."
+    },
+    {
+      "id": "aic_estacion_chanar",
+      "name": "AIC · Estación Compensador El Chañar",
+      "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
+      "domain": "hidrologia_local",
+      "source_level": "official_observation",
+      "use": "Altura río/lago y caudal medio diario de estación próxima al área local.",
+      "verification": "Conservar fecha de actualización y distinguir promedio diario de medición instantánea."
+    },
+    {
+      "id": "ign_geoservicios",
+      "name": "IGN · Geoservicios oficiales",
+      "url": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC",
+      "domain": "geoespacial",
+      "source_level": "official_geodata",
+      "use": "Cartografía base y capas WMS/WFS, incluidos límites, red geográfica y capas de riesgo.",
+      "verification": "Usar la geometría oficial pertinente y registrar escala, fecha y sistema de referencia."
+    },
+    {
+      "id": "conae_geoservicios",
+      "name": "CONAE · Geoservicios OGC",
+      "url": "https://catalogos.conae.gov.ar/Catalogo/catalogoGeoServiciosOGC.html",
+      "domain": "satelital",
+      "source_level": "official_geodata",
+      "use": "Servicios WMS/WFS e información satelital para análisis territorial.",
+      "verification": "Una detección remota no confirma por sí sola un evento ni su impacto en terreno."
+    },
+    {
+      "id": "estadistica_neuquen",
+      "name": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "url": "https://www.estadisticaneuquen.gob.ar/",
+      "domain": "estadistica",
+      "source_level": "official_statistics",
+      "use": "Indicadores sociales, económicos, demográficos y territoriales provinciales.",
+      "verification": "Registrar período, unidad geográfica, universo y metodología; no bajar indicadores provinciales a escala municipal sin fuente."
     }
-  ]
+  ],
+  "methodology_note": "El catálogo contiene fuentes institucionales, técnicas, estadísticas, periodísticas y modelos secundarios. La inclusión no implica disponibilidad en tiempo real ni cobertura municipal. Cada consulta debe verificar vigencia, escala geográfica y autoridad competente."
 }
