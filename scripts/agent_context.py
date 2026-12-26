@@ -53,7 +53,7 @@ def compact_source(item):
         "url": item.get("url"),
         "type": item.get("tipo") or item.get("source_level") or item.get("tipo_fuente"),
         "topics": item.get("temas") or item.get("domain"),
-        "use": str(item.get("use") or item.get("nota") or item.get("verification") or "")[:220],
+        "use": str(item.get("use") or item.get("nota") or item.get("verification") or "")[:160],
         "coverage": item.get("coverage"),
     }
 
@@ -112,9 +112,9 @@ def main():
             "publisher": item.get("publisher") or item.get("feed_name"),
             "published": published,
             "detected_at": item.get("detected_at"),
-            "summary": (item.get("summary") or "")[:260],
+            "summary": (item.get("summary") or "")[:180],
             "topics": item.get("tags", []),
-            "discovery_url": item.get("url"),
+            "discovery_url": item.get("url") if "news.google.com/rss/articles" not in str(item.get("url") or "") else None,
             "publisher_home": item.get("publisher_home"),
             "verification": "unverified_discovery_lead",
             "locality_match": item.get("locality_match"),
@@ -122,7 +122,7 @@ def main():
     recent_news.sort(key=lambda x: parse_date(x.get("published")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
     event_items = []
-    for item in events.get("items", [])[:6]:
+    for item in events.get("items", [])[:3]:
         event_items.append({
             "title": item.get("title"),
             "summary": (item.get("summary") or "")[:260],
@@ -139,7 +139,7 @@ def main():
     feed_list = feeds.get("feeds", [])
     specialized_list = specialized.get("sources", [])
     source_catalog = [compact_source(x) for x in specialized_list + docs]
-    source_catalog = [x for x in source_catalog if x.get("url")][:35]
+    source_catalog = [x for x in source_catalog if x.get("url")][:22]
 
     freshness = {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -148,7 +148,7 @@ def main():
         "weather_status": weather.get("status", "unknown"),
         "news_registry_updated_at": obs.get("updated_at"),
         "news_registry_age_minutes": age_minutes(obs.get("updated_at"), now),
-        "news_leads_included": len(recent_news[:8]),
+        "news_leads_included": len(recent_news[:6]),
         "review_queue_updated_at": review.get("updated_at"),
         "emerging_events_generated_at": events.get("generated_at"),
         "emerging_events_count": len(event_items),
@@ -214,18 +214,18 @@ def main():
             "updated_at": territory.get("updated_at"),
             "scope_rule": territory.get("scope_rule"),
             "record_count": len(territory.get("records", [])),
-            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:12]],
+            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:8]],
         },
         "local_knowledge": {
             "territory": local_territory.get("territory"),
             "facts": [{
                 "id": fact.get("id"), "topic": fact.get("topic"),
-                "claim": str(fact.get("claim") or "")[:320],
+                "claim": str(fact.get("claim") or "")[:240],
                 "source_id": fact.get("source_id"), "source_date": fact.get("source_date"),
                 "evidence_type": fact.get("evidence_type"), "confidence": fact.get("confidence"),
-                "validity": fact.get("validity"), "limits": str(fact.get("limits") or "")[:220]
-            } for fact in local_territory.get("facts", [])[:25]],
-            "research_gaps": local_territory.get("research_gaps", [])[:12]
+                "validity": fact.get("validity"), "limits": str(fact.get("limits") or "")[:140]
+            } for fact in local_territory.get("facts", [])[:12]],
+            "research_gaps": [str(gap)[:160] for gap in local_territory.get("research_gaps", [])[:6]]
         },
         "local_efemerides": {
             "territory": efemerides.get("territory"),
@@ -236,7 +236,7 @@ def main():
         "institutional_references": {
             "as_of": institutions.get("as_of"),
             "status": institutions.get("status"),
-            "records": [{k: r.get(k) for k in ("id", "name", "sector", "status")} for r in institutions.get("records", [])],
+            "records": [{k: r.get(k) for k in ("id", "name", "sector")} for r in institutions.get("records", [])[:18]],
             "warning": "Historical seed records must be reconfirmed before giving current phone numbers, hours, addresses or availability.",
         },
         "named_areas": {
@@ -245,13 +245,13 @@ def main():
             "records": zones.get("zones", []),
         },
         "projects_and_opportunities": {
-            "projects": [{k: p.get(k) for k in ("id", "name", "stage", "progress_date", "next_check", "source_url")} for p in projects.get("projects", [])[:10]],
-            "opportunities": [{k: p.get(k) for k in ("id", "title", "domain", "state", "priority_for_research", "confidence", "problem_statement", "next_step")} for p in opportunities.get("opportunities", [])[:8]],
+            "projects": [{k: p.get(k) for k in ("id", "name", "stage", "progress_date")} for p in projects.get("projects", [])[:5]],
+            "opportunities": [{k: p.get(k) for k in ("id", "title", "domain", "state", "priority_for_research", "next_step")} for p in opportunities.get("opportunities", [])[:5]],
             "rule": "A project announcement is not proof of completion. An opportunity hypothesis is not demonstrated demand.",
         },
         "statistical_indicators": {
             "updated_at": indicators.get("updated_at"),
-            "items": indicators.get("indicators", [])[:12],
+            "items": indicators.get("indicators", [])[:8],
             "rule": "Always state year, statistical universe, geography and methodology. Regional figures are not municipal estimates.",
         },
         "source_catalogue": source_catalog,
