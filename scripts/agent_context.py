@@ -61,6 +61,7 @@ def compact_source(item):
 def main():
     now = datetime.now(timezone.utc)
     geo = load("geointeligencia.json")
+    routes = load("rutas-neuquen.json")
     obs = load("observaciones.json")
     review = load("observaciones-por-verificar.json")
     events = load("eventos-emergentes.json")
@@ -149,6 +150,9 @@ def main():
         "review_queue_updated_at": review.get("updated_at"),
         "emerging_events_generated_at": events.get("generated_at"),
         "emerging_events_count": len(event_items),
+        "route_snapshot_status": routes.get("status", "not_generated"),
+        "route_snapshot_retrieved_at": routes.get("retrieved_at"),
+        "route_part_date": routes.get("part_date"),
         "feed_channels_configured": len(feed_list),
         "documentary_sources_catalogued": len(docs),
         "specialized_sources_catalogued": len(specialized_list),
@@ -175,14 +179,23 @@ def main():
             "stations": weather_items,
             "interpretation": "Estaciones cercanas no equivalen a medición dentro de cada barrio. Si no hay observación reciente, informar SIN DATO; no inferir normalidad.",
         },
+        "modeled_weather_context": geo.get("model_weather", {
+            "status": "not_generated",
+            "note": "No se ha generado una consulta de modelo meteorológico."
+        }),
         "hydrology_context": geo.get("hydrology", {}),
         "satellite_context": geo.get("satellite", {}),
         "road_context": {
-            "status": "official_status_must_be_checked_at_source",
-            "primary_source": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+            "status": routes.get("status", "not_generated"),
+            "provider": routes.get("provider", "Dirección Provincial de Vialidad del Neuquén"),
+            "primary_source": routes.get("source_url", "https://w2.dpvneuquen.gov.ar/ultimoparte.php"),
+            "retrieved_at": routes.get("retrieved_at"),
+            "part_date": routes.get("part_date"),
+            "items": routes.get("items", []),
+            "error": routes.get("error"),
             "provincial_portal": "https://www.dpvneuquen.gov.ar/",
             "national_source": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
-            "rule": "OpenStreetMap is cartography only. Never infer closures or passability from map geometry. Check route segment and publication time.",
+            "rule": "El parte DPV es una publicación oficial con fecha propia. Identificar ruta y tramo exactos. OpenStreetMap es cartografía y no informa cortes ni transitabilidad.",
         },
         "local_news_discovery": {
             "status": "discovery_only_not_verified",
@@ -231,6 +244,8 @@ def main():
             "If a source fails, say it failed. A failed query is not evidence that nothing is happening.",
             "For weather alerts, use the official SMN warning for the exact area and validity period. Do not create or escalate official alert levels.",
             "For river and basin conditions, use AIC/INA with station, variable and observation date. Daily means are not instantaneous readings.",
+            "For weather, distinguish SMN station observations from Open-Meteo model output. A model is not an official warning.",
+            "For routes, consult the timestamped DPV route bulletin snapshot and report the exact route and segment; if stale or unavailable, say so.",
             "For routes, use DPV/DNV official status and exact route segment. OSM is not a traffic or closure source.",
             "For health, emergencies and essential services, direct users to the competent official agency. Do not dispatch, diagnose or promise service availability.",
             "Do not invent phone numbers, addresses, schedules, institutions, events, statistics or local coverage.",
