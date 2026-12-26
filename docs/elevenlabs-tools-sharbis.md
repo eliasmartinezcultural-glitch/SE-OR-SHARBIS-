@@ -51,6 +51,18 @@ https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&
 
 Open-Meteo es una fuente secundaria basada en modelos. No reemplaza al SMN. Si el SMN emite alerta, el agente debe consultar la alerta oficial y explicar su área y vigencia. El pronóstico modelado nunca se debe llamar alerta.
 
+## Herramienta 3 · Parte oficial de rutas
+Crear una tercera herramienta Webhook:
+
+- **Name:** `get_neuquen_route_bulletin`
+- **Description:** `Consulta el último snapshot disponible del parte oficial de rutas de la Dirección Provincial de Vialidad del Neuquén. Usar ante preguntas sobre RP 7, RP 8, RP 17 y corredores provinciales de la región. Leer status, part_date, retrieved_at, route, segment, official_status y observations. El snapshot se actualiza en el monitoreo horario y puede estar atrasado; si status no es ok u ok_unstamped, no presentarlo como estado actual.`
+- **Method:** GET
+- **URL:** `https://eliasmartinezcultural-glitch.github.io/SE-OR-SHARBIS-/data/rutas-neuquen.json`
+- **Headers / Parameters:** ninguno
+- **Response timeout:** 20 segundos
+
+Esta herramienta solo debe activarse después de comprobar que el JSON existe y devuelve datos. El parte de DPV tiene su propia fecha de emisión; la hora de sincronización del archivo no reemplaza la fecha del parte.
+
 ## Fuentes prioritarias por consulta
 
 | Consulta | Fuente primaria | Complemento | Regla |
@@ -94,7 +106,8 @@ Agregar estas reglas al prompt del agente de ElevenLabs:
 
 ## Límites técnicos y siguientes integraciones
 - El briefing público se actualiza mediante GitHub Actions; no es una API transaccional ni garantiza datos en tiempo real.
-- La herramienta meteorológica consulta un modelo externo directamente desde ElevenLabs.
+- La sincronización horaria incorpora el modelo meteorológico Open-Meteo como respaldo diferenciado del feed de estaciones SMN y vuelve a consultar la estación AIC; el dato hidrológico diario no se etiqueta como instantáneo.
+- El parte de rutas DPV se descarga desde su página pública y se guarda con fecha propia; la hora de sincronización no reemplaza la fecha del parte.
 - El estado de rutas, los cortes de agua/energía, noticias y efemérides todavía necesitan conectores estructurados o herramientas verificadas. El catálogo de fuentes por sí solo no los convierte en datos consultables por voz.
 - No poner API keys de ElevenLabs, INDEC u otros servicios en el repositorio ni en JavaScript público.
 - Para herramientas que requieran credenciales o consultas privadas, hace falta un backend con autenticación y secretos. GitHub Pages no sirve para alojar secretos.
