@@ -119,7 +119,7 @@ def main():
     recent_news.sort(key=lambda x: parse_date(x.get("published")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
     event_items = []
-    for item in events.get("items", [])[:30]:
+    for item in events.get("items", [])[:12]:
         event_items.append({
             "title": item.get("title"),
             "summary": (item.get("summary") or "")[:600],
@@ -145,7 +145,7 @@ def main():
         "weather_status": weather.get("status", "unknown"),
         "news_registry_updated_at": obs.get("updated_at"),
         "news_registry_age_minutes": age_minutes(obs.get("updated_at"), now),
-        "news_leads_included": len(recent_news[:30]),
+        "news_leads_included": len(recent_news[:15]),
         "review_queue_updated_at": review.get("updated_at"),
         "emerging_events_generated_at": events.get("generated_at"),
         "emerging_events_count": len(event_items),
@@ -199,12 +199,12 @@ def main():
             "updated_at": territory.get("updated_at"),
             "scope_rule": territory.get("scope_rule"),
             "record_count": len(territory.get("records", [])),
-            "records": territory.get("records", [])[:120],
+            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:35]],
         },
         "institutional_references": {
             "as_of": institutions.get("as_of"),
             "status": institutions.get("status"),
-            "records": institutions.get("records", []),
+            "records": [{k: r.get(k) for k in ("id", "name", "sector", "status")} for r in institutions.get("records", [])],
             "warning": "Historical seed records must be reconfirmed before giving current phone numbers, hours, addresses or availability.",
         },
         "named_areas": {
@@ -213,13 +213,13 @@ def main():
             "records": zones.get("zones", []),
         },
         "projects_and_opportunities": {
-            "projects": projects.get("projects", [])[:40],
-            "opportunities": opportunities.get("opportunities", [])[:40],
+            "projects": projects.get("projects", [])[:15],
+            "opportunities": opportunities.get("opportunities", [])[:10],
             "rule": "A project announcement is not proof of completion. An opportunity hypothesis is not demonstrated demand.",
         },
         "statistical_indicators": {
             "updated_at": indicators.get("updated_at"),
-            "items": indicators.get("indicators", [])[:80],
+            "items": indicators.get("indicators", [])[:30],
             "rule": "Always state year, statistical universe, geography and methodology. Regional figures are not municipal estimates.",
         },
         "source_catalogue": source_catalog,
