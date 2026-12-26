@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "territory": "San Patricio del Chañar, Neuquén, Argentina",
+  "method": "Efemérides locales documentadas con fuente primaria o institucional. No agregar fechas conmemorativas por inferencia. Diferenciar fecha del hecho, fecha de publicación y aniversario.",
+  "items": [
+    {
+      "id": "EF-SPC-001",
+      "title": "Fundación de San Patricio del Chañar",
+      "date": "1973-05-21",
+      "recurrence": "annual",
+      "event_type": "local_anniversary",
+      "claim": "Una publicación oficial del Gobierno de Neuquén indicó que la localidad fue fundada el 21 de mayo de 1973.",
+      "source_name": "Neuquén Informa",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2016/05/20/81371-san-patricio-del-chanar-festeja-manana-sus-43-anos",
+      "source_date": "2016-05-20",
+      "confidence": "high_for_published_official_record",
+      "caveat": "La fecha se toma de la publicación provincial de 2016; no sustituye la consulta del instrumento fundacional original."
+    },
+    {
+      "id": "EF-SPC-002",
+      "title": "Creación de la Comisión de Fomento",
+      "date": "1974-04-08",
+      "recurrence": "annual",
+      "event_type": "local_institutional_history",
+      "claim": "Una reseña oficial provincial informó que la Comisión de Fomento fue creada por decreto el 8 de abril de 1974.",
+      "source_name": "Neuquén Informa",
+      "source_url": "https://www.neuqueninforma.gob.ar/amp/noticias/2013/05/17/29151-ana-pechen-preside-la-ceremonia-aniversario-de-san-patricio-del-chanar",
+      "source_date": "2013-05-17",
+      "confidence": "high_for_published_official_record",
+      "caveat": "La publicación es una reseña histórica; verificar el decreto original para una cita jurídica."
+    }
+  ],
+  "sources_note": "La base se ampliará únicamente con fechas respaldadas por fuentes y documentos. Si no hay efeméride local documentada para una fecha, responderlo sin inventar una."
+}
