@@ -119,7 +119,7 @@ def main():
     recent_news.sort(key=lambda x: parse_date(x.get("published")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
     event_items = []
-    for item in events.get("items", [])[:8]:
+    for item in events.get("items", [])[:6]:
         event_items.append({
             "title": item.get("title"),
             "summary": (item.get("summary") or "")[:260],
@@ -136,7 +136,7 @@ def main():
     feed_list = feeds.get("feeds", [])
     specialized_list = specialized.get("sources", [])
     source_catalog = [compact_source(x) for x in docs + specialized_list]
-    source_catalog = [x for x in source_catalog if x.get("url")][:45]
+    source_catalog = [x for x in source_catalog if x.get("url")][:35]
 
     freshness = {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -145,7 +145,7 @@ def main():
         "weather_status": weather.get("status", "unknown"),
         "news_registry_updated_at": obs.get("updated_at"),
         "news_registry_age_minutes": age_minutes(obs.get("updated_at"), now),
-        "news_leads_included": len(recent_news[:10]),
+        "news_leads_included": len(recent_news[:8]),
         "review_queue_updated_at": review.get("updated_at"),
         "emerging_events_generated_at": events.get("generated_at"),
         "emerging_events_count": len(event_items),
@@ -199,7 +199,7 @@ def main():
             "updated_at": territory.get("updated_at"),
             "scope_rule": territory.get("scope_rule"),
             "record_count": len(territory.get("records", [])),
-            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:20]],
+            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:12]],
         },
         "institutional_references": {
             "as_of": institutions.get("as_of"),
@@ -219,7 +219,7 @@ def main():
         },
         "statistical_indicators": {
             "updated_at": indicators.get("updated_at"),
-            "items": indicators.get("indicators", [])[:30],
+            "items": indicators.get("indicators", [])[:12],
             "rule": "Always state year, statistical universe, geography and methodology. Regional figures are not municipal estimates.",
         },
         "source_catalogue": source_catalog,
