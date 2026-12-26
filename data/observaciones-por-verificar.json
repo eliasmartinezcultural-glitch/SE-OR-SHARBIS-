@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T07:23:45+00:00",
-  "count": 106,
+  "updated_at": "2026-12-26T09:51:15+00:00",
+  "count": 104,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -1462,26 +1462,6 @@
       "locality_match": "sin_mencion_local_clara"
     },
     {
-      "id": "1b59a73cc87c0dd08a8a11b8ced8af7c4df2eba4be0a1ee095b2a42b7ad72b15",
-      "feed_id": "news_rural_food",
-      "feed_name": "Producción, riego y alimentos",
-      "title": "Una familia cayó a un canal de riego tras chocar contra un caballo en la Ruta Provincial 7 - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeEdfbVphai14WWVkdTY2ME1jRWJheVVyNGVKZmdTbkgtMlctY0VVVWhERzZrc2lpczFYTmlmbFN0VHBDV2FxY2ZseGNPZk5lYXlJSnJETEF1dUZ4MzJYcmkxa0pUdHRHMHk3Q2tsSnlFdU96VDN1ODNodkl2c2pERHBRSTI0YXBGS1pfUFJtb3dVVF95OXowd2NveHlWb2szNXVaWnEwY1BHVlJJLUxTeTl2SlZsUzZKenkzNW0wZFJXTnhuanRhSk9qT01oTXBYT3Y0MDlCT0xpTXM5MEdheU1n0gHnAUFVX3lxTE9MTjdYOUVnWjJVXzJMeHkwVm55aHZKWG5YeXdEWWFEb2RaYWZUNnM2ajRhbk1KVGVURFItdkZPcWg1VHFZQk8xNXdFdl9jOHdYWVkyX01MN3lXVWRMV2JGVlU1TDRyTWpubmxrOENPdUxaNGRLcjRoMEFSNEY1MDRzck5GeHZ4R2RueEdxR3FCSElMdXNURDVLSnc2SVdJd1hOVEJobUl0NnduaUhaZVRjWkxHNUllZExGTWh3MVJ5cFVXa1ZtUzNhMm5KY3pVSUlHMnFUdDdOYWVBei12eWIySjhNYVljVQ?oc=5",
-      "publisher": "NoticiasNQN",
-      "publisher_home": "https://www.noticiasnqn.com.ar",
-      "summary": "Una familia cayó a un canal de riego tras chocar contra un caballo en la Ruta Provincial 7 NoticiasNQN",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:41+00:00",
-      "tags": [
-        "produccion_rural",
-        "servicios_movilidad"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
       "id": "2773e407caa276d9340524d5101dd4addece3abeb8be5552fd3d012514f32f9a",
       "feed_id": "news_official",
       "feed_name": "Noticias oficiales provinciales sobre Chañar",
@@ -1610,23 +1590,6 @@
       "publisher_home": "https://www.rionegro.com.ar",
       "summary": "Atlético Regina goleó a San Patricio del Chañar: los resultados de la tercera ronda del Regional Amateur Diario Río Negro",
       "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:40+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "confirmada_en_texto"
-    },
-    {
-      "id": "fe5186547d4fcb1924ea5a640fcbed61b3a69f95acca69d37cc63e00171b1174",
-      "feed_id": "news_works",
-      "feed_name": "Obras e infraestructura local",
-      "title": "Por amenazar a su expareja y a dos vecinos deberá irse de San Patricio del Chañar y cumplir pautas de conducta - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0RFY3hVXzBBOVJtOHBsZ2F2NHJrcUdNZ2pxX0dGekdNdWhUSVFRVmZHNE5MUm1BblNvb3c2R0lUUDh6UWdVc1hsZzR0a20tLU1TWkREWUtIM2ViVkFLZEpyU1FfS3I5OFRoakVBcjcxdERBSTAwcXBwamhXN0wzemYwOFVVVnhtZ3FjZnBJcjYwMk9WOVBNZW1jcTVDWHVubmwtWmZtcEtvU3dXMjRsd1dJSDJQX0tSS0tWNGJvN0ZUeVcxN2ZJTlhDcUdlSnFWRHF0UdIB1AFBVV95cUxOb0RFY3hVXzBBOVJtOHBsZ2F2NHJrcUdNZ2pxX0dGekdNdWhUSVFRVmZHNE5MUm1BblNvb3c2R0lUUDh6UWdVc1hsZzR0a20tLU1TWkREWUtIM2ViVkFLZEpyU1FfS3I5OFRoakVBcjcxdERBSTAwcXBwamhXN0wzemYwOFVVVnhtZ3FjZnBJcjYwMk9WOVBNZW1jcTVDWHVubmwtWmZtcEtvU3dXMjRsd1dJSDJQX0tSS0tWNGJvN0ZUeVcxN2ZJTlhDcUdlSnFWRHF0UQ?oc=5",
-      "publisher": "MejorInformado.com",
-      "publisher_home": "https://www.mejorinformado.com",
-      "summary": "Por amenazar a su expareja y a dos vecinos deberá irse de San Patricio del Chañar y cumplir pautas de conducta MejorInformado.com",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:40+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",
