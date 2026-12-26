@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-26T22:36:02+00:00",
+  "generated_at": "2026-12-26T22:39:18+00:00",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,19 +19,22 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-26T22:36:02+00:00",
+    "generated_at": "2026-12-26T22:39:18+00:00",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
     "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 764.8,
+    "news_registry_age_minutes": 768.1,
     "news_leads_included": 8,
     "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
-    "emerging_events_generated_at": "2026-12-26T22:36:02+00:00",
+    "emerging_events_generated_at": "2026-12-26T22:39:17+00:00",
     "emerging_events_count": 6,
+    "route_snapshot_status": "unavailable",
+    "route_snapshot_retrieved_at": "2026-12-26T22:38:52+00:00",
+    "route_part_date": null,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
-    "specialized_sources_catalogued": 41
+    "specialized_sources_catalogued": 42
   },
   "operational_weather": {
     "status": "unavailable",
@@ -42,8 +45,155 @@
     "stations": [],
     "interpretation": "Estaciones cercanas no equivalen a medición dentro de cada barrio. Si no hay observación reciente, informar SIN DATO; no inferir normalidad."
   },
+  "modeled_weather_context": {
+    "status": "ok",
+    "provider": "Open-Meteo",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
+    "retrieved_at": "2026-12-26T22:38:43+00:00",
+    "model_time": "2026-12-26T19:30",
+    "current": {
+      "time": "2026-12-26T19:30",
+      "interval": 900,
+      "temperature_2m": 28.9,
+      "relative_humidity_2m": 17,
+      "apparent_temperature": 24.0,
+      "precipitation": 0.0,
+      "rain": 0.0,
+      "showers": 0.0,
+      "weather_code": 0,
+      "cloud_cover": 0,
+      "pressure_msl": 1011.9,
+      "wind_speed_10m": 20.4,
+      "wind_direction_10m": 215,
+      "wind_gusts_10m": 38.5
+    },
+    "hourly_next_12": [
+      {
+        "time": "2026-12-26T00:00",
+        "temperature_2m": 18.3,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 32.3,
+        "wind_gusts_10m": 52.6
+      },
+      {
+        "time": "2026-12-26T01:00",
+        "temperature_2m": 17.4,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 34.6,
+        "wind_gusts_10m": 56.9
+      },
+      {
+        "time": "2026-12-26T02:00",
+        "temperature_2m": 16.9,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 36.5,
+        "wind_gusts_10m": 59.8
+      },
+      {
+        "time": "2026-12-26T03:00",
+        "temperature_2m": 16.2,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 35.0,
+        "wind_gusts_10m": 60.5
+      },
+      {
+        "time": "2026-12-26T04:00",
+        "temperature_2m": 15.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 31.9,
+        "wind_gusts_10m": 57.6
+      },
+      {
+        "time": "2026-12-26T05:00",
+        "temperature_2m": 15.4,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.5,
+        "wind_gusts_10m": 52.2
+      },
+      {
+        "time": "2026-12-26T06:00",
+        "temperature_2m": 15.1,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.5,
+        "wind_gusts_10m": 45.0
+      },
+      {
+        "time": "2026-12-26T07:00",
+        "temperature_2m": 15.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 20.9,
+        "wind_gusts_10m": 38.2
+      },
+      {
+        "time": "2026-12-26T08:00",
+        "temperature_2m": 17.6,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 20.9,
+        "wind_gusts_10m": 36.0
+      },
+      {
+        "time": "2026-12-26T09:00",
+        "temperature_2m": 20.2,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.8,
+        "wind_gusts_10m": 42.5
+      },
+      {
+        "time": "2026-12-26T10:00",
+        "temperature_2m": 21.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.2,
+        "wind_gusts_10m": 47.9
+      },
+      {
+        "time": "2026-12-26T11:00",
+        "temperature_2m": 23.5,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.7,
+        "wind_gusts_10m": 50.4
+      }
+    ],
+    "note": "Modelo meteorológico complementario; no es una observación de estación ni una alerta oficial.",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "current_units": {
+      "time": "iso8601",
+      "interval": "seconds",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "apparent_temperature": "°C",
+      "precipitation": "mm",
+      "rain": "mm",
+      "showers": "mm",
+      "weather_code": "wmo code",
+      "cloud_cover": "%",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "km/h",
+      "wind_direction_10m": "°",
+      "wind_gusts_10m": "km/h"
+    },
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "precipitation_probability": "%",
+      "precipitation": "mm",
+      "wind_speed_10m": "km/h",
+      "wind_gusts_10m": "km/h"
+    }
+  },
   "hydrology_context": {
-    "status": "complementary_not_hourly",
+    "status": "available_daily_context",
     "station": {
       "name": "Compensador El Chañar",
       "lat": -38.599587,
@@ -51,15 +201,16 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
     "reading": {
-      "level_m": 2.0,
-      "mean_daily_flow_m3s": 422.0,
-      "source_updated": "11/12/2026",
+      "level_m": 1.81,
+      "mean_daily_flow_m3s": 393.0,
+      "source_updated": "26/12/2026",
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-12T02:18:12+00:00",
+    "retrieved_at": "2026-12-26T22:38:43+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
-    "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas."
+    "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
+    "error": null
   },
   "satellite_context": {
     "status": "excluded_from_hourly",
@@ -71,11 +222,16 @@
     "note": "Producto de ventana temporal; no se presenta como muestra horaria local."
   },
   "road_context": {
-    "status": "official_status_must_be_checked_at_source",
-    "primary_source": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+    "status": "unavailable",
+    "provider": "Dirección Provincial de Vialidad del Neuquén",
+    "primary_source": "https://w2.dpvneuquen.gov.ar/ultimoparte.php",
+    "retrieved_at": "2026-12-26T22:38:52+00:00",
+    "part_date": null,
+    "items": [],
+    "error": "URLError: <urlopen error timed out>",
     "provincial_portal": "https://www.dpvneuquen.gov.ar/",
     "national_source": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
-    "rule": "OpenStreetMap is cartography only. Never infer closures or passability from map geometry. Check route segment and publication time."
+    "rule": "El parte DPV es una publicación oficial con fecha propia. Identificar ruta y tramo exactos. OpenStreetMap es cartografía y no informa cortes ni transitabilidad."
   },
   "local_news_discovery": {
     "status": "discovery_only_not_verified",
@@ -256,7 +412,7 @@
     "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed."
   },
   "emerging_signals_for_human_review": {
-    "generated_at": "2026-12-26T22:36:02+00:00",
+    "generated_at": "2026-12-26T22:39:17+00:00",
     "notice": "SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.",
     "items": [
       {
@@ -465,6 +621,337 @@
         "caveat": "No publicar polígonos de amenaza sin modelo/estudio y cotas verificadas."
       }
     ]
+  },
+  "local_knowledge": {
+    "territory": {
+      "name": "San Patricio del Chañar",
+      "province": "Neuquén",
+      "country": "Argentina",
+      "priority": "primary",
+      "municipality_category": "Primera categoría",
+      "created_at": "2026-12-11",
+      "geographic_scope_notes": "Distinguir ejido municipal, localidad censal, Departamento Añelo y áreas rurales. No mezclar sus cifras."
+    },
+    "facts": [
+      {
+        "id": "TERR-001",
+        "topic": "produccion_rural",
+        "claim": "La Chacra Municipal Valles del Chañar se describe con 10 hectáreas, 40 familias productoras, 27 invernaderos, riego por canales con bombas y tinglado de acopio.",
+        "source_id": "municipio_nuestra",
+        "source_date": "consulta 2026-12-11",
+        "evidence_type": "official_municipal_description",
+        "confidence": "high_for_what_the_source_states",
+        "validity": "current_web_content_needs_field_confirmation",
+        "limits": "No demuestra cantidad actual de productores activos, volumen producido, uso del acopio ni procesos digitales existentes."
+      },
+      {
+        "id": "TERR-002",
+        "topic": "agregado_valor",
+        "claim": "La sala comunitaria de elaboración de alimentos se inició en 2025; una comunicación provincial de octubre de 2026 informó 42,5% de avance y una primera etapa de 190 m2.",
+        "source_id": "noticia_alimentos_avance",
+        "source_date": "2026-10-02",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_project_status",
+        "validity": "status_must_be_rechecked",
+        "limits": "No se conoce desde esta fuente su estado a diciembre de 2026, fecha de habilitación, administración, cupos ni sistema de turnos."
+      },
+      {
+        "id": "TERR-003",
+        "topic": "infraestructura_urbana",
+        "claim": "La Provincia informó financiamiento para energía en Costa Verde, Picada III, y red de gas para 347 lotes.",
+        "source_id": "noticia_energia_gas",
+        "source_date": "2026-04-28",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_announced_agreements",
+        "validity": "execution_status_to_verify",
+        "limits": "No informa en esta ficha avance físico por lote, conexiones efectivas ni calendario actualizado."
+      },
+      {
+        "id": "TERR-004",
+        "topic": "infraestructura_urbana",
+        "claim": "En noviembre de 2026 se publicó la licitación de la red cloacal para 347 lotes, con presupuesto oficial y plazo previsto.",
+        "source_id": "noticia_cloacas_347",
+        "source_date": "2026-11-14",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_tender_announcement",
+        "validity": "procurement_and_execution_status_to_verify",
+        "limits": "La publicación no demuestra adjudicación, inicio ni finalización."
+      },
+      {
+        "id": "TERR-005",
+        "topic": "educacion_tecnica",
+        "claim": "La EPET 26 tenía 262 estudiantes en junio de 2026; el nuevo edificio se proyectó para 800 estudiantes en tres turnos.",
+        "source_id": "noticia_epet26_matricula",
+        "source_date": "2026-06-27",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_enrollment_and_design_capacity",
+        "validity": "enrollment_and_building_status_to_recheck",
+        "limits": "No es una medición de matrícula actual ni una prueba de necesidad de software educativo."
+      },
+      {
+        "id": "TERR-006",
+        "topic": "educacion_tecnica",
+        "claim": "La obra del edificio de EPET 26 fue reportada con cerca del 70% de avance en septiembre de 2026.",
+        "source_id": "noticia_epet26",
+        "source_date": "2026-09-26",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_progress",
+        "validity": "status_to_recheck",
+        "limits": "No equivale a recepción, habilitación o puesta en funcionamiento."
+      },
+      {
+        "id": "TERR-007",
+        "topic": "salud_comunitaria",
+        "claim": "En julio de 2026 se informó el inicio de obra de un Centro de Día de 75 m2 con espacios para actividades grupales y atención comunitaria.",
+        "source_id": "noticia_centro_dia",
+        "source_date": "2026-07-20",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_project",
+        "validity": "status_and_operating_model_to_recheck",
+        "limits": "No inferir necesidades clínicas ni almacenar datos personales de salud. Investigar solo logística pública, accesibilidad y orientación general."
+      },
+      {
+        "id": "TERR-008",
+        "topic": "deporte_cultura",
+        "claim": "En octubre de 2026 se informó la adjudicación de un Centro Deportivo Comunitario de 1.500 m2, con plazo de obra de 365 días.",
+        "source_id": "noticia_centro_deportivo",
+        "source_date": "2026-10-09",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_award",
+        "validity": "construction_and_future_management_to_recheck",
+        "limits": "No asumir quién gestionará turnos, espacios o agenda cuando abra."
+      },
+      {
+        "id": "TERR-009",
+        "topic": "emergencias",
+        "claim": "En noviembre de 2026 se inauguró un nuevo cuartel para Bomberos Voluntarios Central 31.",
+        "source_id": "noticia_bomberos",
+        "source_date": "2026-11-12",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_inauguration",
+        "validity": "current_service_details_to_verify",
+        "limits": "No publicar vulnerabilidades, datos operativos sensibles ni información de respuesta que pueda comprometer seguridad."
+      },
+      {
+        "id": "TERR-010",
+        "topic": "estadistica_demografica",
+        "claim": "La Dirección Provincial de Estadística y Censos dispone de cuadros del Censo 2022 por gobierno local y variables de población, vivienda, hogares, educación, salud, TIC y condiciones habitacionales.",
+        "source_id": "estadistica_nqn",
+        "source_date": "actualización indicada 2026-11-18",
+        "evidence_type": "official_statistical_portal",
+        "confidence": "high",
+        "validity": "official_census_2022",
+        "limits": "Extraer tablas y revisar definiciones geográficas antes de incorporar cifras. No sustituir gobierno local por localidad censal o departamento."
+      },
+      {
+        "id": "TERR-011",
+        "topic": "instituciones",
+        "claim": "Un estudio de impacto ambiental de la Dirección Provincial de Vialidad de 2021 contiene un inventario de instituciones y actores sociales locales: hospital, centro de salud Picada 19, escuelas, CPEM 31, Centro de Capacitación Agropecuaria, CEF 10, Bomberos, Consorcio de Riego y Drenaje, Cámara de Productores y Cámara d",
+        "source_id": "ambiente_inventario_2021",
+        "source_date": "2021-04",
+        "evidence_type": "technical_document_historical_inventory",
+        "confidence": "high_as_historical_inventory",
+        "validity": "must_be_revalidated",
+        "limits": "No usar como directorio actual ni asumir vigencia, dirección, autoridades o servicios actuales."
+      },
+      {
+        "id": "TERR-012",
+        "topic": "territorio_rural",
+        "claim": "El estudio territorial de 2006 identificó históricamente barreras de acceso rural a salud, educación, seguridad, comunicación y transporte.",
+        "source_id": "plan_cfi",
+        "source_date": "2006-10",
+        "evidence_type": "historical_planning_document",
+        "confidence": "high_as_historical_record",
+        "validity": "not_current_evidence",
+        "limits": "No usar para afirmar que esas barreras continúan hoy. Sirve para diseñar preguntas de validación actuales."
+      },
+      {
+        "id": "TERR-013",
+        "topic": "servicios_digitales",
+        "claim": "SANPI es un asistente municipal por WhatsApp para consultas y gestiones; fue anunciado públicamente en marzo de 2026.",
+        "source_id": "sanpi",
+        "source_date": "2026-03-25",
+        "evidence_type": "public_service_announcement",
+        "confidence": "high_for_announcement",
+        "validity": "coverage_and_actual_capabilities_to_audit",
+        "limits": "No proponer un chatbot municipal genérico duplicado. Verificar funcionalidades actuales antes de diseñar integraciones."
+      },
+      {
+        "id": "TERR-014",
+        "topic": "turismo_naturaleza",
+        "claim": "El portal municipal presenta bodegas, actividades de río, avistaje de aves y atractivos naturales; también describe el Dique Compensador como Área Natural Protegida Municipal.",
+        "source_id": "municipio_turismo",
+        "source_date": "consulta 2026-12-11",
+        "evidence_type": "official_municipal_content",
+        "confidence": "high_for_published_content",
+        "validity": "offerings_and_access_conditions_to_recheck",
+        "limits": "La presencia en un portal no garantiza disponibilidad, horarios, permisos, accesibilidad ni actualización."
+      },
+      {
+        "id": "TERR-015",
+        "topic": "estadistica_demografica",
+        "claim": "COPADE reportó 10.891 habitantes y 4.237 viviendas para el gobierno local San Patricio del Chañar en su ficha regional 2025, con nota de que la tabla se basa en resultados censales provisorios.",
+        "source_id": "copade_vaca_muerta_2025",
+        "source_date": "2025",
+        "evidence_type": "official_regional_statistical_report",
+        "confidence": "medium_high",
+        "validity": "requires_reconciliation_with_latest_definitive_INDEC_table",
+        "limits": "El Ministerio de Economía provincial publica otra cifra de 10.888 para Censo 2022. Mantener ambas como discrepancia hasta revisar el cuadro definitivo."
+      },
+      {
+        "id": "TERR-016",
+        "topic": "conectividad_digital",
+        "claim": "COPADE informa para Región Vaca Muerta en Censo 2022: 70,1% de internet en hogares, 90,8% de hogares con celular con internet y 53,1% de población con computadora/tablet u otro dispositivo.",
+        "source_id": "copade_vaca_muerta_2025",
+        "source_date": "2025",
+        "evidence_type": "official_regional_statistical_report",
+        "confidence": "high_for_regional_scope",
+        "validity": "regional_not_local",
+        "limits": "No atribuir estos porcentajes a San Patricio del Chañar; obtener desagregación local antes de concluir brechas."
+      },
+      {
+        "id": "TERR-017",
+        "topic": "demografia_migracion",
+        "claim": "COPADE reporta que en Región Vaca Muerta el 40,4% de la población nació en otra provincia, según Censo 2022.",
+        "source_id": "copade_vaca_muerta_2025",
+        "source_date": "2025",
+        "evidence_type": "official_regional_statistical_report",
+        "confidence": "high_for_regional_scope",
+        "validity": "regional_not_local",
+        "limits": "Dato regional, no municipal; no usar para caracterizar individualmente a residentes."
+      },
+      {
+        "id": "TERR-018",
+        "topic": "educacion_tecnica",
+        "claim": "La ficha regional de COPADE incluye un registro de proyecto especial denominado Aula de Robótica para San Patricio del Chañar, año 2023. El documento no confirma ejecución, ubicación, continuidad ni población destinataria.",
+        "source_id": "copade_vaca_muerta_2025",
+        "source_date": "2025",
+        "evidence_type": "regional_planning_project_inventory",
+        "confidence": "high_for_listing_low_for_current_status",
+        "validity": "implementation_status_unknown",
+        "limits": "No proponer una nueva aula, plataforma o programa de robótica antes de verificar si esta iniciativa se ejecutó y qué institución la gestiona."
+      },
+      {
+        "id": "TERR-019",
+        "topic": "industria_textil",
+        "claim": "Textil Nguilleu abrió en septiembre de 2025 y empleaba a ocho mujeres en mayo de 2026; confecciona mamelucos y ropa de trabajo para la industria regional.",
+        "source_id": "rionegro_textil_2026",
+        "source_date": "2026-05-21",
+        "evidence_type": "regional_journalism_with_local_reporting",
+        "confidence": "medium_high",
+        "validity": "employment_and_operations_to_recheck",
+        "limits": "La cifra de ocho trabajadoras corresponde a mayo de 2026; no es plantilla actual confirmada a diciembre."
+      },
+      {
+        "id": "TERR-020",
+        "topic": "microempresas_servicios",
+        "claim": "En diciembre de 2025 cinco mujeres de San Patricio del Chañar accedieron a créditos Neuquén Financia; la mayoría destinaría inversión a lavaderos de ropa para indumentaria de empresas de la zona.",
+        "source_id": "neuquen_creditos_lavaderos_2025",
+        "source_date": "2025-12-03",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_announced_credit_recipients",
+        "validity": "businesses_and_activity_to_recheck",
+        "limits": "No demuestra que todos los lavaderos hayan abierto ni que no utilicen sistemas de gestión."
+      },
+      {
+        "id": "TERR-021",
+        "topic": "formacion_textil",
+        "claim": "La Legislatura declaró de interés el taller municipal de corte y confección de San Patricio del Chañar, que nucleaba a más de 30 mujeres de la región, en octubre de 2025.",
+        "source_id": "legislatura_decl_costura_2025",
+        "source_date": "2025-10-01",
+        "evidence_type": "legislative_declaration",
+        "confidence": "high_for_declaration_and_reported_scale",
+        "validity": "current_participation_and_program_status_to_recheck",
+        "limits": "La declaración no confirma matrícula actual ni continuidad del taller."
+      },
+      {
+        "id": "TERR-022",
+        "topic": "economia_social_textil",
+        "claim": "En enero de 2025 se informó el fortalecimiento de la Red Neuquina de Mujeres Costureras, integrada por mujeres de San Patricio del Chañar, Pilo Lil y Villa Traful.",
+        "source_id": "neuquen_red_costureras_2025",
+        "source_date": "2025-01-22",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_network",
+        "validity": "current_activity_to_recheck",
+        "limits": "No asumir que la red mantiene la misma integración o volumen de actividad."
+      },
+      {
+        "id": "TERR-023",
+        "topic": "produccion_alimentos",
+        "claim": "Fungus Fresh, emprendimiento local dedicado al cultivo de gírgolas, fue visitado por la Subsecretaría de Turismo provincial en abril de 2025 como parte de la cadena de valor turística.",
+        "source_id": "neuquen_fungus_fresh_2025",
+        "source_date": "2025-04-07",
+        "evidence_type": "provincial_official_news",
+        "confidence": "high_for_reported_visit_and_activity",
+        "validity": "current_operation_to_recheck",
+        "limits": "La visita institucional no informa volúmenes, ventas ni necesidades de software."
+      },
+      {
+        "id": "TERR-024",
+        "topic": "parque_industrial",
+        "claim": "En enero de 2026 se informó la firma de un convenio urbanístico para impulsar un Parque Industrial Verde de aproximadamente 400 hectáreas, con inversión privada y 10% de parcelas útiles para el municipio.",
+        "source_id": "noticia_parque_verde_2026",
+        "source_date": "2026-01-19",
+        "evidence_type": "regional_journalism",
+        "confidence": "medium_high_for_reported_agreement",
+        "validity": "approval_and_execution_not_confirmed",
+        "limits": "La nota indica que debía tratarlo el Concejo Deliberante; al 1 de diciembre de 2026 el proyecto seguía descrito como desarrollo. No afirmar que está aprobado o construido."
+      },
+      {
+        "id": "TERR-025",
+        "topic": "parque_industrial",
+        "claim": "En entrevista del 1 de diciembre de 2026, el intendente describió el Parque Industrial Verde de 400 hectáreas como un desarrollo privado, con participación municipal en un fideicomiso y orientado también a facilitar la radicación de pymes.",
+        "source_id": "rionegro_parque_verde_2026",
+        "source_date": "2026-12-01",
+        "evidence_type": "interview_with_municipal_authority",
+        "confidence": "medium_high_for_reported_statement",
+        "validity": "administrative_documents_and_approval_to_verify",
+        "limits": "Es una entrevista periodística, no reemplaza ordenanza, convenio completo, mensura ni expediente."
+      }
+    ],
+    "research_gaps": [
+      "Población y hogares 2022 con cifras exactas del gobierno local: extraer tabla oficial y conservar archivo fuente.",
+      "Mapa de barrios, loteos, parajes, picadas y límites administrativos con cartografía oficial vigente.",
+      "Inventario institucional actual: nombre, servicio público, ubicación pública, canal oficial y fecha de validación.",
+      "Conectividad móvil e internet por zona: fuentes oficiales más mediciones de campo, sin inferir cobertura desde mapas comerciales.",
+      "Transporte público y privado: recorridos, horarios, frecuencia, accesibilidad y fecha de verificación.",
+      "Estado real a diciembre de 2026 de sala de alimentos, red de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo.",
+      "Procesos y herramientas que usan productores, comercios, prestadores e instituciones; requieren entrevistas voluntarias.",
+      "Auditoría de SANPI y de los canales digitales municipales para delimitar brechas sin duplicación."
+    ]
+  },
+  "local_efemerides": {
+    "territory": "San Patricio del Chañar, Neuquén, Argentina",
+    "method": "Efemérides locales documentadas con fuente primaria o institucional. No agregar fechas conmemorativas por inferencia. Diferenciar fecha del hecho, fecha de publicación y aniversario.",
+    "items": [
+      {
+        "id": "EF-SPC-001",
+        "title": "Fundación de San Patricio del Chañar",
+        "date": "1973-05-21",
+        "recurrence": "annual",
+        "event_type": "local_anniversary",
+        "claim": "Una publicación oficial del Gobierno de Neuquén indicó que la localidad fue fundada el 21 de mayo de 1973.",
+        "source_name": "Neuquén Informa",
+        "source_url": "https://www.neuqueninforma.gob.ar/noticias/2016/05/20/81371-san-patricio-del-chanar-festeja-manana-sus-43-anos",
+        "source_date": "2016-05-20",
+        "confidence": "high_for_published_official_record",
+        "caveat": "La fecha se toma de la publicación provincial de 2016; no sustituye la consulta del instrumento fundacional original."
+      },
+      {
+        "id": "EF-SPC-002",
+        "title": "Creación de la Comisión de Fomento",
+        "date": "1974-04-08",
+        "recurrence": "annual",
+        "event_type": "local_institutional_history",
+        "claim": "Una reseña oficial provincial informó que la Comisión de Fomento fue creada por decreto el 8 de abril de 1974.",
+        "source_name": "Neuquén Informa",
+        "source_url": "https://www.neuqueninforma.gob.ar/amp/noticias/2013/05/17/29151-ana-pechen-preside-la-ceremonia-aniversario-de-san-patricio-del-chanar",
+        "source_date": "2013-05-17",
+        "confidence": "high_for_published_official_record",
+        "caveat": "La publicación es una reseña histórica; verificar el decreto original para una cita jurídica."
+      }
+    ],
+    "sources_note": "La base se ampliará únicamente con fechas respaldadas por fuentes y documentos. Si no hay efeméride local documentada para una fecha, responderlo sin inventar una."
   },
   "institutional_references": {
     "as_of": "2026-12-11",
@@ -1331,11 +1818,14 @@
     "If a source fails, say it failed. A failed query is not evidence that nothing is happening.",
     "For weather alerts, use the official SMN warning for the exact area and validity period. Do not create or escalate official alert levels.",
     "For river and basin conditions, use AIC/INA with station, variable and observation date. Daily means are not instantaneous readings.",
+    "For weather, distinguish SMN station observations from Open-Meteo model output. A model is not an official warning.",
+    "For routes, consult the timestamped DPV route bulletin snapshot and report the exact route and segment; if stale or unavailable, say so.",
     "For routes, use DPV/DNV official status and exact route segment. OSM is not a traffic or closure source.",
     "For health, emergencies and essential services, direct users to the competent official agency. Do not dispatch, diagnose or promise service availability.",
     "Do not invent phone numbers, addresses, schedules, institutions, events, statistics or local coverage.",
     "When evidence is incomplete, ask one precise question or state what remains unverified.",
     "A detected satellite thermal anomaly is not automatically a confirmed fire.",
-    "No political-party campaigning, police blotter or sensational incident reporting."
+    "No political-party campaigning, police blotter or sensational incident reporting.",
+    "For local anniversaries and historical dates, use local_efemerides and local_knowledge. State the source and distinguish a published historical account from the original legal instrument."
   ]
 }

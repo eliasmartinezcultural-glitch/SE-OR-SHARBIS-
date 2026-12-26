@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T22:35:54+00:00",
+  "generated_at": "2026-12-26T22:38:43+00:00",
   "locality": {
     "name": "San Patricio del Chañar",
     "lat": -38.625782,
@@ -27,8 +27,155 @@
     "items": [],
     "note": "Los pronósticos no son muestras observadas y no integran el tablero horario."
   },
+  "model_weather": {
+    "status": "ok",
+    "provider": "Open-Meteo",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
+    "retrieved_at": "2026-12-26T22:38:43+00:00",
+    "model_time": "2026-12-26T19:30",
+    "current": {
+      "time": "2026-12-26T19:30",
+      "interval": 900,
+      "temperature_2m": 28.9,
+      "relative_humidity_2m": 17,
+      "apparent_temperature": 24.0,
+      "precipitation": 0.0,
+      "rain": 0.0,
+      "showers": 0.0,
+      "weather_code": 0,
+      "cloud_cover": 0,
+      "pressure_msl": 1011.9,
+      "wind_speed_10m": 20.4,
+      "wind_direction_10m": 215,
+      "wind_gusts_10m": 38.5
+    },
+    "hourly_next_12": [
+      {
+        "time": "2026-12-26T00:00",
+        "temperature_2m": 18.3,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 32.3,
+        "wind_gusts_10m": 52.6
+      },
+      {
+        "time": "2026-12-26T01:00",
+        "temperature_2m": 17.4,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 34.6,
+        "wind_gusts_10m": 56.9
+      },
+      {
+        "time": "2026-12-26T02:00",
+        "temperature_2m": 16.9,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 36.5,
+        "wind_gusts_10m": 59.8
+      },
+      {
+        "time": "2026-12-26T03:00",
+        "temperature_2m": 16.2,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 35.0,
+        "wind_gusts_10m": 60.5
+      },
+      {
+        "time": "2026-12-26T04:00",
+        "temperature_2m": 15.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 31.9,
+        "wind_gusts_10m": 57.6
+      },
+      {
+        "time": "2026-12-26T05:00",
+        "temperature_2m": 15.4,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.5,
+        "wind_gusts_10m": 52.2
+      },
+      {
+        "time": "2026-12-26T06:00",
+        "temperature_2m": 15.1,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.5,
+        "wind_gusts_10m": 45.0
+      },
+      {
+        "time": "2026-12-26T07:00",
+        "temperature_2m": 15.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 20.9,
+        "wind_gusts_10m": 38.2
+      },
+      {
+        "time": "2026-12-26T08:00",
+        "temperature_2m": 17.6,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 20.9,
+        "wind_gusts_10m": 36.0
+      },
+      {
+        "time": "2026-12-26T09:00",
+        "temperature_2m": 20.2,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.8,
+        "wind_gusts_10m": 42.5
+      },
+      {
+        "time": "2026-12-26T10:00",
+        "temperature_2m": 21.7,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.2,
+        "wind_gusts_10m": 47.9
+      },
+      {
+        "time": "2026-12-26T11:00",
+        "temperature_2m": 23.5,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.7,
+        "wind_gusts_10m": 50.4
+      }
+    ],
+    "note": "Modelo meteorológico complementario; no es una observación de estación ni una alerta oficial.",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "current_units": {
+      "time": "iso8601",
+      "interval": "seconds",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "apparent_temperature": "°C",
+      "precipitation": "mm",
+      "rain": "mm",
+      "showers": "mm",
+      "weather_code": "wmo code",
+      "cloud_cover": "%",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "km/h",
+      "wind_direction_10m": "°",
+      "wind_gusts_10m": "km/h"
+    },
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "precipitation_probability": "%",
+      "precipitation": "mm",
+      "wind_speed_10m": "km/h",
+      "wind_gusts_10m": "km/h"
+    }
+  },
   "hydrology": {
-    "status": "complementary_not_hourly",
+    "status": "available_daily_context",
     "station": {
       "name": "Compensador El Chañar",
       "lat": -38.599587,
@@ -36,15 +183,16 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
     "reading": {
-      "level_m": 2.0,
-      "mean_daily_flow_m3s": 422.0,
-      "source_updated": "11/12/2026",
+      "level_m": 1.81,
+      "mean_daily_flow_m3s": 393.0,
+      "source_updated": "26/12/2026",
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-12T02:18:12+00:00",
+    "retrieved_at": "2026-12-26T22:38:43+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
-    "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas."
+    "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
+    "error": null
   },
   "satellite": {
     "status": "excluded_from_hourly",
