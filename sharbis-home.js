@@ -100,7 +100,7 @@
           else if (mode?.mode === "listening") setState("TE ESTOY ESCUCHANDO", "Hablá con naturalidad.");
         }
       });
-      setState("SHARBIS ESTÁ PRESENTE", "El canal de voz está conectado. Podés hablar.");
+      setState("CONECTADO", "El canal de voz está conectado. Podés hablar.");
       setConnection("SESIÓN CONECTADA");
       updateControls();
     } catch (error) {
