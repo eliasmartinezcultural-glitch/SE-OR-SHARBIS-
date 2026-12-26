@@ -56,7 +56,7 @@ class AgentContextTests(unittest.TestCase):
         self.assertEqual(result["freshness_and_quality"]["feed_channels_configured"], 1)
         self.assertEqual(result["source_catalogue"][0]["name"], "SMN")
         self.assertEqual(result["operational_weather"]["status"], "unavailable")
-        self.assertIn("not verified", result["local_news_discovery"]["status"])
+        self.assertEqual(result["local_news_discovery"]["status"], "discovery_only_not_verified")
 
 
 if __name__ == "__main__":
