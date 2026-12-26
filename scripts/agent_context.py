@@ -135,7 +135,7 @@ def main():
     docs = feeds.get("fuentes_documentales", [])
     feed_list = feeds.get("feeds", [])
     specialized_list = specialized.get("sources", [])
-    source_catalog = [compact_source(x) for x in docs + specialized_list]
+    source_catalog = [compact_source(x) for x in specialized_list + docs]
     source_catalog = [x for x in source_catalog if x.get("url")][:35]
 
     freshness = {
