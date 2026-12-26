@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12353a">
+  <meta name="description" content="Observatorio territorial de SEÑOR SHARBIS: datos, fuentes y señales de San Patricio del Chañar.">
+  <title>Observatorio territorial · SEÑOR SHARBIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="sharbis.css">
+  <link rel="stylesheet" href="sharbis-overrides.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="sharbis.js" defer></script>
+  <script src="sharbis-voice.js" defer></script>
+  <script src="geointeligencia.js" defer></script>
+  <script src="territorio-tablero.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio" aria-label="Señor Sharbis, inicio">
+        <span class="brand-mark"><span></span><span></span><span></span><i></i></span>
+        <span><strong>SEÑOR<br>SHARBIS</strong><small>OCARINA INTELLIGENCE</small></span>
+      </a>
+      <div class="side-label">OBSERVATORIO TERRITORIAL</div>
+      <nav class="navigation">
+        <a class="nav-link active" href="#inicio"><b class="nav-icon">⌂</b> Panorama</a>
+        <a class="nav-link" href="#situacion-actual"><b class="nav-icon">◉</b> Situación</a>
+        <a class="nav-link" href="#oportunidades"><b class="nav-icon">◇</b> Oportunidades</a>
+        <a class="nav-link" href="#investigacion"><b class="nav-icon">◎</b> Investigación</a>
+        <a class="nav-link" href="#mapa-territorial"><b class="nav-icon">⌖</b> Mapa territorial</a>
+        <a class="nav-link" href="#matriz-territorial"><b class="nav-icon">▦</b> Variables</a>
+        <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Eventos</a>
+        <a class="nav-link" href="#asistente-voz"><b class="nav-icon">◉</b> Asistente</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-card">
+          <span class="tiny-kicker">TERRITORIO PRIORITARIO</span>
+          <div class="local-pin">⌖</div>
+          <strong>San Patricio<br>del Chañar</strong>
+          <small>Neuquén · Patagonia Argentina</small>
+          <div class="local-line"><span></span> FOCO LOCAL ACTIVO</div>
+        </div>
+        <div class="side-credit">UN DESARROLLO DE<br><strong>UNIVERSO OCARINA</strong><br>Elías Martínez</div>
+      </div>
+    </aside>
+
+    <main class="main" id="inicio">
+      <header class="topbar">
+        <div class="breadcrumb"><a href="./" style="color:inherit;text-decoration:none">← VOLVER A SHARBIS</a><i>/</i><strong>OBSERVATORIO</strong></div>
+        <div class="top-actions"><span class="utc-clock" id="clock">--:--:-- UTC</span><button class="refresh-btn" id="refresh" type="button"><span>↻</span> Actualizar panel</button></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> OBSERVATORIO TERRITORIAL · SAN PATRICIO DEL CHAÑAR</div>
+          <h1>Mirar mejor.<br><em>Anticiparse.</em></h1>
+          <p>Datos públicos, fuentes verificables y análisis para comprender qué sucede en el territorio, detectar cambios y orientar mejores decisiones.</p>
+          <div class="hero-meta"><span class="meta-mark">⌖</span> SAN PATRICIO DEL CHAÑAR <i>·</i> NEUQUÉN · PATAGONIA</div>
+        </div>
+        <div class="hero-visual" aria-label="Visualización abstracta de radar territorial">
+          <div class="radar-grid"></div><div class="radar-ring ring-one"></div><div class="radar-ring ring-two"></div><div class="radar-ring ring-three"></div>
+          <div class="radar-sweep"></div><div class="radar-center"><span>SH</span></div>
+          <i class="radar-point point-one"></i><i class="radar-point point-two"></i><i class="radar-point point-three"></i>
+          <div class="radar-tag tag-top">SCAN / LOCAL</div><div class="radar-tag tag-bottom">OBSERVATORIO LOCAL · SPC</div>
+          <div class="radar-cross cross-a"></div><div class="radar-cross cross-b"></div>
+        </div>
+      </section>
+
+
+      <div class="hero-actions"><a class="primary-action" href="#situacion-actual">Ver situación territorial <span>↘</span></a><a class="secondary-action" href="#mapa-territorial">Abrir mapa</a><a class="secondary-action" href="#matriz-territorial">Consultar variables</a></div>
+
+      <section class="status-strip">
+        <div class="status-main"><span class="status-light" id="system-light"></span><div><small>ESTADO DEL MONITOR</small><strong id="system-status">Consultando actividad…</strong></div></div>
+        <div class="status-item"><small>FRECUENCIA PROGRAMADA</small><strong>15 <span>MIN</span></strong></div>
+        <div class="status-item"><small>ÚLTIMA EJECUCIÓN</small><strong id="last-run">Sin verificar</strong></div>
+        <div class="status-item"><small>RESULTADO</small><strong id="last-result">—</strong></div>
+      </section>
+
+      <section class="voice-section" id="asistente-voz" aria-labelledby="voice-heading">
+        <div class="voice-copy">
+          <div class="voice-kicker"><i></i> INTERFAZ CONVERSACIONAL · ELEVENLABS</div>
+          <h2 id="voice-heading">Hablá con SEÑOR SHARBIS.</h2>
+          <p>Un canal de conversación por voz para investigar, ordenar preguntas y explorar el territorio. Abrí el botón flotante de ElevenLabs en la esquina inferior derecha para iniciar una sesión.</p>
+          <div class="voice-bridges" aria-label="Accesos al tablero">
+            <a href="#situacion-actual">◉ Situación actual</a>
+            <a href="#mapa-territorial">⌖ Mapa territorial</a>
+            <a href="#matriz-territorial">▦ Variables locales</a>
+            <a href="#emergencias">! Eventos y señales</a>
+          </div>
+        </div>
+        <aside class="voice-console" aria-label="Diagnóstico del asistente de voz">
+          <div class="voice-console-head"><span class="voice-orbit">⌁</span><div><strong>Canal de voz SHARBIS</strong><small>DIAGNÓSTICO LOCAL DEL WIDGET</small></div></div>
+          <div class="voice-status-line" role="status" aria-live="polite">
+            <i class="voice-status-dot loading" id="voice-status-dot"></i>
+            <div class="voice-status-text"><strong id="voice-status-title">Preparando asistente de voz</strong><small id="voice-status-detail">Comprobando el componente oficial de ElevenLabs.</small></div>
+          </div>
+          <div class="voice-console-foot"><small>ÚLTIMA COMPROBACIÓN · <span id="voice-check-time">—</span></small><button class="voice-retry" id="voice-retry" type="button">↻ Volver a comprobar</button></div>
+        </aside>
+        <p class="voice-boundary"><strong>Alcance actual:</strong> la conversación utiliza el agente y la configuración de ElevenLabs. Los indicadores, mapas y registros de este tablero no se transmiten automáticamente al agente; esa conexión requiere herramientas seguras adicionales. SHARBIS no emite alertas oficiales ni reemplaza fuentes o autoridades.</p>
+      </section>
+
+      <section class="section-block live-overview" id="situacion-actual">
+  <div class="section-heading"><div><div class="section-kicker">PANTALLAZO TERRITORIAL · DATOS VERIFICABLES</div><h2>Situación de San Patricio del Chañar</h2></div><span class="section-note" id="live-updated">Leyendo datos locales…</span></div>
+  <p class="live-lead">Una lectura rápida de lo que las fuentes permiten afirmar ahora. La falta de datos se muestra como falta de datos; nunca como normalidad ni ausencia de riesgo.</p><div class="live-state-key"><span><i class="key-dot observed"></i>Medición disponible</span><span><i class="key-dot delayed"></i>Sin dato / atrasado</span><span><i class="key-dot archive"></i>Referencia documental</span></div>
+  <div class="live-kpis" id="live-kpis">
+    <article><small>FUENTE HORARIA CONFIGURADA</small><strong id="live-total">—</strong><span>SMN · conexión intermitente</span></article>
+    <article><small>LECTURAS AUTOMÁTICAS</small><strong id="live-readings">—</strong><span>Mediciones recibidas</span></article>
+    <article><small>FUENTES SIN RESPUESTA</small><strong id="live-unavailable">—</strong><span>Conexiones no disponibles</span></article>
+    <article><small>ÁMBITO DE ANÁLISIS</small><strong class="live-place">1 LOCALIDAD</strong><span>San Patricio del Chañar</span></article>
+  </div>
+  <div class="live-featured-head"><div><strong>Muestras observadas por hora</strong><span>Solo observaciones con hora verificable y antigüedad máxima de 75 minutos.</span></div><span class="live-legend">ESTADO + VALOR + MICROREPORTE</span></div>
+  <div class="live-featured" id="live-featured"><div class="matrix-loading">Preparando lecturas…</div></div>
+</section>
+
+<section class="section-block geo-section" id="mapa-territorial">
+        <div class="section-heading"><div><div class="section-kicker">INTELIGENCIA GEOGRÁFICA · 01</div><h2>Territorio, señales y exposición</h2></div><span class="section-note" id="geo-updated">Preparando conexiones…</span></div>
+        <div class="geo-intro"><strong>Un mapa para relacionar lo que ocurre con el territorio.</strong><span>Capas meteorológicas, hidrológicas, satelitales y viales. La exposición se calcula únicamente cuando existen ubicaciones y límites confiables.</span></div>
+        <div class="geo-dashboard">
+          <div class="geo-map-panel">
+            <div class="geo-map-toolbar">
+              <span>CAPAS DE INFORMACIÓN</span>
+              <button type="button" id="geo-refresh">↻ Actualizar datos</button>
+            </div>
+            <div class="geo-layer-controls">
+              <label><input type="checkbox" id="layer-weather" checked> <span class="geo-dot weather"></span> Meteorología</label>
+            </div>
+            <div id="geo-map" role="application" aria-label="Mapa geográfico de San Patricio del Chañar y alrededores"><div class="geo-map-loading">Cargando cartografía territorial…</div></div>
+            <div class="geo-map-foot"><span>Cartografía base: IGN / Argenmap · Red vial: OpenStreetMap</span><span id="geo-map-status">Esperando datos</span></div>
+          </div>
+          <aside class="geo-side-panel">
+            <div class="geo-side-heading"><span>LECTURA DEL TERRITORIO</span><strong>San Patricio del Chañar</strong></div>
+            <article class="geo-reading"><small>METEOROLOGÍA · SMN</small><strong id="geo-weather-count">—</strong><span id="geo-weather-detail">Estaciones cercanas disponibles</span><a href="https://ws.smn.gob.ar/map_items/weather" target="_blank" rel="noopener">Consultar servicio SMN ↗</a><em id="geo-weather-date">Sin lectura sincronizada</em></article>
+            <div class="geo-method-note"><strong>Cómo leer este mapa</strong><p>Un foco satelital es una detección térmica, no una confirmación de incendio. Una estación no representa todo el territorio. La red vial de OSM no informa cortes ni transitabilidad en tiempo real.</p></div>
+          </aside>
+        </div>
+        <div class="geo-source-strip">
+          <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">SMN · alertas oficiales ↗</a>
+          <a href="https://www.aic.gob.ar/sitio/estaciones" target="_blank" rel="noopener">AIC · estaciones y caudales ↗</a>
+          <a href="https://catalogos.conae.gov.ar/catalogo/catalogoGeoServiciosOGC.html" target="_blank" rel="noopener">CONAE · geoservicios satelitales ↗</a>
+          <a href="https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC" target="_blank" rel="noopener">IGN · cartografía oficial ↗</a>
+          <a href="https://www.estadisticaneuquen.gob.ar/apps/visor/" target="_blank" rel="noopener">Neuquén · geovisor provincial ↗</a>
+        </div>
+      </section>
+
+
+      <section class="section-block" id="matriz-territorial">
+        <div class="section-heading"><div><div class="section-kicker">OBSERVATORIO LOCAL · CATÁLOGO MAESTRO</div><h2>Información de San Patricio del Chañar</h2></div><span class="section-note" id="matrix-updated">Cargando fuentes…</span></div>
+        <div class="matrix-intro"><strong>Todo en fichas pequeñas. Una fuente, una variable, una lectura.</strong><span>Este tablero muestra únicamente fuentes capaces de aportar observaciones horarias fechadas. Las referencias diarias, pronósticos, mapas y documentos quedan fuera de las lecturas operativas. El territorio de trabajo es exclusivamente San Patricio del Chañar.</span></div>
+        <div class="matrix-kpis"><div class="matrix-kpi"><small>VARIABLES CATALOGADAS</small><strong id="matrix-total">—</strong></div><div class="matrix-kpi"><small>ÁREAS TEMÁTICAS</small><strong id="matrix-cats">—</strong></div><div class="matrix-kpi"><small>VARIABLES CON MOTOR DE LECTURA</small><strong id="matrix-verified">—</strong></div><div class="matrix-kpi"><small>FICHAS EN PANTALLA</small><strong id="matrix-visible">—</strong></div></div>
+        <div class="matrix-tools"><input id="matrix-search" type="search" placeholder="Buscar agua, sismos, hospital, carta orgánica, fibra…"><select id="matrix-category" aria-label="Filtrar por área temática"><option value="TODAS">Todas las áreas</option></select></div>
+        <div class="matrix-grid" id="matrix-rows" aria-live="polite"><div class="matrix-loading">Preparando fichas territoriales…</div></div>
+        <div class="matrix-footnote" id="matrix-count-label">Cada ficha diferencia dato operativo, fuente oficial, antecedente documental y dato pendiente. Las fuentes de escala provincial o nacional solo se usan cuando permiten identificar información válida para San Patricio del Chañar.</div>
+      </section>
+
+      <section class="section-block emergency-section" id="emergencias">
+        <div class="section-heading"><div><div class="section-kicker">VIGILANCIA ADAPTATIVA</div><h2>Eventos y oportunidades emergentes</h2></div><span class="section-note" id="emergency-updated">Consultando señales</span></div>
+        <div class="emergency-intro"><strong>Lo inesperado también debe entrar al radar.</strong><span>El sistema busca emergencias, cambios y oportunidades nuevas; conserva señales que no encajan en categorías conocidas y las deja trazables para revisión humana. No emite alertas oficiales ni dirige respuestas.</span></div>
+        <div class="emergency-summary"><div><small>SEÑALES DETECTADAS</small><strong id="emergency-count">—</strong></div><div><small>ATENCIÓN PRIORITARIA</small><strong id="emergency-priority">—</strong></div><div><small>ESTADO DE VERIFICACIÓN</small><strong>Humana / pendiente</strong></div></div>
+        <div id="emergency-list" class="emergency-list"><p class="database-loading">Cargando registro de eventos…</p></div>
+        <div class="emergency-footer"><span>Si hay peligro inmediato, seguí las instrucciones de las autoridades y utilizá los canales oficiales de emergencia.</span><a href="https://www.argentina.gob.ar/seguridad/emergencias" target="_blank" rel="noopener">Autoridades nacionales ↗</a></div>
+      </section>
+
+      <section class="section-block" id="actividad">
+        <div class="section-heading"><div><div class="section-kicker">CAPACIDAD DEL SISTEMA</div><h2>Actividad y cobertura de investigación</h2></div><span class="section-note">Conteos de registros · no son mediciones de demanda</span></div>
+        
+        <div class="metrics-grid">
+          <article class="metric-card metric-featured"><div class="metric-top"><span>SEÑALES REGISTRADAS</span><span class="metric-icon">⌁</span></div><div class="metric-number" id="signal-count">39</div><div class="metric-foot"><span class="metric-bullet"></span> Señales locales confirmadas · <span id="review-count">120</span> por revisar</div><div class="metric-decoration"></div></article>
+          <article class="metric-card"><div class="metric-top"><span>CANALES RSS DE VIGILANCIA</span><span class="metric-icon">◎</span></div><div class="metric-number" id="source-count">21</div><div class="metric-foot">Canales RSS · <span id="document-source-count">40</span> fuentes documentales</div></article>
+          <article class="metric-card"><div class="metric-top"><span>EJECUCIONES RECIENTES</span><span class="metric-icon">◷</span></div><div class="metric-number" id="run-count">—</div><div class="metric-foot">Historial visible de GitHub Actions</div></article>
+          <article class="metric-card"><div class="metric-top"><span>INFORMES DISPONIBLES</span><span class="metric-icon">▤</span></div><div class="metric-number" id="report-count">03</div><div class="metric-foot">Último informe y partes guardados</div></article>
+        </div>
+      </section>
+
+
+      <section class="section-block analytics-section" id="analitica">
+        <div class="section-heading"><div><div class="section-kicker">ANÁLISIS AVANZADO</div><h2>Qué está mostrando la información</h2></div><span class="section-note">Conteos documentales · no equivalen a demanda</span></div>
+        <div class="analytics-grid">
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">TENDENCIA</span><h3>Señales por mes</h3></div><span class="database-count">12 M</span></div><div id="timeline-chart" class="chart-area"><p class="database-loading">Preparando serie histórica…</p></div></article>
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">TEMAS</span><h3>Distribución temática</h3></div><span class="database-count">TOP</span></div><div id="category-chart" class="chart-area"><p class="database-loading">Calculando categorías…</p></div></article>
+          <article class="database-panel chart-panel"><div class="database-head"><div><span class="section-kicker">ESTRUCTURA</span><h3>Inventario del sistema</h3></div><span class="database-count">BASE</span></div><div id="inventory-chart" class="inventory-chart"><p class="database-loading">Leyendo bases relacionadas…</p></div></article>
+        </div>
+        <p class="database-caveat">Una mayor cantidad de noticias sobre un tema no demuestra que el problema sea más grave ni que exista una oportunidad comercial. Las series describen lo registrado por las fuentes consultadas.</p><a class="analysis-entry" href="#analitica">Abrir gráficos y análisis avanzado <span>↗</span></a>
+      </section>
+
+      <section class="content-grid" id="oportunidades">
+        <div class="panel radar-panel">
+          <div class="panel-heading"><div><div class="section-kicker">02 / INTELIGENCIA APLICADA</div><h2>Radar de oportunidades</h2></div><span class="panel-index">FOCO 01—06</span></div>
+          <p class="panel-intro">Líneas de investigación iniciales. Son hipótesis de trabajo, no demandas confirmadas.</p>
+          <div class="opportunity-list">
+            <article class="opportunity"><span class="op-number">01</span><div><strong>Producción y pequeños productores</strong><small>Pedidos · acopio · coordinación · entregas</small></div><span class="op-state">INVESTIGAR</span></article>
+            <article class="opportunity"><span class="op-number">02</span><div><strong>Servicios y conectividad rural</strong><small>Información validada · acceso · bajo consumo</small></div><span class="op-state">INVESTIGAR</span></article>
+            <article class="opportunity"><span class="op-number">03</span><div><strong>Movilidad y transporte</strong><small>Recorridos · horarios · coordinación</small></div><span class="op-state">PENDIENTE</span></article>
+            <article class="opportunity"><span class="op-number">04</span><div><strong>Turismo, cultura y territorio</strong><small>Prestadores · experiencias · agenda local</small></div><span class="op-state">PENDIENTE</span></article>
+            <article class="opportunity"><span class="op-number">05</span><div><strong>Obras y servicios públicos</strong><small>Información pública · seguimiento verificable</small></div><span class="op-state">PENDIENTE</span></article>
+            <article class="opportunity"><span class="op-number">06</span><div><strong>Servicios digitales existentes</strong><small>Complementar, no duplicar SANPI</small></div><span class="op-state">AUDITAR</span></article>
+          </div>
+          <div class="panel-footnote"><span>!</span> Ninguna línea pasa a desarrollo sin evidencia y validación humana.</div>
+        </div>
+        <div class="panel activity-panel">
+          <div class="panel-heading"><div><div class="section-kicker">03 / TRAZABILIDAD</div><h2>Última actividad</h2></div><span class="live-label"><i></i> EN LÍNEA</span></div>
+          <div class="activity-summary" id="activity-summary"><div class="empty-orbit">⌁</div><strong>Esperando datos del monitor</strong><p>Al actualizar, este panel consultará el historial público de ejecuciones y las señales guardadas.</p></div>
+          <div class="activity-details" id="activity-details"></div>
+          <a class="text-link" href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/actions/workflows/sharbis-15m.yml" target="_blank" rel="noopener">Ver historial o ejecutar el motor manualmente <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="section-block sources-section" id="fuentes">
+        <span id="investigacion" class="anchor-target"></span>
+        <div class="section-heading"><div><div class="section-kicker">INVESTIGACIÓN</div><h2>Fuentes de conocimiento</h2></div><span class="section-note">Información pública · revisión necesaria</span></div>
+        <div class="source-cards" id="source-cards">
+          <a class="source-card" href="https://www.sanpatricio.gob.ar/" target="_blank" rel="noopener"><span class="source-symbol">⌂</span><span><strong>Municipio</strong><small>Territorio, servicios y actividad local</small></span><b>↗</b></a>
+          <a class="source-card" href="https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar" target="_blank" rel="noopener"><span class="source-symbol">▥</span><span><strong>Economía Neuquén</strong><small>Informes y datos municipales</small></span><b>↗</b></a>
+          <a class="source-card" href="https://censo.gob.ar/index.php/datos_definitivos_neuquen/" target="_blank" rel="noopener"><span class="source-symbol">◫</span><span><strong>INDEC · Censo 2022</strong><small>Información estadística oficial</small></span><b>↗</b></a>
+          <a class="source-card" href="https://portaldatosabiertos.neuquen.gov.ar/" target="_blank" rel="noopener"><span class="source-symbol">⌘</span><span><strong>Datos abiertos</strong><small>Datos públicos provinciales</small></span><b>↗</b></a>
+        </div>
+        <details class="source-directory"><summary><strong>Directorio ampliado de fuentes especializadas</strong><small>Datos, mapas, alertas, infraestructura, salud, producción y marcos internacionales</small><b>ABRIR +</b></summary><div id="special-source-cards" class="special-source-cards"><p class="database-loading">Cargando catálogo de fuentes…</p></div></details>
+        <details class="case-library"><summary><strong>Casos de referencia y aprendizajes transferibles</strong><small><span id="case-count">6</span> experiencias documentadas · Argentina, Chile y organismos internacionales</small><b>ABRIR +</b></summary><div id="case-cards" class="case-cards"><p class="database-loading">Cargando casos de referencia…</p></div></details>
+      </section>
+
+      <section class="section-block intelligence-library" id="base-local">
+        <div class="section-heading"><div><div class="section-kicker">INVESTIGACIÓN PROFUNDA</div><h2>El territorio, en datos</h2></div><span class="section-note">Hechos documentados · brechas por investigar</span></div>
+        <details class="deep-lab"><summary><span><strong>Explorar la base territorial avanzada</strong><small>Datos, instituciones, empresas, obras, indicadores y oportunidades documentadas</small></span><b>ABRIR +</b></summary>
+        <div class="territory-grid" id="territory-grid">
+          <article class="territory-card"><span>01 / PRODUCCIÓN</span><strong>Chacra Municipal</strong><p>Base productiva documentada. Procesos internos pendientes de relevamiento.</p></article>
+          <article class="territory-card"><span>02 / INFRAESTRUCTURA</span><strong>Obras y servicios</strong><p>Hitos públicos que deben distinguirse por etapa y organismo responsable.</p></article>
+          <article class="territory-card"><span>03 / INSTITUCIONES</span><strong>Red comunitaria</strong><p>Inventario histórico 2021 pendiente de actualización en territorio.</p></article>
+          <article class="territory-card"><span>04 / ESTADÍSTICAS</span><strong>Censo y datos abiertos</strong><p>Tablas oficiales por gobierno local para análisis demográfico y social.</p></article>
+        </div>
+        <div class="zone-band">
+          <div class="zone-band-title"><span>REFERENCIAS TERRITORIALES</span><strong id="zone-total">—</strong></div>
+          <div id="zone-list" class="zone-list"><span class="database-loading">Cargando zonas documentadas…</span></div>
+        </div>
+        <div class="database-columns">
+          <div class="database-panel">
+            <div class="database-head"><div><span class="section-kicker">REGISTRO ESTRUCTURADO</span><h3>Oportunidades bajo investigación</h3></div><span id="opportunity-total" class="database-count">—</span></div>
+            <div id="opportunity-database" class="opportunity-database"><p class="database-loading">Cargando registro de oportunidades…</p></div>
+          </div>
+          <div class="database-panel">
+            <div class="database-head"><div><span class="section-kicker">MAPA DE ACTORES</span><h3>Inventario institucional</h3></div><span id="institution-total" class="database-count">—</span></div>
+            <p class="database-description">Semilla documental de 2021 y referencias posteriores. Cada institución debe verificarse antes de publicar datos de contacto o servicios.</p>
+            <div id="institution-database" class="institution-database"><p class="database-loading">Cargando inventario…</p></div>
+            <a class="text-link" href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/inventario-institucional-historico-2021.md" target="_blank" rel="noopener">Consultar inventario y advertencias <span>↗</span></a>
+          </div>
+        </div>
+        <div class="database-columns indicators-projects">
+          <div class="database-panel">
+            <div class="database-head"><div><span class="section-kicker">INDICADORES Y CONTEXTO</span><h3>Datos que orientan preguntas</h3></div><span class="database-count" id="indicator-total">—</span></div>
+            <div id="indicator-database" class="indicator-database"><p class="database-loading">Cargando indicadores…</p></div>
+            <p class="database-caveat">Los datos regionales no se atribuyen al municipio. Las diferencias entre fuentes quedan señaladas hasta reconciliarlas.</p>
+          </div>
+          <div class="database-panel">
+            <div class="database-head"><div><span class="section-kicker">SEGUIMIENTO DOCUMENTAL</span><h3>Obras y proyectos</h3></div><span class="database-count" id="project-total">—</span></div>
+            <div id="project-database" class="project-database"><p class="database-loading">Cargando proyectos…</p></div>
+          </div>
+        </div>
+        <div class="database-panel business-panel">
+          <div class="database-head"><div><span class="section-kicker">TEJIDO PRODUCTIVO LOCAL</span><h3>Empresas, emprendimientos y espacios productivos</h3></div><span class="database-count" id="business-total">—</span></div>
+          <p class="database-description">Registro inicial basado en fuentes públicas. No es un padrón completo ni una evaluación comercial de cada actor.</p>
+          <div id="business-database" class="business-database"><p class="database-loading">Cargando actores productivos…</p></div>
+        </div>
+        <div class="research-links">
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/arquitectura-inteligencia-adaptativa.md" target="_blank" rel="noopener"><span>⌘</span><strong>Arquitectura adaptativa</strong><small>Cómo se detecta, verifica y analiza lo inesperado</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/planes-emergentes.json" target="_blank" rel="noopener"><span>!</span><strong>Protocolos de análisis por evento</strong><small>Incendios, inundaciones, salud, servicios y situaciones desconocidas</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/casos-exito.json" target="_blank" rel="noopener"><span>◇</span><strong>Casos de referencia</strong><small>Experiencias documentadas de Argentina, Chile y organismos internacionales</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/planes-emergentes.json" target="_blank" rel="noopener"><span>!</span><strong>Protocolos de análisis por evento</strong><small>Incendios, inundaciones, salud, servicios y situaciones desconocidas</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/data/casos-exito.json" target="_blank" rel="noopener"><span>◇</span><strong>Casos de referencia</strong><small>Experiencias documentadas de Argentina, Chile y organismos internacionales</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/reports/investigacion-base-2026-12-11.md" target="_blank" rel="noopener"><span>▤</span><strong>Investigación territorial base</strong><small>Informe ampliado y fuentes principales</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/metodologia-y-modelo-de-datos.md" target="_blank" rel="noopener"><span>⌘</span><strong>Metodología y base de datos</strong><small>Cómo se registra, verifica y decide</small><b>↗</b></a>
+          <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/guia-validacion-territorial.md" target="_blank" rel="noopener"><span>◎</span><strong>Validación en territorio</strong><small>Guías de entrevistas y observación</small><b>↗</b></a>
+        </div>
+        </details>
+      </section>
+
+      <section class="method-section" id="metodo">
+        <div class="method-title"><div class="section-kicker">06 / REGLAS DE INTELIGENCIA</div><h2>Primero comprender.<br><em>Después construir.</em></h2><p>SHARBIS separa información, evidencia y oportunidad. No convierte automáticamente una noticia en un producto.</p></div>
+        <div class="method-steps">
+          <div><span>01</span><strong>Detectar</strong><small>Rastrear fuentes públicas y novedades.</small></div>
+          <div><span>02</span><strong>Verificar</strong><small>Volver a la fuente original y contrastar.</small></div>
+          <div><span>03</span><strong>Investigar</strong><small>Comprender a quién afecta y qué existe.</small></div>
+          <div><span>04</span><strong>Proponer</strong><small>Diseñar una solución viable y sostenible.</small></div>
+        </div>
+      </section>
+
+      <footer class="footer"><div class="footer-brand"><span class="brand-mark small"><span></span><span></span><span></span><i></i></span><strong>SEÑOR SHARBIS</strong></div><span>Un desarrollo de <strong>UNIVERSO OCARINA</strong> · Elías Martínez</span><span class="footer-right">HECHO EN SAN PATRICIO DEL CHAÑAR <i>✳</i></span></footer>
+    </main>
+  </div>
+  <!-- SEÑOR SHARBIS · Asistente de voz ElevenLabs -->
+  <elevenlabs-convai
+    id="sharbis-voice-widget"
+    agent-id="agent_2801mat4w7ayf9cv0fgeyya18b61"
+    dismissible="true"
+    action-text="Hablar con SHARBIS"
+    start-call-text="Iniciar conversación"
+    end-call-text="Finalizar conversación"
+    expand-text="Abrir asistente"
+    listening-text="Te escucho..."
+    speaking-text="SHARBIS está respondiendo"
+    avatar-orb-color-1="#62b99b"
+    avatar-orb-color-2="#d8c49b"
+  ></elevenlabs-convai>
+  <script id="sharbis-elevenlabs-loader" data-sharbis-elevenlabs src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
