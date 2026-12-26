@@ -142,8 +142,11 @@ def parse_routes(html):
 
 def fetch_page():
     request = urllib.request.Request(URL, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-    with urllib.request.urlopen(request, timeout=25) as response:
-        return response.read().decode("utf-8", errors="replace")
+    with urllib.request.urlopen(request, timeout=10) as response:
+        content = response.read(3 * 1024 * 1024 + 1)
+        if len(content) > 3 * 1024 * 1024:
+            raise ValueError("El parte excede el límite de lectura de 3 MB.")
+        return content.decode("utf-8", errors="replace")
 
 
 def main():
