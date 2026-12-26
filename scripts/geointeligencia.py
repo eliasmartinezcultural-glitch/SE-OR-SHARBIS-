@@ -24,6 +24,10 @@ AIC = {"name": "Compensador El Chañar", "lat": -38.599587, "lon": -68.389558,
        "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"}
 SMN_URL = "https://ws.smn.gob.ar/map_items/weather"
 SMN_FORECAST_URL = "https://ws.smn.gob.ar/map_items/forecast/1"
+OPEN_METEO_URL = ("https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646"
+                  "&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m"
+                  "&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m"
+                  "&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires")
 AIC_URL = AIC["url"]
 USER_AGENT = "SHARBIS-Territorial-Intelligence/1.0 (public data research)"
 
@@ -240,6 +244,51 @@ def main():
             "items": old_items, "fresh_count": 0, "stale_count": len(old_items),
             "retrieved_at": old_weather.get("retrieved_at"),
             "error": str(exc)[:240]
+        })
+
+    # Modelo meteorológico secundario: mantiene una referencia de tiempo actual
+    # aunque el feed observacional del SMN esté temporalmente fuera de servicio.
+    # Nunca se mezcla con las observaciones de estaciones.
+    try:
+        model_payload = fetch_json(OPEN_METEO_URL)
+        current = model_payload.get("current") if isinstance(model_payload, dict) else None
+        if not isinstance(current, dict) or not current.get("time"):
+            raise ValueError("Open-Meteo no devolvió un bloque current con hora.")
+        hourly = model_payload.get("hourly", {}) if isinstance(model_payload, dict) else {}
+        hourly_rows = []
+        times = hourly.get("time", []) if isinstance(hourly, dict) else []
+        for index, hour in enumerate(times[:12]):
+            row = {"time": hour}
+            for key in ("temperature_2m", "precipitation_probability", "precipitation", "wind_speed_10m", "wind_gusts_10m"):
+                values = hourly.get(key, [])
+                if index < len(values):
+                    row[key] = values[index]
+            hourly_rows.append(row)
+        result["model_weather"].update({
+            "status": "ok", "retrieved_at": now, "model_time": current.get("time"),
+            "timezone": model_payload.get("timezone"),
+            "current_units": model_payload.get("current_units", {}),
+            "hourly_units": model_payload.get("hourly_units", {}),
+            "current": current, "hourly_next_12": hourly_rows
+        })
+    except Exception as exc:
+        result["model_weather"].update({"status": "unavailable", "retrieved_at": now, "error": str(exc)[:240]})
+
+    # AIC se conserva como contexto hidrológico complementario: la media diaria
+    # no se etiqueta como lectura instantánea ni se usa para emitir alertas.
+    try:
+        aic_html = fetch(AIC_URL).decode("utf-8", errors="replace")
+        aic_reading = parse_aic(aic_html)
+        if aic_reading.get("level_m") is None and aic_reading.get("mean_daily_flow_m3s") is None:
+            raise ValueError("La página AIC respondió sin variables hidrológicas interpretables.")
+        result["hydrology"].update({
+            "status": "available_daily_context", "reading": aic_reading,
+            "retrieved_at": now, "error": None
+        })
+    except Exception as exc:
+        result["hydrology"].update({
+            "status": "stale_or_unavailable", "error": str(exc)[:240],
+            "note": "No se pudo actualizar AIC. Cualquier valor conservado corresponde a una consulta anterior y no debe presentarse como actual."
         })
 
     zones = json.loads((ROOT / "data" / "zonas.json").read_text(encoding="utf-8"))
