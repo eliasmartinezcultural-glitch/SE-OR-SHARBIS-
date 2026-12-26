@@ -72,7 +72,27 @@ jobs:
             git commit -m "SHARBIS: registrar nuevas señales detectadas"
             pushed=false
             for attempt in 1 2 3 4; do
-              git pull --rebase origin main
+              if ! git pull --rebase origin main; then
+                unresolved="$(git diff --name-only --diff-filter=U)"
+                if [ -z "$unresolved" ]; then
+                  git rebase --abort || true
+                  exit 1
+                fi
+                for file in $unresolved; do
+                  case "$file" in
+                    data/agent-context.json|data/eventos-emergentes.json|data/geointeligencia.json|data/analitica.json|reports/eventos-emergentes.md|reports/run-report.md|reports/ultimo-informe.md)
+                      git checkout --theirs -- "$file"
+                      git add "$file"
+                      ;;
+                    *)
+                      echo "Conflicto no generado automáticamente: $file"
+                      git rebase --abort || true
+                      exit 1
+                      ;;
+                  esac
+                done
+                GIT_EDITOR=true git rebase --continue
+              fi
               if git push; then
                 pushed=true
                 break
