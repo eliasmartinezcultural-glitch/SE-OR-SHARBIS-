@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="sharbis-overrides.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="sharbis.js" defer></script>
+  <script src="sharbis-voice.js" defer></script>
   <script src="geointeligencia.js" defer></script>
   <script src="territorio-tablero.js" defer></script>
 </head>
@@ -34,6 +35,7 @@
         <a class="nav-link" href="#mapa-territorial"><b class="nav-icon">⌖</b> Mapa territorial</a>
         <a class="nav-link" href="#matriz-territorial"><b class="nav-icon">▦</b> Variables</a>
         <a class="nav-link" href="#emergencias"><b class="nav-icon">!</b> Eventos</a>
+        <a class="nav-link" href="#asistente-voz"><b class="nav-icon">◉</b> Asistente</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="local-card">
@@ -77,6 +79,29 @@
         <div class="status-item"><small>FRECUENCIA PROGRAMADA</small><strong>15 <span>MIN</span></strong></div>
         <div class="status-item"><small>ÚLTIMA EJECUCIÓN</small><strong id="last-run">Sin verificar</strong></div>
         <div class="status-item"><small>RESULTADO</small><strong id="last-result">—</strong></div>
+      </section>
+
+      <section class="voice-section" id="asistente-voz" aria-labelledby="voice-heading">
+        <div class="voice-copy">
+          <div class="voice-kicker"><i></i> INTERFAZ CONVERSACIONAL · ELEVENLABS</div>
+          <h2 id="voice-heading">Hablá con SEÑOR SHARBIS.</h2>
+          <p>Un canal de conversación por voz para investigar, ordenar preguntas y explorar el territorio. Abrí el botón flotante de ElevenLabs en la esquina inferior derecha para iniciar una sesión.</p>
+          <div class="voice-bridges" aria-label="Accesos al tablero">
+            <a href="#situacion-actual">◉ Situación actual</a>
+            <a href="#mapa-territorial">⌖ Mapa territorial</a>
+            <a href="#matriz-territorial">▦ Variables locales</a>
+            <a href="#emergencias">! Eventos y señales</a>
+          </div>
+        </div>
+        <aside class="voice-console" aria-label="Diagnóstico del asistente de voz">
+          <div class="voice-console-head"><span class="voice-orbit">⌁</span><div><strong>Canal de voz SHARBIS</strong><small>DIAGNÓSTICO LOCAL DEL WIDGET</small></div></div>
+          <div class="voice-status-line" role="status" aria-live="polite">
+            <i class="voice-status-dot loading" id="voice-status-dot"></i>
+            <div class="voice-status-text"><strong id="voice-status-title">Preparando asistente de voz</strong><small id="voice-status-detail">Comprobando el componente oficial de ElevenLabs.</small></div>
+          </div>
+          <div class="voice-console-foot"><small>ÚLTIMA COMPROBACIÓN · <span id="voice-check-time">—</span></small><button class="voice-retry" id="voice-retry" type="button">↻ Volver a comprobar</button></div>
+        </aside>
+        <p class="voice-boundary"><strong>Alcance actual:</strong> la conversación utiliza el agente y la configuración de ElevenLabs. Los indicadores, mapas y registros de este tablero no se transmiten automáticamente al agente; esa conexión requiere herramientas seguras adicionales. SHARBIS no emite alertas oficiales ni reemplaza fuentes o autoridades.</p>
       </section>
 
       <section class="section-block live-overview" id="situacion-actual">
@@ -265,8 +290,20 @@
     </main>
   </div>
   <!-- SEÑOR SHARBIS · Asistente de voz ElevenLabs -->
-  <elevenlabs-convai agent-id="agent_2801mat4w7ayf9cv0fgeyya18b61"></elevenlabs-convai>
-  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+  <elevenlabs-convai
+    id="sharbis-voice-widget"
+    agent-id="agent_2801mat4w7ayf9cv0fgeyya18b61"
+    dismissible="true"
+    action-text="Hablar con SHARBIS"
+    start-call-text="Iniciar conversación"
+    end-call-text="Finalizar conversación"
+    expand-text="Abrir asistente"
+    listening-text="Te escucho..."
+    speaking-text="SHARBIS está respondiendo"
+    avatar-orb-color-1="#62b99b"
+    avatar-orb-color-2="#d8c49b"
+  ></elevenlabs-convai>
+  <script id="sharbis-elevenlabs-loader" data-sharbis-elevenlabs src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
