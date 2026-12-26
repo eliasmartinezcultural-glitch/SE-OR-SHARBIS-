@@ -43,6 +43,13 @@ La interfaz incorpora el widget oficial de ElevenLabs Agents y un módulo de dia
 
 **Importante:** la conversación de voz no recibe automáticamente los datos dinámicos del tablero. Para habilitar consultas sobre mediciones, eventos o ejecuciones se deben crear herramientas de lectura con un backend seguro. No publicar API Keys ni tokens en GitHub Pages.
 
+## Evolución del asistente conversacional
+
+- `docs/identidad-sonora-y-prompt-sharbis.md`: identidad de voz elegida, prompt para Voice Design, texto de prueba y ajustes iniciales.
+- `docs/arquitectura-asistente-conversacional-v2.md`: arquitectura funcional, inventario real de datos, herramientas propuestas, reglas de evidencia, seguridad y etapas de implementación.
+
+**Estado:** la identidad y la arquitectura están documentadas. La voz todavía debe seleccionarse en ElevenLabs y las herramientas aún no están conectadas. No afirmar que el agente consulta clima, rutas, efemérides o noticias en vivo hasta completar y probar esas integraciones.
+
 ## Investigación y método
 - `reports/investigacion-base-2026-12-11.md`: investigación documental inicial ampliada.
 - `docs/diagnostico-inicial.md`: diagnóstico preliminar y preguntas de investigación.
