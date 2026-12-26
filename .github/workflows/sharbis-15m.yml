@@ -69,8 +69,20 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "SHARBIS: registrar nuevas señales detectadas"
-            git pull --rebase origin main
-            git push
+            pushed=false
+            for attempt in 1 2 3 4; do
+              git pull --rebase origin main
+              if git push; then
+                pushed=true
+                break
+              fi
+              echo "Push concurrente rechazado; reintentando ($attempt/4)."
+              sleep $((attempt * 3))
+            done
+            if [ "$pushed" != "true" ]; then
+              echo "No se pudo publicar después de cuatro intentos."
+              exit 1
+            fi
           else
             echo "No hay novedades nuevas para guardar."
           fi
