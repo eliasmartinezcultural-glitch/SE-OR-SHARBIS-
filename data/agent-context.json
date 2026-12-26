@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-26T22:35:38+00:00",
+  "generated_at": "2026-12-26T22:36:02+00:00",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,15 +19,15 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-26T22:35:38+00:00",
+    "generated_at": "2026-12-26T22:36:02+00:00",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
     "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 764.4,
+    "news_registry_age_minutes": 764.8,
     "news_leads_included": 8,
     "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
-    "emerging_events_generated_at": "2026-12-26T22:35:38+00:00",
+    "emerging_events_generated_at": "2026-12-26T22:36:02+00:00",
     "emerging_events_count": 6,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
@@ -256,7 +256,7 @@
     "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed."
   },
   "emerging_signals_for_human_review": {
-    "generated_at": "2026-12-26T22:35:38+00:00",
+    "generated_at": "2026-12-26T22:36:02+00:00",
     "notice": "SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.",
     "items": [
       {
