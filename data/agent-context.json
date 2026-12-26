@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-26T22:39:18+00:00",
+  "generated_at": "2026-12-26T22:40:01+00:00",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,18 +19,18 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-26T22:39:18+00:00",
+    "generated_at": "2026-12-26T22:40:01+00:00",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
     "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 768.1,
+    "news_registry_age_minutes": 768.8,
     "news_leads_included": 8,
     "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
-    "emerging_events_generated_at": "2026-12-26T22:39:17+00:00",
+    "emerging_events_generated_at": "2026-12-26T22:40:00+00:00",
     "emerging_events_count": 6,
     "route_snapshot_status": "unavailable",
-    "route_snapshot_retrieved_at": "2026-12-26T22:38:52+00:00",
+    "route_snapshot_retrieved_at": "2026-12-26T22:39:50+00:00",
     "route_part_date": null,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
@@ -49,7 +49,7 @@
     "status": "ok",
     "provider": "Open-Meteo",
     "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
-    "retrieved_at": "2026-12-26T22:38:43+00:00",
+    "retrieved_at": "2026-12-26T22:39:41+00:00",
     "model_time": "2026-12-26T19:30",
     "current": {
       "time": "2026-12-26T19:30",
@@ -207,7 +207,7 @@
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-26T22:38:43+00:00",
+    "retrieved_at": "2026-12-26T22:39:41+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
     "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
     "error": null
@@ -225,7 +225,7 @@
     "status": "unavailable",
     "provider": "Dirección Provincial de Vialidad del Neuquén",
     "primary_source": "https://w2.dpvneuquen.gov.ar/ultimoparte.php",
-    "retrieved_at": "2026-12-26T22:38:52+00:00",
+    "retrieved_at": "2026-12-26T22:39:50+00:00",
     "part_date": null,
     "items": [],
     "error": "URLError: <urlopen error timed out>",
@@ -412,7 +412,7 @@
     "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed."
   },
   "emerging_signals_for_human_review": {
-    "generated_at": "2026-12-26T22:39:17+00:00",
+    "generated_at": "2026-12-26T22:40:00+00:00",
     "notice": "SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.",
     "items": [
       {
