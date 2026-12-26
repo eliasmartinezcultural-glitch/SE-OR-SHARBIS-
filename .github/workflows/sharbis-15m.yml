@@ -12,6 +12,8 @@ on:
       - 'data/fuentes-especializadas.json'
       - 'data/observaciones.json'
       - 'data/territorio-fuentes.json'
+      - 'data/territorio.json'
+      - 'data/efemerides.json'
       - 'tests/test_geointeligencia.py'
       - 'tests/test_agent_context.py'
       - 'tests/test_routes.py'
@@ -85,8 +87,7 @@ jobs:
                 fi
                 for file in $unresolved; do
                   case "$file" in
-                    data/agent-context.json
-            data/rutas-neuquen.json|data/eventos-emergentes.json|data/geointeligencia.json|data/analitica.json|reports/eventos-emergentes.md|reports/run-report.md|reports/ultimo-informe.md)
+                    data/agent-context.json|data/rutas-neuquen.json|data/eventos-emergentes.json|data/geointeligencia.json|data/analitica.json|reports/eventos-emergentes.md|reports/run-report.md|reports/ultimo-informe.md)
                       git checkout --theirs -- "$file"
                       git add "$file"
                       ;;
