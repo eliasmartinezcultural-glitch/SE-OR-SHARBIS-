@@ -53,7 +53,7 @@ def compact_source(item):
         "url": item.get("url"),
         "type": item.get("tipo") or item.get("source_level") or item.get("tipo_fuente"),
         "topics": item.get("temas") or item.get("domain"),
-        "use": item.get("use") or item.get("nota") or item.get("verification"),
+        "use": str(item.get("use") or item.get("nota") or item.get("verification") or "")[:220],
         "coverage": item.get("coverage"),
     }
 
@@ -109,7 +109,7 @@ def main():
             "publisher": item.get("publisher") or item.get("feed_name"),
             "published": published,
             "detected_at": item.get("detected_at"),
-            "summary": (item.get("summary") or "")[:700],
+            "summary": (item.get("summary") or "")[:260],
             "topics": item.get("tags", []),
             "discovery_url": item.get("url"),
             "publisher_home": item.get("publisher_home"),
@@ -119,10 +119,10 @@ def main():
     recent_news.sort(key=lambda x: parse_date(x.get("published")) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
     event_items = []
-    for item in events.get("items", [])[:12]:
+    for item in events.get("items", [])[:8]:
         event_items.append({
             "title": item.get("title"),
-            "summary": (item.get("summary") or "")[:600],
+            "summary": (item.get("summary") or "")[:260],
             "types": item.get("event_types", []),
             "priority": item.get("review_priority"),
             "published": item.get("published"),
@@ -136,7 +136,7 @@ def main():
     feed_list = feeds.get("feeds", [])
     specialized_list = specialized.get("sources", [])
     source_catalog = [compact_source(x) for x in docs + specialized_list]
-    source_catalog = [x for x in source_catalog if x.get("url")]
+    source_catalog = [x for x in source_catalog if x.get("url")][:45]
 
     freshness = {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -145,7 +145,7 @@ def main():
         "weather_status": weather.get("status", "unknown"),
         "news_registry_updated_at": obs.get("updated_at"),
         "news_registry_age_minutes": age_minutes(obs.get("updated_at"), now),
-        "news_leads_included": len(recent_news[:15]),
+        "news_leads_included": len(recent_news[:10]),
         "review_queue_updated_at": review.get("updated_at"),
         "emerging_events_generated_at": events.get("generated_at"),
         "emerging_events_count": len(event_items),
@@ -199,7 +199,7 @@ def main():
             "updated_at": territory.get("updated_at"),
             "scope_rule": territory.get("scope_rule"),
             "record_count": len(territory.get("records", [])),
-            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:35]],
+            "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:20]],
         },
         "institutional_references": {
             "as_of": institutions.get("as_of"),
@@ -213,8 +213,8 @@ def main():
             "records": zones.get("zones", []),
         },
         "projects_and_opportunities": {
-            "projects": projects.get("projects", [])[:15],
-            "opportunities": opportunities.get("opportunities", [])[:10],
+            "projects": [{k: p.get(k) for k in ("id", "name", "stage", "progress_date", "next_check", "source_url")} for p in projects.get("projects", [])[:10]],
+            "opportunities": [{k: p.get(k) for k in ("id", "title", "domain", "state", "priority_for_research", "confidence", "problem_statement", "next_step")} for p in opportunities.get("opportunities", [])[:8]],
             "rule": "A project announcement is not proof of completion. An opportunity hypothesis is not demonstrated demand.",
         },
         "statistical_indicators": {
