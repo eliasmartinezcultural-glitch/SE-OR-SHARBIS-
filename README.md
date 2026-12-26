@@ -5,8 +5,16 @@
 
 SHARBIS es un observatorio de inteligencia territorial y oportunidades de software. No es un chatbot municipal ni un simple agregador de noticias.
 
-## Centro de mando
-El panel web se encuentra en la raíz del repositorio:
+## Casa del agente
+La página raíz es la experiencia conversacional de SEÑOR SHARBIS. El observatorio territorial se conserva en `observatorio.html`.
+- `index.html`: casa del agente y espacio principal de conversación.
+- `sharbis-home.css`: diseño de la experiencia conversacional.
+- `sharbis-home.js`: estados de carga, inicio de sesión y eventos del agente.
+
+El inicio de una sesión se produce mediante un gesto explícito del usuario para respetar los permisos de micrófono del navegador. El widget no simula una conversación ni declara una sesión activa antes de recibir el evento correspondiente.
+
+## Observatorio territorial
+El tablero web se encuentra en `observatorio.html`:
 - `index.html`: interfaz principal.
 - `sharbis.css`: diseño adaptable a móvil y escritorio.
 - `sharbis.js`: consulta datos públicos del repositorio y el historial de GitHub Actions.
