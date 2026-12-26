@@ -73,10 +73,18 @@
     updateControls();
 
     try {
-      if (!fromWake) await requestMicPermission();
+      // Iniciar desde el gesto del usuario: una solicitud getUserMedia previa
+      // puede consumir la activación y hacer que Safari/Chrome móvil bloqueen el audio.
+      if (!window.isSecureContext) throw new Error("El micrófono requiere HTTPS. Abrí SHARBIS desde su dirección segura.");
+      if (!navigator.mediaDevices?.getUserMedia) throw new Error("Este navegador no habilita el micrófono. Probá con Safari o Chrome actualizado.");
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const isAndroid = /Android/i.test(ua);
       session = await ConversationAPI.startSession({
         agentId: AGENT_ID,
         connectionType: "webrtc",
+        preferHeadphonesForIosDevices: isIOS,
+        connectionDelay: { android: isAndroid ? 3000 : 0, ios: 0, default: 0 },
         onConnect: () => {
           setState("CONECTADO", "El canal de voz está conectado. Podés hablar.");
           setConnection("SESIÓN CONECTADA");
