@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-26T22:40:01+00:00",
+  "generated_at": "2026-12-26T22:40:36+00:00",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,18 +19,18 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-26T22:40:01+00:00",
+    "generated_at": "2026-12-26T22:40:36+00:00",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
     "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 768.8,
-    "news_leads_included": 8,
+    "news_registry_age_minutes": 769.4,
+    "news_leads_included": 6,
     "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
-    "emerging_events_generated_at": "2026-12-26T22:40:00+00:00",
-    "emerging_events_count": 6,
+    "emerging_events_generated_at": "2026-12-26T22:40:36+00:00",
+    "emerging_events_count": 3,
     "route_snapshot_status": "unavailable",
-    "route_snapshot_retrieved_at": "2026-12-26T22:39:50+00:00",
+    "route_snapshot_retrieved_at": "2026-12-26T22:40:26+00:00",
     "route_part_date": null,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
@@ -49,7 +49,7 @@
     "status": "ok",
     "provider": "Open-Meteo",
     "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
-    "retrieved_at": "2026-12-26T22:39:41+00:00",
+    "retrieved_at": "2026-12-26T22:40:16+00:00",
     "model_time": "2026-12-26T19:30",
     "current": {
       "time": "2026-12-26T19:30",
@@ -207,7 +207,7 @@
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-26T22:39:41+00:00",
+    "retrieved_at": "2026-12-26T22:40:16+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
     "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
     "error": null
@@ -225,7 +225,7 @@
     "status": "unavailable",
     "provider": "Dirección Provincial de Vialidad del Neuquén",
     "primary_source": "https://w2.dpvneuquen.gov.ar/ultimoparte.php",
-    "retrieved_at": "2026-12-26T22:39:50+00:00",
+    "retrieved_at": "2026-12-26T22:40:26+00:00",
     "part_date": null,
     "items": [],
     "error": "URLError: <urlopen error timed out>",
@@ -246,7 +246,7 @@
         "topics": [
           "ambiente_riesgos"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CWlZSMFlRbVI4Uzl4SXhSdlE0TUd1ektWNnMtcW9wWlJhbzl6dVNCbWtvQ0FFQVVEVmRwdUV0X0VwSmpFVmpLemQ4Z0ZKaUpzN3RhcTc4bks0VjZoNHpZNXN1LWplRGpTeGsxclNhVlo1RmwyVGRscnhXcw?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://www.spaceref.com",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
@@ -260,7 +260,7 @@
         "topics": [
           "turismo_cultura"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://inneuquen.info",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
@@ -276,7 +276,7 @@
           "educacion_empleo",
           "gestion_digital"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://www.alertadigital.ar",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
@@ -290,7 +290,7 @@
         "topics": [
           "educacion_empleo"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamowcktma0d4SmY4UkQxZjZNdUJqUnNUelVobVBoVzZNbHhWLUVnZ3VuSk93RTM3aGtlX1pKNDQ5Skpxb3NOZUFfd0xscHFYRWFyLTRIR1R4NWcwTjVoaE42WXROemluS252RTlkNWZCTXZFM3F3eEpBUDZSWThpb1ZDR0I2MUtVczZIbndLXzlYa2ktYUo1Y3ZydU9hY2lRazhyT0JvOFB6d2l0ZW9peVhKVkVIUdIBuwFBVV95cUxOVGpxMkMyZk1McWpuc1RXeUJYcWp6N3Vsb2RpYVNFQUxFeVlGUk9DdFFLTGpkUVNtSi1rTkswYzRic09OQnpPOU9vTE9WdGkwNndKOTRPMmZMc2VQbmRTSFlEaldfR1Y4Mi1Iak9EUm9USF9XZnJBYUVVeHJhWTRJdlQ4MEdid3JpbHBFYXRnTVFId0JsclZpZU1CS1RJVVozNmdGT2NqMUJPM1FjYzZEQmxWcVR4dWpOU1ZF?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://www.noticiasnqn.com.ar",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
@@ -304,7 +304,7 @@
         "topics": [
           "vivienda_territorio"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3Ezbk9Xcy1GRkJ3RXA4b1F3NmZfQzlNaGVWamF1Q0tBNWU2TU05RWJYeEUyU0lRSmVEb25lc2F1VUtqOHppN29VY3RYMmZXRDJjWENwWV84b2ZMVUJJb3ZCMS1jX0JtV0RyQmdDc1ZQQnVGMVptMk9KZ2huVDF6TTdaRUZPaEpfMW00a2JUcGZOUVM2Y2trRGhzWFBEbHRTU0JyVXhyR3c1Wm5WV3FR?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://holasalta.com",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
@@ -318,93 +318,8 @@
         "topics": [
           "vivienda_territorio"
         ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2liSkttbVE3YjlURnloaUZ1MC1aTlBTT1l4OXVGN2cyNG13Y1Zsbl84MGRCZ1kyb1VzeTBsdVpFUGJDbjNwS0RGYUFueEl4SS1CMGM4UDl0UzB1eE8zMGV4SWd3WGJnbnNKZmZreXdPdjBxVU9FUTcyd1FpbUs3YlFZMmxLdnVKOTUwVGUyM3VYWkRpX0hweFktLTJRZjNLa2ZjRElfWEwxSmtHd0U0QjRNM1F0RnNGZzZvWHRBd2dIX0tabW5nYTFfZ0lLSVlSdGZRYVdOZTIyS1hN0gHcAUFVX3lxTE1raWJKS21tUTdiOVRGeWhpRnUwLVpOUFNPWXg5dUY3ZzI0bXdjVmxuXzgwZEJnWTJvVXN5MGx1WkVQYkNuM3BLREZhQW54SXhJLUIwYzhQOXRTMHV4TzMwZXhJZ3dYYmduc0pmZmt5d092MHFVT0VRNzJ3UWltSzdiUVkybEt2dUo5NTBUZTIzdVhaRGlfSHB4WS0tMlFmM0trZmNESV9YTDFKa0d3RTRCNE0zUXRGc0ZnNm9YdEF3Z0hfS1ptbmdhMV9nSUtJWVJ0ZlFhV05lMjJLWE0?oc=5",
+        "discovery_url": null,
         "publisher_home": "https://www.mejorinformado.com",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "Imputaron a una concejal de Neuquén por haberse adjudicado un lote fiscal en San Patricio del Chañar - Infobae",
-        "publisher": "Infobae",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "detected_at": "2026-12-11T22:07:41+00:00",
-        "summary": "Imputaron a una concejal de Neuquén por haberse adjudicado un lote fiscal en San Patricio del Chañar Infobae",
-        "topics": [
-          "vivienda_territorio"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEwyMzRiUlFwTEc5NENDOXdvSXplOHFHbk5YOVRUeUo4Q3JRdlM3aTV6VURoY2tfNjNOQ3pIbHUxbmRNVTd4R0FFeVZIaUVmWUc3Wlo1MlNHeXBKTTdlWW1SZTkyRUdINVBNcW82bHAzd3BSVlRDbzRYMjI2b3l2NHZ2ZFNrcHZzLWVVYmQ0OExRMVRNQ1ZTWGVuMGFTQjZvaEdnN2ZCV2FkUUJzZ2NPTWVzb0lrd05Ya3dNM0dkSmNiYjJCVzh4SUFzeS1RYmtvMTJRRml0XzZrdGIxMHfSAfgBQVVfeXFMT0Q1MHFvYW0xVHNDZlNyZWNPQ2FPQXE0bXdzM3lOcWlkblh2S1kxZ1dWcHNIbVVjRjU2VVp4Mkd2ZjVCd21nV3E1Vm5FeFJlamhaQzd4X3hQSjB5NndHY0JHMlJGZmxLY2lJUkF2SG5hOUVYd0FpTzdOSmVaRVh6ZEoyMVUtU0oxWUpRRlhVZGlvMWpQUFNuX1JKSC1BYWxtc3hzNnFNWXlUa0VVRC1NQXRJTklISE1SM3dXWWlJME1oOEc0ODl4R3F3RUhxdWZ5a0stTDlDb0JXSDg5U0Y5UXF0TGdad3dpcWNrYklqTmp5c0FIaE5RdUE?oc=5",
-        "publisher_home": "https://www.infobae.com",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal - Alerta Digital",
-        "publisher": "Alerta Digital",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "detected_at": "2026-12-11T22:07:40+00:00",
-        "summary": "San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal Alerta Digital",
-        "topics": [
-          "gestion_digital"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUZ5djRsZW5wTGxvLWxBWER1Q0gzYzd6VUNsY2tMSUd0RmxsXzdZclh5VHVNN3NXZVBnY3JXRWpnbDg3LWEwZGxkUTNleUVheGIwM1dwYkV1d29Wekk2WmRwcWJvaHAwODEybE8xbmlOYVpDWG03bERuY2R4Z29sbGhFeEhwMXJ2Y3pSMGsyaE5zRmFqSDFYSUliOEJFX0lLS3pCTnpFNWRSQnl1eUdKSDV4cWVZUmRGM1ZGTWR0UzY3QzIyTjc4b201LWVXTzBoeFBYZWtUYlZEcUZrajhSYnAzYW10dUQyOUV0OTh0QXdzOS1DU2fSAfsBQVVfeXFMUG5ELWc0aDZ0OVk4YWlvVXdXMnJhaVAxWGxVUmRGMm92ZEttMTRlV2JTQ08zZVBleHhtSnk5WDRBZFNDR2laRG93OXdJbjBINk1aUFpLd1NYOGxxQVpFd1Q2T1RfUGtBSWM2NXN5SmZHVmtHZlgwaGsyLXVuQ2dOcnRoNW1yZWhOY0J4MUY1NVRmX3QxZTZOTlItRDN6ak5qU2N4bXJvNG4xLTRqQ0xEVG5HdUJTY1Y0RU9YTktkREJvc213WnBNTl91MDJJY3R0ZUcwM3R1UDItRzhpMjc5alJSLWRISndTRFd3a3R1TUhWbkVBR2djclRkSlU?oc=5",
-        "publisher_home": "https://www.alertadigital.ar",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" - Oficina Virtual ADUS / IPVU",
-        "publisher": "Oficina Virtual ADUS / IPVU",
-        "published": "Sun, 15 Nov 2026 21:30:29 GMT",
-        "detected_at": "2026-12-11T22:07:40+00:00",
-        "summary": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" Oficina Virtual ADUS / IPVU",
-        "topics": [
-          "vivienda_territorio"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5",
-        "publisher_home": "https://www.viviendaneuquen.gov.ar",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "San Patricio del Chañar: licitan una obra de cloacas para 347 lotes por más de $1.216 millones - Diario Neuquino",
-        "publisher": "Diario Neuquino",
-        "published": "Sun, 15 Nov 2026 11:13:20 GMT",
-        "detected_at": "2026-12-11T22:07:40+00:00",
-        "summary": "San Patricio del Chañar: licitan una obra de cloacas para 347 lotes por más de $1.216 millones Diario Neuquino",
-        "topics": [
-          "vivienda_territorio"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVlNjamcxWlpoMExJOC1sM3czQjBzdzZkQ3daVWZaYlBCRWhpUnotdnBpUFloeVZidjVsNGJqNXRlZzdzSGlVd2pnSnA5LUtKUlBMREI1VmVDYlFPS2tiZm43QnVvOHBkYmZ3eEhyeHluVG5qQ2hTUTk0LUxuUGVTbDdmcFlpbjZOdmJJOF9hdG14VFJoM1V2QlZmTnIyb3laX0NJWEtNbnhtNDBKS3V3UF8tMms3dGpwb0hDRmItM0M?oc=5",
-        "publisher_home": "https://diarioneuquino.com.ar",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar - Neuquen Informa",
-        "publisher": "Neuquen Informa",
-        "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-        "detected_at": "2026-12-11T22:07:40+00:00",
-        "summary": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar Neuquen Informa",
-        "topics": [
-          "vivienda_territorio"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON2FTQ1haR3lacUd1NlU5MUxRVkJhQmtjR0R5aUpyZEx4bkZEUWJkRzRzMndCU1FUVk94Nzg4QUZhZVdSSjRiMDAwRnM5X2lJZ0tCS0tBbXNvMm13VGxJVkFEdmVQNzNYR2VTQU5pRXpCQllYSDRVOXpLbGRGZkk5N044Z1RoTHh5SHZTbTlNUGItWUJZNmpHVkZQdlU4MmxGZks5aVk1Y2R2SmFKZG1rTUNwTEVBTmJGRkxtS2JOUmloaXVRaUcwWGlR0gHPAUFVX3lxTE8tZTJxZHZFa2t6YURyZUdVaTVWUmRZSTJBNng5NjJQLWE2UkJWRXFjUkdYRVZVVlY0S1lqR2xTR3FOeFUtTjdXMTk1YmdwSW9WYm5RR2lrYmVEc2pHRlNVSXFyeGZ2TXM0OWkydzh4V2UtdjNONHAyWW1ZT2s0REU2X0hldjRQT3V1b25ZOFM1anhESFlCQS11Y2dqQjVRMjRubzRZVHZ0TjYtcGk3cXpYc1RnVnBCQVppMUt0dDk5bEJ4RllqQWdaNmF0WmxBRQ?oc=5",
-        "publisher_home": "https://www.neuqueninforma.gob.ar",
-        "verification": "unverified_discovery_lead",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra - Shale24",
-        "publisher": "Shale24",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "detected_at": "2026-12-11T22:07:40+00:00",
-        "summary": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra Shale24",
-        "topics": [
-          "vivienda_territorio",
-          "emergencias"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalVsQzU0N09uMW90alBrYmhISlEzMFJSY0hpdjd2X0tMT2xENVZZNXBJVm85M2VmWm5EMjBFVG4wX2V0SFJQZ1ZhbUJqTHBybjZEdlRvY19ZcEtiV3FsWWI4T0psNFY1UlhFNlNTQ0ZoZS1JMjdlWi1DakR3TEJQbGxOdFNDRVNDcGIwZmVwY0ZuSUtfa1EtTUM4WHJPSjZiTVFwNTh2eU9TMEdIM0kteGtESHgwbEJpOTJr0gHAAUFVX3lxTE8wdkZoTjlpcWNZaXJqWkdHdEZveEczQkJjTUlKUHYzbGQ5TTRNN3lNVXY5Mm00X3RxRHN2d0t0a2tQSkd1OFByWjFVZThpblBSa3k5Z1puczl2Y2xpNzFEVkFCWnpJZWpJNDdNVXV4UTZYSGJqQ0FOdFh4aVM3TGVPdXhlVnVmZnR0TU9Hd0t4YjVGZk4teXJxeThFOG9SbVZEYThTM2N3VDJrV0w3ZDRyZFdUTUo3enlPbnVsVE1INA?oc=5",
-        "publisher_home": "https://www.shale24.com",
         "verification": "unverified_discovery_lead",
         "locality_match": "confirmada_en_texto"
       }
@@ -412,7 +327,7 @@
     "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed."
   },
   "emerging_signals_for_human_review": {
-    "generated_at": "2026-12-26T22:40:00+00:00",
+    "generated_at": "2026-12-26T22:40:36+00:00",
     "notice": "SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.",
     "items": [
       {
@@ -451,45 +366,6 @@
         "published": "Fri, 13 Nov 2026 08:00:00 GMT",
         "source": "Shale24",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalVsQzU0N09uMW90alBrYmhISlEzMFJSY0hpdjd2X0tMT2xENVZZNXBJVm85M2VmWm5EMjBFVG4wX2V0SFJQZ1ZhbUJqTHBybjZEdlRvY19ZcEtiV3FsWWI4T0psNFY1UlhFNlNTQ0ZoZS1JMjdlWi1DakR3TEJQbGxOdFNDRVNDcGIwZmVwY0ZuSUtfa1EtTUM4WHJPSjZiTVFwNTh2eU9TMEdIM0kteGtESHgwbEJpOTJr0gHAAUFVX3lxTE8wdkZoTjlpcWNZaXJqWkdHdEZveEczQkJjTUlKUHYzbGQ5TTRNN3lNVXY5Mm00X3RxRHN2d0t0a2tQSkd1OFByWjFVZThpblBSa3k5Z1puczl2Y2xpNzFEVkFCWnpJZWpJNDdNVXV4UTZYSGJqQ0FOdFh4aVM3TGVPdXhlVnVmZnR0TU9Hd0t4YjVGZk4teXJxeThFOG9SbVZEYThTM2N3VDJrV0w3ZDRyZFdUTUo3enlPbnVsVE1INA?oc=5",
-        "verification": "pendiente_de_revision_humana",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-        "summary": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar Alerta Digital",
-        "types": [
-          "oportunidad_emergente"
-        ],
-        "priority": "oportunidad",
-        "published": "Tue, 24 Nov 2026 11:20:03 GMT",
-        "source": "Alerta Digital",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-        "verification": "pendiente_de_revision_humana",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "Imputaron a una concejal de San Patricio del Chañar por votar la adjudicación de un terreno fiscal a su nombre - Diario Neuquino",
-        "summary": "Imputaron a una concejal de San Patricio del Chañar por votar la adjudicación de un terreno fiscal a su nombre Diario Neuquino",
-        "types": [
-          "oportunidad_emergente"
-        ],
-        "priority": "oportunidad",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "source": "Diario Neuquino",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQVFscFZQaHBlU2NGbVRRZ1dwVlRlbGlka0dINVYxSHFvZlN5RlhwbGNYY2dnVEdIcUVndTJqMVFyTGJrX2hpeDhjOFJqamhhbnVIcFlZTEl6X0ZBNzAta1dQSDVmcEE3dVFHSGZkVFBMdUROeGZQTmpSNXZpSEJ6dGVzN1hiWDU2YS02dWF2WU9XbnJzLTF1MVVOWU9oSjE3UGRfakpHZERFVlY5NFFEZzFLY2tReW4xYng4b1ExRDJTUm1tQWVqdkFDWE5pTDJkX2QzeXcwbGM?oc=5",
-        "verification": "pendiente_de_revision_humana",
-        "locality_match": "confirmada_en_texto"
-      },
-      {
-        "title": "Parque industrial de San Patricio del Chañar: 400 hectáreas - Agroempresario",
-        "summary": "Parque industrial de San Patricio del Chañar: 400 hectáreas Agroempresario",
-        "types": [
-          "oportunidad_emergente"
-        ],
-        "priority": "oportunidad",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Agroempresario",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
         "verification": "pendiente_de_revision_humana",
         "locality_match": "confirmada_en_texto"
       }
@@ -579,46 +455,6 @@
         "coverage": "Servicio local a confirmar",
         "status": "Pendiente de publicación local",
         "caveat": "No inventar parámetros: solicitar análisis, fechas y puntos de muestreo."
-      },
-      {
-        "id": "SPC-009",
-        "category": "AGUA",
-        "variable": "Agua de red dentro de vivienda",
-        "source": "INDEC Censo 2022 / DPEyC",
-        "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
-        "coverage": "Radio censal si está publicado",
-        "status": "Censo / descarga geográfica",
-        "caveat": "Indicador estructural; no describe cortes actuales."
-      },
-      {
-        "id": "SPC-010",
-        "category": "AGUA",
-        "variable": "Fuente de agua para beber",
-        "source": "INDEC Censo 2022 / DPEyC",
-        "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
-        "coverage": "Radio censal si está publicado",
-        "status": "Censo / descarga geográfica",
-        "caveat": "Diferenciar red pública, perforación y otras fuentes."
-      },
-      {
-        "id": "SPC-011",
-        "category": "AGUA",
-        "variable": "Desagüe cloacal y saneamiento",
-        "source": "INDEC Censo 2022 / DPEyC",
-        "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
-        "coverage": "Radio censal si está publicado",
-        "status": "Censo / descarga geográfica",
-        "caveat": "Cobertura censal, no funcionamiento en tiempo real."
-      },
-      {
-        "id": "SPC-012",
-        "category": "AGUA",
-        "variable": "Riesgo de crecidas e inundación",
-        "source": "AIC + IGN + cartografía provincial",
-        "url": "https://www.aic.gob.ar/",
-        "coverage": "Cuenca y zonas bajas locales",
-        "status": "Pendiente de modelación",
-        "caveat": "No publicar polígonos de amenaza sin modelo/estudio y cotas verificadas."
       }
     ]
   },
@@ -708,7 +544,7 @@
         "evidence_type": "provincial_official_news",
         "confidence": "high_for_reported_project",
         "validity": "status_and_operating_model_to_recheck",
-        "limits": "No inferir necesidades clínicas ni almacenar datos personales de salud. Investigar solo logística pública, accesibilidad y orientación general."
+        "limits": "No inferir necesidades clínicas ni almacenar datos personales de salud. Investigar solo logística pública, accesibilidad y orientación gener"
       },
       {
         "id": "TERR-008",
@@ -741,12 +577,12 @@
         "evidence_type": "official_statistical_portal",
         "confidence": "high",
         "validity": "official_census_2022",
-        "limits": "Extraer tablas y revisar definiciones geográficas antes de incorporar cifras. No sustituir gobierno local por localidad censal o departamento."
+        "limits": "Extraer tablas y revisar definiciones geográficas antes de incorporar cifras. No sustituir gobierno local por localidad censal o departament"
       },
       {
         "id": "TERR-011",
         "topic": "instituciones",
-        "claim": "Un estudio de impacto ambiental de la Dirección Provincial de Vialidad de 2021 contiene un inventario de instituciones y actores sociales locales: hospital, centro de salud Picada 19, escuelas, CPEM 31, Centro de Capacitación Agropecuaria, CEF 10, Bomberos, Consorcio de Riego y Drenaje, Cámara de Productores y Cámara d",
+        "claim": "Un estudio de impacto ambiental de la Dirección Provincial de Vialidad de 2021 contiene un inventario de instituciones y actores sociales locales: hospital, centro de salud Picada 19, escuelas, CPEM 31, Centro de Capacitación Agropecuaria, ",
         "source_id": "ambiente_inventario_2021",
         "source_date": "2021-04",
         "evidence_type": "technical_document_historical_inventory",
@@ -764,149 +600,6 @@
         "confidence": "high_as_historical_record",
         "validity": "not_current_evidence",
         "limits": "No usar para afirmar que esas barreras continúan hoy. Sirve para diseñar preguntas de validación actuales."
-      },
-      {
-        "id": "TERR-013",
-        "topic": "servicios_digitales",
-        "claim": "SANPI es un asistente municipal por WhatsApp para consultas y gestiones; fue anunciado públicamente en marzo de 2026.",
-        "source_id": "sanpi",
-        "source_date": "2026-03-25",
-        "evidence_type": "public_service_announcement",
-        "confidence": "high_for_announcement",
-        "validity": "coverage_and_actual_capabilities_to_audit",
-        "limits": "No proponer un chatbot municipal genérico duplicado. Verificar funcionalidades actuales antes de diseñar integraciones."
-      },
-      {
-        "id": "TERR-014",
-        "topic": "turismo_naturaleza",
-        "claim": "El portal municipal presenta bodegas, actividades de río, avistaje de aves y atractivos naturales; también describe el Dique Compensador como Área Natural Protegida Municipal.",
-        "source_id": "municipio_turismo",
-        "source_date": "consulta 2026-12-11",
-        "evidence_type": "official_municipal_content",
-        "confidence": "high_for_published_content",
-        "validity": "offerings_and_access_conditions_to_recheck",
-        "limits": "La presencia en un portal no garantiza disponibilidad, horarios, permisos, accesibilidad ni actualización."
-      },
-      {
-        "id": "TERR-015",
-        "topic": "estadistica_demografica",
-        "claim": "COPADE reportó 10.891 habitantes y 4.237 viviendas para el gobierno local San Patricio del Chañar en su ficha regional 2025, con nota de que la tabla se basa en resultados censales provisorios.",
-        "source_id": "copade_vaca_muerta_2025",
-        "source_date": "2025",
-        "evidence_type": "official_regional_statistical_report",
-        "confidence": "medium_high",
-        "validity": "requires_reconciliation_with_latest_definitive_INDEC_table",
-        "limits": "El Ministerio de Economía provincial publica otra cifra de 10.888 para Censo 2022. Mantener ambas como discrepancia hasta revisar el cuadro definitivo."
-      },
-      {
-        "id": "TERR-016",
-        "topic": "conectividad_digital",
-        "claim": "COPADE informa para Región Vaca Muerta en Censo 2022: 70,1% de internet en hogares, 90,8% de hogares con celular con internet y 53,1% de población con computadora/tablet u otro dispositivo.",
-        "source_id": "copade_vaca_muerta_2025",
-        "source_date": "2025",
-        "evidence_type": "official_regional_statistical_report",
-        "confidence": "high_for_regional_scope",
-        "validity": "regional_not_local",
-        "limits": "No atribuir estos porcentajes a San Patricio del Chañar; obtener desagregación local antes de concluir brechas."
-      },
-      {
-        "id": "TERR-017",
-        "topic": "demografia_migracion",
-        "claim": "COPADE reporta que en Región Vaca Muerta el 40,4% de la población nació en otra provincia, según Censo 2022.",
-        "source_id": "copade_vaca_muerta_2025",
-        "source_date": "2025",
-        "evidence_type": "official_regional_statistical_report",
-        "confidence": "high_for_regional_scope",
-        "validity": "regional_not_local",
-        "limits": "Dato regional, no municipal; no usar para caracterizar individualmente a residentes."
-      },
-      {
-        "id": "TERR-018",
-        "topic": "educacion_tecnica",
-        "claim": "La ficha regional de COPADE incluye un registro de proyecto especial denominado Aula de Robótica para San Patricio del Chañar, año 2023. El documento no confirma ejecución, ubicación, continuidad ni población destinataria.",
-        "source_id": "copade_vaca_muerta_2025",
-        "source_date": "2025",
-        "evidence_type": "regional_planning_project_inventory",
-        "confidence": "high_for_listing_low_for_current_status",
-        "validity": "implementation_status_unknown",
-        "limits": "No proponer una nueva aula, plataforma o programa de robótica antes de verificar si esta iniciativa se ejecutó y qué institución la gestiona."
-      },
-      {
-        "id": "TERR-019",
-        "topic": "industria_textil",
-        "claim": "Textil Nguilleu abrió en septiembre de 2025 y empleaba a ocho mujeres en mayo de 2026; confecciona mamelucos y ropa de trabajo para la industria regional.",
-        "source_id": "rionegro_textil_2026",
-        "source_date": "2026-05-21",
-        "evidence_type": "regional_journalism_with_local_reporting",
-        "confidence": "medium_high",
-        "validity": "employment_and_operations_to_recheck",
-        "limits": "La cifra de ocho trabajadoras corresponde a mayo de 2026; no es plantilla actual confirmada a diciembre."
-      },
-      {
-        "id": "TERR-020",
-        "topic": "microempresas_servicios",
-        "claim": "En diciembre de 2025 cinco mujeres de San Patricio del Chañar accedieron a créditos Neuquén Financia; la mayoría destinaría inversión a lavaderos de ropa para indumentaria de empresas de la zona.",
-        "source_id": "neuquen_creditos_lavaderos_2025",
-        "source_date": "2025-12-03",
-        "evidence_type": "provincial_official_news",
-        "confidence": "high_for_announced_credit_recipients",
-        "validity": "businesses_and_activity_to_recheck",
-        "limits": "No demuestra que todos los lavaderos hayan abierto ni que no utilicen sistemas de gestión."
-      },
-      {
-        "id": "TERR-021",
-        "topic": "formacion_textil",
-        "claim": "La Legislatura declaró de interés el taller municipal de corte y confección de San Patricio del Chañar, que nucleaba a más de 30 mujeres de la región, en octubre de 2025.",
-        "source_id": "legislatura_decl_costura_2025",
-        "source_date": "2025-10-01",
-        "evidence_type": "legislative_declaration",
-        "confidence": "high_for_declaration_and_reported_scale",
-        "validity": "current_participation_and_program_status_to_recheck",
-        "limits": "La declaración no confirma matrícula actual ni continuidad del taller."
-      },
-      {
-        "id": "TERR-022",
-        "topic": "economia_social_textil",
-        "claim": "En enero de 2025 se informó el fortalecimiento de la Red Neuquina de Mujeres Costureras, integrada por mujeres de San Patricio del Chañar, Pilo Lil y Villa Traful.",
-        "source_id": "neuquen_red_costureras_2025",
-        "source_date": "2025-01-22",
-        "evidence_type": "provincial_official_news",
-        "confidence": "high_for_reported_network",
-        "validity": "current_activity_to_recheck",
-        "limits": "No asumir que la red mantiene la misma integración o volumen de actividad."
-      },
-      {
-        "id": "TERR-023",
-        "topic": "produccion_alimentos",
-        "claim": "Fungus Fresh, emprendimiento local dedicado al cultivo de gírgolas, fue visitado por la Subsecretaría de Turismo provincial en abril de 2025 como parte de la cadena de valor turística.",
-        "source_id": "neuquen_fungus_fresh_2025",
-        "source_date": "2025-04-07",
-        "evidence_type": "provincial_official_news",
-        "confidence": "high_for_reported_visit_and_activity",
-        "validity": "current_operation_to_recheck",
-        "limits": "La visita institucional no informa volúmenes, ventas ni necesidades de software."
-      },
-      {
-        "id": "TERR-024",
-        "topic": "parque_industrial",
-        "claim": "En enero de 2026 se informó la firma de un convenio urbanístico para impulsar un Parque Industrial Verde de aproximadamente 400 hectáreas, con inversión privada y 10% de parcelas útiles para el municipio.",
-        "source_id": "noticia_parque_verde_2026",
-        "source_date": "2026-01-19",
-        "evidence_type": "regional_journalism",
-        "confidence": "medium_high_for_reported_agreement",
-        "validity": "approval_and_execution_not_confirmed",
-        "limits": "La nota indica que debía tratarlo el Concejo Deliberante; al 1 de diciembre de 2026 el proyecto seguía descrito como desarrollo. No afirmar que está aprobado o construido."
-      },
-      {
-        "id": "TERR-025",
-        "topic": "parque_industrial",
-        "claim": "En entrevista del 1 de diciembre de 2026, el intendente describió el Parque Industrial Verde de 400 hectáreas como un desarrollo privado, con participación municipal en un fideicomiso y orientado también a facilitar la radicación de pymes.",
-        "source_id": "rionegro_parque_verde_2026",
-        "source_date": "2026-12-01",
-        "evidence_type": "interview_with_municipal_authority",
-        "confidence": "medium_high_for_reported_statement",
-        "validity": "administrative_documents_and_approval_to_verify",
-        "limits": "Es una entrevista periodística, no reemplaza ordenanza, convenio completo, mensura ni expediente."
       }
     ],
     "research_gaps": [
@@ -915,9 +608,7 @@
       "Inventario institucional actual: nombre, servicio público, ubicación pública, canal oficial y fecha de validación.",
       "Conectividad móvil e internet por zona: fuentes oficiales más mediciones de campo, sin inferir cobertura desde mapas comerciales.",
       "Transporte público y privado: recorridos, horarios, frecuencia, accesibilidad y fecha de verificación.",
-      "Estado real a diciembre de 2026 de sala de alimentos, red de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo.",
-      "Procesos y herramientas que usan productores, comercios, prestadores e instituciones; requieren entrevistas voluntarias.",
-      "Auditoría de SANPI y de los canales digitales municipales para delimitar brechas sin duplicación."
+      "Estado real a diciembre de 2026 de sala de alimentos, red de gas, cloacas, EPET 26, Centro de Día y Centro Deportivo."
     ]
   },
   "local_efemerides": {
@@ -960,152 +651,92 @@
       {
         "id": "INS-001",
         "name": "Municipalidad de San Patricio del Chañar",
-        "sector": "gobierno_local",
-        "status": "verify_current"
+        "sector": "gobierno_local"
       },
       {
         "id": "INS-002",
         "name": "Hospital local",
-        "sector": "salud",
-        "status": "verify_current"
+        "sector": "salud"
       },
       {
         "id": "INS-003",
         "name": "Centro de Salud Picada 19",
-        "sector": "salud",
-        "status": "verify_current"
+        "sector": "salud"
       },
       {
         "id": "INS-004",
         "name": "Comisaría 13",
-        "sector": "seguridad",
-        "status": "verify_current"
+        "sector": "seguridad"
       },
       {
         "id": "INS-005",
         "name": "Juzgado de Paz",
-        "sector": "justicia",
-        "status": "verify_current"
+        "sector": "justicia"
       },
       {
         "id": "INS-006",
         "name": "Registro Civil",
-        "sector": "servicios_publicos",
-        "status": "verify_current"
+        "sector": "servicios_publicos"
       },
       {
         "id": "INS-007",
         "name": "Escuela Primaria 342",
-        "sector": "educacion",
-        "status": "verify_current"
+        "sector": "educacion"
       },
       {
         "id": "INS-008",
         "name": "Escuela Primaria 191",
-        "sector": "educacion",
-        "status": "verify_current"
+        "sector": "educacion"
       },
       {
         "id": "INS-009",
         "name": "Escuela Primaria 273",
-        "sector": "educacion",
-        "status": "verify_current"
+        "sector": "educacion"
       },
       {
         "id": "INS-010",
         "name": "Jardín de Infantes 41",
-        "sector": "educacion",
-        "status": "verify_current"
+        "sector": "educacion"
       },
       {
         "id": "INS-011",
         "name": "CPEM 31",
-        "sector": "educacion",
-        "status": "verify_current"
+        "sector": "educacion"
       },
       {
         "id": "INS-012",
         "name": "Centro de Capacitación Agropecuaria",
-        "sector": "formacion_productiva",
-        "status": "verify_current"
+        "sector": "formacion_productiva"
       },
       {
         "id": "INS-013",
         "name": "CEF 10",
-        "sector": "deporte",
-        "status": "verify_current"
+        "sector": "deporte"
       },
       {
         "id": "INS-014",
         "name": "Unidad de Atención Familiar Los Amiguitos",
-        "sector": "desarrollo_comunitario",
-        "status": "verify_current"
+        "sector": "desarrollo_comunitario"
       },
       {
         "id": "INS-015",
         "name": "Banco Provincia del Neuquén",
-        "sector": "servicios_financieros",
-        "status": "verify_current"
+        "sector": "servicios_financieros"
       },
       {
         "id": "INS-016",
         "name": "EPEN",
-        "sector": "servicios_publicos",
-        "status": "verify_current"
+        "sector": "servicios_publicos"
       },
       {
         "id": "INS-017",
         "name": "Bomberos Voluntarios Central 31",
-        "sector": "emergencias",
-        "status": "verify_current"
+        "sector": "emergencias"
       },
       {
         "id": "INS-018",
         "name": "Consorcio de Riego y Drenaje",
-        "sector": "produccion_rural",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-019",
-        "name": "Cámara de Productores",
-        "sector": "produccion_rural",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-020",
-        "name": "Cámara de Comercio",
-        "sector": "comercio",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-021",
-        "name": "Biblioteca local",
-        "sector": "cultura_educacion",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-022",
-        "name": "Centro Cultural",
-        "sector": "cultura",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-023",
-        "name": "Centro de Día para Adultos Mayores",
-        "sector": "desarrollo_comunitario",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-024",
-        "name": "Cooperativa de Trabajo y Consumo El Chañar Limitada",
-        "sector": "economia_social",
-        "status": "verify_current"
-      },
-      {
-        "id": "INS-025",
-        "name": "Cooperativa de Trabajo Don Gaspar",
-        "sector": "economia_social",
-        "status": "verify_current"
+        "sector": "produccion_rural"
       }
     ],
     "warning": "Historical seed records must be reconfirmed before giving current phone numbers, hours, addresses or availability."
@@ -1182,81 +813,31 @@
         "id": "PROJ-001",
         "name": "Sala Comunitaria de Elaboración de Alimentos",
         "stage": "avance_reportado",
-        "progress_date": "2026-10-02",
-        "next_check": "Verificar avance y habilitación; identificar administración, turnos, cupos, certificaciones, trazabilidad y sistema operativo.",
-        "source_url": null
+        "progress_date": "2026-10-02"
       },
       {
         "id": "PROJ-002",
         "name": "Red de gas para 347 lotes",
         "stage": "financiada",
-        "progress_date": "2026-06-25",
-        "next_check": "Buscar licitación, adjudicación, acta de inicio, avance físico y conexiones efectivas.",
-        "source_url": null
+        "progress_date": "2026-06-25"
       },
       {
         "id": "PROJ-003",
         "name": "Red cloacal para 347 lotes",
         "stage": "licitada",
-        "progress_date": "2026-11-14",
-        "next_check": "Verificar apertura de ofertas prevista para 2026-12-16 y posteriores actos de adjudicación e inicio.",
-        "source_url": null
+        "progress_date": "2026-11-14"
       },
       {
         "id": "PROJ-004",
         "name": "Nuevo edificio EPET 26",
         "stage": "avance_reportado",
-        "progress_date": "2026-09-26",
-        "next_check": "Buscar actualización posterior, recepción de obra y fecha de traslado de la comunidad educativa.",
-        "source_url": null
+        "progress_date": "2026-09-26"
       },
       {
         "id": "PROJ-005",
         "name": "Centro de Día",
         "stage": "en_obra",
-        "progress_date": "2026-07-20",
-        "next_check": "Verificar estado de obra, apertura y modelo de gestión.",
-        "source_url": null
-      },
-      {
-        "id": "PROJ-006",
-        "name": "Centro Deportivo Comunitario",
-        "stage": "adjudicada",
-        "progress_date": "2026-10-09",
-        "next_check": "Verificar acta de inicio, cronograma y futuro responsable de gestión.",
-        "source_url": null
-      },
-      {
-        "id": "PROJ-007",
-        "name": "Cuartel Bomberos Voluntarios Central 31",
-        "stage": "inaugurada",
-        "progress_date": "2026-11-12",
-        "next_check": "Verificar canales públicos de contacto y servicio; no relevar vulnerabilidades operativas.",
-        "source_url": null
-      },
-      {
-        "id": "PROJ-008",
-        "name": "Edificio Escuela Primaria 364",
-        "stage": "inaugurada",
-        "progress_date": "2026-03-06",
-        "next_check": "Corregir fuente asociada y agregar una fuente específica de inauguración para seguimiento documental.",
-        "source_url": null
-      },
-      {
-        "id": "PROJ-009",
-        "name": "Aula de Robótica",
-        "stage": "listed_in_COPADE_instrument",
-        "progress_date": "2023",
-        "next_check": "Identificar organismo responsable, institución sede, si se ejecutó, equipamiento, continuidad y actividades actuales.",
-        "source_url": null
-      },
-      {
-        "id": "PROJ-010",
-        "name": "Parque Industrial Verde — convenio urbanístico privado",
-        "stage": "convenio_firmado_aprobacion_pendiente_de_confirmar",
-        "progress_date": "2026-12-01",
-        "next_check": "Obtener convenio completo, expediente, aprobación del Concejo Deliberante, mensura, fideicomiso, infraestructura y etapas de ejecución.",
-        "source_url": null
+        "progress_date": "2026-07-20"
       }
     ],
     "opportunities": [
@@ -1266,8 +847,6 @@
         "domain": "produccion_rural",
         "state": "validacion_pendiente",
         "priority_for_research": "alta",
-        "confidence": "media",
-        "problem_statement": "Todavía no hay un problema operativo específico demostrado. Investigar si productores y emprendedores necesitan coordinar disponibilidad, pedidos, turnos de elaboración, acopio, entregas o trazabilidad en procesos que hoy llevan de manera fragmentada.",
         "next_step": "Entrevistar a productores y al equipo responsable de la sala; mapear el proceso desde la solicitud de turno hasta la comercialización."
       },
       {
@@ -1276,8 +855,6 @@
         "domain": "infraestructura",
         "state": "validacion_pendiente",
         "priority_for_research": "media",
-        "confidence": "media",
-        "problem_statement": "Hay anuncios públicos de obras con etapas distintas. Investigar si vecinos, proveedores o instituciones tienen dificultad para encontrar información oficial consolidada y actualizada sobre estado, organismo responsable, plazos y próximos hitos.",
         "next_step": "Armar una cronología documental separando ZEIS 1, ZEIS 2, asfalto del sector industrial y Parque Industrial Verde de 2026; verificar actos administrativos y estado actual."
       },
       {
@@ -1286,8 +863,6 @@
         "domain": "servicios_territoriales",
         "state": "validacion_pendiente",
         "priority_for_research": "media",
-        "confidence": "media",
-        "problem_statement": "Investigar si la información pública de servicios, instituciones, ubicaciones, horarios y canales de contacto está dispersa, desactualizada o es difícil de encontrar, especialmente en zonas rurales y para personas con baja alfabetización digital.",
         "next_step": "Auditar el portal municipal y SANPI; actualizar una muestra de 15 fichas institucionales con canales públicos."
       },
       {
@@ -1296,8 +871,6 @@
         "domain": "turismo_cultura",
         "state": "hipotesis",
         "priority_for_research": "media",
-        "confidence": "baja",
-        "problem_statement": "Investigar si visitantes y residentes no encuentran información integrada y vigente de experiencias, horarios, condiciones de acceso, contacto y agenda local.",
         "next_step": "Auditar 20 fichas/canales existentes y entrevistar a 5 prestadores."
       },
       {
@@ -1306,39 +879,7 @@
         "domain": "deporte_cultura",
         "state": "hipotesis",
         "priority_for_research": "baja",
-        "confidence": "baja",
-        "problem_statement": "Cuando el nuevo Centro Deportivo Comunitario esté operativo, investigar si su agenda, disponibilidad, inscripción o comunicación requieren herramientas digitales simples.",
         "next_step": "Esperar definición del modelo de gestión y mapear el proceso de asignación de espacios."
-      },
-      {
-        "id": "OP-006",
-        "title": "Complementos de accesibilidad e información alrededor de SANPI",
-        "domain": "servicios_digitales",
-        "state": "validacion_pendiente",
-        "priority_for_research": "media",
-        "confidence": "media",
-        "problem_statement": "Auditar si quedan necesidades de acceso, comprensión, seguimiento o canales alternativos no cubiertos por SANPI. No construir un segundo chatbot.",
-        "next_step": "Relevar capacidades públicas documentadas de SANPI y hacer pruebas de experiencia con usuarios voluntarios."
-      },
-      {
-        "id": "OP-007",
-        "title": "Tecnología educativa, robótica y formación digital local",
-        "domain": "educacion_tecnica",
-        "state": "validacion_pendiente",
-        "priority_for_research": "media",
-        "confidence": "baja",
-        "problem_statement": "Investigar continuidad, alcance y necesidades de formación tecnológica local, empezando por verificar el antecedente de Aula de Robótica registrado por COPADE en 2023. No asumir que falta una solución ni crear otra iniciativa paralela.",
-        "next_step": "Verificar el antecedente de Aula de Robótica, relevar la oferta del Campo Educativo Municipal y mapear programas formativos existentes antes de proponer software."
-      },
-      {
-        "id": "OP-008",
-        "title": "Gestión operativa para microempresas y proveedores locales",
-        "domain": "servicios_a_empresas",
-        "state": "validacion_pendiente",
-        "priority_for_research": "alta",
-        "confidence": "media_para_existencia_de_actores_baja_para_brecha",
-        "problem_statement": "Investigar si pequeñas empresas y prestadores que trabajan para otras empresas locales tienen dificultades concretas para administrar cotizaciones, órdenes de trabajo, pedidos, capacidad, stock, entregas y cobros. Hay señales de actividad textil y de lavaderos, pero no evidencia suficiente de una brecha digital.",
-        "next_step": "Entrevistar a 3–5 negocios de distintos rubros y dibujar un flujo real de pedido a cobro; medir frecuencia y costo de errores sin recopilar información personal."
       }
     ],
     "rule": "A project announcement is not proof of completion. An opportunity hypothesis is not demonstrated demand."
@@ -1441,54 +982,6 @@
         "status": "reported",
         "confidence": "alta_para_contexto_regional",
         "note": "Dato regional, no municipal; variable censal sobre disponibilidad de dispositivo."
-      },
-      {
-        "id": "IND-009",
-        "name": "Matrícula de secundaria técnica",
-        "value": 2201,
-        "unit": "estudiantes",
-        "year": 2024,
-        "geography": "Región Vaca Muerta",
-        "source_id": "copade_vaca_muerta_2025",
-        "status": "reported",
-        "confidence": "alta_para_contexto_regional",
-        "note": "Suma regional de unidades de servicio; no corresponde exclusivamente a EPET 26 ni a Chañar."
-      },
-      {
-        "id": "IND-010",
-        "name": "Matrícula EPET 26",
-        "value": 262,
-        "unit": "estudiantes",
-        "year": 2026,
-        "geography": "EPET 26, San Patricio del Chañar",
-        "source_id": "noticia_epet26_matricula",
-        "status": "reported",
-        "confidence": "alta_para_fecha_de_publicacion",
-        "note": "Comunicado provincial de junio de 2026. Revalidar para cifras actuales."
-      },
-      {
-        "id": "IND-011",
-        "name": "Familias productoras de la Chacra Municipal",
-        "value": 40,
-        "unit": "familias",
-        "year": null,
-        "geography": "Chacra Municipal Valles del Chañar",
-        "source_id": "municipio_nuestra",
-        "status": "reported_on_current_municipal_page",
-        "confidence": "media_alta",
-        "note": "Descripción publicada por el municipio; confirmar padrón activo y alcance."
-      },
-      {
-        "id": "IND-012",
-        "name": "Invernaderos en Chacra Municipal",
-        "value": 27,
-        "unit": "invernaderos",
-        "year": null,
-        "geography": "Chacra Municipal Valles del Chañar",
-        "source_id": "municipio_nuestra",
-        "status": "reported_on_current_municipal_page",
-        "confidence": "media_alta",
-        "note": "Descripción publicada por el municipio; confirmar estado operativo."
       }
     ],
     "rule": "Always state year, statistical universe, geography and methodology. Regional figures are not municipal estimates."
@@ -1690,123 +1183,6 @@
       "type": "institucional_o_tecnico",
       "topics": "normativa",
       "use": "Actos administrativos, decretos, licitaciones, adjudicaciones y normativa.",
-      "coverage": null
-    },
-    {
-      "id": "undrr",
-      "name": "UNDRR · reducción del riesgo de desastres",
-      "url": "https://www.undrr.org/",
-      "type": "institucional_o_tecnico",
-      "topics": "marco_riesgo",
-      "use": "Marco de Sendai, alertas tempranas multiamenaza y acción anticipatoria.",
-      "coverage": null
-    },
-    {
-      "id": "fema_eoc",
-      "name": "FEMA · guía de centros de operaciones de emergencia",
-      "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf",
-      "type": "institucional_o_tecnico",
-      "topics": "operaciones",
-      "use": "Guía all-hazards para coordinación, información, recursos, comunicaciones, continuidad y escalabilidad.",
-      "coverage": null
-    },
-    {
-      "id": "who_eios",
-      "name": "OMS · Epidemic Intelligence from Open Sources (EIOS)",
-      "url": "https://www.who.int/initiatives/eios/eios-collaboration",
-      "type": "institucional_o_tecnico",
-      "topics": "inteligencia_emergente",
-      "use": "Ejemplo de vigilancia de fuentes abiertas, agrupamiento de noticias, anomalías y trazabilidad de evidencia.",
-      "coverage": null
-    },
-    {
-      "id": "pnnl_treads",
-      "name": "PNNL · TREADS",
-      "url": "https://www.pnnl.gov/projects/treads",
-      "type": "institucional_o_tecnico",
-      "topics": "inteligencia_emergente",
-      "use": "Arquitectura adaptable para detección de amenazas nuevas con datos heterogéneos y coordinación intersectorial.",
-      "coverage": null
-    },
-    {
-      "id": "gdacs",
-      "name": "GDACS · Global Disaster Alert and Coordination System",
-      "url": "https://www.gdacs.org/",
-      "type": "institucional_o_tecnico",
-      "topics": "desastres_globales",
-      "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional.",
-      "coverage": null
-    },
-    {
-      "id": "epen",
-      "name": "EPEN · Ente Provincial de Energía del Neuquén",
-      "url": "https://www.epen.gov.ar/",
-      "type": "institucional",
-      "topics": "servicios_criticos",
-      "use": "Información institucional, avisos de cortes programados, mantenimiento, generación y electrificación rural.",
-      "coverage": null
-    },
-    {
-      "id": "epas",
-      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
-      "url": "https://www.epas.gov.ar/",
-      "type": "institucional",
-      "topics": "servicios_criticos",
-      "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad.",
-      "coverage": null
-    },
-    {
-      "id": "vialidad_nqn_estado",
-      "name": "Vialidad Provincial Neuquén · Estado de rutas",
-      "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
-      "type": "official_operational",
-      "topics": "rutas",
-      "use": "Parte de estado vial provincial. Comprobar fecha/hora, ruta, progresiva y tramo; si el recurso no responde, informar que no pudo verificarse.",
-      "coverage": null
-    },
-    {
-      "id": "vialidad_nqn_portal",
-      "name": "Dirección Provincial de Vialidad de Neuquén",
-      "url": "https://www.dpvneuquen.gov.ar/",
-      "type": "official_institutional",
-      "topics": "rutas_obras",
-      "use": "Comunicados, obras, mantenimiento, permisos y acceso al parte de rutas.",
-      "coverage": null
-    },
-    {
-      "id": "vialidad_nacional_rutas",
-      "name": "Vialidad Nacional · estado de rutas",
-      "url": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
-      "type": "official_institutional",
-      "topics": "rutas_nacionales",
-      "use": "Información nacional de rutas y red vial; usar cuando la consulta incluya corredores nacionales.",
-      "coverage": null
-    },
-    {
-      "id": "epas_servicios",
-      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
-      "url": "https://www.epas.gov.ar/",
-      "type": "official_institutional",
-      "topics": "agua_saneamiento",
-      "use": "Información institucional, trámites y canales de atención de agua y saneamiento.",
-      "coverage": null
-    },
-    {
-      "id": "epen_servicios",
-      "name": "EPEN · Ente Provincial de Energía del Neuquén",
-      "url": "https://www.epen.gov.ar/",
-      "type": "official_institutional",
-      "topics": "energia",
-      "use": "Guardias, interrupciones, avisos, oficina virtual y canales de atención eléctrica.",
-      "coverage": null
-    },
-    {
-      "id": "neuquen_informa",
-      "name": "Neuquén Informa · noticias oficiales provinciales",
-      "url": "https://www.neuqueninforma.gob.ar/",
-      "type": "official_press",
-      "topics": "noticias_oficiales",
-      "use": "Comunicados y noticias del Gobierno provincial, obras, servicios, salud, producción, cultura y turismo.",
       "coverage": null
     }
   ],
