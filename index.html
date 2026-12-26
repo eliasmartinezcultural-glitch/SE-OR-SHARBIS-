@@ -3,56 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07121d">
+  <meta name="theme-color" content="#05070d">
   <meta name="description" content="SEÑOR SHARBIS. Asistente conversacional de inteligencia territorial.">
-  <title>SEÑOR SHARBIS · Asistente</title>
+  <title>SEÑOR SHARBIS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="sharbis-home.css">
-  <script src="sharbis-home.js" defer></script>
+  <script type="module" src="sharbis-home.js"></script>
 </head>
 <body>
-  <div class="home-atmosphere atmosphere-one"></div><div class="home-atmosphere atmosphere-two"></div><div class="interface-grid" aria-hidden="true"></div><div class="edge-frame" aria-hidden="true"><span>SHARBIS / CORE 01</span><span>NEURAL INTERFACE · ONLINE READY</span></div>
-  <header class="home-top">
-    <a class="wordmark" href="./" aria-label="SEÑOR SHARBIS, inicio"><span class="wordmark-symbol"><i></i><i></i><i></i></span><span>SEÑOR <b>SHARBIS</b></span></a>
-    <div class="top-meta"><span class="system-led"></span><span id="system-label">NÚCLEO INICIALIZANDO</span><span class="top-divider"></span><span id="local-clock">--:--</span></div>
-  </header>
-  <main class="home-layout">
-    <section class="identity-panel">
-      <div class="eyebrow"><span></span> SISTEMA DE INTELIGENCIA PERSONAL <i>///</i> NEUQUÉN · AR</div>
-      <h1>Tu entorno.<br><em>Bajo control.</em></h1>
-      <p class="intro">Soy SHARBIS. Tu interfaz de inteligencia. Escucho, investigo y organizo información para ayudarte a comprender lo que sucede. Territorio prioritario: San Patricio del Chañar y la región.</p>
-      <div class="presence">
-        <div class="presence-orb" aria-hidden="true"><div class="orb-core"></div><div class="orb-ring ring-a"></div><div class="orb-ring ring-b"></div><div class="orb-scan"></div><span class="orb-mark">SH</span></div>
-        <div class="presence-copy"><span class="presence-kicker">NÚCLEO DE CONCIENCIA · AGENTE</span><strong id="agent-state">Preparando conversación</strong><small id="agent-detail">Conectando la interfaz segura de ElevenLabs.</small></div>
+  <main class="sharbis-home">
+    <header class="minimal-top">
+      <a class="wordmark" href="./" aria-label="SEÑOR SHARBIS">SHARBIS<span>·</span></a>
+      <span class="system-state"><i></i><span id="connection-state">SISTEMA LISTO</span></span>
+    </header>
+
+    <section class="presence" aria-label="Asistente SEÑOR SHARBIS">
+      <div class="orb-halo" aria-hidden="true"></div>
+      <button class="orb-button" id="orb-button" type="button" aria-label="Iniciar conversación con SHARBIS">
+        <span class="orb-surface"><i class="orb-light"></i><i class="orb-reflection"></i><i class="orb-ripple ripple-one"></i><i class="orb-ripple ripple-two"></i></span>
+      </button>
+      <div class="agent-copy">
+        <h1>SEÑOR SHARBIS</h1>
+        <p id="agent-state" aria-live="polite">SHARBIS ESTÁ EN ESPERA</p>
+        <small id="agent-detail">Tu asistente personal.</small>
       </div>
-      <div class="start-area">
-        <button class="start-button" id="start-conversation" type="button" disabled><span class="start-icon">◉</span><span><b id="start-label">Preparando SHARBIS</b><small>Conversación por voz</small></span><span class="start-arrow">↗</span></button>
-        <p class="permission-note" id="permission-note">El micrófono se activa únicamente con tu autorización.</p>
-        <div class="wake-module"><div class="wake-heading"><span class="wake-pulse" id="wake-pulse"></span><div><b>ACTIVACIÓN POR VOZ</b><small id="wake-state">PALABRA CLAVE DESACTIVADA</small></div><span class="wake-tag">WAKE WORD</span></div><button class="wake-toggle" id="wake-toggle" type="button"><span class="wake-mic">⌁</span><span id="wake-label">Activar «Hola Llarbis»</span><span class="wake-switch"><i></i></span></button><p class="wake-privacy" id="wake-privacy">Al activarla, el navegador escucha la frase de activación. El reconocimiento puede procesar audio mediante un servicio externo, según el navegador. Podés apagarlo cuando quieras.</p></div>
-      </div>
-      <div class="suggestions">
-        <span class="suggestions-label">PODÉS PREGUNTARLE</span>
-        <div class="suggestion-list">
-          <span>¿Cómo está el tiempo?</span><span>¿Qué noticias hay?</span><span>¿Qué pasa en la Ruta 7?</span><span>¿Qué se recuerda hoy?</span>
-        </div>
-      </div>
-      <div class="home-links">
-        <a href="observatorio.html"><span class="link-icon">⌖</span><span><b>Observatorio territorial</b><small>Datos, mapas, fuentes y registros</small></span><span class="link-arrow">↗</span></a>
-        <a href="https://github.com/eliasmartinezcultural-glitch/SE-OR-SHARBIS-/blob/main/docs/identidad-sonora-y-prompt-sharbis.md" target="_blank" rel="noopener"><span class="link-icon">♫</span><span><b>Identidad del agente</b><small>Diseño de voz y personalidad</small></span><span class="link-arrow">↗</span></a>
-      </div>
+      <span class="orb-hint" id="orb-hint">TOCÁ PARA HABLAR</span>
+      <button class="end-button" id="end-button" type="button">FINALIZAR CONVERSACIÓN</button>
     </section>
-    <section class="conversation-panel" aria-label="Espacio de conversación con SEÑOR SHARBIS">
-      <div class="conversation-head"><div><span class="live-dot"></span><div><strong>CANAL NEURAL · ENLACE DE VOZ</strong><small>SEÑOR SHARBIS · VOZ Y TEXTO SEGÚN CONFIGURACIÓN</small></div></div><span class="secure-label">ENLACE CIFRADO · AGENTE</span></div>
-      <div class="widget-stage" id="widget-stage">
-        <div class="stage-loading" id="stage-loading"><div class="loader-orbit"><i></i></div><strong>Preparando el espacio de conversación</strong><small>La primera carga puede demorar unos segundos.</small></div>
-        <elevenlabs-convai id="sharbis-agent" agent-id="agent_2801mat4w7ayf9cv0fgeyya18b61" layout="page" variant="expanded" dismissible="false" start-call-text="Iniciar conversación" end-call-text="Finalizar conversación" listening-text="Te escucho" speaking-text="SHARBIS está respondiendo" expand-text="Abrir conversación" avatar-orb-color-1="#8bc8b3" avatar-orb-color-2="#d5c18e" override-language="es"></elevenlabs-convai>
-      </div>
-      <div class="conversation-foot"><span id="connection-state">INICIALIZANDO CANAL DE VOZ</span><span>PRIVACIDAD · CONTROL LOCAL</span></div>
-    </section>
+
+    <footer class="minimal-bottom">
+      <button class="wake-toggle" id="wake-toggle" type="button"><i id="wake-indicator"></i><span id="wake-label">ACTIVAR «HOLA LLARBIS»</span></button>
+      <a class="observatory-link" href="observatorio.html">OBSERVATORIO TERRITORIAL <span>↗</span></a>
+    </footer>
   </main>
-  <footer class="home-footer"><span>SHARBIS <i>·</i> INTELLIGENCE INTERFACE</span><span>CORE SYSTEM · SAN PATRICIO DEL CHAÑAR</span></footer>
-  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+  <script>
+    // The public page intentionally contains no API credentials.
+  </script>
 </body>
 </html>
