@@ -12,6 +12,7 @@ on:
       - 'data/observaciones.json'
       - 'data/territorio-fuentes.json'
       - 'tests/test_geointeligencia.py'
+      - 'tests/test_agent_context.py'
       - 'territorio-tablero.js'
       - 'geointeligencia.js'
       - 'index.html'
