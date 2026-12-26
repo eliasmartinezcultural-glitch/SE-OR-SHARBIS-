@@ -4,6 +4,11 @@
 La página raíz del sitio es la casa del agente conversacional. El observatorio queda preservado como espacio secundario en `observatorio.html`. La entrada prioriza presencia, conversación y acceso directo a voz; no presenta un dashboard como pantalla inicial.
 
 ## Experiencia
+- La identidad visual usa una interfaz futurista tipo HUD: retícula, núcleo luminoso, paneles translúcidos, estados y microanimaciones.
+- El módulo de palabra clave permite activar la escucha opcional diciendo «Hola Llarbis» (también reconoce las variantes «Hola Sharbis» y «Hola Jarvis»). Se habilita solo después de que la persona pulsa el control y concede permiso al micrófono.
+- Al detectar la frase, el reconocimiento se detiene antes de intentar iniciar ElevenLabs, para liberar el micrófono. Si el navegador no admite la API o el inicio automático no prospera, el botón manual sigue disponible.
+- La escucha por palabra clave se pausa durante la conversación y puede reanudarse al finalizarla. Se apaga desde el mismo control.
+- En algunos navegadores el reconocimiento se procesa en un servicio remoto; la interfaz informa este límite. No se presenta como reconocimiento local ni universal.
 - La interfaz principal se organiza alrededor del agente y su canal de conversación.
 - El widget oficial de ElevenLabs utiliza `layout="page"` para ocupar el espacio principal, en lugar de quedar como lanzador flotante.
 - El botón propio «Iniciar conversación» llama al método documentado `startConversation()` desde una interacción real del usuario.
