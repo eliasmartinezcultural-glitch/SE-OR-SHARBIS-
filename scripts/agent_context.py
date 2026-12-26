@@ -202,7 +202,7 @@ def main():
         "local_news_discovery": {
             "status": "discovery_only_not_verified",
             "registry_updated_at": obs.get("updated_at"),
-            "items": recent_news[:30],
+            "items": recent_news[:6],
             "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed.",
         },
         "emerging_signals_for_human_review": {
