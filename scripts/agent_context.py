@@ -62,6 +62,8 @@ def main():
     now = datetime.now(timezone.utc)
     geo = load("geointeligencia.json")
     routes = load("rutas-neuquen.json")
+    local_territory = load("territorio.json")
+    efemerides = load("efemerides.json")
     obs = load("observaciones.json")
     review = load("observaciones-por-verificar.json")
     events = load("eventos-emergentes.json")
@@ -214,6 +216,23 @@ def main():
             "record_count": len(territory.get("records", [])),
             "records": [{k: r.get(k) for k in ("id", "category", "variable", "source", "url", "coverage", "status", "caveat")} for r in territory.get("records", [])[:12]],
         },
+        "local_knowledge": {
+            "territory": local_territory.get("territory"),
+            "facts": [{
+                "id": fact.get("id"), "topic": fact.get("topic"),
+                "claim": str(fact.get("claim") or "")[:320],
+                "source_id": fact.get("source_id"), "source_date": fact.get("source_date"),
+                "evidence_type": fact.get("evidence_type"), "confidence": fact.get("confidence"),
+                "validity": fact.get("validity"), "limits": str(fact.get("limits") or "")[:220]
+            } for fact in local_territory.get("facts", [])[:25]],
+            "research_gaps": local_territory.get("research_gaps", [])[:12]
+        },
+        "local_efemerides": {
+            "territory": efemerides.get("territory"),
+            "method": efemerides.get("method"),
+            "items": efemerides.get("items", []),
+            "sources_note": efemerides.get("sources_note")
+        },
         "institutional_references": {
             "as_of": institutions.get("as_of"),
             "status": institutions.get("status"),
@@ -252,6 +271,7 @@ def main():
             "When evidence is incomplete, ask one precise question or state what remains unverified.",
             "A detected satellite thermal anomaly is not automatically a confirmed fire.",
             "No political-party campaigning, police blotter or sensational incident reporting.",
+            "For local anniversaries and historical dates, use local_efemerides and local_knowledge. State the source and distinguish a published historical account from the original legal instrument.",
         ],
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
