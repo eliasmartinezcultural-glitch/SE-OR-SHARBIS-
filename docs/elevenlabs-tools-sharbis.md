@@ -63,6 +63,39 @@ Crear una tercera herramienta Webhook:
 
 Esta herramienta solo debe activarse después de comprobar que el JSON existe y devuelve datos. El parte de DPV tiene su propia fecha de emisión; la hora de sincronización del archivo no reemplaza la fecha del parte.
 
+## Herramienta 4 · Búsqueda web viva con fuentes
+La consulta de rutas DPV desde el recolector público puede fallar por tiempo de respuesta. Para no depender de un único portal, se recomienda sumar una búsqueda web de fuentes en ElevenLabs mediante la integración oficial de **Perplexity**.
+
+La integración de ElevenLabs ofrece herramientas `Ask` y `Search`. Para SHARBIS, priorizar `Search`, porque devuelve páginas, enlaces y extractos para que el agente pueda contrastar la fuente original.
+
+### Configuración
+1. En ElevenLabs → Integrations, agregar **Perplexity**.
+2. Crear una clave en el panel de API de Perplexity.
+3. Cargarla como secreto en la integración de ElevenLabs. Nunca copiarla al repositorio ni al JavaScript de SHARBIS.
+4. Activar la herramienta Search para el agente.
+5. Configurar búsqueda web y limitar dominios preferidos cuando la consulta sea institucional.
+
+Dominios prioritarios sugeridos:
+- `smn.gob.ar`
+- `w2.dpvneuquen.gov.ar` y `dpvneuquen.gov.ar`
+- `aic.gob.ar`
+- `neuqueninforma.gob.ar`
+- `epen.gov.ar` y `epas.gov.ar`
+- `argentina.gob.ar`
+- `conae.gov.ar`, `ign.gob.ar`
+- `indec.gob.ar`, `estadisticaneuquen.gob.ar`
+- `inta.gob.ar`, `senasa.gob.ar`
+
+La integración requiere una cuenta y una clave de API de Perplexity; su uso se factura según el consumo. Configurar límites de gasto antes de habilitarla.
+
+### Regla de uso para el agente
+- Usar búsqueda web cuando el snapshot esté vencido, no tenga el dato o una pregunta requiera información publicada después de su generación.
+- Para clima y alertas, buscar primero en SMN; para rutas, en DPV; para ríos, en AIC/INA; para energía, EPEN; para agua y saneamiento, EPAS.
+- Priorizar páginas del organismo responsable. Los medios regionales sirven como segunda fuente, no como sustituto de un parte operativo.
+- Buscar con fecha reciente y localidad/tramo concreto. No usar resultados de otras localidades como si fueran de Chañar.
+- Devolver la fuente y fecha en la respuesta oral. Si no aparece una fuente oficial vigente, decir que no se pudo confirmar.
+- No presentar el resumen de Perplexity como documento oficial: abrir y atribuir la página original cuando sea posible.
+
 ## Fuentes prioritarias por consulta
 
 | Consulta | Fuente primaria | Complemento | Regla |
@@ -91,7 +124,7 @@ Agregar estas reglas al prompt del agente de ElevenLabs:
 >
 > Cuando pregunten por el clima actual o pronóstico, llamá a get_charnar_weather_model. Si hay una observación SMN reciente en el briefing, diferenciá ambas: SMN es observación de estación; Open-Meteo es modelo. Para alertas meteorológicas, la referencia competente es el SMN: nunca inventes niveles, áreas o vigencias.
 >
-> No afirmes que consultaste una fuente si no llamaste la herramienta o no tenés una marca temporal válida. No conviertas la ausencia de datos en normalidad. Si una fuente falla, decilo claramente.
+> No afirmes que consultaste una fuente si no llamaste la herramienta o no tenés una marca temporal válida. Si el snapshot no alcanza o está vencido, usá Search para localizar una publicación reciente del organismo competente. No conviertas la ausencia de datos en normalidad. Si una fuente falla, decilo claramente.
 >
 > Separá hechos observados, pronósticos, alertas oficiales, noticias, hipótesis y opiniones. En cada dato actual indicá fuente, hora/fecha y alcance geográfico. No confundas provincia, departamento, localidad, ejido municipal, barrios ni estaciones cercanas.
 >
