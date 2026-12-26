@@ -941,438 +941,284 @@
   },
   "source_catalogue": [
     {
+      "id": "portal_datos_nqn",
+      "name": "Portal de Datos Abiertos de Neuquén",
+      "url": "https://portaldatosabiertos.neuquen.gov.ar/dataset",
+      "type": "institucional_o_tecnico",
+      "topics": "datos_abiertos",
+      "use": "Datos sociales, obras, residuos, efluentes, espacios deportivos y culturales, población, instrumentos territoriales."
+    },
+    {
+      "id": "optic_sigges",
+      "name": "SiGGeS · geovisualización provincial OPTIC",
+      "url": "https://optic.neuquen.gov.ar/sigges/",
+      "type": "institucional_o_tecnico",
+      "topics": "geoespacial",
+      "use": "Capas WMS/WFS de infraestructura, límites, usos del suelo, recursos y servicios. Interoperabilidad provincial."
+    },
+    {
+      "id": "aic_hidromet",
+      "name": "Autoridad Interjurisdiccional de Cuencas · AIC",
+      "url": "https://www.aic.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "hidrometeorologia",
+      "use": "Pronósticos, estaciones hidrometeorológicas, variables de viento, precipitación y niveles de ríos. Verificar estación y distancia al territorio."
+    },
+    {
+      "id": "smn_alertas",
+      "name": "Servicio Meteorológico Nacional · alertas",
+      "url": "https://www.smn.gob.ar/alertas",
+      "type": "institucional_o_tecnico",
+      "topics": "meteorologia",
+      "use": "Alertas y avisos oficiales. Consultar vigencia, área, nivel y hora de actualización."
+    },
+    {
+      "id": "smn_api",
+      "name": "SMN · servicio de datos meteorológicos",
+      "url": "https://ws.smn.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "meteorologia_api",
+      "use": "Endpoint público de datos meteorológicos; validar esquema, estaciones cercanas, términos y disponibilidad antes de automatizar."
+    },
+    {
+      "id": "siname",
+      "name": "SINAME · Sistema Nacional de Alerta y Monitoreo de Emergencias",
+      "url": "https://www.argentina.gob.ar/sinagir/siname",
+      "type": "institucional_o_tecnico",
+      "topics": "emergencias",
+      "use": "Descripción oficial del monitoreo multi amenaza. El acceso operativo puede estar reservado a organismos; no asumir que el tablero es público."
+    },
+    {
+      "id": "afe_sinagir",
+      "name": "Agencia Federal de Emergencias / SINAGIR",
+      "url": "https://www.argentina.gob.ar/seguridad/emergencias",
+      "type": "institucional_o_tecnico",
+      "topics": "emergencias",
+      "use": "Coordinación nacional, prevención, respuesta, recuperación y articulación federal."
+    },
+    {
+      "id": "snmf",
+      "name": "Servicio Nacional de Manejo del Fuego",
+      "url": "https://www.argentina.gob.ar/servicio-nacional-de-manejo-del-fuego",
+      "type": "institucional_o_tecnico",
+      "topics": "incendios",
+      "use": "Reportes, pronósticos, alertas, coordinación federal y capacitación."
+    },
+    {
+      "id": "snmf_peligro",
+      "name": "Mapa y evaluación de peligro de incendios",
+      "url": "https://www.argentina.gob.ar/seguridad/servicio-nacional-de-manejo-del-fuego/evaluacion-de-peligro-y-alerta-temprana",
+      "type": "institucional_o_tecnico",
+      "topics": "incendios",
+      "use": "Peligro meteorológico y factores de combustible/topografía. No es confirmación de incendio activo."
+    },
+    {
+      "id": "conae_focos",
+      "name": "CONAE · consultas de focos de calor",
+      "url": "https://catalogos5.conae.gov.ar/catalogofocos/",
+      "type": "institucional_o_tecnico",
+      "topics": "incendios_satellite",
+      "use": "Consulta de focos y áreas quemadas, con filtros geográficos y descarga. Foco de calor no equivale automáticamente a incendio."
+    },
+    {
+      "id": "conae_geo",
+      "name": "CONAE · Geoportal y visores de emergencias",
+      "url": "https://geoportal.conae.gov.ar/mapstore/",
+      "type": "institucional_o_tecnico",
+      "topics": "satelital",
+      "use": "Visores de focos de calor, activaciones de emergencias e imágenes satelitales."
+    },
+    {
+      "id": "nasa_firms",
+      "name": "NASA FIRMS · Fire Information for Resource Management System",
+      "url": "https://firms.modaps.eosdis.nasa.gov/",
+      "type": "institucional_o_tecnico",
+      "topics": "incendios_satellite",
+      "use": "Detecciones satelitales globales. Considerar resolución, latencia, confianza y falsas detecciones; requiere análisis contextual."
+    },
+    {
+      "id": "dpv_estado_rutas",
+      "name": "Dirección Provincial de Vialidad · estado de rutas",
+      "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+      "type": "institucional_o_tecnico",
+      "topics": "transporte",
+      "use": "Parte diario con descargas PDF/XML/CSV y API REST. Verificar hora del último parte y tramo concreto."
+    },
+    {
+      "id": "ina_hidrologia",
+      "name": "Instituto Nacional del Agua · SIyAH",
+      "url": "https://alerta.ina.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "hidrologia",
+      "use": "Catálogo y visor de información hidrológica. Los umbrales de alerta/evacuación los determinan autoridades locales."
+    },
+    {
+      "id": "indec_local",
+      "name": "INDEC · gobiernos locales y Censo 2022",
+      "url": "https://censo.gob.ar/index.php/gobiernos-locales/",
+      "type": "institucional_o_tecnico",
+      "topics": "demografia",
+      "use": "Población, hogares y viviendas. Usar denominadores correctos y desagregación territorial disponible."
+    },
+    {
+      "id": "estadistica_nqn",
+      "name": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "url": "https://www.estadisticaneuquen.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "estadistica",
+      "use": "Estadísticas provinciales y tableros; comprobar año, universo y metodología."
+    },
+    {
+      "id": "copade",
+      "name": "COPADE · planificación territorial",
+      "url": "https://www.copade.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "planificacion",
+      "use": "Instrumentos de planificación, perfiles regionales, cartografía y estudios territoriales."
+    },
+    {
+      "id": "inta",
+      "name": "INTA · investigación y extensión agropecuaria",
+      "url": "https://www.inta.gob.ar/",
+      "type": "institucional_o_tecnico",
+      "topics": "produccion_rural",
+      "use": "Agricultura, suelos, agua, heladas, sanidad vegetal, ganadería y asistencia técnica."
+    },
+    {
+      "id": "senasa",
+      "name": "SENASA · datos abiertos agropecuarios",
+      "url": "https://www.argentina.gob.ar/senasa/transparencia/datosabiertos",
+      "type": "institucional_o_tecnico",
+      "topics": "sanidad_agroalimentaria",
+      "use": "Datos estadísticos y geográficos de cadenas animal y vegetal, sanidad y vigilancia."
+    },
+    {
+      "id": "ops",
+      "name": "OPS/OMS · datos y estadísticas de salud",
+      "url": "https://www.paho.org/es/argentina/datos-estadisticas",
+      "type": "institucional_o_tecnico",
+      "topics": "salud_publica",
+      "use": "Indicadores sanitarios nacionales y regionales; no sustituye vigilancia epidemiológica jurisdiccional."
+    },
+    {
       "id": "municipio",
       "name": "Municipalidad de San Patricio del Chañar",
       "url": "https://www.sanpatricio.gob.ar/",
-      "type": "oficial",
-      "topics": [
-        "servicios",
-        "instituciones",
-        "obras",
-        "turismo"
-      ],
-      "use": ""
-    },
-    {
-      "id": "municipio_nuestra",
-      "name": "Nuestra ciudad",
-      "url": "https://sanpatricio.gob.ar/nuestra",
-      "type": "oficial",
-      "topics": [
-        "territorio",
-        "chacra_municipal",
-        "cultura",
-        "recreacion"
-      ],
-      "use": ""
-    },
-    {
-      "id": "municipio_turismo",
-      "name": "Qué hacer",
-      "url": "https://sanpatricio.gob.ar/quehacer",
-      "type": "oficial",
-      "topics": [
-        "turismo",
-        "bodegas",
-        "circuitos"
-      ],
-      "use": ""
-    },
-    {
-      "id": "economia_nqn",
-      "name": "Ficha municipal Ministerio de Economía",
-      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
-      "type": "oficial",
-      "topics": [
-        "economia",
-        "estadisticas",
-        "informes"
-      ],
-      "use": ""
-    },
-    {
-      "id": "informe_2026",
-      "name": "Informe municipal mayo 2026",
-      "url": "https://www.economianqn.gob.ar/contenido/file/12774",
-      "type": "oficial_pdf",
-      "topics": [
-        "economia",
-        "finanzas",
-        "estadisticas"
-      ],
-      "use": ""
-    },
-    {
-      "id": "plan_cfi",
-      "name": "Plan de Ordenamiento Territorial y Ambiental CFI/COPADE",
-      "url": "https://www.mininterior.gob.ar/planificacion/pdf/planes-loc/NEUQUEN/Plan-de-Ordenamiento-Territorial-Ambiental-para-las-localidades-A%C3%B1elo-San-Patricio-del-Cha%C3%B1ar-y-Sauzal-Bonito.pdf",
-      "type": "documento_tecnico",
-      "topics": [
-        "territorio",
-        "ruralidad",
-        "transporte",
-        "servicios",
-        "ambiente"
-      ],
-      "use": ""
-    },
-    {
-      "id": "indec_censo",
-      "name": "Censo 2022 Neuquén",
-      "url": "https://censo.gob.ar/index.php/datos_definitivos_neuquen/",
-      "type": "estadistica_oficial",
-      "topics": [
-        "poblacion",
-        "vivienda",
-        "hogares"
-      ],
-      "use": ""
-    },
-    {
-      "id": "datos_nqn",
-      "name": "Portal de Datos Abiertos de Neuquén",
-      "url": "https://portaldatosabiertos.neuquen.gov.ar/",
-      "type": "datos_abiertos",
-      "topics": [
-        "estadisticas",
-        "datos_territoriales"
-      ],
-      "use": ""
+      "type": "institucional_o_tecnico",
+      "topics": "local",
+      "use": "Servicios, obras, instituciones y comunicaciones locales. Confirmar fecha y carácter oficial de cada publicación."
     },
     {
       "id": "boletin_nqn",
       "name": "Boletín Oficial de Neuquén",
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "type": "oficial",
-      "topics": [
-        "normativa",
-        "obras",
-        "servicios",
-        "instituciones"
-      ],
-      "use": ""
+      "type": "institucional_o_tecnico",
+      "topics": "normativa",
+      "use": "Actos administrativos, decretos, licitaciones, adjudicaciones y normativa."
     },
     {
-      "id": "sanpi",
-      "name": "SANPI - asistente municipal documentado por Provincia",
-      "url": "https://www.economianqn.gob.ar/contenido/noticia/13273",
-      "type": "servicio_existente",
-      "topics": [
-        "tramites",
-        "atencion_ciudadana"
-      ],
-      "use": "No proponer un chatbot municipal genérico como oportunidad nueva."
+      "id": "undrr",
+      "name": "UNDRR · reducción del riesgo de desastres",
+      "url": "https://www.undrr.org/",
+      "type": "institucional_o_tecnico",
+      "topics": "marco_riesgo",
+      "use": "Marco de Sendai, alertas tempranas multiamenaza y acción anticipatoria."
     },
     {
-      "id": "estadistica_nqn",
-      "name": "Dirección Provincial de Estadística y Censos — tablero Censo 2022",
-      "url": "https://www.estadisticaneuquen.gob.ar/apps/censo2022/",
-      "type": "estadistica_oficial",
-      "topics": [
-        "poblacion",
-        "hogares",
-        "vivienda",
-        "tic",
-        "educacion",
-        "salud"
-      ],
-      "use": "Contiene cuadros por gobierno local. Revisar geografía, definición y versión."
+      "id": "fema_eoc",
+      "name": "FEMA · guía de centros de operaciones de emergencia",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf",
+      "type": "institucional_o_tecnico",
+      "topics": "operaciones",
+      "use": "Guía all-hazards para coordinación, información, recursos, comunicaciones, continuidad y escalabilidad."
     },
     {
-      "id": "ambiente_inventario_2021",
-      "name": "DPV/IATASA — estudio ambiental RP51–RP7/RP8 (abril 2021)",
-      "url": "https://ambiente.neuquen.gov.ar/wp-content/uploads/2023/07/11619-E2-AM-IN-001-0_DGP-Infraestructura-y-Loteos.pdf",
-      "type": "documento_tecnico_historico",
-      "topics": [
-        "instituciones",
-        "territorio",
-        "rutas",
-        "servicios",
-        "ambiente"
-      ],
-      "use": "Incluye inventario institucional y actores sociales históricos. No usar como directorio actual."
+      "id": "who_eios",
+      "name": "OMS · Epidemic Intelligence from Open Sources (EIOS)",
+      "url": "https://www.who.int/initiatives/eios/eios-collaboration",
+      "type": "institucional_o_tecnico",
+      "topics": "inteligencia_emergente",
+      "use": "Ejemplo de vigilancia de fuentes abiertas, agrupamiento de noticias, anomalías y trazabilidad de evidencia."
     },
     {
-      "id": "noticia_alimentos_avance",
-      "name": "Sala comunitaria de alimentos — avance informado",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "produccion",
-        "alimentos",
-        "infraestructura"
-      ],
-      "use": ""
+      "id": "pnnl_treads",
+      "name": "PNNL · TREADS",
+      "url": "https://www.pnnl.gov/projects/treads",
+      "type": "institucional_o_tecnico",
+      "topics": "inteligencia_emergente",
+      "use": "Arquitectura adaptable para detección de amenazas nuevas con datos heterogéneos y coordinación intersectorial."
     },
     {
-      "id": "noticia_cloacas_347",
-      "name": "Licitación de cloacas para 347 lotes",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/14/267315-licitaran-la-red-de-cloacas-para-347-lotes-en-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "infraestructura",
-        "servicios"
-      ],
-      "use": ""
+      "id": "gdacs",
+      "name": "GDACS · Global Disaster Alert and Coordination System",
+      "url": "https://www.gdacs.org/",
+      "type": "institucional_o_tecnico",
+      "topics": "desastres_globales",
+      "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional."
     },
     {
-      "id": "noticia_epet26",
-      "name": "EPET 26 — avance de obra",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "educacion",
-        "infraestructura"
-      ],
-      "use": ""
+      "id": "epen",
+      "name": "EPEN · Ente Provincial de Energía del Neuquén",
+      "url": "https://www.epen.gov.ar/",
+      "type": "institucional",
+      "topics": "servicios_criticos",
+      "use": "Información institucional, avisos de cortes programados, mantenimiento, generación y electrificación rural."
     },
     {
-      "id": "noticia_centro_dia",
-      "name": "Centro de Día — inicio de obra",
-      "url": "https://www.neuqueninforma.gob.ar/amp/noticias/2026/07/20/260695-comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "salud_comunitaria",
-        "infraestructura"
-      ],
-      "use": ""
+      "id": "epas",
+      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
+      "url": "https://www.epas.gov.ar/",
+      "type": "institucional",
+      "topics": "servicios_criticos",
+      "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad."
     },
     {
-      "id": "noticia_centro_deportivo",
-      "name": "Centro Deportivo Comunitario — adjudicación",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "deporte",
-        "cultura",
-        "infraestructura"
-      ],
-      "use": ""
+      "id": "vialidad_nqn_estado",
+      "name": "Vialidad Provincial Neuquén · Estado de rutas",
+      "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
+      "type": "official_operational",
+      "topics": "rutas",
+      "use": "Parte de estado vial provincial. Comprobar fecha/hora, ruta, progresiva y tramo; si el recurso no responde, informar que no pudo verificarse."
     },
     {
-      "id": "noticia_bomberos",
-      "name": "Nuevo cuartel de Bomberos Voluntarios Central 31",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/12/267158-san-patricio-del-chanar-inauguro-el-nuevo-cuartel-de-bomberos-voluntarios",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "emergencias",
-        "instituciones"
-      ],
-      "use": ""
+      "id": "vialidad_nqn_portal",
+      "name": "Dirección Provincial de Vialidad de Neuquén",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "type": "official_institutional",
+      "topics": "rutas_obras",
+      "use": "Comunicados, obras, mantenimiento, permisos y acceso al parte de rutas."
     },
     {
-      "id": "noticia_epet26_matricula",
-      "name": "EPET 26 — matrícula y capacidad proyectada",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/06/27/259822-figueroa-visito-junto-a-los-estudiantes-de-la-epet-n-26-la-obra-del-nuevo-edificio-escolar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "educacion",
-        "demografia"
-      ],
-      "use": ""
+      "id": "vialidad_nacional_rutas",
+      "name": "Vialidad Nacional · estado de rutas",
+      "url": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
+      "type": "official_institutional",
+      "topics": "rutas_nacionales",
+      "use": "Información nacional de rutas y red vial; usar cuando la consulta incluya corredores nacionales."
     },
     {
-      "id": "noticia_energia_gas",
-      "name": "Financiamiento de energía y gas para sectores y 347 lotes",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/04/28/256890-la-provincia-financiara-obras-de-energia-y-gas-en-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "infraestructura",
-        "energia",
-        "gas"
-      ],
-      "use": ""
+      "id": "epas_servicios",
+      "name": "EPAS · Ente Provincial de Agua y Saneamiento",
+      "url": "https://www.epas.gov.ar/",
+      "type": "official_institutional",
+      "topics": "agua_saneamiento",
+      "use": "Información institucional, trámites y canales de atención de agua y saneamiento."
     },
     {
-      "id": "copade_vaca_muerta_2025",
-      "name": "COPADE — Ficha de caracterización Región Vaca Muerta (2025)",
-      "url": "https://www.copade.gob.ar/wp-content/uploads/2025/10/Ficha-REGION-VACA-MUERTA.pdf",
-      "type": "documento_estadistico_oficial_regional",
-      "topics": [
-        "demografia",
-        "vivienda",
-        "tic",
-        "educacion",
-        "salud",
-        "economia",
-        "infraestructura"
-      ],
-      "use": "Contiene datos regionales y tablas por gobierno local. Algunas cifras se elaboraron con resultados censales provisorios; respetar alcance y notas de cada cuadro."
+      "id": "epen_servicios",
+      "name": "EPEN · Ente Provincial de Energía del Neuquén",
+      "url": "https://www.epen.gov.ar/",
+      "type": "official_institutional",
+      "topics": "energia",
+      "use": "Guardias, interrupciones, avisos, oficina virtual y canales de atención eléctrica."
     },
     {
-      "id": "economia_ficha_2024",
-      "name": "Ministerio de Economía de Neuquén — Ficha municipal San Patricio del Chañar",
-      "url": "https://www.economianqn.gob.ar/contenido/file/10803",
-      "type": "documento_oficial_municipal",
-      "topics": [
-        "poblacion",
-        "finanzas",
-        "transferencias",
-        "economia"
-      ],
-      "use": "En el encabezado indica 10.888 habitantes según Censo 2022; difiere en tres personas del cuadro COPADE 2025 que indica 10.891. Reconciliar con la tabla definitiva INDEC más reciente."
-    },
-    {
-      "id": "censo_gobiernos_locales",
-      "name": "INDEC — Censo 2022 por gobiernos locales",
-      "url": "https://censo.gob.ar/index.php/gobiernos-locales/",
-      "type": "estadistica_oficial",
-      "topics": [
-        "poblacion",
-        "viviendas",
-        "gobiernos_locales"
-      ],
-      "use": "Distingue gobierno local de localidad censal. Usar el cuadro definitivo más reciente."
-    },
-    {
-      "id": "noticia_escuela_364",
-      "name": "Inauguración del edificio de la Escuela Primaria 364",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/03/06/255471-se-inauguro-el-nuevo-edificio-de-la-escuela-n-364-de-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "educacion",
-        "infraestructura"
-      ],
-      "use": ""
-    },
-    {
-      "id": "textil_nguilleu_web",
-      "name": "Textil Nguilleu — sitio y catálogo oficial",
-      "url": "https://www.textilnguilleu.com.ar/",
-      "type": "sitio_oficial_empresa_local",
-      "topics": [
-        "textil",
-        "indumentaria_laboral",
-        "comercio_digital"
-      ],
-      "use": "El sitio presenta productos, novedades y canales de contacto. No asumir ausencia de gestión de pedidos o sistemas internos."
-    },
-    {
-      "id": "rionegro_textil_2026",
-      "name": "Diario Río Negro — Textil Nguilleu y empleo local",
-      "url": "https://www.rionegro.com.ar/sociedad/aniversario-de-san-patricio-del-chanar-mi-vida-cambio-la-historia-detras-de-una-fabrica-que-apuesta-al-trabajo-local/",
-      "type": "periodismo_regional",
-      "topics": [
-        "textil",
-        "empleo",
-        "formacion",
-        "economia_local"
-      ],
-      "use": "Reporta planta en operación y ocho trabajadoras en mayo de 2026; verificar cambios posteriores."
-    },
-    {
-      "id": "neuquen_creditos_lavaderos_2025",
-      "name": "Neuquén Informa — créditos para emprendimientos y lavaderos",
-      "url": "https://www.neuqueninforma.gob.ar/amp/noticias/2025/12/03/253321-mas-mujeres-acceden-a-creditos-para-impulsar-sus-emprendimientos",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "microempresas",
-        "lavaderos",
-        "mujeres_emprendedoras",
-        "financiamiento"
-      ],
-      "use": ""
-    },
-    {
-      "id": "rionegro_parque_verde_2026",
-      "name": "Diario Río Negro — entrevista sobre desarrollo industrial y territorial",
-      "url": "https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/?amp=1",
-      "type": "periodismo_regional_entrevista",
-      "topics": [
-        "parque_industrial",
-        "pymes",
-        "urbanismo",
-        "infraestructura",
-        "educacion"
-      ],
-      "use": "Entrevista al intendente; distingue anuncios y declaraciones de actos administrativos."
-    },
-    {
-      "id": "noticia_parque_verde_2026",
-      "name": "Mejor Energía — convenio para Parque Industrial Verde",
-      "url": "https://www.mejorenergia.com.ar/noticias/2026/01/19/5019-san-patricio-del-chanar-avanza-con-un-acuerdo-publico-privado-para-crear-el-primer-parque-industrial-verde-de-neuquen",
-      "type": "periodismo_regional",
-      "topics": [
-        "parque_industrial",
-        "inversion",
-        "pymes",
-        "ordenamiento_territorial"
-      ],
-      "use": ""
-    },
-    {
-      "id": "boletin_zeis_2023",
-      "name": "Boletín Oficial — Ordenanza 1369/23 y antecedente ZEIS 2",
-      "url": "https://boletinoficial.neuquen.gov.ar/BoletinDetalle?Id=1546",
-      "type": "normativa_oficial",
-      "topics": [
-        "parque_industrial",
-        "uso_suelo",
-        "vivienda",
-        "urbanismo"
-      ],
-      "use": "La ordenanza 1369/23 modifica el uso del suelo de un lote previamente destinado a ZEIS 2; no confundir con el Parque Industrial Verde de 2026."
-    },
-    {
-      "id": "decreto_asfalto_2025",
-      "name": "Boletín Oficial — Decreto 347/2025, aporte para asfalto sector Parque Industrial",
-      "url": "https://boletinoficial.neuquen.gov.ar/LeyesDecretosDetalle?Id=423107",
-      "type": "decreto_oficial",
-      "topics": [
-        "infraestructura",
-        "parque_industrial",
-        "asfalto"
-      ],
-      "use": "El decreto otorga aporte reintegrable municipal para la obra Asfalto Sector Parque Industrial. Verificar anexos y ejecución."
-    },
-    {
-      "id": "legislatura_decl_costura_2025",
-      "name": "Legislatura de Neuquén — Declaración 4293, taller municipal de corte y confección",
-      "url": "https://www.legislaturaneuquen.gob.ar/svrfiles/neuleg/DiariosSesion/DS_P_64_R2424_3236.pdf?var=426#page=108",
-      "type": "declaracion_legislativa",
-      "topics": [
-        "formacion",
-        "textil",
-        "mujeres_emprendedoras"
-      ],
-      "use": "Declara de interés el taller municipal que nuclea a más de 30 mujeres de la región."
-    },
-    {
-      "id": "neuquen_red_costureras_2025",
-      "name": "Neuquén Informa — Red Neuquina de Mujeres Costureras",
-      "url": "https://www.neuqueninforma.com.ar/noticias/2025/01/22/247759-fortalecen-proyecto-de-costureras-de-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "textil",
-        "economia_social",
-        "emprendimientos"
-      ],
-      "use": ""
-    },
-    {
-      "id": "neuquen_fungus_fresh_2025",
-      "name": "Neuquén Informa — emprendimientos turísticos y Fungus Fresh",
-      "url": "https://www.neuqueninforma.gob.ar/noticias/2025/04/07/248734-visita-a-emprendedores-turisticos-en-san-patricio-del-chanar",
-      "type": "noticia_oficial_provincial",
-      "topics": [
-        "produccion",
-        "alimentos",
-        "turismo",
-        "economia_local"
-      ],
-      "use": ""
-    },
-    {
-      "id": "boletin_zeis1_2023",
-      "name": "Boletín Oficial — licitación de lotes ZEIS 1",
-      "url": "https://boficial.neuquen.gov.ar/Boletines/Firmado_bol2307284187%281%29%281%29%281%29.pdf#page=62",
-      "type": "normativa_oficial",
-      "topics": [
-        "parque_industrial",
-        "uso_suelo",
-        "lotes_industriales"
-      ],
-      "use": ""
+      "id": "neuquen_informa",
+      "name": "Neuquén Informa · noticias oficiales provinciales",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "type": "official_press",
+      "topics": "noticias_oficiales",
+      "use": "Comunicados y noticias del Gobierno provincial, obras, servicios, salud, producción, cultura y turismo."
     }
   ],
   "agent_operating_rules": [
