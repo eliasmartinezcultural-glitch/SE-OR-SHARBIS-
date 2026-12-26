@@ -1,29 +1,258 @@
+import { Conversation } from "https://esm.sh/@elevenlabs/client";
+
 (() => {
- "use strict";
- const $=id=>document.getElementById(id);
- const widget=()=>$("sharbis-agent");
- let ready=false,started=false,wakeEnabled=false,wakeRecognition=null,wakePendingStart=false,wakeRestartTimer=null,wakeFallbackTimer=null,recognitionRunning=false;
- const set=(id,value)=>{const n=$(id);if(n)n.textContent=value;};
- function clock(){set("local-clock",new Intl.DateTimeFormat("es-AR",{hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(new Date()));}
- function state(title,detail,connection){set("agent-state",title);set("agent-detail",detail);if(connection)set("connection-state",connection);}
- function enable(){ready=true;const b=$("start-conversation");if(b){b.disabled=false;set("start-label","Iniciar conversación");}set("system-label","NÚCLEO DISPONIBLE");state("SHARBIS está preparado","Esperando tu indicación o la palabra clave.","COMPONENTE DISPONIBLE · SESIÓN INACTIVA");const loading=$("stage-loading");if(loading)loading.classList.add("is-hidden");}
- function fail(detail){set("system-label","REVISAR CONEXIÓN");state("No se pudo preparar la conversación",detail,"COMPONENTE NO DISPONIBLE");set("start-label","Reintentar conexión");const b=$("start-conversation");if(b)b.disabled=false;}
- function setWakeUI(on,label){const b=$("wake-toggle");if(b)b.classList.toggle("is-active",on);const p=$("wake-pulse");if(p)p.classList.toggle("is-active",on);set("wake-label",label||(on?"Desactivar palabra clave":"Activar «Hola Llarbis»"));set("wake-state",on?"ESCUCHA DE ACTIVACIÓN ACTIVA":"PALABRA CLAVE DESACTIVADA");}
- function stopWakeRecognition(){if(wakeRestartTimer)clearTimeout(wakeRestartTimer);wakeRestartTimer=null;if(wakeRecognition&&recognitionRunning){try{wakeRecognition.stop();}catch(e){}}}
- function scheduleWake(){if(!wakeEnabled||started||wakePendingStart||document.hidden)return;if(wakeRestartTimer)clearTimeout(wakeRestartTimer);wakeRestartTimer=setTimeout(()=>{if(!wakeEnabled||started||document.hidden)return;try{wakeRecognition.start();}catch(e){if(e.name!=="InvalidStateError")set("wake-state","NO SE PUDO REINICIAR · TOCÁ PARA REINTENTAR");}},850);}
- function begin(fromWake=false){const el=widget();if(!ready||!el){fail("El canal de ElevenLabs todavía no está disponible.");return;}stopWakeRecognition();set("start-label",fromWake?"Palabra clave detectada · conectando…":"Conectando con SHARBIS…");state(fromWake?"Te escuché. Estoy conectando.":"Solicitando acceso al micrófono","Preparando una sesión segura de conversación.","INICIANDO SESIÓN");try{const result=el.startConversation();if(result&&typeof result.then==="function"){result.then(()=>{set("system-label","SESIÓN EN CONEXIÓN");}).catch(err=>{set("start-label","Volver a intentar");state("No se pudo iniciar la sesión",err&&err.message?err.message:"Revisá el permiso del micrófono. Si usaste la palabra clave, probá el botón de inicio.","SESIÓN NO INICIADA");if(wakeEnabled){setWakeUI(true,"Reactivar escucha");scheduleWake();}});}}catch(err){set("start-label","Volver a intentar");state("No se pudo iniciar la sesión",err&&err.message?err.message:"Revisá la configuración del agente.","SESIÓN NO INICIADA");if(wakeEnabled)scheduleWake();}}
- function normalize(s){return String(s||"").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\s]/g," ").replace(/\s+/g," ").trim();}
- function matchesWakePhrase(s){const t=normalize(s);return /(^|\s)hola\s+(llarbis|sharbis|jarvis)(\s|$)/.test(t);}
- function setupWake(){const C=window.SpeechRecognition||window.webkitSpeechRecognition;if(!C){setWakeUI(false,"No compatible");state("Palabra clave no compatible","Este navegador no ofrece reconocimiento de voz continuo. Usá el botón de conversación.","FUNCIÓN NO DISPONIBLE EN ESTE NAVEGADOR");return false;}
-  const r=new C();r.lang="es-ES";r.continuous=true;r.interimResults=false;r.maxAlternatives=4;wakeRecognition=r;
-  r.onstart=()=>{recognitionRunning=true;setWakeUI(true,"Desactivar palabra clave");set("system-label","ESCUCHA DE ACTIVACIÓN");state("Estoy atento a tu indicación","Decí «Hola Llarbis» para iniciar la conversación.","PALABRA CLAVE ACTIVA · MICRÓFONO EN ESPERA");};
-  r.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++){const item=e.results[i];if(!item.isFinal)continue;for(let j=0;j<item.length;j++){const phrase=item[j].transcript;if(matchesWakePhrase(phrase)){wakePendingStart=true;set("wake-state","PALABRA CLAVE DETECTADA");set("system-label","ACTIVACIÓN RECONOCIDA");state("Te escuché. Soy SHARBIS.","Iniciando el canal de conversación.","PALABRA CLAVE DETECTADA");try{r.stop();}catch(err){}wakeFallbackTimer=setTimeout(()=>{if(wakePendingStart){wakePendingStart=false;begin(true);}},1800);return;}}}};
-  r.onerror=e=>{recognitionRunning=false;if(e.error==="not-allowed"||e.error==="service-not-allowed"){wakeEnabled=false;setWakeUI(false,"Permiso de micrófono denegado");state("No tengo permiso para escuchar","Permití el micrófono desde los permisos del navegador y volvé a activar la palabra clave.","PERMISO DENEGADO");}else if(e.error==="audio-capture"){wakeEnabled=false;setWakeUI(false,"Micrófono no disponible");state("No encuentro un micrófono","Conectá o habilitá un micrófono y volvé a intentarlo.","MICRÓFONO NO DISPONIBLE");}else if(e.error!=="no-speech"&&e.error!=="aborted"){set("wake-state","ESCUCHA INTERRUMPIDA · REINTENTANDO");}};
-  r.onend=()=>{recognitionRunning=false;if(wakeFallbackTimer&&wakePendingStart){clearTimeout(wakeFallbackTimer);wakeFallbackTimer=null;}if(wakePendingStart){wakePendingStart=false;setTimeout(()=>begin(true),300);return;}scheduleWake();};
-  return true;
- }
- function toggleWake(){if(wakeEnabled){wakeEnabled=false;wakePendingStart=false;stopWakeRecognition();setWakeUI(false);set("system-label","NÚCLEO DISPONIBLE");state(started?"Conversación activa":"SHARBIS está preparado",started?"Podés seguir hablando con SHARBIS.":"La escucha por palabra clave está apagada.","PALABRA CLAVE DESACTIVADA");return;}if(!setupWake())return;wakeEnabled=true;setWakeUI(true,"Solicitando permiso…");set("wake-state","SOLICITANDO PERMISO DEL MICRÓFONO");try{wakeRecognition.start();}catch(e){wakeEnabled=false;setWakeUI(false,"No se pudo activar");state("No pude activar la escucha","Revisá los permisos del micrófono y volvé a intentarlo.","ESCUCHA NO ACTIVADA");}}
- function bind(){const el=widget();if(!el||el.dataset.sharbisBound)return;el.dataset.sharbisBound="true";el.addEventListener("conversationStarted",()=>{started=true;stopWakeRecognition();set("start-label","Conversación en curso");set("system-label","SESIÓN ACTIVA");state("SHARBIS está conectado","La conversación está activa. Podés interrumpirlo y volver a hablar.","SESIÓN ACTIVA · MICRÓFONO EN USO");});el.addEventListener("conversationEnded",()=>{started=false;set("start-label","Iniciar conversación");set("system-label","NÚCLEO DISPONIBLE");state("Conversación finalizada","Cuando quieras, podés volver a iniciar una sesión.","SESIÓN FINALIZADA");if(wakeEnabled){setWakeUI(true,"Reactivando escucha…");scheduleWake();}});}
- function init(){clock();window.setInterval(clock,30000);$("start-conversation")?.addEventListener("click",()=>begin(false));$("wake-toggle")?.addEventListener("click",toggleWake);const el=widget();if(window.customElements&&customElements.get("elevenlabs-convai")){enable();bind();}else if(window.customElements){customElements.whenDefined("elevenlabs-convai").then(()=>{enable();bind();}).catch(()=>fail("El componente de conversación no pudo registrarse."));window.setTimeout(()=>{if(!ready)fail("La carga está demorando. Revisá tu conexión o recargá la página.");},18000);}else fail("Este navegador no admite los componentes necesarios.");window.addEventListener("online",()=>{if(!ready)location.reload();});window.addEventListener("offline",()=>{if(wakeEnabled){wakeEnabled=false;stopWakeRecognition();setWakeUI(false,"Sin conexión");}state("Sin conexión a internet","La conversación necesita conexión para comunicarse con el agente.","SIN CONEXIÓN");});document.addEventListener("visibilitychange",()=>{if(document.hidden){stopWakeRecognition();}else if(wakeEnabled&&!started)scheduleWake();});}
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+  "use strict";
+
+  const AGENT_ID = "agent_2801mat4w7ayf9cv0fgeyya18b61";
+  const $ = (id) => document.getElementById(id);
+  let session = null;
+  let wakeRecognition = null;
+  let wakeEnabled = false;
+  let wakeRunning = false;
+  let wakePendingStart = false;
+  let restartTimer = null;
+  let starting = false;
+  let pageReady = true;
+
+  const setText = (id, value) => { const el = $(id); if (el) el.textContent = value; };
+  const setState = (label, detail = "") => {
+    setText("agent-state", label);
+    if (detail) setText("agent-detail", detail);
+    document.body.dataset.state = label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  };
+  const setConnection = (value) => setText("connection-state", value);
+  const stopTracks = (stream) => stream?.getTracks?.().forEach((track) => track.stop());
+
+  function updateControls() {
+    const active = Boolean(session);
+    $("orb-button")?.classList.toggle("is-active", active);
+    $("orb-button")?.setAttribute("aria-label", active ? "Finalizar conversación con SHARBIS" : "Iniciar conversación con SHARBIS");
+    setText("orb-hint", active ? "TOCÁ PARA FINALIZAR" : "TOCÁ PARA HABLAR");
+    $("end-button")?.classList.toggle("is-visible", active);
+    $("wake-toggle")?.classList.toggle("is-active", wakeEnabled);
+    setText("wake-label", wakeEnabled ? "PALABRA CLAVE ACTIVA · DESACTIVAR" : "ACTIVAR «HOLA LLARBIS»");
+    $("wake-indicator")?.classList.toggle("is-active", wakeEnabled);
+  }
+
+  async function requestMicPermission() {
+    if (!navigator.mediaDevices?.getUserMedia) {
+      throw new Error("Este navegador no permite acceder al micrófono desde esta página.");
+    }
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    stopTracks(stream);
+  }
+
+  async function startConversation(fromWake = false) {
+    if (session || starting) return;
+    starting = true;
+    stopRecognition();
+    setState(fromWake ? "PALABRA CLAVE DETECTADA" : "CONECTANDO", "Estableciendo un canal seguro con ElevenLabs.");
+    setConnection("INICIANDO SESIÓN");
+    updateControls();
+
+    try {
+      if (!fromWake) await requestMicPermission();
+      session = await Conversation.startSession({
+        agentId: AGENT_ID,
+        connectionType: "webrtc",
+        onConnect: () => {
+          setState("SHARBIS ESTÁ PRESENTE", "El canal de voz está conectado. Podés hablar.");
+          setConnection("SESIÓN CONECTADA");
+          updateControls();
+        },
+        onDisconnect: () => {
+          session = null;
+          starting = false;
+          setState("CANAL FINALIZADO", "Cuando quieras, podés volver a hablar.");
+          setConnection("SESIÓN DESCONECTADA");
+          updateControls();
+          scheduleRecognition();
+        },
+        onError: (error) => {
+          const message = error?.message || String(error || "Error de conexión.");
+          setState("NO SE PUDO CONECTAR", message);
+          setConnection("ERROR DE SESIÓN");
+        },
+        onModeChange: (mode) => {
+          if (mode?.mode === "speaking") setState("SHARBIS ESTÁ HABLANDO", "Podés interrumpirlo cuando quieras.");
+          else if (mode?.mode === "listening") setState("TE ESTOY ESCUCHANDO", "Hablá con naturalidad.");
+        }
+      });
+      setState("SHARBIS ESTÁ PRESENTE", "El canal de voz está conectado. Podés hablar.");
+      setConnection("SESIÓN CONECTADA");
+      updateControls();
+    } catch (error) {
+      session = null;
+      const message = error?.message || String(error || "No se pudo iniciar la sesión.");
+      if (fromWake) {
+        setState("TE ESCUCHÉ, PERO NO PUDE ABRIR EL CANAL", "El navegador bloqueó el inicio automático. Tocá el círculo para iniciar la conversación.");
+        setConnection("INICIO AUTOMÁTICO BLOQUEADO");
+      } else {
+        setState("NO SE PUDO INICIAR", message);
+        setConnection("REVISAR MICRÓFONO O AGENTE");
+      }
+      updateControls();
+      scheduleRecognition();
+    } finally {
+      starting = false;
+    }
+  }
+
+  async function endConversation() {
+    if (!session) return;
+    const current = session;
+    session = null;
+    setState("CERRANDO CONVERSACIÓN", "Finalizando el canal de voz.");
+    setConnection("FINALIZANDO");
+    updateControls();
+    try { await current.endSession(); }
+    catch (error) {
+      setState("CANAL CERRADO", error?.message || "La sesión se cerró con una advertencia.");
+    }
+    scheduleRecognition();
+  }
+
+  function normalize(text) {
+    return String(text || "").toLocaleLowerCase("es")
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function isWakePhrase(text) {
+    return /(^|\s)hola\s+(llarbis|sharbis|jarvis)(\s|$)/.test(normalize(text));
+  }
+
+  function stopRecognition() {
+    if (restartTimer) clearTimeout(restartTimer);
+    restartTimer = null;
+    if (wakeRecognition && wakeRunning) {
+      try { wakeRecognition.stop(); } catch (_) {}
+    }
+  }
+
+  function scheduleRecognition() {
+    if (!wakeEnabled || session || starting || document.hidden || !pageReady) return;
+    clearTimeout(restartTimer);
+    restartTimer = setTimeout(() => {
+      if (!wakeEnabled || session || document.hidden) return;
+      try { wakeRecognition?.start(); }
+      catch (error) {
+        if (error?.name !== "InvalidStateError") {
+          setText("wake-state", "ESCUCHA INTERRUMPIDA · TOCÁ PARA REINTENTAR");
+        }
+      }
+    }, 900);
+  }
+
+  function setupRecognition() {
+    const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!Recognition) throw new Error("Este navegador no ofrece reconocimiento de voz continuo. Usá el círculo para iniciar.");
+    if (wakeRecognition) return;
+
+    const recognition = new Recognition();
+    recognition.lang = "es-AR";
+    recognition.continuous = true;
+    recognition.interimResults = true;
+    recognition.maxAlternatives = 4;
+
+    recognition.onstart = () => {
+      wakeRunning = true;
+      setText("wake-state", "ESCUCHANDO LA FRASE DE ACTIVACIÓN");
+      setState("SHARBIS ESTÁ EN ESPERA", "Decí «Hola Llarbis» para iniciar.");
+      setConnection("ESCUCHA DE ACTIVACIÓN");
+      updateControls();
+    };
+
+    recognition.onresult = (event) => {
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        const result = event.results[i];
+        const transcript = Array.from(result).map((alt) => alt.transcript).join(" ");
+        if (isWakePhrase(transcript)) {
+          wakePendingStart = true;
+          setText("wake-state", "FRASE RECONOCIDA · CONECTANDO");
+          setState("HOLA. TE ESCUCHÉ.", "Preparando la conversación.");
+          try { recognition.stop(); } catch (_) {}
+          return;
+        }
+      }
+    };
+
+    recognition.onerror = (event) => {
+      wakeRunning = false;
+      if (event.error === "not-allowed" || event.error === "service-not-allowed") {
+        wakeEnabled = false;
+        setText("wake-state", "PERMISO DE MICRÓFONO DENEGADO");
+        setState("NO TENGO PERMISO PARA ESCUCHAR", "Habilitá el micrófono en el navegador y volvé a intentarlo.");
+        updateControls();
+      } else if (event.error === "audio-capture") {
+        wakeEnabled = false;
+        setState("NO ENCUENTRO UN MICRÓFONO", "Conectá o habilitá un micrófono.");
+        updateControls();
+      } else if (event.error !== "no-speech" && event.error !== "aborted") {
+        setText("wake-state", "ESCUCHA INTERRUMPIDA · REINTENTANDO");
+      }
+    };
+
+    recognition.onend = () => {
+      wakeRunning = false;
+      if (wakePendingStart) {
+        wakePendingStart = false;
+        setTimeout(() => startConversation(true), 250);
+      } else {
+        scheduleRecognition();
+      }
+    };
+
+    wakeRecognition = recognition;
+  }
+
+  async function toggleWake() {
+    if (wakeEnabled) {
+      wakeEnabled = false;
+      wakePendingStart = false;
+      stopRecognition();
+      setText("wake-state", "PALABRA CLAVE DESACTIVADA");
+      setState(session ? "SHARBIS ESTÁ PRESENTE" : "SHARBIS ESTÁ EN ESPERA", "La escucha por palabra clave está apagada.");
+      setConnection(session ? "SESIÓN CONECTADA" : "ESCUCHA DESACTIVADA");
+      updateControls();
+      return;
+    }
+
+    try {
+      setupRecognition();
+      setText("wake-state", "SOLICITANDO PERMISO DEL MICRÓFONO");
+      await requestMicPermission();
+      wakeEnabled = true;
+      updateControls();
+      wakeRecognition.start();
+    } catch (error) {
+      wakeEnabled = false;
+      setText("wake-state", "NO SE PUDO ACTIVAR LA ESCUCHA");
+      setState("NO PUDE ACTIVAR «HOLA LLARBIS»", error?.message || "Revisá los permisos del micrófono.");
+      setConnection("ESCUCHA NO ACTIVADA");
+      updateControls();
+    }
+  }
+
+  $("orb-button")?.addEventListener("click", () => session ? endConversation() : startConversation(false));
+  $("end-button")?.addEventListener("click", endConversation);
+  $("wake-toggle")?.addEventListener("click", toggleWake);
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stopRecognition();
+    else scheduleRecognition();
+  });
+  window.addEventListener("offline", () => {
+    stopRecognition();
+    setState("SIN CONEXIÓN", "La conversación necesita internet para comunicarse con ElevenLabs.");
+    setConnection("SIN CONEXIÓN");
+  });
+  window.addEventListener("online", () => {
+    if (wakeEnabled) scheduleRecognition();
+    else setState("SHARBIS ESTÁ EN ESPERA", "Conexión recuperada.");
+  });
+
+  setState("SHARBIS ESTÁ EN ESPERA", "Tu asistente personal.");
+  setConnection("SISTEMA LISTO");
+  updateControls();
 })();
