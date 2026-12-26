@@ -1,10 +1,25 @@
-import { Conversation } from "https://esm.sh/@elevenlabs/client";
-
 (() => {
   "use strict";
 
   const AGENT_ID = "agent_2801mat4w7ayf9cv0fgeyya18b61";
   const $ = (id) => document.getElementById(id);
+  let ConversationAPI = null;
+  let sdkReady = false;
+  const sdkPromise = import("https://esm.sh/@elevenlabs/client")
+    .then((sdk) => {
+      if (!sdk || !sdk.Conversation) throw new Error("El SDK no expuso la interfaz Conversation.");
+      ConversationAPI = sdk.Conversation;
+      sdkReady = true;
+      setState("SHARBIS ESTÁ EN ESPERA", "Tu asistente personal.");
+      setConnection("SISTEMA LISTO");
+      return true;
+    })
+    .catch((error) => {
+      setState("NO SE PUDO CARGAR EL MOTOR DE VOZ", error && error.message ? error.message : "Revisá la conexión e intentá recargar.");
+      setConnection("SDK NO DISPONIBLE");
+      return false;
+    });
+
   let session = null;
   let wakeRecognition = null;
   let wakeEnabled = false;
@@ -45,6 +60,13 @@ import { Conversation } from "https://esm.sh/@elevenlabs/client";
   async function startConversation(fromWake = false) {
     if (session || starting) return;
     starting = true;
+    const loaded = sdkReady || await sdkPromise;
+    if (!loaded || !ConversationAPI) {
+      starting = false;
+      setState("MOTOR DE VOZ NO DISPONIBLE", "No se pudo cargar el SDK de ElevenLabs. Revisá la conexión y recargá la página.");
+      setConnection("SDK NO DISPONIBLE");
+      return;
+    }
     stopRecognition();
     setState(fromWake ? "PALABRA CLAVE DETECTADA" : "CONECTANDO", "Estableciendo un canal seguro con ElevenLabs.");
     setConnection("INICIANDO SESIÓN");
@@ -52,11 +74,11 @@ import { Conversation } from "https://esm.sh/@elevenlabs/client";
 
     try {
       if (!fromWake) await requestMicPermission();
-      session = await Conversation.startSession({
+      session = await ConversationAPI.startSession({
         agentId: AGENT_ID,
         connectionType: "webrtc",
         onConnect: () => {
-          setState("SHARBIS ESTÁ PRESENTE", "El canal de voz está conectado. Podés hablar.");
+          setState("CONECTADO", "El canal de voz está conectado. Podés hablar.");
           setConnection("SESIÓN CONECTADA");
           updateControls();
         },
@@ -212,7 +234,7 @@ import { Conversation } from "https://esm.sh/@elevenlabs/client";
       wakePendingStart = false;
       stopRecognition();
       setText("wake-state", "PALABRA CLAVE DESACTIVADA");
-      setState(session ? "SHARBIS ESTÁ PRESENTE" : "SHARBIS ESTÁ EN ESPERA", "La escucha por palabra clave está apagada.");
+      setState(session ? "CONECTADO" : "SHARBIS ESTÁ EN ESPERA", "La escucha por palabra clave está apagada.");
       setConnection(session ? "SESIÓN CONECTADA" : "ESCUCHA DESACTIVADA");
       updateControls();
       return;
@@ -252,7 +274,13 @@ import { Conversation } from "https://esm.sh/@elevenlabs/client";
     else setState("SHARBIS ESTÁ EN ESPERA", "Conexión recuperada.");
   });
 
-  setState("SHARBIS ESTÁ EN ESPERA", "Tu asistente personal.");
-  setConnection("SISTEMA LISTO");
+  setState("INICIALIZANDO", "Preparando el motor de conversación.");
+  setConnection("CARGANDO MOTOR DE VOZ");
   updateControls();
+  sdkPromise.then((ok) => {
+    if (ok && !session) {
+      setState("SHARBIS ESTÁ EN ESPERA", "Tu asistente personal.");
+      setConnection("SISTEMA LISTO");
+    }
+  });
 })();
