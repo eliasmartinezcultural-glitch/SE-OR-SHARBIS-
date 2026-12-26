@@ -41,7 +41,9 @@ class AgentContextTests(unittest.TestCase):
             "zonas.json": {"updated_at": "2026-12-26", "scope_note": "Referencias, no límites", "zones": []},
             "proyectos.json": {"projects": []},
             "oportunidades.json": {"opportunities": []},
-            "indicadores.json": {"updated_at": "2026-12-26", "indicators": []}
+            "indicadores.json": {"updated_at": "2026-12-26", "indicators": []},
+            "territorio.json": {"territory": "San Patricio del Chañar", "facts": [{"id": "TERR-1", "topic": "historia", "claim": "Hecho local documentado", "source_id": "fuente_1", "source_date": "2026", "evidence_type": "official", "confidence": "high", "validity": "documentary", "limits": "Verificar original"}], "research_gaps": ["Falta verificar archivo local"]},
+            "efemerides.json": {"territory": "San Patricio del Chañar", "method": "Solo fechas documentadas", "items": [{"id": "EF-1", "date": "1973-05-21", "title": "Fundación", "source_url": "https://example.org"}], "sources_note": "Citar fuente"}
         }
         with tempfile.TemporaryDirectory() as temp:
             data_dir = Path(temp) / "data"
@@ -57,6 +59,8 @@ class AgentContextTests(unittest.TestCase):
         self.assertEqual(result["source_catalogue"][0]["name"], "SMN")
         self.assertEqual(result["operational_weather"]["status"], "unavailable")
         self.assertEqual(result["local_news_discovery"]["status"], "discovery_only_not_verified")
+        self.assertEqual(result["local_knowledge"]["facts"][0]["id"], "TERR-1")
+        self.assertEqual(result["local_efemerides"]["items"][0]["date"], "1973-05-21")
 
 
 if __name__ == "__main__":
