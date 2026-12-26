@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-26T22:33:09+00:00",
+  "generated_at": "2026-12-26T22:33:23.812Z",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,16 +19,16 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-26T22:33:09+00:00",
+    "generated_at": "2026-12-26T22:33:23.812Z",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
     "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 761.9,
+    "news_registry_age_minutes": 762.1,
     "news_leads_included": 12,
     "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
     "emerging_events_generated_at": "2026-12-26T22:33:08+00:00",
-    "emerging_events_count": 30,
+    "emerging_events_count": 89,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
     "specialized_sources_catalogued": 41
@@ -51,8 +51,8 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
     "reading": {
-      "level_m": 2.0,
-      "mean_daily_flow_m3s": 422.0,
+      "level_m": 2,
+      "mean_daily_flow_m3s": 422,
       "source_updated": "11/12/2026",
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
@@ -2879,9 +2879,7 @@
         "instituciones",
         "obras",
         "turismo"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "municipio_nuestra",
@@ -2893,9 +2891,7 @@
         "chacra_municipal",
         "cultura",
         "recreacion"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "municipio_turismo",
@@ -2906,9 +2902,7 @@
         "turismo",
         "bodegas",
         "circuitos"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "economia_nqn",
@@ -2919,9 +2913,7 @@
         "economia",
         "estadisticas",
         "informes"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "informe_2026",
@@ -2932,9 +2924,7 @@
         "economia",
         "finanzas",
         "estadisticas"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "plan_cfi",
@@ -2947,9 +2937,7 @@
         "transporte",
         "servicios",
         "ambiente"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "indec_censo",
@@ -2960,9 +2948,7 @@
         "poblacion",
         "vivienda",
         "hogares"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "datos_nqn",
@@ -2972,9 +2958,7 @@
       "topics": [
         "estadisticas",
         "datos_territoriales"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "boletin_nqn",
@@ -2986,9 +2970,7 @@
         "obras",
         "servicios",
         "instituciones"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "sanpi",
@@ -2999,8 +2981,7 @@
         "tramites",
         "atencion_ciudadana"
       ],
-      "use": "No proponer un chatbot municipal genérico como oportunidad nueva.",
-      "coverage": null
+      "use": "No proponer un chatbot municipal genérico como oportunidad nueva."
     },
     {
       "id": "estadistica_nqn",
@@ -3015,8 +2996,7 @@
         "educacion",
         "salud"
       ],
-      "use": "Contiene cuadros por gobierno local. Revisar geografía, definición y versión.",
-      "coverage": null
+      "use": "Contiene cuadros por gobierno local. Revisar geografía, definición y versión."
     },
     {
       "id": "ambiente_inventario_2021",
@@ -3030,8 +3010,7 @@
         "servicios",
         "ambiente"
       ],
-      "use": "Incluye inventario institucional y actores sociales históricos. No usar como directorio actual.",
-      "coverage": null
+      "use": "Incluye inventario institucional y actores sociales históricos. No usar como directorio actual."
     },
     {
       "id": "noticia_alimentos_avance",
@@ -3042,9 +3021,7 @@
         "produccion",
         "alimentos",
         "infraestructura"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_cloacas_347",
@@ -3054,9 +3031,7 @@
       "topics": [
         "infraestructura",
         "servicios"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_epet26",
@@ -3066,9 +3041,7 @@
       "topics": [
         "educacion",
         "infraestructura"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_centro_dia",
@@ -3078,9 +3051,7 @@
       "topics": [
         "salud_comunitaria",
         "infraestructura"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_centro_deportivo",
@@ -3091,9 +3062,7 @@
         "deporte",
         "cultura",
         "infraestructura"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_bomberos",
@@ -3103,9 +3072,7 @@
       "topics": [
         "emergencias",
         "instituciones"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_epet26_matricula",
@@ -3115,9 +3082,7 @@
       "topics": [
         "educacion",
         "demografia"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_energia_gas",
@@ -3128,9 +3093,7 @@
         "infraestructura",
         "energia",
         "gas"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "copade_vaca_muerta_2025",
@@ -3146,8 +3109,7 @@
         "economia",
         "infraestructura"
       ],
-      "use": "Contiene datos regionales y tablas por gobierno local. Algunas cifras se elaboraron con resultados censales provisorios; respetar alcance y notas de cada cuadro.",
-      "coverage": null
+      "use": "Contiene datos regionales y tablas por gobierno local. Algunas cifras se elaboraron con resultados censales provisorios; respetar alcance y notas de cada cuadro."
     },
     {
       "id": "economia_ficha_2024",
@@ -3160,8 +3122,7 @@
         "transferencias",
         "economia"
       ],
-      "use": "En el encabezado indica 10.888 habitantes según Censo 2022; difiere en tres personas del cuadro COPADE 2025 que indica 10.891. Reconciliar con la tabla definitiva INDEC más reciente.",
-      "coverage": null
+      "use": "En el encabezado indica 10.888 habitantes según Censo 2022; difiere en tres personas del cuadro COPADE 2025 que indica 10.891. Reconciliar con la tabla definitiva INDEC más reciente."
     },
     {
       "id": "censo_gobiernos_locales",
@@ -3173,8 +3134,7 @@
         "viviendas",
         "gobiernos_locales"
       ],
-      "use": "Distingue gobierno local de localidad censal. Usar el cuadro definitivo más reciente.",
-      "coverage": null
+      "use": "Distingue gobierno local de localidad censal. Usar el cuadro definitivo más reciente."
     },
     {
       "id": "noticia_escuela_364",
@@ -3184,9 +3144,7 @@
       "topics": [
         "educacion",
         "infraestructura"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "textil_nguilleu_web",
@@ -3198,8 +3156,7 @@
         "indumentaria_laboral",
         "comercio_digital"
       ],
-      "use": "El sitio presenta productos, novedades y canales de contacto. No asumir ausencia de gestión de pedidos o sistemas internos.",
-      "coverage": null
+      "use": "El sitio presenta productos, novedades y canales de contacto. No asumir ausencia de gestión de pedidos o sistemas internos."
     },
     {
       "id": "rionegro_textil_2026",
@@ -3212,8 +3169,7 @@
         "formacion",
         "economia_local"
       ],
-      "use": "Reporta planta en operación y ocho trabajadoras en mayo de 2026; verificar cambios posteriores.",
-      "coverage": null
+      "use": "Reporta planta en operación y ocho trabajadoras en mayo de 2026; verificar cambios posteriores."
     },
     {
       "id": "neuquen_creditos_lavaderos_2025",
@@ -3225,9 +3181,7 @@
         "lavaderos",
         "mujeres_emprendedoras",
         "financiamiento"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "rionegro_parque_verde_2026",
@@ -3241,8 +3195,7 @@
         "infraestructura",
         "educacion"
       ],
-      "use": "Entrevista al intendente; distingue anuncios y declaraciones de actos administrativos.",
-      "coverage": null
+      "use": "Entrevista al intendente; distingue anuncios y declaraciones de actos administrativos."
     },
     {
       "id": "noticia_parque_verde_2026",
@@ -3254,9 +3207,7 @@
         "inversion",
         "pymes",
         "ordenamiento_territorial"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "boletin_zeis_2023",
@@ -3269,8 +3220,7 @@
         "vivienda",
         "urbanismo"
       ],
-      "use": "La ordenanza 1369/23 modifica el uso del suelo de un lote previamente destinado a ZEIS 2; no confundir con el Parque Industrial Verde de 2026.",
-      "coverage": null
+      "use": "La ordenanza 1369/23 modifica el uso del suelo de un lote previamente destinado a ZEIS 2; no confundir con el Parque Industrial Verde de 2026."
     },
     {
       "id": "decreto_asfalto_2025",
@@ -3282,8 +3232,7 @@
         "parque_industrial",
         "asfalto"
       ],
-      "use": "El decreto otorga aporte reintegrable municipal para la obra Asfalto Sector Parque Industrial. Verificar anexos y ejecución.",
-      "coverage": null
+      "use": "El decreto otorga aporte reintegrable municipal para la obra Asfalto Sector Parque Industrial. Verificar anexos y ejecución."
     },
     {
       "id": "legislatura_decl_costura_2025",
@@ -3295,8 +3244,7 @@
         "textil",
         "mujeres_emprendedoras"
       ],
-      "use": "Declara de interés el taller municipal que nuclea a más de 30 mujeres de la región.",
-      "coverage": null
+      "use": "Declara de interés el taller municipal que nuclea a más de 30 mujeres de la región."
     },
     {
       "id": "neuquen_red_costureras_2025",
@@ -3307,9 +3255,7 @@
         "textil",
         "economia_social",
         "emprendimientos"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "neuquen_fungus_fresh_2025",
@@ -3321,9 +3267,7 @@
         "alimentos",
         "turismo",
         "economia_local"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "boletin_zeis1_2023",
@@ -3334,9 +3278,7 @@
         "parque_industrial",
         "uso_suelo",
         "lotes_industriales"
-      ],
-      "use": null,
-      "coverage": null
+      ]
     },
     {
       "id": "noticia_invernaderos_2026",
@@ -3350,8 +3292,7 @@
         "agua",
         "empleo"
       ],
-      "use": "La Provincia informa una iniciativa presentada para evaluación; las hectáreas, toneladas y empleos son estimaciones del proyecto, no resultados ejecutados.",
-      "coverage": null
+      "use": "La Provincia informa una iniciativa presentada para evaluación; las hectáreas, toneladas y empleos son estimaciones del proyecto, no resultados ejecutados."
     },
     {
       "id": "noticia_cdc_adjudicacion_2026",
@@ -3364,8 +3305,7 @@
         "cultura",
         "comunidad"
       ],
-      "use": "La noticia informa adjudicación y plazo contractual; no demuestra inicio ni finalización.",
-      "coverage": null
+      "use": "La noticia informa adjudicación y plazo contractual; no demuestra inicio ni finalización."
     },
     {
       "id": "boletin_cordon_cuneta_2026",
@@ -3378,8 +3318,7 @@
         "cordon_cuneta",
         "financiamiento"
       ],
-      "use": "Aporte no reintegrable de hasta $484.380.661,23 para cordón cuneta en Barrio Jardín, manzanas VIII a XXX.",
-      "coverage": null
+      "use": "Aporte no reintegrable de hasta $484.380.661,23 para cordón cuneta en Barrio Jardín, manzanas VIII a XXX."
     },
     {
       "id": "noticia_feria_turismo_2026",
@@ -3393,8 +3332,7 @@
         "bodegas",
         "emprendimientos"
       ],
-      "use": "Evento realizado en julio de 2026; fuente útil para identificar articulación regional, no para afirmar demanda permanente.",
-      "coverage": null
+      "use": "Evento realizado en julio de 2026; fuente útil para identificar articulación regional, no para afirmar demanda permanente."
     },
     {
       "id": "noticia_consejo_turismo_2026",
@@ -3407,8 +3345,7 @@
         "prestadores",
         "planificacion"
       ],
-      "use": "Reunión regional realizada en San Patricio del Chañar; verificar continuidad y actas de trabajo.",
-      "coverage": null
+      "use": "Reunión regional realizada en San Patricio del Chañar; verificar continuidad y actas de trabajo."
     },
     {
       "id": "portal_datos_nqn",
@@ -3416,8 +3353,7 @@
       "url": "https://portaldatosabiertos.neuquen.gov.ar/dataset",
       "type": "institucional_o_tecnico",
       "topics": "datos_abiertos",
-      "use": "Datos sociales, obras, residuos, efluentes, espacios deportivos y culturales, población, instrumentos territoriales.",
-      "coverage": null
+      "use": "Datos sociales, obras, residuos, efluentes, espacios deportivos y culturales, población, instrumentos territoriales."
     },
     {
       "id": "optic_sigges",
@@ -3425,8 +3361,7 @@
       "url": "https://optic.neuquen.gov.ar/sigges/",
       "type": "institucional_o_tecnico",
       "topics": "geoespacial",
-      "use": "Capas WMS/WFS de infraestructura, límites, usos del suelo, recursos y servicios. Interoperabilidad provincial.",
-      "coverage": null
+      "use": "Capas WMS/WFS de infraestructura, límites, usos del suelo, recursos y servicios. Interoperabilidad provincial."
     },
     {
       "id": "aic_hidromet",
@@ -3434,8 +3369,7 @@
       "url": "https://www.aic.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "hidrometeorologia",
-      "use": "Pronósticos, estaciones hidrometeorológicas, variables de viento, precipitación y niveles de ríos. Verificar estación y distancia al territorio.",
-      "coverage": null
+      "use": "Pronósticos, estaciones hidrometeorológicas, variables de viento, precipitación y niveles de ríos. Verificar estación y distancia al territorio."
     },
     {
       "id": "smn_alertas",
@@ -3443,8 +3377,7 @@
       "url": "https://www.smn.gob.ar/alertas",
       "type": "institucional_o_tecnico",
       "topics": "meteorologia",
-      "use": "Alertas y avisos oficiales. Consultar vigencia, área, nivel y hora de actualización.",
-      "coverage": null
+      "use": "Alertas y avisos oficiales. Consultar vigencia, área, nivel y hora de actualización."
     },
     {
       "id": "smn_api",
@@ -3452,8 +3385,7 @@
       "url": "https://ws.smn.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "meteorologia_api",
-      "use": "Endpoint público de datos meteorológicos; validar esquema, estaciones cercanas, términos y disponibilidad antes de automatizar.",
-      "coverage": null
+      "use": "Endpoint público de datos meteorológicos; validar esquema, estaciones cercanas, términos y disponibilidad antes de automatizar."
     },
     {
       "id": "siname",
@@ -3461,8 +3393,7 @@
       "url": "https://www.argentina.gob.ar/sinagir/siname",
       "type": "institucional_o_tecnico",
       "topics": "emergencias",
-      "use": "Descripción oficial del monitoreo multi amenaza. El acceso operativo puede estar reservado a organismos; no asumir que el tablero es público.",
-      "coverage": null
+      "use": "Descripción oficial del monitoreo multi amenaza. El acceso operativo puede estar reservado a organismos; no asumir que el tablero es público."
     },
     {
       "id": "afe_sinagir",
@@ -3470,8 +3401,7 @@
       "url": "https://www.argentina.gob.ar/seguridad/emergencias",
       "type": "institucional_o_tecnico",
       "topics": "emergencias",
-      "use": "Coordinación nacional, prevención, respuesta, recuperación y articulación federal.",
-      "coverage": null
+      "use": "Coordinación nacional, prevención, respuesta, recuperación y articulación federal."
     },
     {
       "id": "snmf",
@@ -3479,8 +3409,7 @@
       "url": "https://www.argentina.gob.ar/servicio-nacional-de-manejo-del-fuego",
       "type": "institucional_o_tecnico",
       "topics": "incendios",
-      "use": "Reportes, pronósticos, alertas, coordinación federal y capacitación.",
-      "coverage": null
+      "use": "Reportes, pronósticos, alertas, coordinación federal y capacitación."
     },
     {
       "id": "snmf_peligro",
@@ -3488,8 +3417,7 @@
       "url": "https://www.argentina.gob.ar/seguridad/servicio-nacional-de-manejo-del-fuego/evaluacion-de-peligro-y-alerta-temprana",
       "type": "institucional_o_tecnico",
       "topics": "incendios",
-      "use": "Peligro meteorológico y factores de combustible/topografía. No es confirmación de incendio activo.",
-      "coverage": null
+      "use": "Peligro meteorológico y factores de combustible/topografía. No es confirmación de incendio activo."
     },
     {
       "id": "conae_focos",
@@ -3497,8 +3425,7 @@
       "url": "https://catalogos5.conae.gov.ar/catalogofocos/",
       "type": "institucional_o_tecnico",
       "topics": "incendios_satellite",
-      "use": "Consulta de focos y áreas quemadas, con filtros geográficos y descarga. Foco de calor no equivale automáticamente a incendio.",
-      "coverage": null
+      "use": "Consulta de focos y áreas quemadas, con filtros geográficos y descarga. Foco de calor no equivale automáticamente a incendio."
     },
     {
       "id": "conae_geo",
@@ -3506,8 +3433,7 @@
       "url": "https://geoportal.conae.gov.ar/mapstore/",
       "type": "institucional_o_tecnico",
       "topics": "satelital",
-      "use": "Visores de focos de calor, activaciones de emergencias e imágenes satelitales.",
-      "coverage": null
+      "use": "Visores de focos de calor, activaciones de emergencias e imágenes satelitales."
     },
     {
       "id": "nasa_firms",
@@ -3515,8 +3441,7 @@
       "url": "https://firms.modaps.eosdis.nasa.gov/",
       "type": "institucional_o_tecnico",
       "topics": "incendios_satellite",
-      "use": "Detecciones satelitales globales. Considerar resolución, latencia, confianza y falsas detecciones; requiere análisis contextual.",
-      "coverage": null
+      "use": "Detecciones satelitales globales. Considerar resolución, latencia, confianza y falsas detecciones; requiere análisis contextual."
     },
     {
       "id": "dpv_estado_rutas",
@@ -3524,8 +3449,7 @@
       "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
       "type": "institucional_o_tecnico",
       "topics": "transporte",
-      "use": "Parte diario con descargas PDF/XML/CSV y API REST. Verificar hora del último parte y tramo concreto.",
-      "coverage": null
+      "use": "Parte diario con descargas PDF/XML/CSV y API REST. Verificar hora del último parte y tramo concreto."
     },
     {
       "id": "ina_hidrologia",
@@ -3533,8 +3457,7 @@
       "url": "https://alerta.ina.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "hidrologia",
-      "use": "Catálogo y visor de información hidrológica. Los umbrales de alerta/evacuación los determinan autoridades locales.",
-      "coverage": null
+      "use": "Catálogo y visor de información hidrológica. Los umbrales de alerta/evacuación los determinan autoridades locales."
     },
     {
       "id": "indec_local",
@@ -3542,8 +3465,7 @@
       "url": "https://censo.gob.ar/index.php/gobiernos-locales/",
       "type": "institucional_o_tecnico",
       "topics": "demografia",
-      "use": "Población, hogares y viviendas. Usar denominadores correctos y desagregación territorial disponible.",
-      "coverage": null
+      "use": "Población, hogares y viviendas. Usar denominadores correctos y desagregación territorial disponible."
     },
     {
       "id": "estadistica_nqn",
@@ -3551,8 +3473,7 @@
       "url": "https://www.estadisticaneuquen.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "estadistica",
-      "use": "Estadísticas provinciales y tableros; comprobar año, universo y metodología.",
-      "coverage": null
+      "use": "Estadísticas provinciales y tableros; comprobar año, universo y metodología."
     },
     {
       "id": "copade",
@@ -3560,8 +3481,7 @@
       "url": "https://www.copade.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "planificacion",
-      "use": "Instrumentos de planificación, perfiles regionales, cartografía y estudios territoriales.",
-      "coverage": null
+      "use": "Instrumentos de planificación, perfiles regionales, cartografía y estudios territoriales."
     },
     {
       "id": "inta",
@@ -3569,8 +3489,7 @@
       "url": "https://www.inta.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "produccion_rural",
-      "use": "Agricultura, suelos, agua, heladas, sanidad vegetal, ganadería y asistencia técnica.",
-      "coverage": null
+      "use": "Agricultura, suelos, agua, heladas, sanidad vegetal, ganadería y asistencia técnica."
     },
     {
       "id": "senasa",
@@ -3578,8 +3497,7 @@
       "url": "https://www.argentina.gob.ar/senasa/transparencia/datosabiertos",
       "type": "institucional_o_tecnico",
       "topics": "sanidad_agroalimentaria",
-      "use": "Datos estadísticos y geográficos de cadenas animal y vegetal, sanidad y vigilancia.",
-      "coverage": null
+      "use": "Datos estadísticos y geográficos de cadenas animal y vegetal, sanidad y vigilancia."
     },
     {
       "id": "ops",
@@ -3587,8 +3505,7 @@
       "url": "https://www.paho.org/es/argentina/datos-estadisticas",
       "type": "institucional_o_tecnico",
       "topics": "salud_publica",
-      "use": "Indicadores sanitarios nacionales y regionales; no sustituye vigilancia epidemiológica jurisdiccional.",
-      "coverage": null
+      "use": "Indicadores sanitarios nacionales y regionales; no sustituye vigilancia epidemiológica jurisdiccional."
     },
     {
       "id": "municipio",
@@ -3596,8 +3513,7 @@
       "url": "https://www.sanpatricio.gob.ar/",
       "type": "institucional_o_tecnico",
       "topics": "local",
-      "use": "Servicios, obras, instituciones y comunicaciones locales. Confirmar fecha y carácter oficial de cada publicación.",
-      "coverage": null
+      "use": "Servicios, obras, instituciones y comunicaciones locales. Confirmar fecha y carácter oficial de cada publicación."
     },
     {
       "id": "boletin_nqn",
@@ -3605,8 +3521,7 @@
       "url": "https://boletinoficial.neuquen.gov.ar/",
       "type": "institucional_o_tecnico",
       "topics": "normativa",
-      "use": "Actos administrativos, decretos, licitaciones, adjudicaciones y normativa.",
-      "coverage": null
+      "use": "Actos administrativos, decretos, licitaciones, adjudicaciones y normativa."
     },
     {
       "id": "undrr",
@@ -3614,8 +3529,7 @@
       "url": "https://www.undrr.org/",
       "type": "institucional_o_tecnico",
       "topics": "marco_riesgo",
-      "use": "Marco de Sendai, alertas tempranas multiamenaza y acción anticipatoria.",
-      "coverage": null
+      "use": "Marco de Sendai, alertas tempranas multiamenaza y acción anticipatoria."
     },
     {
       "id": "fema_eoc",
@@ -3623,8 +3537,7 @@
       "url": "https://www.fema.gov/sites/default/files/documents/fema_eoc-quick-reference-guide.pdf",
       "type": "institucional_o_tecnico",
       "topics": "operaciones",
-      "use": "Guía all-hazards para coordinación, información, recursos, comunicaciones, continuidad y escalabilidad.",
-      "coverage": null
+      "use": "Guía all-hazards para coordinación, información, recursos, comunicaciones, continuidad y escalabilidad."
     },
     {
       "id": "who_eios",
@@ -3632,8 +3545,7 @@
       "url": "https://www.who.int/initiatives/eios/eios-collaboration",
       "type": "institucional_o_tecnico",
       "topics": "inteligencia_emergente",
-      "use": "Ejemplo de vigilancia de fuentes abiertas, agrupamiento de noticias, anomalías y trazabilidad de evidencia.",
-      "coverage": null
+      "use": "Ejemplo de vigilancia de fuentes abiertas, agrupamiento de noticias, anomalías y trazabilidad de evidencia."
     },
     {
       "id": "pnnl_treads",
@@ -3641,8 +3553,7 @@
       "url": "https://www.pnnl.gov/projects/treads",
       "type": "institucional_o_tecnico",
       "topics": "inteligencia_emergente",
-      "use": "Arquitectura adaptable para detección de amenazas nuevas con datos heterogéneos y coordinación intersectorial.",
-      "coverage": null
+      "use": "Arquitectura adaptable para detección de amenazas nuevas con datos heterogéneos y coordinación intersectorial."
     },
     {
       "id": "gdacs",
@@ -3650,8 +3561,7 @@
       "url": "https://www.gdacs.org/",
       "type": "institucional_o_tecnico",
       "topics": "desastres_globales",
-      "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional.",
-      "coverage": null
+      "use": "Alertas globales de grandes desastres para contexto regional; no sustituye fuentes locales ni autoridad nacional."
     },
     {
       "id": "epen",
@@ -3659,8 +3569,7 @@
       "url": "https://www.epen.gov.ar/",
       "type": "institucional",
       "topics": "servicios_criticos",
-      "use": "Información institucional, avisos de cortes programados, mantenimiento, generación y electrificación rural.",
-      "coverage": null
+      "use": "Información institucional, avisos de cortes programados, mantenimiento, generación y electrificación rural."
     },
     {
       "id": "epas",
@@ -3668,8 +3577,7 @@
       "url": "https://www.epas.gov.ar/",
       "type": "institucional",
       "topics": "servicios_criticos",
-      "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad.",
-      "coverage": null
+      "use": "Servicios de agua y saneamiento, novedades, obras, calidad y atención por localidad."
     },
     {
       "id": "vialidad_nqn_estado",
@@ -3677,8 +3585,7 @@
       "url": "https://w2.dpvneuquen.gov.ar/estadorutas.php",
       "type": "official_operational",
       "topics": "rutas",
-      "use": "Parte de estado vial provincial. Comprobar fecha/hora, ruta, progresiva y tramo; si el recurso no responde, informar que no pudo verificarse.",
-      "coverage": null
+      "use": "Parte de estado vial provincial. Comprobar fecha/hora, ruta, progresiva y tramo; si el recurso no responde, informar que no pudo verificarse."
     },
     {
       "id": "vialidad_nqn_portal",
@@ -3686,8 +3593,7 @@
       "url": "https://www.dpvneuquen.gov.ar/",
       "type": "official_institutional",
       "topics": "rutas_obras",
-      "use": "Comunicados, obras, mantenimiento, permisos y acceso al parte de rutas.",
-      "coverage": null
+      "use": "Comunicados, obras, mantenimiento, permisos y acceso al parte de rutas."
     },
     {
       "id": "vialidad_nacional_rutas",
@@ -3695,8 +3601,7 @@
       "url": "https://www.argentina.gob.ar/obras-publicas/vialidad-nacional",
       "type": "official_institutional",
       "topics": "rutas_nacionales",
-      "use": "Información nacional de rutas y red vial; usar cuando la consulta incluya corredores nacionales.",
-      "coverage": null
+      "use": "Información nacional de rutas y red vial; usar cuando la consulta incluya corredores nacionales."
     },
     {
       "id": "epas_servicios",
@@ -3704,8 +3609,7 @@
       "url": "https://www.epas.gov.ar/",
       "type": "official_institutional",
       "topics": "agua_saneamiento",
-      "use": "Información institucional, trámites y canales de atención de agua y saneamiento.",
-      "coverage": null
+      "use": "Información institucional, trámites y canales de atención de agua y saneamiento."
     },
     {
       "id": "epen_servicios",
@@ -3713,8 +3617,7 @@
       "url": "https://www.epen.gov.ar/",
       "type": "official_institutional",
       "topics": "energia",
-      "use": "Guardias, interrupciones, avisos, oficina virtual y canales de atención eléctrica.",
-      "coverage": null
+      "use": "Guardias, interrupciones, avisos, oficina virtual y canales de atención eléctrica."
     },
     {
       "id": "neuquen_informa",
@@ -3722,8 +3625,7 @@
       "url": "https://www.neuqueninforma.gob.ar/",
       "type": "official_press",
       "topics": "noticias_oficiales",
-      "use": "Comunicados y noticias del Gobierno provincial, obras, servicios, salud, producción, cultura y turismo.",
-      "coverage": null
+      "use": "Comunicados y noticias del Gobierno provincial, obras, servicios, salud, producción, cultura y turismo."
     },
     {
       "id": "smn_alertas_direct",
@@ -3731,8 +3633,7 @@
       "url": "https://www.smn.gob.ar/alertas",
       "type": "official_operational",
       "topics": "meteorologia_alertas",
-      "use": "Alertas, advertencias y avisos a corto plazo emitidos por el Servicio Meteorológico Nacional.",
-      "coverage": null
+      "use": "Alertas, advertencias y avisos a corto plazo emitidos por el Servicio Meteorológico Nacional."
     },
     {
       "id": "open_meteo_backup",
@@ -3740,8 +3641,7 @@
       "url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
       "type": "secondary_model",
       "topics": "meteorologia_modelada",
-      "use": "Pronóstico modelado y condiciones actuales modeladas para las coordenadas de referencia de la localidad. Alternativa cuando el servicio de estaciones SMN no responde.",
-      "coverage": null
+      "use": "Pronóstico modelado y condiciones actuales modeladas para las coordenadas de referencia de la localidad. Alternativa cuando el servicio de estaciones SMN no responde."
     },
     {
       "id": "aic_estacion_chanar",
@@ -3749,8 +3649,7 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "type": "official_observation",
       "topics": "hidrologia_local",
-      "use": "Altura río/lago y caudal medio diario de estación próxima al área local.",
-      "coverage": null
+      "use": "Altura río/lago y caudal medio diario de estación próxima al área local."
     },
     {
       "id": "ign_geoservicios",
@@ -3758,8 +3657,7 @@
       "url": "https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC",
       "type": "official_geodata",
       "topics": "geoespacial",
-      "use": "Cartografía base y capas WMS/WFS, incluidos límites, red geográfica y capas de riesgo.",
-      "coverage": null
+      "use": "Cartografía base y capas WMS/WFS, incluidos límites, red geográfica y capas de riesgo."
     },
     {
       "id": "conae_geoservicios",
@@ -3767,8 +3665,7 @@
       "url": "https://catalogos.conae.gov.ar/Catalogo/catalogoGeoServiciosOGC.html",
       "type": "official_geodata",
       "topics": "satelital",
-      "use": "Servicios WMS/WFS e información satelital para análisis territorial.",
-      "coverage": null
+      "use": "Servicios WMS/WFS e información satelital para análisis territorial."
     },
     {
       "id": "estadistica_neuquen",
@@ -3776,8 +3673,7 @@
       "url": "https://www.estadisticaneuquen.gob.ar/",
       "type": "official_statistics",
       "topics": "estadistica",
-      "use": "Indicadores sociales, económicos, demográficos y territoriales provinciales.",
-      "coverage": null
+      "use": "Indicadores sociales, económicos, demográficos y territoriales provinciales."
     }
   ],
   "agent_operating_rules": [
@@ -3790,7 +3686,7 @@
     "For river and basin conditions, use AIC/INA with station, variable and observation date. Daily means are not instantaneous readings.",
     "For routes, use DPV/DNV official status and exact route segment. OSM is not a traffic or closure source.",
     "For health, emergencies and essential services, direct users to the competent official agency. Do not dispatch, diagnose or promise service availability.",
-    "Do not invent phone numbers, addresses, schedules, institutions, events, statistics or local coverage.",
+    "Do not invent phone numbers, addresses, schedules, institutions, statistics or local coverage.",
     "When evidence is incomplete, ask one precise question or state what remains unverified.",
     "A detected satellite thermal anomaly is not automatically a confirmed fire.",
     "No political-party campaigning, police blotter or sensational incident reporting."
