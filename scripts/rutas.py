@@ -10,7 +10,7 @@ import json
 import re
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -78,7 +78,7 @@ def extract_part_date(text):
         try:
             day, month, year = [int(x) for x in date.split("/")]
             hour, minute = [int(x) for x in clock.split(":")] if clock else [0, 0]
-            return datetime(year, month, day, hour, minute, tzinfo=timezone.utc).isoformat(timespec="minutes")
+            return datetime(year, month, day, hour, minute, tzinfo=timezone(timedelta(hours=-3))).isoformat(timespec="minutes")
         except (ValueError, TypeError):
             return date + (" " + clock if clock else "")
     return None
