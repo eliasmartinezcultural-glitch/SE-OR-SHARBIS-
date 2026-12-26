@@ -24,7 +24,7 @@ Es un snapshot público de solo lectura. No incluir datos personales, teléfonos
 Crear en ElevenLabs → Agent → Tools → Add tool → Webhook.
 
 - **Name:** `get_local_territorial_briefing`
-- **Description:** `Consulta el briefing público actualizado de SEÑOR SHARBIS sobre San Patricio del Chañar: señales informativas, fuentes oficiales, contexto hidrológico, catálogo territorial, instituciones, proyectos y estado de las fuentes. Usar ante preguntas sobre actualidad local, servicios, territorio, instituciones, proyectos, noticias, antecedentes o fuentes. La respuesta incluye fecha y límites de evidencia; no tratar señales RSS como hechos confirmados.`
+- **Description:** `Consulta el briefing público actualizado de SEÑOR SHARBIS sobre San Patricio del Chañar: señales informativas, fuentes oficiales, contexto hidrológico, catálogo territorial, instituciones, proyectos, historia local, efemérides y estado de las fuentes. Usar ante preguntas sobre actualidad local, servicios, territorio, instituciones, proyectos, noticias, fechas históricas, efemérides o antecedentes. La respuesta incluye fecha y límites de evidencia; no tratar señales RSS como hechos confirmados.`
 - **Method:** GET
 - **URL:** `https://eliasmartinezcultural-glitch.github.io/SE-OR-SHARBIS-/data/agent-context.json`
 - **Headers:** ninguno
@@ -79,6 +79,7 @@ Esta herramienta solo debe activarse después de comprobar que el JSON existe y 
 | Cartografía | IGN · https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC | OpenStreetMap | OSM no informa transitabilidad |
 | Estadística local | DPEyC Neuquén · https://www.estadisticaneuquen.gob.ar/ | INDEC | no extrapolar datos provinciales |
 | Noticias oficiales | Neuquén Informa · https://www.neuqueninforma.gob.ar/ | medios regionales | comunicado oficial no prueba resultado final |
+| Efemérides locales | data/efemerides.json + Neuquén Informa | instrumentos históricos | usar solo fechas documentadas; citar fuente y aclarar si falta el documento original |
 | Producción rural | INTA · https://www.inta.gob.ar/ | SENASA | comprobar escala y fecha |
 
 ## Instrucciones para el prompt del agente
@@ -96,7 +97,7 @@ Agregar estas reglas al prompt del agente de ElevenLabs:
 >
 > Los resultados RSS son pistas de investigación, no hechos confirmados. Abrí o contrastá la publicación original antes de afirmarla como cierta. Los registros institucionales históricos deben verificarse antes de dar teléfonos, direcciones, horarios o disponibilidad actual.
 >
-> Para rutas, consultá el organismo vial competente y el tramo exacto. La cartografía de OpenStreetMap no informa cortes ni estado de calzada. Para agua y energía, no confirmes interrupciones o restablecimientos sin información del prestador.
+> Para efemérides locales, consultá local_efemerides y local_knowledge. No inventes aniversarios ni confundas la fundación con la creación de una institución. Para rutas, consultá el organismo vial competente y el tramo exacto. La cartografía de OpenStreetMap no informa cortes ni estado de calzada. Para agua y energía, no confirmes interrupciones o restablecimientos sin información del prestador.
 >
 > Una detección satelital de calor no confirma un incendio. Una señal emergente no es una alerta oficial. No emitas instrucciones de despacho ni reemplaces a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades.
 >
