@@ -35,6 +35,14 @@ Para publicarlo con GitHub Pages: **Settings → Pages → Deploy from a branch 
 - `scripts/validar_datos.py`: control de integridad referencial antes de cada vigilancia.
 - `data/validaciones.json`: estructura para registrar resultados agregados de validación, sin datos personales.
 
+## Asistente conversacional de voz
+
+La interfaz incorpora el widget oficial de ElevenLabs Agents y un módulo de diagnóstico del navegador:
+- `sharbis-voice.js`: disponibilidad del componente, conectividad local y reintento de carga.
+- `docs/integracion-elevenlabs.md`: arquitectura, configuración de seguridad, límites actuales y pruebas de aceptación.
+
+**Importante:** la conversación de voz no recibe automáticamente los datos dinámicos del tablero. Para habilitar consultas sobre mediciones, eventos o ejecuciones se deben crear herramientas de lectura con un backend seguro. No publicar API Keys ni tokens en GitHub Pages.
+
 ## Investigación y método
 - `reports/investigacion-base-2026-12-11.md`: investigación documental inicial ampliada.
 - `docs/diagnostico-inicial.md`: diagnóstico preliminar y preguntas de investigación.
