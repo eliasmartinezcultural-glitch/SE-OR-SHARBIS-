@@ -45,6 +45,7 @@
     setText("orb-hint", active ? "TOCÁ PARA FINALIZAR" : "TOCÁ PARA HABLAR");
     $("end-button")?.classList.toggle("is-visible", active);
     $("wake-toggle")?.classList.toggle("is-active", wakeEnabled);
+    $("wake-toggle")?.setAttribute("aria-pressed", String(wakeEnabled));
     setText("wake-label", wakeEnabled ? "PALABRA CLAVE ACTIVA · DESACTIVAR" : "ACTIVAR «HOLA LLARBIS»");
     $("wake-indicator")?.classList.toggle("is-active", wakeEnabled);
   }
