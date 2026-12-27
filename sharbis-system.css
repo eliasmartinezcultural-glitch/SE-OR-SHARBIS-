@@ -1,0 +1,46 @@
+/* SHARBIS SYSTEM LAYER · diagnóstico y microinteracciones */
+.minimal-top{flex-wrap:wrap}
+.system-clock{display:flex;align-items:center;gap:9px;color:#8fa9bb;font:8px var(--mono);letter-spacing:.12em;font-variant-numeric:tabular-nums}
+.system-clock strong{color:#d2e9f5;font-size:10px;font-weight:500}
+.system-clock span{opacity:.72}
+.minimal-bottom{position:relative;flex-wrap:wrap}
+.wake-area{display:flex;flex-direction:column;gap:1px;min-width:0}
+.wake-state{padding-left:16px;color:#6f8798;font:7px/1.5 var(--mono);letter-spacing:.06em;max-width:260px}
+.diagnostics{position:relative;z-index:5}
+.diagnostics summary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 12px;border:1px solid rgba(142,194,222,.16);border-radius:999px;background:rgba(12,28,43,.5);color:#a9c3d3;font:8px var(--mono);letter-spacing:.12em;cursor:pointer;list-style:none;touch-action:manipulation}
+.diagnostics summary::-webkit-details-marker{display:none}
+.diagnostics summary:before{content:"";width:6px;height:6px;border-radius:50%;background:#7dd9c4;box-shadow:0 0 10px rgba(125,217,196,.65)}
+.diagnostics[open] summary{border-color:rgba(130,205,236,.42);background:rgba(19,43,63,.82)}
+.diagnostics-panel{position:absolute;right:0;bottom:calc(100% + 12px);width:min(360px,calc(100vw - 32px));padding:17px;border:1px solid rgba(137,194,222,.2);border-radius:18px;background:linear-gradient(145deg,rgba(13,28,43,.98),rgba(5,11,20,.98));box-shadow:0 18px 60px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.05);backdrop-filter:blur(18px)}
+.diagnostics-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:13px}
+.diagnostics-head strong{display:block;color:#e0edf5;font:500 10px var(--mono);letter-spacing:.13em}
+.diagnostics-head small{display:block;margin-top:5px;color:#829bad;font:10px/1.5 var(--sans)}
+.diagnostics-refresh{flex:none;min-height:34px;padding:7px 10px;border:1px solid rgba(143,203,229,.2);border-radius:999px;background:rgba(91,158,192,.1);color:#b8d8e8;font:8px var(--mono);cursor:pointer}
+.diagnostic-list{display:grid;gap:7px}
+.diagnostic-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border:1px solid rgba(129,171,196,.1);border-radius:10px;background:rgba(255,255,255,.025)}
+.diagnostic-row span{color:#91a8b8;font:9px var(--sans)}
+.diagnostic-row b{color:#a8ddce;font:8px var(--mono);font-weight:400;text-align:right}
+.diagnostic-row[data-state="warn"] b{color:#e4c58d}
+.diagnostic-row[data-state="bad"] b{color:#e59b9b}
+.diagnostics-note{margin:12px 1px 0;color:#71899a;font:9px/1.55 var(--sans)}
+.diagnostics-note strong{color:#9bb8c9;font-weight:600}
+@media(max-width:700px){
+ .system-clock{margin-left:auto;font-size:7px}
+ .minimal-bottom{justify-content:space-between;row-gap:5px}
+ .wake-area{flex:1 1 100%;order:0}
+ .wake-toggle{max-width:100%}
+ .wake-state{max-width:100%}
+ .diagnostics{order:1}
+ .observatory-link{order:2}
+ .diagnostics summary{font-size:7px;padding-inline:10px}
+ .diagnostics-panel{right:auto;left:0;width:min(360px,calc(100vw - 30px))}
+}
+@media(max-width:380px){
+ .system-clock span{display:none}
+ .diagnostics-panel{padding:13px}
+ .diagnostic-row{padding:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .diagnostics-panel{animation:diagnostics-in .18s ease-out}
+ @keyframes diagnostics-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}
