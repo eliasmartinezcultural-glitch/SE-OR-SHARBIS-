@@ -10,13 +10,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="sharbis-home.css">
+  <link rel="stylesheet" href="sharbis-system.css">
   <script type="module" src="sharbis-home.js"></script>
+  <script defer src="sharbis-system.js"></script>
 </head>
 <body>
   <main class="sharbis-home">
     <header class="minimal-top">
       <a class="wordmark" href="./" aria-label="SEÑOR SHARBIS">SHARBIS<span>·</span></a>
       <span class="system-state"><i></i><span id="connection-state">SISTEMA LISTO</span></span>
+      <time class="system-clock" aria-label="Hora local"><strong id="local-clock">--:--</strong><span id="local-date">CARGANDO</span></time>
     </header>
 
     <section class="presence" aria-label="Asistente SEÑOR SHARBIS">
@@ -34,12 +37,29 @@
     </section>
 
     <footer class="minimal-bottom">
-      <button class="wake-toggle" id="wake-toggle" type="button"><i id="wake-indicator"></i><span id="wake-label">ACTIVAR «HOLA LLARBIS»</span></button>
+      <div class="wake-area">
+        <button class="wake-toggle" id="wake-toggle" type="button" aria-pressed="false"><i id="wake-indicator"></i><span id="wake-label">ACTIVAR «HOLA LLARBIS»</span></button>
+        <span class="wake-state" id="wake-state" aria-live="polite">PALABRA CLAVE DESACTIVADA</span>
+      </div>
+      <details class="diagnostics" id="diagnostics">
+        <summary>ESTADO DEL DISPOSITIVO</summary>
+        <div class="diagnostics-panel">
+          <div class="diagnostics-head">
+            <div><strong>DIAGNÓSTICO DEL SISTEMA</strong><small>Comprobaciones locales del navegador. No activan el micrófono.</small></div>
+            <button class="diagnostics-refresh" id="diagnostics-refresh" type="button">REVISAR ↻</button>
+          </div>
+          <div class="diagnostic-list">
+            <div class="diagnostic-row" data-check="secure"><span>Conexión segura</span><b>COMPROBANDO</b></div>
+            <div class="diagnostic-row" data-check="network"><span>Acceso a internet</span><b>COMPROBANDO</b></div>
+            <div class="diagnostic-row" data-check="audio"><span>Audio para conversación</span><b>COMPROBANDO</b></div>
+            <div class="diagnostic-row" data-check="wake"><span>Palabra clave</span><b>COMPROBANDO</b></div>
+          </div>
+          <p class="diagnostics-note"><strong>Privacidad:</strong> este diagnóstico no solicita permisos ni escucha. El micrófono se utiliza al iniciar una conversación o al activar voluntariamente la palabra clave.</p>
+          <p class="diagnostics-note" id="diagnostics-checked">PENDIENTE</p>
+        </div>
+      </details>
       <a class="observatory-link" href="observatorio.html">OBSERVATORIO TERRITORIAL <span>↗</span></a>
     </footer>
   </main>
-  <script>
-    // The public page intentionally contains no API credentials.
-  </script>
 </body>
 </html>
