@@ -1,55 +1,49 @@
 # SEÑOR SHARBIS — Parte de vigilancia
 
-- Ejecución UTC: 2026-12-26T09:51:15+00:00
+- Ejecución UTC: 2026-12-28T16:47:36+00:00
 - Territorio prioritario: San Patricio del Chañar
 - Fuentes RSS consultadas: 25
-- Fuentes que respondieron: 22
-- Fuentes con errores: 3
+- Fuentes que respondieron: 25
+- Fuentes con errores: 0
 - Publicaciones recibidas: 0
 - Señales locales confirmadas en texto: 0
 - Nuevos resultados pendientes de revisión: 0
-- Elementos actualmente en bandeja de revisión: 104
+- Elementos actualmente en bandeja de revisión: 103
 - Ventana de actualidad: últimos 180 días
 - Publicaciones antiguas omitidas: 0
 - Publicaciones policiales/accidentes excluidas: 0
 
 > La vigilancia descubre publicaciones. No confirma automáticamente hechos, problemas, demanda ni inexistencia de soluciones.
 
-## Fuentes con errores
-
-- **Noticias sobre San Patricio del Chañar** (news_local): HTTPError: HTTP Error 429: Too Many Requests
-- **Discapacidad, accesibilidad y cuidados** (news_disability): HTTPError: HTTP Error 429: Too Many Requests
-- **Agricultura, riego, cosecha y alimentos** (news_agriculture): HTTPError: HTTP Error 429: Too Many Requests
-
 ## Estado de fuentes
 
 | Fuente | Estado | Elementos | Antiguos | Excluidos | Segundos |
 |---|---:|---:|---:|---:|---:|
-| Noticias sobre San Patricio del Chañar | error | 0 | 0 | 0 | 0.33 |
-| Producción y productores locales | ok | 0 | 0 | 0 | 0.25 |
+| Noticias sobre San Patricio del Chañar | ok | 0 | 0 | 0 | 0.26 |
+| Producción y productores locales | ok | 0 | 0 | 0 | 0.26 |
 | Servicios, transporte y conectividad | ok | 0 | 0 | 0 | 0.27 |
-| Turismo y cultura local | ok | 0 | 0 | 0 | 0.25 |
-| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.2 |
-| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.26 |
-| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.28 |
-| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.24 |
-| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.25 |
-| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.27 |
-| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.24 |
-| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.26 |
-| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.28 |
-| Discapacidad, accesibilidad y cuidados | error | 0 | 0 | 0 | 0.37 |
-| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.26 |
+| Turismo y cultura local | ok | 0 | 0 | 0 | 0.31 |
+| Noticias oficiales provinciales sobre Chañar | ok | 0 | 0 | 0 | 0.25 |
+| Obras e infraestructura local | ok | 0 | 0 | 0 | 0.33 |
+| Educación y salud comunitaria | ok | 0 | 0 | 0 | 0.3 |
+| Producción, riego y alimentos | ok | 0 | 0 | 0 | 0.27 |
+| Movilidad y conectividad | ok | 0 | 0 | 0 | 0.28 |
+| Turismo, cultura y naturaleza | ok | 0 | 0 | 0 | 0.26 |
+| Comercio, empleo y capacitación | ok | 0 | 0 | 0 | 0.27 |
+| Industria, Parque Industrial y pymes | ok | 0 | 0 | 0 | 0.24 |
+| Empleo, oficios y capacitación | ok | 0 | 0 | 0 | 0.32 |
+| Discapacidad, accesibilidad y cuidados | ok | 0 | 0 | 0 | 0.23 |
+| Deporte, clubes y espacios comunitarios | ok | 0 | 0 | 0 | 0.27 |
 | Ambiente, agua, residuos y clima | ok | 0 | 0 | 0 | 0.24 |
-| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.28 |
-| Agricultura, riego, cosecha y alimentos | error | 0 | 0 | 0 | 0.3 |
-| Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.24 |
+| Emprendimientos, comercio y servicios | ok | 0 | 0 | 0 | 0.25 |
+| Agricultura, riego, cosecha y alimentos | ok | 0 | 0 | 0 | 0.28 |
+| Educación técnica, robótica y formación | ok | 0 | 0 | 0 | 0.28 |
 | Bodegas, gastronomía y turismo rural | ok | 0 | 0 | 0 | 0.25 |
-| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.28 |
-| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.26 |
-| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.26 |
-| Incendios rurales y forestales en Patagonia | ok | 0 | 0 | 0 | 0.5 |
-| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.27 |
+| Caminos, transporte y conectividad rural | ok | 0 | 0 | 0 | 0.32 |
+| Emergencias y eventos críticos en San Patricio del Chañar | ok | 0 | 0 | 0 | 0.28 |
+| Emergencias y protección civil en Neuquén | ok | 0 | 0 | 0 | 0.28 |
+| Incendios rurales y forestales en Patagonia | ok | 0 | 0 | 0 | 0.51 |
+| Alertas y fenómenos meteorológicos en Neuquén | ok | 0 | 0 | 0 | 0.24 |
 
 ## Sin nuevas señales locales confirmadas
 

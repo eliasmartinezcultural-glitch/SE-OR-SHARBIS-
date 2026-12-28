@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": "SEÑOR SHARBIS · agente de inteligencia territorial",
-  "generated_at": "2026-12-28T06:17:17+00:00",
+  "generated_at": "2026-12-28T16:47:57+00:00",
   "purpose": "Briefing público de solo lectura para orientar respuestas del agente. No es una base exhaustiva ni una alerta oficial.",
   "territory": {
     "primary": "San Patricio del Chañar, Neuquén, Argentina",
@@ -19,18 +19,18 @@
     "geographic_rule": "No atribuir a San Patricio del Chañar un dato provincial, regional o de otra localidad. Decir expresamente cuál es la cobertura."
   },
   "freshness_and_quality": {
-    "generated_at": "2026-12-28T06:17:17+00:00",
+    "generated_at": "2026-12-28T16:47:57+00:00",
     "weather_retrieved_at": null,
     "weather_snapshot_age_minutes": null,
     "weather_status": "unavailable",
-    "news_registry_updated_at": "2026-12-26T09:51:15+00:00",
-    "news_registry_age_minutes": 2666.0,
+    "news_registry_updated_at": "2026-12-28T16:47:36+00:00",
+    "news_registry_age_minutes": 0.4,
     "news_leads_included": 6,
-    "review_queue_updated_at": "2026-12-26T09:51:15+00:00",
-    "emerging_events_generated_at": "2026-12-28T06:17:17+00:00",
+    "review_queue_updated_at": "2026-12-28T16:47:36+00:00",
+    "emerging_events_generated_at": "2026-12-28T16:47:56+00:00",
     "emerging_events_count": 3,
     "route_snapshot_status": "unavailable",
-    "route_snapshot_retrieved_at": "2026-12-28T06:17:07+00:00",
+    "route_snapshot_retrieved_at": "2026-12-28T16:47:46+00:00",
     "route_part_date": null,
     "feed_channels_configured": 25,
     "documentary_sources_catalogued": 40,
@@ -49,120 +49,120 @@
     "status": "ok",
     "provider": "Open-Meteo",
     "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
-    "retrieved_at": "2026-12-28T06:16:56+00:00",
-    "model_time": "2026-12-28T03:15",
+    "retrieved_at": "2026-12-28T16:47:36+00:00",
+    "model_time": "2026-12-28T13:45",
     "current": {
-      "time": "2026-12-28T03:15",
+      "time": "2026-12-28T13:45",
       "interval": 900,
-      "temperature_2m": 25.2,
-      "relative_humidity_2m": 31,
-      "apparent_temperature": 23.0,
+      "temperature_2m": 34.1,
+      "relative_humidity_2m": 6,
+      "apparent_temperature": 30.4,
       "precipitation": 0.0,
       "rain": 0.0,
       "showers": 0.0,
       "weather_code": 0,
-      "cloud_cover": 5,
-      "pressure_msl": 1004.9,
-      "wind_speed_10m": 9.5,
-      "wind_direction_10m": 335,
-      "wind_gusts_10m": 42.8
+      "cloud_cover": 0,
+      "pressure_msl": 1004.4,
+      "wind_speed_10m": 21.8,
+      "wind_direction_10m": 260,
+      "wind_gusts_10m": 45.4
     },
     "hourly_next_12": [
       {
         "time": "2026-12-28T00:00",
-        "temperature_2m": 28.0,
+        "temperature_2m": 28.4,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 10.4,
-        "wind_gusts_10m": 12.2
+        "wind_speed_10m": 32.8,
+        "wind_gusts_10m": 54.4
       },
       {
         "time": "2026-12-28T01:00",
-        "temperature_2m": 27.9,
+        "temperature_2m": 27.5,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 32.3,
-        "wind_gusts_10m": 50.8
+        "wind_speed_10m": 35.6,
+        "wind_gusts_10m": 58.7
       },
       {
         "time": "2026-12-28T02:00",
-        "temperature_2m": 27.2,
+        "temperature_2m": 26.8,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 30.3,
-        "wind_gusts_10m": 52.9
+        "wind_speed_10m": 30.2,
+        "wind_gusts_10m": 56.9
       },
       {
         "time": "2026-12-28T03:00",
-        "temperature_2m": 25.8,
+        "temperature_2m": 25.4,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 13.3,
-        "wind_gusts_10m": 48.6
+        "wind_speed_10m": 16.6,
+        "wind_gusts_10m": 48.2
       },
       {
         "time": "2026-12-28T04:00",
-        "temperature_2m": 23.7,
+        "temperature_2m": 23.5,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 7.1,
-        "wind_gusts_10m": 21.2
+        "wind_speed_10m": 5.3,
+        "wind_gusts_10m": 26.3
       },
       {
         "time": "2026-12-28T05:00",
-        "temperature_2m": 23.9,
+        "temperature_2m": 23.5,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 10.1,
-        "wind_gusts_10m": 16.2
+        "wind_speed_10m": 11.6,
+        "wind_gusts_10m": 16.6
       },
       {
         "time": "2026-12-28T06:00",
-        "temperature_2m": 23.1,
-        "precipitation_probability": 0,
-        "precipitation": 0.0,
-        "wind_speed_10m": 10.6,
-        "wind_gusts_10m": 16.9
-      },
-      {
-        "time": "2026-12-28T07:00",
         "temperature_2m": 23.2,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 14.0,
+        "wind_speed_10m": 13.2,
+        "wind_gusts_10m": 23.8
+      },
+      {
+        "time": "2026-12-28T07:00",
+        "temperature_2m": 23.3,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 13.7,
         "wind_gusts_10m": 22.0
       },
       {
         "time": "2026-12-28T08:00",
-        "temperature_2m": 24.9,
+        "temperature_2m": 24.8,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 16.7,
-        "wind_gusts_10m": 28.1
+        "wind_speed_10m": 16.9,
+        "wind_gusts_10m": 27.7
       },
       {
         "time": "2026-12-28T09:00",
-        "temperature_2m": 27.6,
-        "precipitation_probability": 0,
-        "precipitation": 0.0,
-        "wind_speed_10m": 27.5,
-        "wind_gusts_10m": 47.2
-      },
-      {
-        "time": "2026-12-28T10:00",
-        "temperature_2m": 29.5,
+        "temperature_2m": 27.4,
         "precipitation_probability": 0,
         "precipitation": 0.0,
         "wind_speed_10m": 28.7,
-        "wind_gusts_10m": 51.1
+        "wind_gusts_10m": 49.0
+      },
+      {
+        "time": "2026-12-28T10:00",
+        "temperature_2m": 29.1,
+        "precipitation_probability": 0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 28.7,
+        "wind_gusts_10m": 52.2
       },
       {
         "time": "2026-12-28T11:00",
-        "temperature_2m": 31.1,
+        "temperature_2m": 30.8,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 27.4,
-        "wind_gusts_10m": 51.1
+        "wind_speed_10m": 25.2,
+        "wind_gusts_10m": 50.8
       }
     ],
     "note": "Modelo meteorológico complementario; no es una observación de estación ni una alerta oficial.",
@@ -201,13 +201,13 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
     "reading": {
-      "level_m": 1.89,
-      "mean_daily_flow_m3s": 387.0,
+      "level_m": 1.81,
+      "mean_daily_flow_m3s": 377.0,
       "source_updated": "28/12/2026",
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-28T06:16:56+00:00",
+    "retrieved_at": "2026-12-28T16:47:36+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
     "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
     "error": null
@@ -225,7 +225,7 @@
     "status": "unavailable",
     "provider": "Dirección Provincial de Vialidad del Neuquén",
     "primary_source": "https://w2.dpvneuquen.gov.ar/ultimoparte.php",
-    "retrieved_at": "2026-12-28T06:17:07+00:00",
+    "retrieved_at": "2026-12-28T16:47:46+00:00",
     "part_date": null,
     "items": [],
     "error": "URLError: <urlopen error timed out>",
@@ -235,7 +235,7 @@
   },
   "local_news_discovery": {
     "status": "discovery_only_not_verified",
-    "registry_updated_at": "2026-12-26T09:51:15+00:00",
+    "registry_updated_at": "2026-12-28T16:47:36+00:00",
     "items": [
       {
         "title": "Clima en San Patricio del Chañar, Neuquén por horas - SpaceRef",
@@ -327,7 +327,7 @@
     "rule": "RSS and news aggregators only discover leads. Open the original publisher and preferably corroborate with the responsible authority before stating a claim as confirmed."
   },
   "emerging_signals_for_human_review": {
-    "generated_at": "2026-12-28T06:17:17+00:00",
+    "generated_at": "2026-12-28T16:47:56+00:00",
     "notice": "SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.",
     "items": [
       {

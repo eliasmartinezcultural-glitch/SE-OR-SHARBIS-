@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:30:17+00:00",
-  "count": 77,
+  "updated_at": "2026-12-28T16:47:36+00:00",
+  "count": 78,
   "items": [
+    {
+      "id": "bff6ded574c8efa4370c673194eb6f4d3521b828654e5eb3bcb795ca83627beb",
+      "feed_id": "news_tourism_culture",
+      "feed_name": "Turismo, cultura y naturaleza",
+      "title": "San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRElOZHNKd3VqYTE4WDEwVXBfMHFzSjBRdFRteGhFcDN0TVZDTkZQRFdnVmY0ZFZCQnB1c1VHRHdGSEtRci1NeS1qZ0ZhUktyeHE5ZDNWczQtY0pyYl9pTTc3aUlzTkUwc0h0MzU3UEhGN1ZBX1Z6dGRicEptRm1EN1BrdXN6RUNRbDYxa0RMR1Z0Sk1hbGlpWlV2Z1hmRkVtaTl3Ri1tOUN3ZnFuOVHSAbMBQVVfeXFMT2lGM1pNdDBnUWxld2NIaVZ3RTI1dnlaR2RZQm1iWV9ibUc5dnBZQ1htOEFMVUMxX0V0QlNyODl2Mk5yRWlNNEk0Y3R2U210NjVUT1RsU0l3bi1yV1NkTTVtMkZXRFp4SlF5azJMb2NfUTBuNU5OUUNXdUdpRGRFLVhhQlg0TVZKWEloWjA1QUxSazdNYzA5U1hwanVLNjcxTGdHZ1Y1MlA1emp4b08tTEd5NUU?oc=5",
+      "publisher": "Lmneuquen.com",
+      "publisher_home": "https://www.lmneuquen.com",
+      "summary": "San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 Lmneuquen.com",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "detected_at": "2026-12-11T22:07:42+00:00",
+      "tags": [
+        "turismo_cultura"
+      ],
+      "status": "senal_requiere_verificacion",
+      "source_type": "agregador_rss",
+      "source_reliability_initial": "baja_para_confirmar_hechos",
+      "locality_match": "confirmada_en_texto"
+    },
     {
       "id": "2cdfdbf9495a4e427d37092df7566e0f917e1fee718409104714626ef4fdf4c1",
       "feed_id": "news_official",

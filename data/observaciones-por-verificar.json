@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:51:15+00:00",
-  "count": 104,
+  "updated_at": "2026-12-28T16:47:36+00:00",
+  "count": 103,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -670,25 +670,6 @@
       "publisher_home": "https://www.neuquenalinstante.com.ar",
       "summary": "Bodega Malma apuesta a la sustentabilidad para llevar la identidad de la Patagonia al mundo Neuquén Al Instante",
       "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [
-        "produccion_rural"
-      ],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "8ffe431923952de4040869c7177ce951dc295c767b41d9d9e2c6085f3b447606",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Una experiencia para convertirse en enólogo por un día en Bodega Malma - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3NTNFBnSlcxaXhEcVlSYWVqdVZCcVpMU2hFQktXSWExaVVKUWZTVkpSTzhadmFSczVlc1IySm8taHZ1UTdwaFgwM2I5WWZnbWt3a3o2U1ZoYmMzdDlreExwcGhqN3A2d2xQLXVMTFhSOUFEaExCVlNSeGQyTUhUTjl5VTZWRFFuUlo4Nm5yS2VqcGNxdjRJMHNJOGpod0J4dUhfSDlQS2tyc1hSeEpzU015T2ZhQkFZRmZZYzliMy03SW85LVJfd2N5c9IB0AFBVV95cUxNN3p2Xy1VQjVlTmpYNmRSdmgxcGVleWJBd0lEczhQTDVVdDl5YUZnVHVHLU1rWkc5RkJOUkJIVGU0cjk5LWM5eGVfd1pCUVg5eGNrSTJNT3RpVWU5QUhFd2dpMWtTaDZMTjlPbkpzYy1xT1V6c0x2R191cEZMSC1UU09tcVRQN0V6RnJrMmNGcnZBNGhUSzE0UlNRcHRsWV9fbXRwdmhxRkJ0bWNLNUFvNVN3Rms5MzJQNjZpTlpzbm1ibXN2bnY0QXNyMy1temRE?oc=5",
-      "publisher": "Neuquen Informa",
-      "publisher_home": "https://www.neuqueninforma.gob.ar",
-      "summary": "Una experiencia para convertirse en enólogo por un día en Bodega Malma Neuquen Informa",
-      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [
         "produccion_rural"

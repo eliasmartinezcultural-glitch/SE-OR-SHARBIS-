@@ -1,7 +1,7 @@
 # SHARBIS · Señales de eventos emergentes
 
-- Generado: 2026-12-28T06:17:17+00:00
-- Señales clasificadas: 89
+- Generado: 2026-12-28T16:47:56+00:00
+- Señales clasificadas: 88
 
 > SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.
 
@@ -142,14 +142,6 @@
 - Fuente: Lmneuquen.com · Fecha: Wed, 02 Dec 2026 21:25:00 GMT
 - Enlace: https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5
 - Extracto: Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar Lmneuquen.com
-
-## San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 - Lmneuquen.com
-- Tipo preliminar: evento_no_clasificado
-- Revisión: exploratoria · Verificación: pendiente
-- Localidad en texto: confirmada_en_texto
-- Fuente: Lmneuquen.com · Fecha: Wed, 01 Jul 2026 07:00:00 GMT
-- Enlace: https://news.google.com/rss/articles/CBMirgFBVV95cUxPRElOZHNKd3VqYTE4WDEwVXBfMHFzSjBRdFRteGhFcDN0TVZDTkZQRFdnVmY0ZFZCQnB1c1VHRHdGSEtRci1NeS1qZ0ZhUktyeHE5ZDNWczQtY0pyYl9pTTc3aUlzTkUwc0h0MzU3UEhGN1ZBX1Z6dGRicEptRm1EN1BrdXN6RUNRbDYxa0RMR1Z0Sk1hbGlpWlV2Z1hmRkVtaTl3Ri1tOUN3ZnFuOVHSAbMBQVVfeXFMT2lGM1pNdDBnUWxld2NIaVZ3RTI1dnlaR2RZQm1iWV9ibUc5dnBZQ1htOEFMVUMxX0V0QlNyODl2Mk5yRWlNNEk0Y3R2U210NjVUT1RsU0l3bi1yV1NkTTVtMkZXRFp4SlF5azJMb2NfUTBuNU5OUUNXdUdpRGRFLVhhQlg0TVZKWEloWjA1QUxSazdNYzA5U1hwanVLNjcxTGdHZ1Y1MlA1emp4b08tTEd5NUU?oc=5
-- Extracto: San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 Lmneuquen.com
 
 ## Bajará el caudal del río Neuquén: cuánto erogará el dique El Chañar - NoticiasNQN
 - Tipo preliminar: evento_no_clasificado
