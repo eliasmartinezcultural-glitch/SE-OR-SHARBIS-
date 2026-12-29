@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:47:36+00:00",
-  "count": 103,
+  "updated_at": "2026-12-29T17:12:58+00:00",
+  "count": 102,
   "items": [
     {
       "id": "aeead6f3cbd996e6ec25570d8a33eb4023e1b8986a45803954fc365a254ea4e9",
@@ -776,23 +776,6 @@
       "publisher_home": "https://cuisine.com.ar",
       "summary": "Día Internacional del Pinot Noir: nueve expresiones de una cepa que define a la Patagonia CUISINE & VINS",
       "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "detected_at": "2026-12-11T22:07:42+00:00",
-      "tags": [],
-      "status": "senal_requiere_verificacion",
-      "source_type": "agregador_rss",
-      "source_reliability_initial": "baja_para_confirmar_hechos",
-      "locality_match": "sin_mencion_local_clara"
-    },
-    {
-      "id": "4b327154c4ff8338a3a8bef142ea6589b3da8a3950ad8b8f7c0a716b4419fcba",
-      "feed_id": "news_tourism_culture",
-      "feed_name": "Turismo, cultura y naturaleza",
-      "title": "Vacaciones de invierno II: experiencias de enoturismo en la Patagonia - El Planeta Urbano",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1FXZmRMSWVMY18wOE5zVjlsR1N1Xy1lcjZSeHhWVE0xZHc4VmlHU0hCbmNXVzZaM0EzM0MyVF9KcWRxQ3NHWXNJRVJJd0k2QjVBMGJpbTRtSDdSVUJGSHVxTDhrd05lcVJMVE5DXzB1eVNkZkVrWDJ3b3dWNTU4SE42SkEtWjJna0dWSnNUR2dCQW9uRFlkNzdmekhKd0xxVUZVZXRpNVg?oc=5",
-      "publisher": "El Planeta Urbano",
-      "publisher_home": "https://elplanetaurbano.com",
-      "summary": "Vacaciones de invierno II: experiencias de enoturismo en la Patagonia El Planeta Urbano",
-      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
       "detected_at": "2026-12-11T22:07:42+00:00",
       "tags": [],
       "status": "senal_requiere_verificacion",

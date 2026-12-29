@@ -2,11 +2,11 @@
   "schema_version": 1,
   "provider": "Dirección Provincial de Vialidad del Neuquén",
   "source_url": "https://w2.dpvneuquen.gov.ar/ultimoparte.php",
-  "retrieved_at": "2026-12-28T16:47:46+00:00",
+  "retrieved_at": "2026-12-29T17:13:08+00:00",
   "part_date": null,
   "status": "unavailable",
   "items": [],
   "note": "No se pudo consultar el parte en esta ejecución. Los registros conservados son anteriores y no deben presentarse como estado actual.",
-  "previous_retrieved_at": "2026-12-28T06:17:07+00:00",
+  "previous_retrieved_at": "2026-12-28T16:47:46+00:00",
   "error": "URLError: <urlopen error timed out>"
 }
