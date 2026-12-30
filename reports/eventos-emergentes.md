@@ -1,6 +1,6 @@
 # SHARBIS · Señales de eventos emergentes
 
-- Generado: 2026-12-30T11:50:57+00:00
+- Generado: 2026-12-30T19:28:29+00:00
 - Señales clasificadas: 88
 
 > SEÑALES PARA REVISIÓN. No es una alerta oficial ni sustituye a Defensa Civil, Bomberos, Salud, SMN, AIC o autoridades competentes.
