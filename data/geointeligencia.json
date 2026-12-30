@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T03:30:30+00:00",
+  "generated_at": "2026-12-30T11:50:36+00:00",
   "locality": {
     "name": "San Patricio del Chañar",
     "lat": -38.625782,
@@ -31,120 +31,120 @@
     "status": "ok",
     "provider": "Open-Meteo",
     "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,rain,showers,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&forecast_days=3&timezone=America%2FArgentina%2FBuenos_Aires",
-    "retrieved_at": "2026-12-30T03:30:30+00:00",
-    "model_time": "2026-12-30T00:30",
+    "retrieved_at": "2026-12-30T11:50:36+00:00",
+    "model_time": "2026-12-30T08:45",
     "current": {
-      "time": "2026-12-30T00:30",
+      "time": "2026-12-30T08:45",
       "interval": 900,
-      "temperature_2m": 17.6,
-      "relative_humidity_2m": 35,
-      "apparent_temperature": 10.0,
+      "temperature_2m": 16.3,
+      "relative_humidity_2m": 29,
+      "apparent_temperature": 11.3,
       "precipitation": 0.0,
       "rain": 0.0,
       "showers": 0.0,
       "weather_code": 0,
-      "cloud_cover": 1,
-      "pressure_msl": 1015.2,
-      "wind_speed_10m": 40.3,
-      "wind_direction_10m": 212,
-      "wind_gusts_10m": 67.0
+      "cloud_cover": 0,
+      "pressure_msl": 1021.8,
+      "wind_speed_10m": 17.7,
+      "wind_direction_10m": 184,
+      "wind_gusts_10m": 36.0
     },
     "hourly_next_12": [
       {
         "time": "2026-12-30T00:00",
-        "temperature_2m": 18.0,
+        "temperature_2m": 17.9,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 40.5,
-        "wind_gusts_10m": 67.3
+        "wind_speed_10m": 39.0,
+        "wind_gusts_10m": 70.9
       },
       {
         "time": "2026-12-30T01:00",
-        "temperature_2m": 17.3,
+        "temperature_2m": 17.0,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 39.6,
-        "wind_gusts_10m": 67.7
+        "wind_speed_10m": 38.3,
+        "wind_gusts_10m": 65.5
       },
       {
         "time": "2026-12-30T02:00",
-        "temperature_2m": 16.5,
+        "temperature_2m": 16.2,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 37.7,
-        "wind_gusts_10m": 64.8
+        "wind_speed_10m": 37.2,
+        "wind_gusts_10m": 63.7
       },
       {
         "time": "2026-12-30T03:00",
-        "temperature_2m": 15.8,
+        "temperature_2m": 15.6,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 32.6,
-        "wind_gusts_10m": 61.9
+        "wind_speed_10m": 33.4,
+        "wind_gusts_10m": 60.1
       },
       {
         "time": "2026-12-30T04:00",
-        "temperature_2m": 15.2,
+        "temperature_2m": 15.0,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 27.6,
-        "wind_gusts_10m": 53.6
+        "wind_speed_10m": 29.4,
+        "wind_gusts_10m": 54.4
       },
       {
         "time": "2026-12-30T05:00",
-        "temperature_2m": 14.7,
+        "temperature_2m": 14.6,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 25.0,
-        "wind_gusts_10m": 45.0
+        "wind_speed_10m": 25.6,
+        "wind_gusts_10m": 48.2
       },
       {
         "time": "2026-12-30T06:00",
-        "temperature_2m": 14.0,
+        "temperature_2m": 13.9,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 21.3,
-        "wind_gusts_10m": 40.7
+        "wind_speed_10m": 19.7,
+        "wind_gusts_10m": 41.8
       },
       {
         "time": "2026-12-30T07:00",
-        "temperature_2m": 14.1,
+        "temperature_2m": 13.9,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 17.9,
-        "wind_gusts_10m": 34.6
+        "wind_speed_10m": 17.5,
+        "wind_gusts_10m": 32.0
       },
       {
         "time": "2026-12-30T08:00",
-        "temperature_2m": 15.5,
+        "temperature_2m": 15.3,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 20.1,
+        "wind_speed_10m": 19.9,
         "wind_gusts_10m": 35.3
       },
       {
         "time": "2026-12-30T09:00",
-        "temperature_2m": 16.8,
+        "temperature_2m": 16.6,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 17.2,
-        "wind_gusts_10m": 36.0
+        "wind_speed_10m": 16.7,
+        "wind_gusts_10m": 35.6
       },
       {
         "time": "2026-12-30T10:00",
-        "temperature_2m": 18.1,
+        "temperature_2m": 17.9,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 12.8,
-        "wind_gusts_10m": 33.1
+        "wind_speed_10m": 12.2,
+        "wind_gusts_10m": 32.4
       },
       {
         "time": "2026-12-30T11:00",
-        "temperature_2m": 19.5,
+        "temperature_2m": 19.2,
         "precipitation_probability": 0,
         "precipitation": 0.0,
-        "wind_speed_10m": 9.7,
-        "wind_gusts_10m": 28.1
+        "wind_speed_10m": 10.4,
+        "wind_gusts_10m": 27.4
       }
     ],
     "note": "Modelo meteorológico complementario; no es una observación de estación ni una alerta oficial.",
@@ -183,13 +183,13 @@
       "url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588"
     },
     "reading": {
-      "level_m": 1.87,
-      "mean_daily_flow_m3s": 380.0,
+      "level_m": 1.84,
+      "mean_daily_flow_m3s": 387.0,
       "source_updated": "30/12/2026",
       "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station": "Compensador El Chañar"
     },
-    "retrieved_at": "2026-12-30T03:30:30+00:00",
+    "retrieved_at": "2026-12-30T11:50:36+00:00",
     "source_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
     "note": "Dato complementario AIC. La fuente consultada no acredita actualización horaria; no integra las lecturas operativas.",
     "error": null
