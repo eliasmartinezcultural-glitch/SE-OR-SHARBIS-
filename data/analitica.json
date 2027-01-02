@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-31",
+  "generated_on": "2027-01-01",
   "method": "Conteos descriptivos sobre registros documentados; no son estimaciones de demanda ni de población afectada.",
   "inventory": {
     "rss_channels": 25,
@@ -63,10 +63,6 @@
   ],
   "signals_by_month": [
     {
-      "period": "2026-01",
-      "count": 3
-    },
-    {
       "period": "2026-02",
       "count": 3
     },
@@ -109,13 +105,13 @@
     {
       "period": "2026-12",
       "count": 2
+    },
+    {
+      "period": "2027-01",
+      "count": 0
     }
   ],
   "signals_last_30_days": [
-    {
-      "date": "2026-12-02",
-      "count": 0
-    },
     {
       "date": "2026-12-03",
       "count": 0
@@ -230,6 +226,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
